@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>English IPA Master</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>English IPA Master</h1>
+      <p>IPA • Vocabulary • Sentence Practice</p>
+    </header>
+
+    <section class="control-card">
+      <div class="field">
+        <label for="mode">🎯 Mode</label>
+        <select id="mode">
+          <option value="vocabulary">📚 Vocabulary</option>
+          <option value="sentence">📝 Sentence Practice</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="topic">📂 Topic</label>
+        <div class="topic-row">
+          <select id="topic"></select>
+          <button id="randomTopicBtn" class="random-topic-btn" title="Random Topic">🎲</button>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="randomBtn">🔀 Random</label>
+        <button id="randomBtn" class="random-btn">🎲 Random Question</button>
+      </div>
+    </section>
+
+    <div class="current-topic">
+      <span>Current Topic:</span>
+      <b id="currentTopic">Random</b>
+    </div>
+
+    <main class="card">
+      <div id="questionTitle" class="question-title"></div>
+      <div id="ipa" class="ipa">/.../</div>
+
+      <button id="listenBtn" class="listen">🔊 Listen</button>
+
+      <textarea id="answer" rows="3" placeholder="Type your answer..." autocomplete="off" aria-label="Your answer"></textarea>
+
+      <div class="attempt">Attempts left: <b id="attempt">3</b></div>
+
+      <div class="actions">
+        <button id="checkBtn" class="check">✅ Check</button>
+        <button id="nextBtn" class="next" disabled>➡ Next</button>
+      </div>
+
+      <div id="result" class="result"></div>
+
+      <div class="info">
+        <div id="meaning"></div>
+        <div id="structure"></div>
+        <div id="example"></div>
+      </div>
+    </main>
+
+    <section class="stats">
+      <div class="stat">
+        <span>⭐ Score</span>
+        <b id="score">0</b>
+      </div>
+      <div class="stat">
+        <span>Accuracy</span>
+        <b id="accuracy">0%</b>
+      </div>
+      <div class="stat">
+        <span>🔥 Streak</span>
+        <b id="streak">0</b>
+      </div>
+    </section>
+  </div>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>

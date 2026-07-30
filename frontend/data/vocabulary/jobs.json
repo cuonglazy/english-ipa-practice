@@ -1,0 +1,903 @@
+[
+    {
+        "word": "job",
+        "ipa": "/dʒɒb/",
+        "meaning": "công việc, nghề nghiệp",
+        "examples": [
+            "He is looking for a new job in the city.",
+            "She loves her job as a graphic designer."
+        ]
+    },
+    {
+        "word": "career",
+        "ipa": "/kəˈrɪər/",
+        "meaning": "sự nghiệp",
+        "examples": [
+            "He wants to build a successful career in finance.",
+            "She made a major career change at thirty."
+        ]
+    },
+    {
+        "word": "occupation",
+        "ipa": "/ˌɒkjuˈpeɪʃn/",
+        "meaning": "nghề nghiệp (dùng trong hồ sơ)",
+        "examples": [
+            "Please state your occupation on the form.",
+            "Teaching is a rewarding occupation."
+        ]
+    },
+    {
+        "word": "profession",
+        "ipa": "/prəˈfeʃn/",
+        "meaning": "nghề chuyên môn",
+        "examples": [
+            "Law and medicine are respected professions.",
+            "He is a accountant by profession."
+        ]
+    },
+    {
+        "word": "employment",
+        "ipa": "/ɪmˈplɔɪmənt/",
+        "meaning": "việc làm, sự thuê lao động",
+        "examples": [
+            "Finding full-time employment can be difficult.",
+            "The contract offers steady employment."
+        ]
+    },
+    {
+        "word": "unemployed",
+        "ipa": "/ˌʌnɪmˈplɔɪd/",
+        "meaning": "thất nghiệp",
+        "examples": [
+            "He has been unemployed for three months.",
+            "The government provides benefits for the unemployed."
+        ]
+    },
+    {
+        "word": "employer",
+        "ipa": "/ɪmˈplɔɪər/",
+        "meaning": "người sử dụng lao động, chủ",
+        "examples": [
+            "Her employer offers flexible working hours.",
+            "Good employers value their staff."
+        ]
+    },
+    {
+        "word": "employee",
+        "ipa": "/ɪmˈplɔɪiː/",
+        "meaning": "nhân viên, người làm thuê",
+        "examples": [
+            "The company has over five hundred employees.",
+            "Every employee receives health insurance."
+        ]
+    },
+    {
+        "word": "colleague",
+        "ipa": "/ˈkɒliːɡ/",
+        "meaning": "đồng nghiệp",
+        "examples": [
+            "I went to lunch with my colleagues.",
+            "She gets along well with her office colleagues."
+        ]
+    },
+    {
+        "word": "coworker",
+        "ipa": "/ˈkəʊwɜːkər/",
+        "meaning": "đồng nghiệp",
+        "examples": [
+            "My coworker helped me finish the project.",
+            "We hosted a party for our retiring coworker."
+        ]
+    },
+    {
+        "word": "boss",
+        "ipa": "/bɒs/",
+        "meaning": "sếp, cấp trên",
+        "examples": [
+            "My boss approved my leave request.",
+            "She discussed the new policy with her boss."
+        ]
+    },
+    {
+        "word": "manager",
+        "ipa": "/ˈmænɪdʒər/",
+        "meaning": "quản lý",
+        "examples": [
+            "The store manager handled the customer complaint.",
+            "He was promoted to sales manager."
+        ]
+    },
+    {
+        "word": "supervisor",
+        "ipa": "/ˈsuːpəvaɪzər/",
+        "meaning": "người giám sát",
+        "examples": [
+            "Report any equipment issues to your supervisor.",
+            "The supervisor assigned tasks to the team."
+        ]
+    },
+    {
+        "word": "executive",
+        "ipa": "/ɪɡˈzekjətɪv/",
+        "meaning": "chuyên viên cao cấp, người điều hành",
+        "examples": [
+            "She is a senior marketing executive.",
+            "Executives met to discuss company strategy."
+        ]
+    },
+    {
+        "word": "director",
+        "ipa": "/dəˈrektər/",
+        "meaning": "giám đốc",
+        "examples": [
+            "The managing director made the final decision.",
+            "She was appointed director of human resources."
+        ]
+    },
+    {
+        "word": "staff",
+        "ipa": "/stɑːf/",
+        "meaning": "đội ngũ nhân viên",
+        "examples": [
+            "The hotel staff were friendly and helpful.",
+            "We need to hire additional kitchen staff."
+        ]
+    },
+    {
+        "word": "team",
+        "ipa": "/tiːm/",
+        "meaning": "đội, nhóm làm việc",
+        "examples": [
+            "Our team completed the design ahead of time.",
+            "Effective communication builds a strong team."
+        ]
+    },
+    {
+        "word": "client",
+        "ipa": "/ˈklaɪənt/",
+        "meaning": "khách hàng (của dịch vụ)",
+        "examples": [
+            "We have a meeting with an important client tomorrow.",
+            "She prepared a presentation for the client."
+        ]
+    },
+    {
+        "word": "customer",
+        "ipa": "/ˈkʌstəmər/",
+        "meaning": "khách hàng (mua sắm)",
+        "examples": [
+            "The cashier greeted every customer with a smile.",
+            "Customer satisfaction is our top priority."
+        ]
+    },
+    {
+        "word": "interview",
+        "ipa": "/ˈɪntəvjuː/",
+        "meaning": "buổi phỏng vấn",
+        "examples": [
+            "He has a job interview on Tuesday morning.",
+            "Wear formal clothes for your interview."
+        ]
+    },
+    {
+        "word": "interviewer",
+        "ipa": "/ˈɪntəvjuːər/",
+        "meaning": "người phỏng vấn",
+        "examples": [
+            "The interviewer asked about my work experience.",
+            "Answer the interviewer clearly and confidently."
+        ]
+    },
+    {
+        "word": "applicant",
+        "ipa": "/ˈæplɪkənt/",
+        "meaning": "ứng viên, người nộp đơn",
+        "examples": [
+            "There were over fifty applicants for the position.",
+            "The successful applicant will start next month."
+        ]
+    },
+    {
+        "word": "candidate",
+        "ipa": "/ˈkændɪdət/",
+        "meaning": "ứng viên sáng giá",
+        "examples": [
+            "She is a strong candidate for the job.",
+            "We interviewed three potential candidates today."
+        ]
+    },
+    {
+        "word": "resume",
+        "ipa": "/ˈrezjuːmeɪ/",
+        "meaning": "sơ yếu lý lịch, CV",
+        "examples": [
+            "Update your resume before applying for jobs.",
+            "He sent his resume to five tech companies."
+        ]
+    },
+    {
+        "word": "cv",
+        "ipa": "/ˌsiː ˈviː/",
+        "meaning": "sơ yếu lý lịch (CV)",
+        "examples": [
+            "Attach your CV to the application email.",
+            "Her CV highlights ten years of experience."
+        ]
+    },
+    {
+        "word": "cover letter",
+        "ipa": "/ˈkʌvər ˈletər/",
+        "meaning": "thư xin việc",
+        "examples": [
+            "Write a compelling cover letter for your application.",
+            "The cover letter explains why you want the job."
+        ]
+    },
+    {
+        "word": "apply for",
+        "ipa": "/əˈplaɪ fɔːr/",
+        "meaning": "nộp đơn xin (việc làm)",
+        "examples": [
+            "I decided to apply for the manager position.",
+            "She applied for a job at the hospital."
+        ]
+    },
+    {
+        "word": "hire",
+        "ipa": "/ˈhaɪər/",
+        "meaning": "tuyển dụng, thuê",
+        "examples": [
+            "The company plans to hire ten new engineers.",
+            "They hired her right after the interview."
+        ]
+    },
+    {
+        "word": "recruit",
+        "ipa": "/rɪˈkruːt/",
+        "meaning": "chiêu mộ, tuyển quân",
+        "examples": [
+            "We are recruiting new talent for our sales team.",
+            "The firm recruits graduates from local universities."
+        ]
+    },
+    {
+        "word": "fire",
+        "ipa": "/ˈfaɪər/",
+        "meaning": "sa thải",
+        "examples": [
+            "He was fired for coming late repeatedly.",
+            "It is painful for a manager to fire someone."
+        ]
+    },
+    {
+        "word": "dismiss",
+        "ipa": "/dɪsˈmɪs/",
+        "meaning": "cho nghỉ việc, sa thải",
+        "examples": [
+            "The worker was dismissed due to poor performance.",
+            "You cannot dismiss employees without valid reasons."
+        ]
+    },
+    {
+        "word": "resell",
+        "word": "resign",
+        "ipa": "/rɪˈzaɪn/",
+        "meaning": "từ chức, xin nghỉ việc",
+        "examples": [
+            "He resigned from his post to start a business.",
+            "She submitted a letter to resign officially."
+        ]
+    },
+    {
+        "word": "quit",
+        "ipa": "/kwɪt/",
+        "meaning": "bỏ việc",
+        "examples": [
+            "She decided to quit her job and travel.",
+            "He quit because of the toxic work environment."
+        ]
+    },
+    {
+        "word": "retire",
+        "ipa": "/rɪˈtaɪər/",
+        "meaning": "nghỉ hưu",
+        "examples": [
+            "My father plans to retire at sixty-five.",
+            "She retired after working thirty years at the bank."
+        ]
+    },
+    {
+        "word": "salary",
+        "ipa": "/ˈsæləri/",
+        "meaning": "mức lương (hàng tháng/năm)",
+        "examples": [
+            "They offered him a competitive annual salary.",
+            "Salaries are paid on the last day of the month."
+        ]
+    },
+    {
+        "word": "wage",
+        "ipa": "/weɪdʒ/",
+        "meaning": "tiền công (hàng giờ/tuần)",
+        "examples": [
+            "Workers are demanding a higher minimum wage.",
+            "He earns an hourly wage of fifteen dollars."
+        ]
+    },
+    {
+        "word": "income",
+        "ipa": "/ˈɪnkʌm/",
+        "meaning": "thu nhập",
+        "examples": [
+            "She supplements her income with freelance work.",
+            "His monthly income covers all household expenses."
+        ]
+    },
+    {
+        "word": "bonus",
+        "ipa": "/ˈbəʊnəs/",
+        "meaning": "tiền thưởng",
+        "examples": [
+            "Employees received an end-of-year bonus.",
+            "You get a performance bonus if targets are met."
+        ]
+    },
+    {
+        "word": "pay raise",
+        "ipa": "/peɪ reɪz/",
+        "meaning": "sự tăng lương",
+        "examples": [
+            "He asked his boss for a pay raise.",
+            "Hard work was rewarded with a generous pay raise."
+        ]
+    },
+    {
+        "word": "promotion",
+        "ipa": "/prəˈməʊʃn/",
+        "meaning": "sự thăng chức",
+        "examples": [
+            "Congratulations on your recent promotion!",
+            "She earned a promotion to senior engineer."
+        ]
+    },
+    {
+        "word": "demotion",
+        "ipa": "/diːˈməʊʃn/",
+        "meaning": "sự giáng chức",
+        "examples": [
+            "Repeated errors resulted in his demotion.",
+            "He faced demotion after breaking company policy."
+        ]
+    },
+    {
+        "word": "pension",
+        "ipa": "/ˈpenʃn/",
+        "meaning": "lương hưu",
+        "examples": [
+            "Retirees receive a monthly state pension.",
+            "He lives comfortably on his company pension."
+        ]
+    },
+    {
+        "word": "benefit",
+        "ipa": "/ˈbenɪfɪt/",
+        "meaning": "phúc lợi công việc",
+        "examples": [
+            "The job comes with good medical benefits.",
+            "Employees enjoy benefits like paid time off."
+        ]
+    },
+    {
+        "word": "perk",
+        "ipa": "/pɜːk/",
+        "meaning": "đặc quyền, đãi ngộ thêm",
+        "examples": [
+            "Free coffee is one of the office perks.",
+            "Company cars are a nice job perk."
+        ]
+    },
+    {
+        "word": "workplace",
+        "ipa": "/ˈwɜːkpleɪs/",
+        "meaning": "nơi làm việc",
+        "examples": [
+            "We strive to maintain a safe workplace.",
+            "Diversity enriches the modern workplace."
+        ]
+    },
+    {
+        "word": "office",
+        "ipa": "/ˈɒfɪs/",
+        "meaning": "văn phòng",
+        "examples": [
+            "Our office is located in the city center.",
+            "He arrived at the office early this morning."
+        ]
+    },
+    {
+        "word": "headquarters",
+        "ipa": "/ˌhedˈkwɔːtəz/",
+        "meaning": "trụ sở chính",
+        "examples": [
+            "The firm's headquarters are in London.",
+            "He was transferred to the company headquarters."
+        ]
+    },
+    {
+        "word": "branch",
+        "ipa": "/brɑːntʃ/",
+        "meaning": "chi nhánh",
+        "examples": [
+            "The bank opened a new branch downtown.",
+            "She manages the local company branch."
+        ]
+    },
+    {
+        "word": "department",
+        "ipa": "/dɪˈpɑːtmənt/",
+        "meaning": "phòng ban",
+        "examples": [
+            "She works in the accounting department.",
+            "Which department handles customer service?"
+        ]
+    },
+    {
+        "word": "human resources",
+        "ipa": "/ˌhjuːmən rɪˈsɔːsɪz/",
+        "meaning": "phòng nhân sự (HR)",
+        "examples": [
+            "Submit your paperwork to human resources.",
+            "Human resources conducts all job interviews."
+        ]
+    },
+    {
+        "word": "accounting",
+        "ipa": "/əˈkaʊntɪŋ/",
+        "meaning": "phòng kế toán / ngành kế toán",
+        "examples": [
+            "The accounting team manages annual budgets.",
+            "He studied accounting in college."
+        ]
+    },
+    {
+        "word": "marketing",
+        "ipa": "/ˈmɑːkɪtɪŋ/",
+        "meaning": "phòng tiếp thị / ngành marketing",
+        "examples": [
+            "Marketing campaigns boost brand awareness.",
+            "She joined the digital marketing division."
+        ]
+    },
+    {
+        "word": "sales",
+        "ipa": "/seɪlz/",
+        "meaning": "bộ phận bán hàng",
+        "examples": [
+            "He works as a sales representative.",
+            "Sales increased by twenty percent this quarter."
+        ]
+    },
+    {
+        "word": "reception",
+        "ipa": "/rɪˈsepʃn/",
+        "meaning": "quầy lễ tân",
+        "examples": [
+            "Please sign in at reception upon arrival.",
+            "The reception desk is on the ground floor."
+        ]
+    },
+    {
+        "word": "cubicle",
+        "ipa": "/ˈkjuːbɪkl/",
+        "meaning": "góc làm việc chia ô",
+        "examples": [
+            "He decorated his office cubicle with family photos.",
+            "She sits in a cubicle near the window."
+        ]
+    },
+    {
+        "word": "meeting room",
+        "ipa": "/ˈmiːtɪŋ ruːm/",
+        "meaning": "phòng họp",
+        "examples": [
+            "The conference is held in meeting room B.",
+            "Reserve the meeting room for two hours."
+        ]
+    },
+    {
+        "word": "full-time",
+        "ipa": "/ˌfʊl ˈtaɪm/",
+        "meaning": "toàn thời gian",
+        "examples": [
+            "She got a full-time job after graduating.",
+            "Full-time workers work forty hours a week."
+        ]
+    },
+    {
+        "word": "part-time",
+        "ipa": "/ˌpɑːt ˈtaɪm/",
+        "meaning": "bán thời gian",
+        "examples": [
+            "Students often work part-time in cafes.",
+            "He has a part-time job on weekends."
+        ]
+    },
+    {
+        "word": "overtime",
+        "ipa": "/ˈəʊvətaɪm/",
+        "meaning": "giờ làm thêm",
+        "examples": [
+            "She worked overtime to finish the urgent report.",
+            "Overtime pay is higher than standard rate."
+        ]
+    },
+    {
+        "word": "shift",
+        "ipa": "/ʃɪft/",
+        "meaning": "ca làm việc",
+        "examples": [
+            "The nurse works the night shift this week.",
+            "My morning shift starts at seven o'clock."
+        ]
+    },
+    {
+        "word": "flexible hours",
+        "ipa": "/ˈfleksəbl ˈaʊəz/",
+        "meaning": "giờ làm việc linh hoạt",
+        "examples": [
+            "Parents appreciate having flexible hours.",
+            "Flexible hours improve work-life balance."
+        ]
+    },
+    {
+        "word": "workload",
+        "ipa": "/ˈwɜːkləʊd/",
+        "meaning": "khối lượng công việc",
+        "examples": [
+            "My workload has been heavy this week.",
+            "Share the workload evenly among team members."
+        ]
+    },
+    {
+        "word": "deadline",
+        "ipa": "/ˈdedlaɪn/",
+        "meaning": "hạn chót",
+        "examples": [
+            "We must complete the task before the deadline.",
+            "She worked late to meet the project deadline."
+        ]
+    },
+    {
+        "word": "schedule",
+        "ipa": "/ˈʃedjuːl/",
+        "meaning": "lịch trình, tiến độ",
+        "examples": [
+            "The project is running ahead of schedule.",
+            "Check your work schedule for next week."
+        ]
+    },
+    {
+        "word": "task",
+        "ipa": "/tɑːsk/",
+        "meaning": "nhiệm vụ, công tác",
+        "examples": [
+            "Focus on completing one task at a time.",
+            "The manager assigned daily tasks to everyone."
+        ]
+    },
+    {
+        "word": "duty",
+        "ipa": "/djuːti/",
+        "meaning": "bổn phận, trách nhiệm",
+        "examples": [
+            "Her primary duty is managing customer calls.",
+            "He was on duty during the weekend."
+        ]
+    },
+    {
+        "word": "responsibility",
+        "ipa": "/rɪˌspɒnsəˈbɪləti/",
+        "meaning": "trách nhiệm",
+        "examples": [
+            "Taking on new responsibility helps career growth.",
+            "He accepted responsibility for the error."
+        ]
+    },
+    {
+        "word": "accomplish",
+        "ipa": "/əˈkʌmplɪʃ/",
+        "meaning": "hoàn thành, đạt được",
+        "examples": [
+            "We accomplished all our goals this quarter.",
+            "Plan well to accomplish your daily tasks."
+        ]
+    },
+    {
+        "word": "achieve",
+        "ipa": "/əˈtʃiːv/",
+        "meaning": "đạt được (thành tựu)",
+        "examples": [
+            "She worked hard to achieve high sales targets.",
+            "Clear strategy helps achieve success."
+        ]
+    },
+    {
+        "word": "target",
+        "ipa": "/ˈtɑːɡɪt/",
+        "meaning": "mục tiêu",
+        "examples": [
+            "Our team hit the monthly sales target.",
+            "Set realistic targets for your project."
+        ]
+    },
+    {
+        "word": "goal",
+        "ipa": "/ɡəʊl/",
+        "meaning": "mục đích, mục tiêu",
+        "examples": [
+            "His ultimate goal is to become CEO.",
+            "Establish clear goals for your career."
+        ]
+    },
+    {
+        "word": "strategy",
+        "ipa": "/ˈstrætədʒi/",
+        "meaning": "chiến lược",
+        "examples": [
+            "They developed a new marketing strategy.",
+            "Effective strategy leads to long-term growth."
+        ]
+    },
+    {
+        "word": "project",
+        "ipa": "/ˈprɒdʒekt/",
+        "meaning": "dự án",
+        "examples": [
+            "I am leading a new software project.",
+            "The project requires collaboration from all teams."
+        ]
+    },
+    {
+        "word": "report",
+        "ipa": "/rɪˈpɔːt/",
+        "meaning": "báo cáo",
+        "examples": [
+            "Submit the financial report by Friday.",
+            "She prepared a comprehensive survey report."
+        ]
+    },
+    {
+        "word": "presentation",
+        "ipa": "/ˌpreznˈteɪʃn/",
+        "meaning": "bài thuyết trình",
+        "examples": [
+            "His slide presentation impressed the board.",
+            "Practice before giving a formal presentation."
+        ]
+    },
+    {
+        "word": "proposal",
+        "ipa": "/prəˈpəʊzl/",
+        "meaning": "bản đề xuất, đề án",
+        "examples": [
+            "The manager reviewed the business proposal.",
+            "We submitted a proposal for the contract."
+        ]
+    },
+    {
+        "word": "contract",
+        "ipa": "/ˈkɒntrækt/",
+        "meaning": "hợp đồng",
+        "examples": [
+            "Read all terms carefully before signing the contract.",
+            "They signed a two-year service contract."
+        ]
+    },
+    {
+        "word": "deal",
+        "ipa": "/diːl/",
+        "meaning": "giao dịch, thỏa thuận",
+        "examples": [
+            "The sales team closed a major deal today.",
+            "We made a deal with a new supplier."
+        ]
+    },
+    {
+        "word": "negotiate",
+        "ipa": "/nɪˈɡəʊʃieɪt/",
+        "meaning": "đàm phán, thương lượng",
+        "examples": [
+            "She managed to negotiate a better salary.",
+            "Both companies met to negotiate the terms."
+        ]
+    },
+    {
+        "word": "collaboration",
+        "ipa": "/kəˌlæbəˈreɪʃn/",
+        "meaning": "sự hợp tác",
+        "examples": [
+            "Team collaboration leads to creative solutions.",
+            "The project was a successful collaboration."
+        ]
+    },
+    {
+        "word": "skill",
+        "ipa": "/skɪl/",
+        "meaning": "kỹ năng",
+        "examples": [
+            "Communication is an essential workplace skill.",
+            "He gained technical skills through practice."
+        ]
+    },
+    {
+        "word": "experience",
+        "ipa": "/ɪkˈspɪəriəns/",
+        "meaning": "kinh nghiệm",
+        "examples": [
+            "She has five years of accounting experience.",
+            "Practical experience is valued by employers."
+        ]
+    },
+    {
+        "word": "qualification",
+        "ipa": "/ˌkwɒlɪfɪˈkeɪʃn/",
+        "meaning": "bằng cấp, trình độ chuyên môn",
+        "examples": [
+            "He holds formal qualifications in engineering.",
+            "Check the job requirements for required qualifications."
+        ]
+    },
+    {
+        "word": "expertise",
+        "ipa": "/ˌekspɜːˈtiːz/",
+        "meaning": "kiến thức chuyên sâu",
+        "examples": [
+            "She brings deep expertise in digital marketing.",
+            "We consulted an expert for technical expertise."
+        ]
+    },
+    {
+        "word": "competent",
+        "ipa": "/ˈkɒmpɪtənt/",
+        "meaning": "có năng lực, thạo việc",
+        "examples": [
+            "He is a highly competent software developer.",
+            "The team needs competent leaders for growth."
+        ]
+    },
+    {
+        "word": "efficient",
+        "ipa": "/ɪˈfɪʃnt/",
+        "meaning": "có hiệu suất cao, hiệu quả",
+        "examples": [
+            "She found an efficient way to organize files.",
+            "Efficient workers complete tasks quickly."
+        ]
+    },
+    {
+        "word": "productive",
+        "ipa": "/prəˈdʌktɪv/",
+        "meaning": "năng suất",
+        "examples": [
+            "I had a very productive morning today.",
+            "Eliminate distractions to stay productive."
+        ]
+    },
+    {
+        "word": "punctual",
+        "ipa": "/ˈpʌŋktʃuəl/",
+        "meaning": "đúng giờ",
+        "examples": [
+            "Being punctual shows respect for others.",
+            "She is always punctual for office meetings."
+        ]
+    },
+    {
+        "word": "reliable",
+        "ipa": "/rɪˈlaɪəbl/",
+        "meaning": "đáng tin cậy",
+        "examples": [
+            "He is a reliable employee who never misses deadlines.",
+            "We need a reliable assistant in the department."
+        ]
+    },
+    {
+        "word": "freelance",
+        "ipa": "/ˈfriːlɑːns/",
+        "meaning": "làm nghề tự do",
+        "examples": [
+            "She works freelance as a graphic designer.",
+            "Freelance writers enjoy flexible schedules."
+        ]
+    },
+    {
+        "word": "remote work",
+        "ipa": "/rɪˈməʊt wɜːk/",
+        "meaning": "làm việc từ xa",
+        "examples": [
+            "Remote work allows employees to work from home.",
+            "Many tech companies adopt remote work policies."
+        ]
+    },
+    {
+        "word": "telecommute",
+        "ipa": "/ˈtelikəmjuːt/",
+        "meaning": "làm việc qua mạng / từ xa",
+        "examples": [
+            "He telecommutes three days a week.",
+            "Telecommuting saves time on daily travel."
+        ]
+    },
+    {
+        "word": "internship",
+        "ipa": "/ˈɪntɜːnʃɪp/",
+        "meaning": "kỳ thực tập",
+        "examples": [
+            "She secured a summer internship at a law firm.",
+            "Internships provide valuable real-world experience."
+        ]
+    },
+    {
+        "word": "intern",
+        "ipa": "/ˈɪntɜːn/",
+        "meaning": "thực tập sinh",
+        "examples": [
+            "The new intern shadowed the senior developer.",
+            "We hired two interns for the summer project."
+        ]
+    },
+    {
+        "word": "apprentice",
+        "ipa": "/əˈprentɪs/",
+        "meaning": "người học nghề",
+        "examples": [
+            "He works as an apprentice electrician.",
+            "The master craftsman guided his apprentice."
+        ]
+    },
+    {
+        "word": "occupation hazard",
+        "ipa": "/ˌɒkjuˈpeɪʃn ˈhæzəd/",
+        "meaning": "nguy hiểm nghề nghiệp",
+        "examples": [
+            "Construction workers face occupational hazards.",
+            "Safety gear reduces occupational hazards."
+        ]
+    },
+    {
+        "word": "entrepreneur",
+        "ipa": "/ˌɒntrəprəˈnɜːr/",
+        "meaning": "nhà khởi nghiệp, doanh nhân",
+        "examples": [
+            "The young entrepreneur launched a tech startup.",
+            "Successful entrepreneurs take calculated risks."
+        ]
+    },
+    {
+        "word": "business",
+        "ipa": "/ˈbɪznəs/",
+        "meaning": "doanh nghiệp, công việc kinh doanh",
+        "examples": [
+            "They run a small family business.",
+            "Online business grew rapidly this year."
+        ]
+    },
+    {
+        "word": "startup",
+        "ipa": "/ˈstɑːtʌp/",
+        "meaning": "công ty khởi nghiệp",
+        "examples": [
+            "The AI startup secured new investment funding.",
+            "Working at a startup is fast-paced."
+        ]
+    },
+    {
+        "word": "corporate",
+        "ipa": "/ˈkɔːpərət/",
+        "meaning": "thuộc về tập đoàn, doanh nghiệp",
+        "examples": [
+            "He prefers a stable corporate environment.",
+            "Corporate culture affects worker morale."
+        ]
+    }
+]

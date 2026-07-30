@@ -1,0 +1,1919 @@
+[
+    {
+        "word": "family",
+        "ipa": "/ˈfæməli/",
+        "meaning": "gia đình",
+        "examples": [
+            "Family is the most important thing in my life.",
+            "We usually have dinner together as a family."
+        ]
+    },
+    {
+        "word": "parents",
+        "ipa": "/ˈpeərənts/",
+        "meaning": "bố mẹ / phụ huynh",
+        "examples": [
+            "My parents always support my decisions.",
+            "She lives with her parents in the city."
+        ]
+    },
+    {
+        "word": "father",
+        "ipa": "/ˈfɑːðər/",
+        "meaning": "bố, cha",
+        "examples": [
+            "My father works as an engineer.",
+            "He looks up to his father."
+        ]
+    },
+    {
+        "word": "mother",
+        "ipa": "/ˈmʌðər/",
+        "meaning": "mẹ",
+        "examples": [
+            "My mother cooks delicious meals every day.",
+            "She called her mother to share the good news."
+        ]
+    },
+    {
+        "word": "dad",
+        "ipa": "/dæd/",
+        "meaning": "bố (xưng hô thân mật)",
+        "examples": [
+            "Dad helped me fix my bicycle.",
+            "Happy Father's Day, Dad!"
+        ]
+    },
+    {
+        "word": "mom",
+        "ipa": "/mɒm/",
+        "meaning": "mẹ (xưng hô thân mật)",
+        "examples": [
+            "Mom is reading a book in the garden.",
+            "I love my mom very much."
+        ]
+    },
+    {
+        "word": "son",
+        "ipa": "/sʌn/",
+        "meaning": "con trai",
+        "examples": [
+            "Their son is studying at university.",
+            "He proud of his son's achievements."
+        ]
+    },
+    {
+        "word": "daughter",
+        "ipa": "/ˈdɔːtər/",
+        "meaning": "con gái",
+        "examples": [
+            "Her daughter loves painting and drawing.",
+            "They took their daughter to the park."
+        ]
+    },
+    {
+        "word": "child",
+        "ipa": "/tʃaɪld/",
+        "meaning": "đứa trẻ, con cái",
+        "examples": [
+            "Every child deserves a good education.",
+            "The child was sleeping peacefully in the bed."
+        ]
+    },
+    {
+        "word": "children",
+        "ipa": "/ˈtʃɪldrən/",
+        "meaning": "các con / bọn trẻ",
+        "examples": [
+            "They have three children.",
+            "The children are playing in the backyard."
+        ]
+    },
+    {
+        "word": "brother",
+        "ipa": "/ˈbrʌðər/",
+        "meaning": "anh / em trai",
+        "examples": [
+            "My older brother helps me with my homework.",
+            "Do you have a brother or sister?"
+        ]
+    },
+    {
+        "word": "sister",
+        "ipa": "/ˈsɪstər/",
+        "meaning": "chị / em gái",
+        "examples": [
+            "My sister and I share a bedroom.",
+            "She went shopping with her younger sister."
+        ]
+    },
+    {
+        "word": "siblings",
+        "ipa": "/ˈsɪblɪŋz/",
+        "meaning": "anh chị em ruột",
+        "examples": [
+            "I have two siblings: a brother and a sister.",
+            "Sibling relationships are very special."
+        ]
+    },
+    {
+        "word": "twin",
+        "ipa": "/twɪn/",
+        "meaning": "sinh đôi",
+        "examples": [
+            "She has a twin sister who looks just like her.",
+            "The twin brothers celebrate their birthday today."
+        ]
+    },
+    {
+        "word": "grandparents",
+        "ipa": "/ˈɡrænpeərənts/",
+        "meaning": "ông bà",
+        "examples": [
+            "We visit our grandparents every weekend.",
+            "My grandparents live in a quiet countryside village."
+        ]
+    },
+    {
+        "word": "grandfather",
+        "ipa": "/ˈɡrænfɑːðər/",
+        "meaning": "ông (nội/ngoại)",
+        "examples": [
+            "My grandfather loves gardening in his free time.",
+            "He listened carefully to his grandfather's stories."
+        ]
+    },
+    {
+        "word": "grandmother",
+        "ipa": "/ˈɡrænmʌðər/",
+        "meaning": "bà (nội/ngoại)",
+        "examples": [
+            "Grandmother knitted a warm sweater for me.",
+            "Her grandmother bakes delicious cookies."
+        ]
+    },
+    {
+        "word": "grandpa",
+        "ipa": "/ˈɡrænpɑː/",
+        "meaning": "ông (thân mật)",
+        "examples": [
+            "Grandpa goes for a morning walk every day.",
+            "I love sitting with Grandpa on the porch."
+        ]
+    },
+    {
+        "word": "grandma",
+        "ipa": "/ˈɡrænmɑː/",
+        "meaning": "bà (thân mật)",
+        "examples": [
+            "Grandma told us a wonderful bedtime story.",
+            "We prepared a gift for Grandma."
+        ]
+    },
+    {
+        "word": "grandson",
+        "ipa": "/ˈɡrænsʌn/",
+        "meaning": "cháu trai (của ông bà)",
+        "examples": [
+            "Their grandson visited them during the summer break.",
+            "He is the oldest grandson in the family."
+        ]
+    },
+    {
+        "word": "granddaughter",
+        "ipa": "/ˈɡrændɔːtər/",
+        "meaning": "cháu gái (của ông bà)",
+        "examples": [
+            "She bought a pretty dress for her granddaughter.",
+            "Their granddaughter is starting primary school."
+        ]
+    },
+    {
+        "word": "grandchild",
+        "ipa": "/ˈɡræntʃaɪld/",
+        "meaning": "cháu (nội/ngoại)",
+        "examples": [
+            "They love spending time with their first grandchild.",
+            "Every grandchild receives a warm welcome at their house."
+        ]
+    },
+    {
+        "word": "uncle",
+        "ipa": "/ˈʌŋkl/",
+        "meaning": "chú / bác / cậu",
+        "examples": [
+            "My uncle taught me how to play chess.",
+            "We invited Uncle Tom to our family party."
+        ]
+    },
+    {
+        "word": "aunt",
+        "ipa": "/ɑːnt/",
+        "meaning": "cô / dì / bác gái",
+        "examples": [
+            "My aunt sent me a birthday present.",
+            "She stayed with her aunt during the holidays."
+        ]
+    },
+    {
+        "word": "cousin",
+        "ipa": "/ˈkʌzn/",
+        "meaning": "anh chị em họ",
+        "examples": [
+            "I am going to the cinema with my cousin.",
+            "My cousin lives in another city."
+        ]
+    },
+    {
+        "word": "nephew",
+        "ipa": "/ˈnefjuː/",
+        "meaning": "cháu trai (con của anh/chị/em)",
+        "examples": [
+            "My nephew is turning five years old tomorrow.",
+            "I bought a toy car for my nephew."
+        ]
+    },
+    {
+        "word": "niece",
+        "ipa": "/niːs/",
+        "meaning": "cháu gái (con của anh/chị/em)",
+        "examples": [
+            "My niece loves reading picture books.",
+            "She took her niece to the zoo."
+        ]
+    },
+    {
+        "word": "relative",
+        "ipa": "/ˈrelətɪv/",
+        "meaning": "họ hàng, người thân",
+        "examples": [
+            "All our relatives gathered for the holiday dinner.",
+            "She has relatives living in Australia."
+        ]
+    },
+    {
+        "word": "kin",
+        "ipa": "/kɪn/",
+        "meaning": "dòng họ, bà con thân thuộc",
+        "examples": [
+            "He felt a strong bond with his next of kin.",
+            "Family and kin gathered to celebrate."
+        ]
+    },
+    {
+        "word": "ancestor",
+        "ipa": "/ˈænsestər/",
+        "meaning": "tổ tiên",
+        "examples": [
+            "Our ancestors lived in this village for centuries.",
+            "They honor their ancestors during traditional festivals."
+        ]
+    },
+    {
+        "word": "descendant",
+        "ipa": "/dɪˈsendənt/",
+        "meaning": "hậu duệ, con cháu",
+        "examples": [
+            "They are direct descendants of the royal family.",
+            "The traditions were passed down to future descendants."
+        ]
+    },
+    {
+        "word": "generation",
+        "ipa": "/ˌdʒenəˈreɪʃn/",
+        "meaning": "thế hệ",
+        "examples": [
+            "Three generations live together under one roof.",
+            "Each generation brings new perspectives."
+        ]
+    },
+    {
+        "word": "husband",
+        "ipa": "/ˈhʌzbənd/",
+        "meaning": "chồng",
+        "examples": [
+            "Her husband helps with household chores.",
+            "They have been husband and wife for ten years."
+        ]
+    },
+    {
+        "word": "wife",
+        "ipa": "/waɪf/",
+        "meaning": "vợ",
+        "examples": [
+            "He bought fresh flowers for his wife.",
+            "His wife is a talented art instructor."
+        ]
+    },
+    {
+        "word": "spouse",
+        "ipa": "/spaʊs/",
+        "meaning": "bạn đời (chồng hoặc vợ)",
+        "examples": [
+            "Employees can bring their spouse to the company party.",
+            "Respect and communication are vital for spouses."
+        ]
+    },
+    {
+        "word": "marriage",
+        "ipa": "/ˈmærɪdʒ/",
+        "meaning": "hôn nhân",
+        "examples": [
+            "Mutual trust is the key to a happy marriage.",
+            "They celebrated twenty years of marriage."
+        ]
+    },
+    {
+        "word": "marry",
+        "ipa": "/ˈmæri/",
+        "meaning": "kết hôn",
+        "examples": [
+            "They plan to marry next summer.",
+            "He asked her to marry him during dinner."
+        ]
+    },
+    {
+        "word": "wedding",
+        "ipa": "/ˈwedɪŋ/",
+        "meaning": "lễ cưới",
+        "examples": [
+            "They invited all their friends to the wedding.",
+            "The wedding ceremony was beautiful and touching."
+        ]
+    },
+    {
+        "word": "bride",
+        "ipa": "/braɪd/",
+        "meaning": "cô dâu",
+        "examples": [
+            "The bride wore an elegant white dress.",
+            "Everyone turned to look at the bride."
+        ]
+    },
+    {
+        "word": "groom",
+        "ipa": "/ɡruːm/",
+        "meaning": "chú rể",
+        "examples": [
+            "The groom smiled happily as his bride walked down the aisle.",
+            "He waited nervously for the ceremony to begin."
+        ]
+    },
+    {
+        "word": "honeymoon",
+        "ipa": "/ˈhʌnimuːn/",
+        "meaning": "tuần trăng mật",
+        "examples": [
+            "They went to Hawaii for their honeymoon.",
+            "The newlyweds enjoyed a peaceful honeymoon."
+        ]
+    },
+    {
+        "word": "newlyweds",
+        "ipa": "/ˈnjuːliwedz/",
+        "meaning": "vợ chồng mới cưới",
+        "examples": [
+            "The newlyweds moved into their new apartment.",
+            "Friends showered the newlyweds with gifts."
+        ]
+    },
+    {
+        "word": "fiancé",
+        "ipa": "/fiˈɒnseɪ/",
+        "meaning": "vị hôn phu (chồng sắp cưới)",
+        "examples": [
+            "She introduced her fiancé to her parents.",
+            "Her fiancé bought a ring for the engagement."
+        ]
+    },
+    {
+        "word": "fiancée",
+        "ipa": "/fiˈɒnseɪ/",
+        "meaning": "vị hôn thê (vợ sắp cưới)",
+        "examples": [
+            "He and his fiancée are planning their wedding.",
+            "His fiancée is an architect."
+        ]
+    },
+    {
+        "word": "engagement",
+        "ipa": "/ɪnˈɡeɪdʒmənt/",
+        "meaning": "sự đính hôn",
+        "examples": [
+            "They announced their engagement last night.",
+            "The engagement ring was simple and elegant."
+        ]
+    },
+    {
+        "word": "propose",
+        "ipa": "/prəˈpəʊz/",
+        "meaning": "cầu hôn",
+        "examples": [
+            "He proposed to her on the beach at sunset.",
+            "She was surprised when he proposed."
+        ]
+    },
+    {
+        "word": "divorce",
+        "ipa": "/dɪˈvɔːs/",
+        "meaning": "ly hôn",
+        "examples": [
+            "They decided to get a divorce after years of conflict.",
+            "Divorce can be difficult for children."
+        ]
+    },
+    {
+        "word": "separate",
+        "ipa": "/ˈsepəreɪt/",
+        "meaning": "ly thân / sống riêng",
+        "examples": [
+            "The couple decided to separate for a few months.",
+            "They are living in separate houses."
+        ]
+    },
+    {
+        "word": "widow",
+        "ipa": "/ˈwɪdəʊ/",
+        "meaning": "góa phụ (người phụ nữ có chồng qua đời)",
+        "examples": [
+            "She became a widow at a young age.",
+            "The widow lives peacefully with her cat."
+        ]
+    },
+    {
+        "word": "widower",
+        "ipa": "/ˈwɪdəʊər/",
+        "meaning": "người góa vợ",
+        "examples": [
+            "The old widower enjoys spending time with his grandchildren.",
+            "He has been a widower for five years."
+        ]
+    },
+    {
+        "word": "father-in-law",
+        "ipa": "/ˈfɑːðər ɪn lɔː/",
+        "meaning": "bố chồng / bố vợ",
+        "examples": [
+            "My father-in-law enjoys going fishing on weekends.",
+            "He got along very well with his father-in-law."
+        ]
+    },
+    {
+        "word": "mother-in-law",
+        "ipa": "/ˈmʌðər ɪn lɔː/",
+        "meaning": "mẹ chồng / mẹ vợ",
+        "examples": [
+            "Her mother-in-law taught her a secret family recipe.",
+            "I bought a present for my mother-in-law."
+        ]
+    },
+    {
+        "word": "son-in-law",
+        "ipa": "/ˈsʌn ɪn lɔː/",
+        "meaning": "con rể",
+        "examples": [
+            "They treat their son-in-law like their own son.",
+            "Their son-in-law is a hardworking doctor."
+        ]
+    },
+    {
+        "word": "daughter-in-law",
+        "ipa": "/ˈdɔːtər ɪn lɔː/",
+        "meaning": "con dâu",
+        "examples": [
+            "She welcomed her new daughter-in-law with warm hugs.",
+            "Their daughter-in-law prepared a feast for the holidays."
+        ]
+    },
+    {
+        "word": "brother-in-law",
+        "ipa": "/ˈbrʌðər ɪn lɔː/",
+        "meaning": "anh/em rể, anh/em vợ/chồng",
+        "examples": [
+            "My brother-in-law played football with us.",
+            "She asked her brother-in-law for advice on cars."
+        ]
+    },
+    {
+        "word": "sister-in-law",
+        "ipa": "/ˈsɪstər ɪn lɔː/",
+        "meaning": "chị/em dâu, chị/em vợ/chồng",
+        "examples": [
+            "My sister-in-law invited us over for lunch.",
+            "She has a close relationship with her sister-in-law."
+        ]
+    },
+    {
+        "word": "stepfather",
+        "ipa": "/ˈstepfɑːðər/",
+        "meaning": "bố dượng",
+        "examples": [
+            "His stepfather supports his passion for art.",
+            "He built a great relationship with his stepfather."
+        ]
+    },
+    {
+        "word": "stepmother",
+        "ipa": "/ˈstepmʌðər/",
+        "meaning": "mẹ kế",
+        "examples": [
+            "Her stepmother cooked dinner for the whole family.",
+            "She is very kind to her stepmother."
+        ]
+    },
+    {
+        "word": "stepson",
+        "ipa": "/ˈstepsʌn/",
+        "meaning": "con trai riêng của chồng/vợ",
+        "examples": [
+            "He took his stepson to a baseball game.",
+            "Her stepson is studying hard for exams."
+        ]
+    },
+    {
+        "word": "stepdaughter",
+        "ipa": "/ˈstepdɔːtər/",
+        "meaning": "con gái riêng của chồng/vợ",
+        "examples": [
+            "She loves her stepdaughter like her own child.",
+            "His stepdaughter won a school science contest."
+        ]
+    },
+    {
+        "word": "stepbrother",
+        "ipa": "/ˈstepbrʌðər/",
+        "meaning": "con trai riêng của bố dượng/mẹ kế",
+        "examples": [
+            "I play video games with my stepbrother.",
+            "Her stepbrother is two years older than her."
+        ]
+    },
+    {
+        "word": "stepsister",
+        "ipa": "/ˈstepsɪstər/",
+        "meaning": "con gái riêng của bố dượng/mẹ kế",
+        "examples": [
+            "My stepsister and I go to the same school.",
+            "She shared her clothes with her stepsister."
+        ]
+    },
+    {
+        "word": "half-brother",
+        "ipa": "/ˈhɑːf brʌðər/",
+        "meaning": "anh/em cùng cha khác mẹ (hoặc ngược lại)",
+        "examples": [
+            "He shares a father with his half-brother.",
+            "My half-brother lives in another town."
+        ]
+    },
+    {
+        "word": "half-sister",
+        "ipa": "/ˈhɑːf sɪstər/",
+        "meaning": "chị/em cùng cha khác mẹ (hoặc ngược lại)",
+        "examples": [
+            "Her half-sister is coming to visit this weekend.",
+            "She loves spending time with her half-sister."
+        ]
+    },
+    {
+        "word": "godfather",
+        "ipa": "/ˈɡɒdfɑːðər/",
+        "meaning": "cha đỡ đầu",
+        "examples": [
+            "His godfather gave him a meaningful gift.",
+            "Her godfather attended her graduation."
+        ]
+    },
+    {
+        "word": "godmother",
+        "ipa": "/ˈɡɒdmʌðər/",
+        "meaning": "mẹ đỡ đầu",
+        "examples": [
+            "Her godmother always gives great life advice.",
+            "My godmother sent a birthday card."
+        ]
+    },
+    {
+        "word": "godson",
+        "ipa": "/ˈɡɒdsʌn/",
+        "meaning": "con trai đỡ đầu",
+        "examples": [
+            "He took his godson to the amusement park.",
+            "His godson is a talented young athlete."
+        ]
+    },
+    {
+        "word": "goddaughter",
+        "ipa": "/ˈɡɒddɔːtər/",
+        "meaning": "con gái đỡ đầu",
+        "examples": [
+            "She loves buying books for her goddaughter.",
+            "Her goddaughter just graduated from college."
+        ]
+    },
+    {
+        "word": "nuclear family",
+        "ipa": "/ˌnjuːkliər ˈfæməli/",
+        "meaning": "gia đình hạt nhân (chỉ gồm bố mẹ và con)",
+        "examples": [
+            "A nuclear family typically consists of parents and children.",
+            "Many modern couples live in a nuclear family."
+        ]
+    },
+    {
+        "word": "extended family",
+        "ipa": "/ɪkˌstendɪd ˈfæməli/",
+        "meaning": "gia đình nhiều thế hệ / đại gia đình",
+        "examples": [
+            "We held a huge party for our extended family.",
+            "Living in an extended family means lots of support."
+        ]
+    },
+    {
+        "word": "single parent",
+        "ipa": "/ˈsɪŋɡl ˈpeərənt/",
+        "meaning": "bố hoặc mẹ đơn thân",
+        "examples": [
+            "She is a dedicated single parent raising two kids.",
+            "Single parents work hard to balance work and home."
+        ]
+    },
+    {
+        "word": "orphan",
+        "ipa": "/ˈɔːfn/",
+        "meaning": "trẻ mồ côi",
+        "examples": [
+            "The charity organization helps care for orphans.",
+            "The young orphan was adopted by a loving family."
+        ]
+    },
+    {
+        "word": "orphanage",
+        "ipa": "/ˈɔːfənɪdʒ/",
+        "meaning": "trại trẻ mồ côi",
+        "examples": [
+            "Volunteers visited the orphanage with toys and books.",
+            "The orphanage relies on community donations."
+        ]
+    },
+    {
+        "word": "foster family",
+        "ipa": "/ˈfɒstər ˈfæməli/",
+        "meaning": "gia đình nhận nuôi tạm thời",
+        "examples": [
+            "The child was placed in a caring foster family.",
+            "Foster families provide safe homes for children in need."
+        ]
+    },
+    {
+        "word": "adopt",
+        "ipa": "/əˈdɒpt/",
+        "meaning": "nhận làm con nuôi",
+        "examples": [
+            "They decided to adopt a child from an agency.",
+            "She was adopted when she was three years old."
+        ]
+    },
+    {
+        "word": "adoption",
+        "ipa": "/əˈdɒpʃn/",
+        "meaning": "sự nhận nuôi con nuôi",
+        "examples": [
+            "Adoption brought immense joy to their lives.",
+            "The adoption process took over a year."
+        ]
+    },
+    {
+        "word": "guardian",
+        "ipa": "/ˈɡɑːdiən/",
+        "meaning": "người giám hộ",
+        "examples": [
+            "His aunt became his legal guardian after the accident.",
+            "The form requires a signature from a parent or guardian."
+        ]
+    },
+    {
+        "word": "breadwinner",
+        "ipa": "/ˈbredwɪnər/",
+        "meaning": "trụ cột kinh tế gia đình",
+        "examples": [
+            "My father is the main breadwinner in our household.",
+            "She worked hard to become the breadwinner for her family."
+        ]
+    },
+    {
+        "word": "housewife",
+        "ipa": "/ˈhaʊswaɪf/",
+        "meaning": "người nội trợ (nữ)",
+        "examples": [
+            "She chose to be a housewife to take care of her kids.",
+            "My mother is a full-time housewife."
+        ]
+    },
+    {
+        "word": "househusband",
+        "ipa": "/ˈhaʊsˌhʌzbənd/",
+        "meaning": "người nội trợ (nam)",
+        "examples": [
+            "He enjoys being a stay-at-home househusband.",
+            "More men are choosing to become househusbands."
+        ]
+    },
+    {
+        "word": "homemaker",
+        "ipa": "/ˈhəʊmmeɪkər/",
+        "meaning": "người quán xuyến việc nhà",
+        "examples": [
+            "Being a homemaker is a demanding full-time job.",
+            "She takes great pride in her role as a homemaker."
+        ]
+    },
+    {
+        "word": "upbringing",
+        "ipa": "/ˈʌpbrɪŋɪŋ/",
+        "meaning": "sự nuôi dưỡng, giáo dục từ nhỏ",
+        "examples": [
+            "She credits her strict upbringing for her success.",
+            "He had a happy and loving upbringing in a small town."
+        ]
+    },
+    {
+        "word": "nurture",
+        "ipa": "/ˈnɜːtʃər/",
+        "meaning": "nuôi nấng, chăm sóc",
+        "examples": [
+            "Parents nurture their children with patience and love.",
+            "A warm environment helps nurture a child's talent."
+        ]
+    },
+    {
+        "word": "raise",
+        "ipa": "/reɪz/",
+        "meaning": "nuôi nấng (con cái)",
+        "examples": [
+            "Raising children requires time, effort, and care.",
+            "She was raised by her grandmother."
+        ]
+    },
+    {
+        "word": "support",
+        "ipa": "/səˈpɔːt/",
+        "meaning": "nuôi dưỡng, hỗ trợ",
+        "examples": [
+            "Parents work hard to support their children financially.",
+            "Emotional support from family is crucial."
+        ]
+    },
+    {
+        "word": "care",
+        "ipa": "/keər/",
+        "meaning": "chăm sóc",
+        "examples": [
+            "Grandparents care for children when parents work.",
+            "She takes care of her elderly parents with love."
+        ]
+    },
+    {
+        "word": "bond",
+        "ipa": "/bɒnd/",
+        "meaning": "mối liên kết, sự gắn kết",
+        "examples": [
+            "The bond between mother and child is unbreakable.",
+            "Family trips strengthen the bond between members."
+        ]
+    },
+    {
+        "word": "close-knit",
+        "ipa": "/ˌkləʊs ˈnɪt/",
+        "meaning": "gắn bó khăng khít",
+        "examples": [
+            "We are a very close-knit family.",
+            "In a close-knit family, everyone helps each other."
+        ]
+    },
+    {
+        "word": "reunion",
+        "ipa": "/ˌriːˈjuːniən/",
+        "meaning": "cuộc đoàn tụ gia đình",
+        "examples": [
+            "We hold a family reunion every summer.",
+            "The annual reunion brought everyone back home."
+        ]
+    },
+    {
+        "word": "gather",
+        "ipa": "/ˈɡæðər/",
+        "meaning": "sum họp, tụ họp",
+        "examples": [
+            "The entire family gathered for the holiday feast.",
+            "We gather at grandma's house on Sundays."
+        ]
+    },
+    {
+        "word": "gathering",
+        "ipa": "/ˈɡæðərɪŋ/",
+        "meaning": "buổi họp mặt",
+        "examples": [
+            "Our family gathering was full of laughter and food.",
+            "She prepared snacks for the Sunday gathering."
+        ]
+    },
+    {
+        "word": "household",
+        "ipa": "/ˈhaʊshəʊld/",
+        "meaning": "hộ gia đình",
+        "examples": [
+            "All members of the household share the daily chores.",
+            "The household budget needs careful planning."
+        ]
+    },
+    {
+        "word": "home",
+        "ipa": "/həʊm/",
+        "meaning": "mái ấm gia đình",
+        "examples": [
+            "Home is where the heart is.",
+            "Nothing feels better than coming back home."
+        ]
+    },
+    {
+        "word": "domestic",
+        "ipa": "/dəˈmestɪk/",
+        "meaning": "thuộc về việc nhà, gia đình",
+        "examples": [
+            "Domestic chores should be divided equally.",
+            "They created a peaceful domestic environment."
+        ]
+    },
+    {
+        "word": "chore",
+        "ipa": "/tʃɔːr/",
+        "meaning": "việc nhà",
+        "examples": [
+            "Doing household chores teaches kids responsibility.",
+            "Sweeping and dusting are daily chores."
+        ]
+    },
+    {
+        "word": "curfew",
+        "ipa": "/ˈkɜːfjuː/",
+        "meaning": "giờ giới nghiêm gia đình",
+        "examples": [
+            "My parents set a strict 10 p.m. curfew.",
+            "He broke his curfew and got grounded."
+        ]
+    },
+    {
+        "word": "grounded",
+        "ipa": "/ˈɡraʊndɪd/",
+        "meaning": "bị cấm túc (không cho đi chơi)",
+        "examples": [
+            "She was grounded for a week for failing her test.",
+            "If you break the rules, you will be grounded."
+        ]
+    },
+    {
+        "word": "discipline",
+        "ipa": "/ˈdɪsəplɪn/",
+        "meaning": "rèn luyện kỷ luật con cái",
+        "examples": [
+            "Parents must discipline children with patience.",
+            "Positive discipline works better than harsh punishments."
+        ]
+    },
+    {
+        "word": "punish",
+        "ipa": "/ˈpʌnɪʃ/",
+        "meaning": "phạt, trừng phạt",
+        "examples": [
+            "Her father punished her by taking away her video games.",
+            "Punishing children without explanation is ineffective."
+        ]
+    },
+    {
+        "word": "punishment",
+        "ipa": "/ˈpʌnɪʃmənt/",
+        "meaning": "hình phạt",
+        "examples": [
+            "Loss of screen time was her punishment.",
+            "The punishment was fair and educational."
+        ]
+    },
+    {
+        "word": "praise",
+        "ipa": "/preɪz/",
+        "meaning": "khen ngợi con cái",
+        "examples": [
+            "Parents should praise children for honest efforts.",
+            "She praised her son for cleaning his room."
+        ]
+    },
+    {
+        "word": "reward",
+        "ipa": "/rɪˈwɔːd/",
+        "meaning": "thưởng",
+        "examples": [
+            "They rewarded their daughter with a trip to the zoo.",
+            "He received a small reward for good grades."
+        ]
+    },
+    {
+        "word": "spoil",
+        "ipa": "/spɔɪl/",
+        "meaning": "cưng chiều sinh hư",
+        "examples": [
+            "Grandparents tend to spoil their grandchildren.",
+            "Don't spoil the child by buying every toy."
+        ]
+    },
+    {
+        "word": "pamper",
+        "ipa": "/ˈpæmpər/",
+        "meaning": "nuông chiều, chăm sóc kỹ",
+        "examples": [
+            "They love to pamper their newborn baby.",
+            "She was pampered by her doting parents."
+        ]
+    },
+    {
+        "word": "doting",
+        "ipa": "/ˈdəʊtɪŋ/",
+        "meaning": "yêu thương vô bờ / mê con",
+        "examples": [
+            "The doting parents took photos of every moment.",
+            "He is a doting grandfather to his young grandkids."
+        ]
+    },
+    {
+        "word": "strict",
+        "ipa": "/strɪkt/",
+        "meaning": "nghiêm khắc",
+        "examples": [
+            "My father was very strict about school grades.",
+            "Strict rules help maintain order at home."
+        ]
+    },
+    {
+        "word": "lenient",
+        "ipa": "/ˈliːniənt/",
+        "meaning": "dễ tính, nương tay",
+        "examples": [
+            "Her mother is quite lenient regarding bedtime.",
+            "A lenient attitude can sometimes cause bad habits."
+        ]
+    },
+    {
+        "word": "protective",
+        "ipa": "/prəˈtektɪv/",
+        "meaning": "baờ vệ, che chở",
+        "examples": [
+            "Older brothers are often protective of their sisters.",
+            "Parents are naturally protective of their young ones."
+        ]
+    },
+    {
+        "word": "overprotective",
+        "ipa": "/ˌəʊvəprəˈtektɪv/",
+        "meaning": "bao bọc quá mức",
+        "examples": [
+            "Overprotective parenting can limit a child's independence.",
+            "She felt her parents were overprotective."
+        ]
+    },
+    {
+        "word": "affection",
+        "ipa": "/əˈfekʃn/",
+        "meaning": "tình cảm, sự thương yêu",
+        "examples": [
+            "Expressing affection daily keeps family ties strong.",
+            "He showed great affection for his younger brother."
+        ]
+    },
+    {
+        "word": "affectionate",
+        "ipa": "/əˈfekʃənət/",
+        "meaning": "dạt dào tình cảm, trìu mến",
+        "examples": [
+            "She gave her mother an affectionate hug.",
+            "He is a very affectionate child."
+        ]
+    },
+    {
+        "word": "respect",
+        "ipa": "/rɪˈspekt/",
+        "meaning": "tôn trọng, kính trọng",
+        "examples": [
+            "Children are taught to respect their elders.",
+            "Show respect to your parents at all times."
+        ]
+    },
+    {
+        "word": "respectful",
+        "ipa": "/rɪˈspektfl/",
+        "meaning": "có thái độ tôn trọng, lễ phép",
+        "examples": [
+            "He is always respectful toward his grandparents.",
+            "A respectful tone builds peaceful communication."
+        ]
+    },
+    {
+        "word": "obedient",
+        "ipa": "/əˈbiːdiənt/",
+        "meaning": "ngoan ngoãn, nghe lời",
+        "examples": [
+            "The child was quiet and obedient.",
+            "Obedient children follow house rules without arguing."
+        ]
+    },
+    {
+        "word": "disobedient",
+        "ipa": "/ˌdɪsəˈbiːdiənt/",
+        "meaning": "không nghe lời, hư",
+        "examples": [
+            "Disobedient behavior usually leads to a warning.",
+            "He was disobedient and refused to clean his room."
+        ]
+    },
+    {
+        "word": "rebellious",
+        "ipa": "/rɪˈbeljəs/",
+        "meaning": "ngổ ngáo, nổi loạn",
+        "examples": [
+            "Teenagers sometimes go through a rebellious phase.",
+            "Her rebellious nature made parenting difficult."
+        ]
+    },
+    {
+        "word": "conflict",
+        "ipa": "/ˈkɒnflɪkt/",
+        "meaning": "mâu thuẫn, xung đột",
+        "examples": [
+            "Clear talk resolves family conflicts quickly.",
+            "Generation gaps can cause internal conflicts."
+        ]
+    },
+    {
+        "word": "argument",
+        "ipa": "/ˈɑːɡjumənt/",
+        "meaning": "cuộc tranh cãi",
+        "examples": [
+            "They had a brief argument about house chores.",
+            "Avoid shouting during a family argument."
+        ]
+    },
+    {
+        "word": "quarrel",
+        "ipa": "/ˈkwɒrəl/",
+        "meaning": "bất hòa, cãi vã",
+        "examples": [
+            "The two brothers frequently quarrel over video games.",
+            "They made up quickly after the small quarrel."
+        ]
+    },
+    {
+        "word": "reconcile",
+        "ipa": "/ˈrekənsaɪl/",
+        "meaning": "hòa giải, làm hòa",
+        "examples": [
+            "The sisters reconciled after talking openly.",
+            "Parents helped the kids reconcile after their fight."
+        ]
+    },
+    {
+        "word": "generation gap",
+        "ipa": "/ˌdʒenəˈreɪʃn ɡæp/",
+        "meaning": "khoảng cách thế hệ",
+        "examples": [
+            "Understanding can bridge the generation gap.",
+            "The generation gap affects opinions on technology."
+        ]
+    },
+    {
+        "word": "tradition",
+        "ipa": "/trəˈdɪʃn/",
+        "meaning": "truyền thống gia đình",
+        "examples": [
+            "Eating dinner together is an old family tradition.",
+            "They carry on traditional customs every Tet."
+        ]
+    },
+    {
+        "word": "custom",
+        "ipa": "/ˈkʌstəm/",
+        "meaning": "phong tục",
+        "examples": [
+            "It is a custom to exchange gifts during holidays.",
+            "Each family has its own unique customs."
+        ]
+    },
+    {
+        "word": "heritage",
+        "ipa": "/ˈherɪtɪdʒ/",
+        "meaning": "di sản / truyền thống kế thừa",
+        "examples": [
+            "They take pride in their cultural heritage.",
+            "The old house is part of our family heritage."
+        ]
+    },
+    {
+        "word": "heirloom",
+        "ipa": "/ˈeəluːm/",
+        "meaning": "vật gia truyền",
+        "examples": [
+            "This ring is a precious family heirloom.",
+            "The antique clock was passed down as an heirloom."
+        ]
+    },
+    {
+        "word": "pass down",
+        "ipa": "/pɑːs daʊn/",
+        "meaning": "truyền lại (cho thế hệ sau)",
+        "examples": [
+            "Stories were passed down from generation to generation.",
+            "Grandma passed down her favorite recipe to me."
+        ]
+    },
+    {
+        "word": "upbring",
+        "ipa": "/ˈʌpbrɪŋ/",
+        "meaning": "dạy dỗ, nuôi nấng",
+        "examples": [
+            "She tries to upbring her kids with moral values.",
+            "Good principles guide how they upbring children."
+        ]
+    },
+    {
+        "word": "infant",
+        "ipa": "/ˈɪnfənt/",
+        "meaning": "trẻ sơ sinh (dưới 1 tuổi)",
+        "examples": [
+            "The infant was sleeping in the crib.",
+            "Infants require constant attention and care."
+        ]
+    },
+    {
+        "word": "toddler",
+        "ipa": "/ˈtɒdlər/",
+        "meaning": "trẻ tập đi (1-3 tuổi)",
+        "examples": [
+            "The toddler is learning to walk by holding the couch.",
+            "Toddlers are curious about everything around them."
+        ]
+    },
+    {
+        "word": "teenager",
+        "ipa": "/ˈtiːneɪdʒər/",
+        "meaning": "thanh thiếu niên (13-19 tuổi)",
+        "examples": [
+            "Teenagers spend a lot of time with friends.",
+            "She has two teenagers in high school."
+        ]
+    },
+    {
+        "word": "adolescent",
+        "ipa": "/ˌædəˈlesnt/",
+        "meaning": "người vị thành niên",
+        "examples": [
+            "Adolescents face physical and emotional changes.",
+            "Parents should listen patiently to adolescents."
+        ]
+    },
+    {
+        "word": "adult",
+        "ipa": "/ˈædʌlt/",
+        "meaning": "người trưởng thành",
+        "examples": [
+            "As an adult, you make your own choices.",
+            "All the adults sat around the dining table."
+        ]
+    },
+    {
+        "word": "elderly",
+        "ipa": "/ˈeldəli/",
+        "meaning": "người cao tuổi",
+        "examples": [
+            "We should take special care of elderly family members.",
+            "The elderly couple enjoys sitting in the garden."
+        ]
+    },
+    {
+        "word": "senior",
+        "ipa": "/ˈsiːniər/",
+        "meaning": "người lớn tuổi",
+        "examples": [
+            "Senior members of the family give wise advice.",
+            "He treats senior relatives with deep respect."
+        ]
+    },
+    {
+        "word": "family tree",
+        "ipa": "/ˈfæməli triː/",
+        "meaning": "cây gia phả",
+        "examples": [
+            "She drew a family tree for her history homework.",
+            "Our family tree dates back to the 18th century."
+        ]
+    },
+    {
+        "word": "lineage",
+        "ipa": "/ˈlɪniɪdʒ/",
+        "meaning": "dòng dõi, huyết thống",
+        "examples": [
+            "They traced their lineage back to a noble family.",
+            "He is proud of his ancient lineage."
+        ]
+    },
+    {
+        "word": "bloodline",
+        "ipa": "/ˈblʌdlaɪn/",
+        "meaning": "dòng máu gia tộc",
+        "examples": [
+            "The family business has stayed in the bloodline for decades.",
+            "She carries the artistic talent of her bloodline."
+        ]
+    },
+    {
+        "word": "kinship",
+        "ipa": "/ˈkɪnʃɪp/",
+        "meaning": "tình thân, quan hệ họ hàng",
+        "examples": [
+            "A strong sense of kinship unites the villagers.",
+            "Kinship ties bring family members together during holidays."
+        ]
+    },
+    {
+        "word": "paternity",
+        "ipa": "/pəˈtɜːnəti/",
+        "meaning": "phụ tử (tư cách làm cha)",
+        "examples": [
+            "He took two weeks of paternity leave after his baby was born.",
+            "Paternity brings great new responsibilities."
+        ]
+    },
+    {
+        "word": "maternity",
+        "ipa": "/məˈtɜːnəti/",
+        "meaning": "mẫu tử (tư cách làm mẹ)",
+        "examples": [
+            "She is currently on maternity leave.",
+            "Maternity care is essential for new mothers."
+        ]
+    },
+    {
+        "word": "maternity leave",
+        "ipa": "/məˈtɜːnəti liːv/",
+        "meaning": "kỳ nghỉ thai sản",
+        "examples": [
+            "She will return to work after her maternity leave.",
+            "Paid maternity leave helps working mothers."
+        ]
+    },
+    {
+        "word": "paternity leave",
+        "ipa": "/pəˈtɜːnəti liːv/",
+        "meaning": "kỳ nghỉ của cha khi vợ sinh",
+        "examples": [
+            "He took paternity leave to help care for the newborn.",
+            "More companies are offering paternity leave now."
+        ]
+    },
+    {
+        "word": "nursery",
+        "ipa": "/ˈnɜːsəri/",
+        "meaning": "phòng riêng cho trẻ em",
+        "examples": [
+            "They painted the nursery light pink for the baby.",
+            "The nursery is equipped with a crib and changing table."
+        ]
+    },
+    {
+        "word": "crib",
+        "ipa": "/krɪb/",
+        "meaning": "nôi em bé",
+        "examples": [
+            "The baby was sleeping soundly in the crib.",
+            "She placed a soft blanket inside the crib."
+        ]
+    },
+    {
+        "word": "stroller",
+        "ipa": "/ˈstrəʊlər/",
+        "meaning": "xe đẩy em bé",
+        "examples": [
+            "She pushed the stroller through the park.",
+            "Fold the stroller before putting it in the trunk."
+        ]
+    },
+    {
+        "word": "pacifier",
+        "ipa": "/ˈpæsɪfaɪər/",
+        "meaning": "núm vú giả",
+        "examples": [
+            "The baby stopped crying as soon as he got his pacifier.",
+            "Keep the pacifier clean at all times."
+        ]
+    },
+    {
+        "word": "diaper",
+        "ipa": "/ˈdaɪpər/",
+        "meaning": "tã lót em bé",
+        "examples": [
+            "He changed the baby's diaper quickly.",
+            "Don't forget to buy a box of disposable diapers."
+        ]
+    },
+    {
+        "word": "baby bottle",
+        "ipa": "/ˈbeɪbi ˈbɒtl/",
+        "meaning": "bình sữa em bé",
+        "examples": [
+            "Warm up the milk in the baby bottle.",
+            "She washed the baby bottle with hot water."
+        ]
+    },
+    {
+        "word": "lullaby",
+        "ipa": "/ˈlʌləbaɪ/",
+        "meaning": "bài hát ru",
+        "examples": [
+            "Mother sang a gentle lullaby to put the baby to sleep.",
+            "The soft lullaby relaxed the child."
+        ]
+    },
+    {
+        "word": "babysitter",
+        "ipa": "/ˈbeɪbisɪtər/",
+        "meaning": "người giữ trẻ",
+        "examples": [
+            "They hired a reliable babysitter for Friday evening.",
+            "The babysitter played games with the kids."
+        ]
+    },
+    {
+        "word": "nanny",
+        "ipa": "/ˈnæni/",
+        "meaning": "vú nuôi chuyên nghiệp",
+        "examples": [
+            "The nanny takes care of the children during work hours.",
+            "She has been working as a full-time nanny for years."
+        ]
+    },
+    {
+        "word": "caregiver",
+        "ipa": "/ˈkeəɡɪvər/",
+        "meaning": "người chăm sóc",
+        "examples": [
+            "She acts as the primary caregiver for her elderly aunt.",
+            "Caregivers deserve deep appreciation for their hard work."
+        ]
+    },
+    {
+        "word": "foster child",
+        "ipa": "/ˈfɒstər tʃaɪld/",
+        "meaning": "con nuôi tạm thời",
+        "examples": [
+            "They welcomed the foster child into their warm home.",
+            "The foster child felt safe and loved."
+        ]
+    },
+    {
+        "word": "stepchild",
+        "ipa": "/ˈsteptʃaɪld/",
+        "meaning": "con riêng của chồng/vợ",
+        "examples": [
+            "He treats his stepchild with equal love and fairness.",
+            "She bought new school supplies for her stepchild."
+        ]
+    },
+    {
+        "word": "godchild",
+        "ipa": "/ˈɡɒdtʃaɪld/",
+        "meaning": "con đỡ đầu",
+        "examples": [
+            "She always remembers her godchild's birthday.",
+            "His godchild is growing up so fast."
+        ]
+    },
+    {
+        "word": "godparent",
+        "ipa": "/ˈɡɒdpeərənt/",
+        "meaning": "cha/mẹ đỡ đầu",
+        "examples": [
+            "They chose their best friends to be godparents.",
+            "Godparents offer moral support throughout life."
+        ]
+    },
+    {
+        "word": "firstborn",
+        "ipa": "/ˈfɜːstbɔːn/",
+        "meaning": "con đầu lòng",
+        "examples": [
+            "Their firstborn child was a healthy boy.",
+            "Being the firstborn often comes with extra responsibility."
+        ]
+    },
+    {
+        "word": "middle child",
+        "ipa": "/ˈmɪdl tʃaɪld/",
+        "meaning": "con thứ / con giữa",
+        "examples": [
+            "As a middle child, she learned to negotiate well.",
+            "Middle children are often flexible and creative."
+        ]
+    },
+    {
+        "word": "youngest child",
+        "ipa": "/ˈjʌŋɡɪst tʃaɪld/",
+        "meaning": "con út",
+        "examples": [
+            "The youngest child is often pamper by everyone.",
+            "He is the youngest child in a family of five."
+        ]
+    },
+    {
+        "word": "only child",
+        "ipa": "/ˈəʊnli tʃaɪld/",
+        "meaning": "con một",
+        "examples": [
+            "Being an only child, she spent time reading and drawing.",
+            "He is an only child but has many close friends."
+        ]
+    },
+    {
+        "word": "triplet",
+        "ipa": "/ˈtrɪplət/",
+        "meaning": "sinh ba",
+        "examples": [
+            "They were surprised to give birth to triplets.",
+            "The triplet sisters wear matching outfits."
+        ]
+    },
+    {
+        "word": "identical twins",
+        "ipa": "/aɪˈdentɪkl twɪnz/",
+        "meaning": "sinh đôi cùng trứng",
+        "examples": [
+            "Identical twins share the exact same genetic code.",
+            "It is difficult to tell the identical twins apart."
+        ]
+    },
+    {
+        "word": "fraternal twins",
+        "ipa": "/frəˈtɜːnl twɪnz/",
+        "meaning": "sinh đôi khác trứng",
+        "examples": [
+            "Fraternal twins can be a boy and a girl.",
+            "My cousins are fraternal twins."
+        ]
+    },
+    {
+        "word": "family background",
+        "ipa": "/ˈfæməli ˈbækɡraʊnd/",
+        "meaning": "gia cảnh, nền tảng gia đình",
+        "examples": [
+            "She comes from a supportive family background.",
+            "Family background can shape a child's values."
+        ]
+    },
+    {
+        "word": "family values",
+        "ipa": "/ˈfæməli ˈvæljuːz/",
+        "meaning": "các giá trị gia đình",
+        "examples": [
+            "Honesty and respect are core family values.",
+            "They uphold strong family values in daily life."
+        ]
+    },
+    {
+        "word": "family reunion",
+        "ipa": "/ˈfæməli ˌriːˈjuːniən/",
+        "meaning": "buổi đoàn tụ gia đình",
+        "examples": [
+            "We took a group photo during the family reunion.",
+            "The family reunion took place at a beach resort."
+        ]
+    },
+    {
+        "word": "family bond",
+        "ipa": "/ˈfæməli bɒnd/",
+        "meaning": "tình cảm gia đình gắn kết",
+        "examples": [
+            "Shared meals help strengthen the family bond.",
+            "Nothing can break a strong family bond."
+        ]
+    },
+    {
+        "word": "family member",
+        "ipa": "/ˈfæməli ˈmembər/",
+        "meaning": "thành viên gia đình",
+        "examples": [
+            "Every family member contributes to home maintenance.",
+            "She loves all her family members dearly."
+        ]
+    },
+    {
+        "word": "head of household",
+        "ipa": "/hed əv ˈhaʊshəʊld/",
+        "meaning": "chủ hộ",
+        "examples": [
+            "His father is listed as the head of household.",
+            "The head of household manages official documents."
+        ]
+    },
+    {
+        "word": "home life",
+        "ipa": "/həʊm laɪf/",
+        "meaning": "cuộc sống gia đình",
+        "examples": [
+            "She enjoys a peaceful and harmonious home life.",
+            "A healthy home life supports professional success."
+        ]
+    },
+    {
+        "word": "family-oriented",
+        "ipa": "/ˈfæməli ˈɔːriented/",
+        "meaning": "hướng về gia đình",
+        "examples": [
+            "He is a family-oriented person who spends weekends at home.",
+            "They chose a quiet, family-oriented neighborhood."
+        ]
+    },
+    {
+        "word": "paternal",
+        "ipa": "/pəˈtɜːnl/",
+        "meaning": "thuộc về bên nội (bố)",
+        "examples": [
+            "My paternal grandfather was an art teacher.",
+            "She has two paternal uncles."
+        ]
+    },
+    {
+        "word": "maternal",
+        "ipa": "/məˈtɜːnl/",
+        "meaning": "thuộc về bên ngoại (mẹ)",
+        "examples": [
+            "Her maternal grandmother taught her how to bake.",
+            "He visits his maternal relatives during summer."
+        ]
+    },
+    {
+        "word": "hereditary",
+        "ipa": "/həˈredɪtri/",
+        "meaning": "di truyền trong gia đình",
+        "examples": [
+            "Eye color is a hereditary trait.",
+            "Some health conditions can be hereditary."
+        ]
+    },
+    {
+        "word": "trait",
+        "ipa": "/treɪt/",
+        "meaning": "đặc điểm (tính cách/ngoại hình)",
+        "examples": [
+            "Kindness is a personality trait she got from her mom.",
+            "Curly hair is a common family trait."
+        ]
+    },
+    {
+        "word": "resemble",
+        "ipa": "/rɪˈzembl/",
+        "meaning": "giống với (thành viên gia đình)",
+        "examples": [
+            "She strongly resembles her mother.",
+            "The boy resembles his father in many ways."
+        ]
+    },
+    {
+        "word": "resemblance",
+        "ipa": "/rɪˈzembləns/",
+        "meaning": "sự giống nhau",
+        "examples": [
+            "There is a striking resemblance between the sisters.",
+            "He bears a strong resemblance to his grandfather."
+        ]
+    },
+    {
+        "word": "look like",
+        "ipa": "/lʊk laɪk/",
+        "meaning": "trông giống như",
+        "examples": [
+            "You look like your older brother.",
+            "She looks just like her aunt when she smiles."
+        ]
+    },
+    {
+        "word": "take after",
+        "ipa": "/teɪk ˈɑːftər/",
+        "meaning": "giống ai đó trong gia đình (tính cách/dáng vẻ)",
+        "examples": [
+            "He takes after his father in being very patient.",
+            "She takes after her mother in musical talent."
+        ]
+    },
+    {
+        "word": "bring up",
+        "ipa": "/brɪŋ ʌp/",
+        "meaning": "nuôi nấng, dạy dỗ",
+        "examples": [
+            "They brought up their children to be honest and polite.",
+            "She was brought up in a small seaside town."
+        ]
+    },
+    {
+        "word": "grow up",
+        "ipa": "/ɡrəʊ ʌp/",
+        "meaning": "lớn lên, trưởng thành",
+        "examples": [
+            "Kids grow up so fast these days.",
+            "I grew up playing badminton with my neighbors."
+        ]
+    },
+    {
+        "word": "settle down",
+        "ipa": "/ˈsetl daʊn/",
+        "meaning": "an cư lập nghiệp, ổn định cuộc sống",
+        "examples": [
+            "He wants to settle down and start a family.",
+            "They bought a house to settle down in Da Nang."
+        ]
+    },
+    {
+        "word": "start a family",
+        "ipa": "/stɑːt ə ˈfæməli/",
+        "meaning": "lập gia đình, sinh con",
+        "examples": [
+            "They feel ready to start a family after buying a home.",
+            "Starting a family brings new joy and responsibilities."
+        ]
+    },
+    {
+        "word": "run in the family",
+        "ipa": "/rʌn ɪn ðə ˈfæməli/",
+        "meaning": "là đặc điểm di truyền/thói quen chung gia đình",
+        "examples": [
+            "Artistic talent seems to run in the family.",
+            "High intelligence runs in her family."
+        ]
+    },
+    {
+        "word": "black sheep",
+        "ipa": "/blæk ʃiːp/",
+        "meaning": "đứa con ngỗ ngược / khác biệt trong nhà",
+        "examples": [
+            "He felt like the black sheep because he chose music over business.",
+            "Every family has a black sheep occasionally."
+        ]
+    },
+    {
+        "word": "flesh and blood",
+        "ipa": "/fleʃ ænd blʌd/",
+        "meaning": "máu mủ ruột thịt",
+        "examples": [
+            "I must help him; he is my own flesh and blood.",
+            "You cannot turn your back on your flesh and blood."
+        ]
+    },
+    {
+        "word": "bread and butter",
+        "ipa": "/bred ænd ˈbʌtər/",
+        "meaning": "kế sinh nhai của gia đình",
+        "examples": [
+            "Teaching is his bread and butter.",
+            "This small shop provides the family's bread and butter."
+        ]
+    },
+    {
+        "word": "bring home the bacon",
+        "ipa": "/brɪŋ həʊm ðə ˈbeɪkən/",
+        "meaning": "kiếm tiền nuôi gia đình",
+        "examples": [
+            "Both partners work to bring home the bacon.",
+            "She worked hard to bring home the bacon for her kids."
+        ]
+    },
+    {
+        "word": "kith and kin",
+        "ipa": "/kɪθ ænd kɪn/",
+        "meaning": "bạn bè người thân, họ hàng",
+        "examples": [
+            "They invited all their kith and kin to the housewarming.",
+            "Holiday seasons are meant for gathering with kith and kin."
+        ]
+    },
+    {
+        "word": "tied the knot",
+        "ipa": "/taɪd ðə nɒt/",
+        "meaning": "đã kết hôn",
+        "examples": [
+            "They tied the knot after dating for five years.",
+            "My sister tied the knot last Saturday."
+        ]
+    },
+    {
+        "word": "pop the question",
+        "ipa": "/pɒp ðə ˈkwestʃən/",
+        "meaning": "ngỏ lời cầu hôn",
+        "examples": [
+            "He is planning to pop the question during their trip.",
+            "She cried tears of joy when he popped the question."
+        ]
+    },
+    {
+        "word": "look up to",
+        "ipa": "/lʊk ʌp tuː/",
+        "meaning": "kính trọng, ngưỡng mộ",
+        "examples": [
+            "Children look up to their parents as role models.",
+            "She always looked up to her older sister."
+        ]
+    },
+    {
+        "word": "get along with",
+        "ipa": "/ɡet əˈlɒŋ wɪð/",
+        "meaning": "hòa thuận với",
+        "examples": [
+            "I get along very well with my mother-in-law.",
+            "Do you get along with your brothers?"
+        ]
+    },
+    {
+        "word": "fall out",
+        "ipa": "/fɔːl aʊt/",
+        "meaning": "tranh cãi bất hòa",
+        "examples": [
+            "They fell out over money matters.",
+            "It is sad when close relatives fall out."
+        ]
+    },
+    {
+        "word": "make up",
+        "ipa": "/meɪk ʌp/",
+        "meaning": "làm hòa",
+        "examples": [
+            "After a small quarrel, they hugged and made up.",
+            "Life is too short, let's make up."
+        ]
+    },
+    {
+        "word": "split up",
+        "ipa": "/splɪt ʌp/",
+        "meaning": "chia tay, tan vỡ",
+        "examples": [
+            "Her parents split up when she was ten.",
+            "They decided to split up after years of growing apart."
+        ]
+    },
+    {
+        "word": "co-parenting",
+        "ipa": "/kəʊ ˈpeərəntɪŋ/",
+        "meaning": "đồng nuôi dạy con sau khi ly hôn",
+        "examples": [
+            "Effective co-parenting requires good communication.",
+            "They maintained peaceful co-parenting for their son's sake."
+        ]
+    },
+    {
+        "word": "custody",
+        "ipa": "/ˈkʌstədi/",
+        "meaning": "quyền nuôi con",
+        "examples": [
+            "The mother was granted full custody of the child.",
+            "They agreed on shared joint custody."
+        ]
+    },
+    {
+        "word": "joint custody",
+        "ipa": "/dʒɔɪnt ˈkʌstədi/",
+        "meaning": "quyền nuôi con chung",
+        "examples": [
+            "Joint custody allows both parents to stay involved.",
+            "The court awarded joint custody to the couple."
+        ]
+    },
+    {
+        "word": "child support",
+        "ipa": "/tʃaɪld səˈpɔːt/",
+        "meaning": "tiền cấp dưỡng nuôi con",
+        "examples": [
+            "He pays monthly child support to his ex-wife.",
+            "Child support covers school and healthcare costs."
+        ]
+    },
+    {
+        "word": "ex-husband",
+        "ipa": "/eks ˈhʌzbənd/",
+        "meaning": "chồng cũ",
+        "examples": [
+            "She remains on friendly terms with her ex-husband.",
+            "Her ex-husband visits the kids every weekend."
+        ]
+    },
+    {
+        "word": "ex-wife",
+        "ipa": "/eks waɪf/",
+        "meaning": "vợ cũ",
+        "examples": [
+            "His ex-wife lives in the neighboring district.",
+            "He and his ex-wife share responsibility for their daughter."
+        ]
+    },
+    {
+        "word": "dysfunctional family",
+        "ipa": "/dɪsˈfʌŋkʃənl ˈfæməli/",
+        "meaning": "gia đình không êm ấm / bất hòa",
+        "examples": [
+            "Growing up in a dysfunctional family can cause stress.",
+            "Counseling helps dysfunctional families heal."
+        ]
+    },
+    {
+        "word": "broken home",
+        "ipa": "/ˈbrəʊkən həʊm/",
+        "meaning": "gia đình tan vỡ (bố mẹ ly hôn)",
+        "examples": [
+            "He overcame the challenges of coming from a broken home.",
+            "Support programs help children from broken homes."
+        ]
+    },
+    {
+        "word": "loving home",
+        "ipa": "/ˈlʌvɪŋ həʊm/",
+        "meaning": "mái ấm tràn ngập tình yêu thương",
+        "examples": [
+            "Every child deserves to grow up in a loving home.",
+            "They created a safe and loving home for their children."
+        ]
+    },
+    {
+        "word": "family life",
+        "ipa": "/ˈfæməli laɪf/",
+        "meaning": "đời sống gia đình",
+        "examples": [
+            "Balancing career and family life takes practice.",
+            "She finds great fulfillment in family life."
+        ]
+    },
+    {
+        "word": "homebaked",
+        "ipa": "/ˈhəʊmbeɪkt/",
+        "meaning": "nhà làm / tự nướng tại nhà",
+        "examples": [
+            "Grandma welcomed us with fresh homebaked cake.",
+            "There is nothing better than homebaked bread."
+        ]
+    },
+    {
+        "word": "homecooked",
+        "ipa": "/ˈhəʊm kʊkt/",
+        "meaning": "cơm nhà nấu",
+        "examples": [
+            "I miss homecooked meals when I travel.",
+            "She prepared a delicious homecooked meal for guests."
+        ]
+    },
+    {
+        "word": "maternal instinct",
+        "ipa": "/məˈtɜːnl ˈɪnstɪŋkt/",
+        "meaning": "bản năng làm mẹ",
+        "examples": [
+            "Her maternal instinct kicked in immediately when the baby cried.",
+            "Maternal instinct drives mothers to protect their young."
+        ]
+    },
+    {
+        "word": "paternal instinct",
+        "ipa": "/pəˈtɜːnl ˈɪnstɪŋkt/",
+        "meaning": "bản năng làm cha",
+        "examples": [
+            "He felt a strong paternal instinct holding his newborn daughter.",
+            "Paternal instinct guides fathers to keep family safe."
+        ]
+    },
+    {
+        "word": "empty nest",
+        "ipa": "/ˈempti nest/",
+        "meaning": "tổ ấm trống trải (khi con cái lớn rời đi)",
+        "examples": [
+            "They experienced empty nest syndrome after kids went to college.",
+            "They redecorated the house during their empty nest phase."
+        ]
+    },
+    {
+        "word": "quality time",
+        "ipa": "/ˈkwɒləti taɪm/",
+        "meaning": "thời gian chất lượng bên nhau",
+        "examples": [
+            "We spend quality time playing board games together.",
+            "Quality time with family reduces mental stress."
+        ]
+    },
+    {
+        "word": "safe haven",
+        "ipa": "/seɪf ˈheɪvn/",
+        "meaning": "nơi trú ẩn an toàn (mái ấm)",
+        "examples": [
+            "Our family home is a safe haven from outside pressures.",
+            "She views her family as a comforting safe haven."
+        ]
+    }
+]

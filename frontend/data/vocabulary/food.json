@@ -1,0 +1,2055 @@
+[
+    {
+        "word": "ingredient",
+        "ipa": "/ɪnˈɡriːdiənt/",
+        "meaning": "thành phần, nguyên liệu",
+        "examples": [
+            "Fresh tomatoes are the main ingredient in this sauce.",
+            "Check the list of ingredients before buying."
+        ]
+    },
+    {
+        "word": "recipe",
+        "ipa": "/ˈresəpi/",
+        "meaning": "công thức nấu ăn",
+        "examples": [
+            "My grandmother gave me this cake recipe.",
+            "Follow the recipe step by step for the best result."
+        ]
+    },
+    {
+        "word": "cook",
+        "ipa": "/kʊk/",
+        "meaning": "nấu ăn",
+        "examples": [
+            "I love to cook dinner for my family.",
+            "She cooks delicious pasta dishes."
+        ]
+    },
+    {
+        "word": "bake",
+        "ipa": "/beɪk/",
+        "meaning": "nướng (bằng lò)",
+        "examples": [
+            "We bake fresh bread every morning.",
+            "She is baking a chocolate cake for his birthday."
+        ]
+    },
+    {
+        "word": "boil",
+        "ipa": "/bɔɪl/",
+        "meaning": "đun sôi, luộc",
+        "examples": [
+            "Boil the potatoes for fifteen minutes.",
+            "Water boils at 100 degrees Celsius."
+        ]
+    },
+    {
+        "word": "fry",
+        "ipa": "/fraɪ/",
+        "meaning": "chián, rán",
+        "examples": [
+            "Fry the eggs in a little oil.",
+            "I prefer to fry chicken at home."
+        ]
+    },
+    {
+        "word": "deep-fry",
+        "ipa": "/ˌdiːp ˈfraɪ/",
+        "meaning": "chiên ngập dầu",
+        "examples": [
+            "Deep-fry the potatoes until they turn golden.",
+            "Don't deep-fry food too often."
+        ]
+    },
+    {
+        "word": "stir-fry",
+        "ipa": "/ˈstɜː fraɪ/",
+        "meaning": "xào",
+        "examples": [
+            "Stir-fry the vegetables on high heat.",
+            "We made beef stir-fry for dinner."
+        ]
+    },
+    {
+        "word": "grill",
+        "ipa": "/ɡrɪl/",
+        "meaning": "nướng (bằng vỉ/vỉ nướng)",
+        "examples": [
+            "We plan to grill burgers in the backyard.",
+            "Grilled fish is healthier than fried fish."
+        ]
+    },
+    {
+        "word": "roast",
+        "ipa": "/rəʊst/",
+        "meaning": "quay, nướng (thịt, rau trong lò)",
+        "examples": [
+            "My mother roasts a chicken every Sunday.",
+            "Roast vegetables taste amazing with olive oil."
+        ]
+    },
+    {
+        "word": "steam",
+        "ipa": "/stiːm/",
+        "meaning": "hấp",
+        "examples": [
+            "Steam the broccoli for five minutes.",
+            "Steamed dumplings are a popular breakfast choice."
+        ]
+    },
+    {
+        "word": "simmer",
+        "ipa": "/ˈsɪmər/",
+        "meaning": "ninh, dầm lửa nhỏ",
+        "examples": [
+            "Let the soup simmer for an hour.",
+            "Simmer the sauce until it becomes thick."
+        ]
+    },
+    {
+        "word": "chop",
+        "ipa": "/tʃɒp/",
+        "meaning": "băm, chặt, thái miếng",
+        "examples": [
+            "Chop the onions finely before frying.",
+            "He chopped some carrots for the stew."
+        ]
+    },
+    {
+        "word": "slice",
+        "ipa": "/slaɪs/",
+        "meaning": "cắt lát",
+        "examples": [
+            "Slice the cucumbers thinly for the salad.",
+            "Would you like another slice of bread?"
+        ]
+    },
+    {
+        "word": "dice",
+        "ipa": "/daɪs/",
+        "meaning": "cắt hạt lựu",
+        "examples": [
+            "Dice the tomatoes into small cubes.",
+            "She diced the potatoes for the soup."
+        ]
+    },
+    {
+        "word": "peel",
+        "ipa": "/piːl/",
+        "meaning": "gọt vỏ",
+        "examples": [
+            "Peel the apples before making the pie.",
+            "It takes time to peel all these potatoes."
+        ]
+    },
+    {
+        "word": "grate",
+        "ipa": "/ɡreɪt/",
+        "meaning": "bào, nạo",
+        "examples": [
+            "Grate some cheese over the pasta.",
+            "She grated fresh carrots into the bowl."
+        ]
+    },
+    {
+        "word": "mix",
+        "ipa": "/mɪks/",
+        "meaning": "trộn, hòa lẫn",
+        "examples": [
+            "Mix the flour and sugar together.",
+            "Mix all ingredients well in a large bowl."
+        ]
+    },
+    {
+        "word": "whisk",
+        "ipa": "/wɪsk/",
+        "meaning": "đánh (trứng, kem)",
+        "examples": [
+            "Whisk the eggs until they are fluffy.",
+            "Use a fork to whisk the salad dressing."
+        ]
+    },
+    {
+        "word": "pour",
+        "ipa": "/pɔːr/",
+        "meaning": "rót, đổ",
+        "examples": [
+            "Pour some milk into my coffee, please.",
+            "He poured the boiling water into a mug."
+        ]
+    },
+    {
+        "word": "stir",
+        "ipa": "/stɜːr/",
+        "meaning": "khuấy",
+        "examples": [
+            "Stir the soup gently so it doesn't burn.",
+            "Stir your tea after adding sugar."
+        ]
+    },
+    {
+        "word": "season",
+        "ipa": "/ˈsiːzn/",
+        "meaning": "nêm nếm gia vị",
+        "examples": [
+            "Season the meat with salt and pepper.",
+            "Make sure to season the dish properly."
+        ]
+    },
+    {
+        "word": "seasoning",
+        "ipa": "/ˈsiːznɪŋ/",
+        "meaning": "gia vị nêm nếm",
+        "examples": [
+            "Add extra seasoning if needed.",
+            "This dish lacks seasoning."
+        ]
+    },
+    {
+        "word": "salt",
+        "ipa": "/sɔːlt/",
+        "meaning": "muối",
+        "examples": [
+            "Pass me the salt, please.",
+            "Too much salt is bad for your health."
+        ]
+    },
+    {
+        "word": "pepper",
+        "ipa": "/ˈpepər/",
+        "meaning": "tiêu",
+        "examples": [
+            "Add a pinch of black pepper.",
+            "Freshly ground pepper tastes best."
+        ]
+    },
+    {
+        "word": "sugar",
+        "ipa": "/ˈʃʊɡər/",
+        "meaning": "đường",
+        "examples": [
+            "I prefer coffee without sugar.",
+            "Do you put sugar in your lemonade?"
+        ]
+    },
+    {
+        "word": "garlic",
+        "ipa": "/ˈɡɑːlɪk/",
+        "meaning": "tỏi",
+        "examples": [
+            "Fry the garlic until it smells good.",
+            "Garlic adds great flavor to Asian food."
+        ]
+    },
+    {
+        "word": "ginger",
+        "ipa": "/ˈdʒɪndʒər/",
+        "meaning": "gừng",
+        "examples": [
+            "Ginger tea helps soothe a sore throat.",
+            "Add grated ginger to the marinades."
+        ]
+    },
+    {
+        "word": "onion",
+        "ipa": "/ˈʌnjən/",
+        "meaning": "hành tây",
+        "examples": [
+            "Cutting onions always makes me cry.",
+            "Fry the onion until soft."
+        ]
+    },
+    {
+        "word": "scallion",
+        "ipa": "/ˈskæliən/",
+        "meaning": "hành lá",
+        "examples": [
+            "Garnish the soup with fresh scallions.",
+            "Chop the scallions into thin rings."
+        ]
+    },
+    {
+        "word": "oil",
+        "ipa": "/ɔɪl/",
+        "meaning": "dầu ăn",
+        "examples": [
+            "Heat a tablespoon of vegetable oil in the pan.",
+            "Olive oil is great for salad dressings."
+        ]
+    },
+    {
+        "word": "butter",
+        "ipa": "/ˈbʌtər/",
+        "meaning": "bơ",
+        "examples": [
+            "Spread butter on warm toast.",
+            "Melt the butter over low heat."
+        ]
+    },
+    {
+        "word": "flour",
+        "ipa": "/ˈflaʊər/",
+        "meaning": "bột mì",
+        "examples": [
+            "You need flour and eggs to make bread.",
+            "Sift the flour into the mixing bowl."
+        ]
+    },
+    {
+        "word": "dough",
+        "ipa": "/dəʊ/",
+        "meaning": "bột đã nhào",
+        "examples": [
+            "Knead the dough for ten minutes.",
+            "Let the pizza dough rise in a warm spot."
+        ]
+    },
+    {
+        "sentence": "knead",
+        "word": "knead",
+        "ipa": "/niːd/",
+        "meaning": "nhào bột",
+        "examples": [
+            "Knead the dough firmly until smooth.",
+            "She learned how to knead bread dough from her mom."
+        ]
+    },
+    {
+        "word": "sauce",
+        "ipa": "/sɔːs/",
+        "meaning": "nước sốt",
+        "examples": [
+            "This tomato sauce goes well with spaghetti.",
+            "Pour the cream sauce over the fish."
+        ]
+    },
+    {
+        "word": "soy sauce",
+        "ipa": "/ˌsɔɪ ˈsɔːs/",
+        "meaning": "xì dầu, nước tương",
+        "examples": [
+            "Dip the sushi into soy sauce.",
+            "Add a splash of soy sauce to the stir-fry."
+        ]
+    },
+    {
+        "word": "fish sauce",
+        "ipa": "/ˈfɪʃ sɔːs/",
+        "meaning": "nước mắm",
+        "examples": [
+            "Fish sauce is essential in Vietnamese cooking.",
+            "Mix fish sauce with sugar and lime for dipping."
+        ]
+    },
+    {
+        "word": "chili sauce",
+        "ipa": "/ˈtʃɪli sɔːs/",
+        "meaning": "tương ớt",
+        "examples": [
+            "I love eating French fries with chili sauce.",
+            "This chili sauce is extremely spicy."
+        ]
+    },
+    {
+        "word": "vinegar",
+        "ipa": "/ˈvɪnɪɡər/",
+        "meaning": "giấm",
+        "examples": [
+            "Add a spoonful of vinegar to the dressing.",
+            "Rice vinegar gives a sour taste to sushi."
+        ]
+    },
+    {
+        "word": "herb",
+        "ipa": "/hɜːb/",
+        "meaning": "thảo mộc, rau thơm",
+        "examples": [
+            "Fresh herbs give food a nice aroma.",
+            "They grow herbs like basil and mint in their garden."
+        ]
+    },
+    {
+        "word": "spice",
+        "ipa": "/spaɪs/",
+        "meaning": "gia vị (dạng khô/hạt)",
+        "examples": [
+            "Indian food relies on a mix of spices.",
+            "Store your spices in airtight jars."
+        ]
+    },
+    {
+        "word": "marinate",
+        "ipa": "/ˈmærɪneɪt/",
+        "meaning": "ướp (thịt/cá)",
+        "examples": [
+            "Marinate the chicken for at least two hours.",
+            "The meat tastes better when marinated overnight."
+        ]
+    },
+    {
+        "word": "marinade",
+        "ipa": "/ˌmærɪˈneɪd/",
+        "meaning": "nước ướp",
+        "examples": [
+            "Pour the sweet marinade over the pork chops.",
+            "Discard any leftover marinade."
+        ]
+    },
+    {
+        "word": "tenderize",
+        "ipa": "/ˈtendəraɪz/",
+        "meaning": "làm mềm thịt",
+        "examples": [
+            "Use a mallet to tenderize the steak.",
+            "Acidic liquids help tenderize meat before cooking."
+        ]
+    },
+    {
+        "word": "pan",
+        "ipa": "/pæn/",
+        "meaning": "chảo",
+        "examples": [
+            "Heat oil in a frying pan over medium heat.",
+            "Clean the non-stick pan carefully."
+        ]
+    },
+    {
+        "word": "pot",
+        "ipa": "/pɒt/",
+        "meaning": "nồi",
+        "examples": [
+            "Put the vegetables into a large pot of water.",
+            "Cover the pot and let it simmer."
+        ]
+    },
+    {
+        "word": "cutting board",
+        "ipa": "/ˈkʌtɪŋ bɔːd/",
+        "meaning": "thớt",
+        "examples": [
+            "Wash the cutting board after chopping raw meat.",
+            "Use a wooden cutting board for bread."
+        ]
+    },
+    {
+        "word": "knife",
+        "ipa": "/naɪf/",
+        "meaning": "con dao",
+        "examples": [
+            "Use a sharp knife to slice the tomatoes.",
+            "Be careful when handling a chef's knife."
+        ]
+    },
+    {
+        "word": "spoon",
+        "ipa": "/spuːn/",
+        "meaning": "thìa, muỗng",
+        "examples": [
+            "Eat your soup with a spoon.",
+            "Add two spoons of sugar to the bowl."
+        ]
+    },
+    {
+        "word": "fork",
+        "ipa": "/fɔːk/",
+        "meaning": "dĩa, nĩa",
+        "examples": [
+            "He eats pasta using a fork.",
+            "Set the table with knives and forks."
+        ]
+    },
+    {
+        "word": "chopsticks",
+        "ipa": "/ˈtʃɒpstɪks/",
+        "meaning": "đôi đũa",
+        "examples": [
+            "Can you use chopsticks comfortably?",
+            "Pass me those wooden chopsticks, please."
+        ]
+    },
+    {
+        "word": "bowl",
+        "ipa": "/bəʊl/",
+        "meaning": "bát, tô",
+        "examples": [
+            "She ordered a large bowl of noodle soup.",
+            "Pour cereal into a small bowl."
+        ]
+    },
+    {
+        "word": "plate",
+        "ipa": "/pleɪt/",
+        "meaning": "đĩa",
+        "examples": [
+            "Put the cooked steak on a dinner plate.",
+            "Pass the warm plates around."
+        ]
+    },
+    {
+        "word": "oven",
+        "ipa": "/ˈʌvn/",
+        "meaning": "lò nướng",
+        "examples": [
+            "Preheat the oven to 180 degrees.",
+            "Bake the pizza in the oven for 15 minutes."
+        ]
+    },
+    {
+        "word": "stove",
+        "ipa": "/stəʊv/",
+        "meaning": "bếp nấu (bếp gas, bếp điện)",
+        "examples": [
+            "Turn off the stove after cooking.",
+            "She left a pot boiling on the stove."
+        ]
+    },
+    {
+        "word": "microwave",
+        "ipa": "/ˈmaɪkrəweɪv/",
+        "meaning": "lò vi sóng",
+        "examples": [
+            "Heat up the food in the microwave for two minutes.",
+            "Do not put metal inside the microwave."
+        ]
+    },
+    {
+        "word": "refrigerator",
+        "ipa": "/rɪˈfrɪdʒəreɪtər/",
+        "meaning": "tủ lạnh",
+        "examples": [
+            "Keep fresh milk in the refrigerator.",
+            "Clean out the refrigerator every week."
+        ]
+    },
+    {
+        "word": "freezer",
+        "ipa": "/ˈfriːzər/",
+        "meaning": "ngăn đá, tủ đông",
+        "examples": [
+            "Put the ice cream back in the freezer.",
+            "Store frozen meat in the freezer."
+        ]
+    },
+    {
+        "word": "taste",
+        "ipa": "/teɪst/",
+        "meaning": "mùi vị, nếm thử",
+        "examples": [
+            "Taste the soup to check if it needs more salt.",
+            "This fresh juice has a wonderful taste."
+        ]
+    },
+    {
+        "word": "tasty",
+        "ipa": "/ˈteɪsti/",
+        "meaning": "ngon miệng",
+        "examples": [
+            "The grilled pork was really tasty.",
+            "They served a tasty snack at the party."
+        ]
+    },
+    {
+        "word": "delicious",
+        "ipa": "/dɪˈlɪʃəs/",
+        "meaning": "thơm ngon",
+        "examples": [
+            "Thank you for such a delicious meal.",
+            "That bakery makes delicious chocolate pastries."
+        ]
+    },
+    {
+        "word": "yummy",
+        "ipa": "/ˈjʌmi/",
+        "meaning": "ngon (thân mật)",
+        "examples": [
+            "Kids love eating yummy ice cream.",
+            "This homemade cake looks so yummy!"
+        ]
+    },
+    {
+        "word": "sweet",
+        "ipa": "/swiːt/",
+        "meaning": "ngọt",
+        "examples": [
+            "Ripe mangoes are very sweet.",
+            "I don't like drinks that are too sweet."
+        ]
+    },
+    {
+        "word": "sour",
+        "ipa": "/ˈsaʊər/",
+        "meaning": "chua",
+        "examples": [
+            "Lemons have a sharp sour taste.",
+            "This green apple is slightly sour."
+        ]
+    },
+    {
+        "word": "salty",
+        "ipa": "/ˈsɔːlti/",
+        "meaning": "mặn",
+        "examples": [
+            "The potato chips are way too salty.",
+            "If the soup is salty, add a bit of water."
+        ]
+    },
+    {
+        "word": "bitter",
+        "ipa": "/ˈbɪtər/",
+        "meaning": "đắng",
+        "examples": [
+            "Black coffee without sugar is bitter.",
+            "Dark chocolate has a rich, bitter flavor."
+        ]
+    },
+    {
+        "word": "spicy",
+        "ipa": "/ˈspaɪsi/",
+        "meaning": "cay",
+        "examples": [
+            "Thai food is famous for being spicy.",
+            "Can you eat spicy food?"
+        ]
+    },
+    {
+        "word": "hot",
+        "ipa": "/hɒt/",
+        "meaning": "nóng / cay",
+        "examples": [
+            "Be careful, the soup is extremely hot.",
+            "These red peppers are very hot."
+        ]
+    },
+    {
+        "word": "mild",
+        "ipa": "/maɪld/",
+        "meaning": "nhẹ, không cay",
+        "examples": [
+            "I prefer a mild curry over a spicy one.",
+            "This salsa has a mild, fresh taste."
+        ]
+    },
+    {
+        "word": "bland",
+        "ipa": "/blænd/",
+        "meaning": "nhạt nhẽo, không có vị",
+        "examples": [
+            "Without salt, boiled rice tastes bland.",
+            "The chicken broth was a bit bland."
+        ]
+    },
+    {
+        "word": "savory",
+        "ipa": "/ˈseɪvəri/",
+        "meaning": "đậm đà, có vị mặn thơm",
+        "examples": [
+            "I enjoy savory snacks like roasted nuts.",
+            "Pies can be sweet or savory."
+        ]
+    },
+    {
+        "word": "crispy",
+        "ipa": "/ˈkrɪspi/",
+        "meaning": "giòn",
+        "examples": [
+            "I love crispy fried chicken.",
+            "The bacon was cooked until crisp and crispy."
+        ]
+    },
+    {
+        "word": "crunchy",
+        "ipa": "/ˈkrʌntʃi/",
+        "meaning": "giòn rụm (khi nhai)",
+        "examples": [
+            "Fresh carrots make a crunchy snack.",
+            "I like crunchy peanut butter better."
+        ]
+    },
+    {
+        "word": "tender",
+        "ipa": "/ˈtendər/",
+        "meaning": "mềm (thịt)",
+        "examples": [
+            "The slow-cooked beef was so tender.",
+            "Grill the meat until it is juicy and tender."
+        ]
+    },
+    {
+        "word": "tough",
+        "ipa": "/tʌf/",
+        "meaning": "dai (thịt khó nhai)",
+        "examples": [
+            "Overcooked steak becomes tough to chew.",
+            "This meat is too tough to cut easily."
+        ]
+    },
+    {
+        "word": "juicy",
+        "ipa": "/ˈdʒuːsi/",
+        "meaning": "mọng nước",
+        "examples": [
+            "Watermelons are sweet and juicy.",
+            "The burger patty was thick and juicy."
+        ]
+    },
+    {
+        "word": "creamy",
+        "ipa": "/ˈkriːmi/",
+        "meaning": "béo ngậy, mịn như kem",
+        "examples": [
+            "This mushroom soup is soft and creamy.",
+            "Avocados have a naturally creamy texture."
+        ]
+    },
+    {
+        "word": "greasy",
+        "ipa": "/ˈɡriːsi/",
+        "meaning": "đầy dầu mỡ",
+        "examples": [
+            "Fast food can often be greasy.",
+            "Wipe your greasy fingers with a napkin."
+        ]
+    },
+    {
+        "word": "oily",
+        "ipa": "/ˈɔɪli/",
+        "meaning": "nhiều dầu",
+        "examples": [
+            "The fried noodles were a little too oily.",
+            "Drain oily food on paper towels."
+        ]
+    },
+    {
+        "word": "fresh",
+        "ipa": "/freʃ/",
+        "meaning": "tươi ngon",
+        "examples": [
+            "We buy fresh vegetables from the farm.",
+            "Drink a glass of fresh orange juice."
+        ]
+    },
+    {
+        "word": "stale",
+        "ipa": "/steɪl/",
+        "meaning": "ôi, thiu, cũ (bánh mì, bánh quy)",
+        "examples": [
+            "Don't eat that bread, it's stale.",
+            "Leave the crackers out and they go stale."
+        ]
+    },
+    {
+        "word": "rotten",
+        "ipa": "/ˈrɒtn/",
+        "meaning": "thối rữa, hỏng",
+        "examples": [
+            "Throw away those rotten bananas.",
+            "The apple smelled rotten."
+        ]
+    },
+    {
+        "word": "raw",
+        "ipa": "/rɔː/",
+        "meaning": "sống, chưa nấu chín",
+        "examples": [
+            "Sushi is made with raw fish.",
+            "Do not mix raw meat with cooked food."
+        ]
+    },
+    {
+        "word": "cooked",
+        "ipa": "/kʊkt/",
+        "meaning": "đã nấu chín",
+        "examples": [
+            "Ensure the chicken is fully cooked.",
+            "Cooked vegetables retain great flavor."
+        ]
+    },
+    {
+        "word": "burnt",
+        "ipa": "/bɜːnt/",
+        "meaning": "bị cháy",
+        "examples": [
+            "The toast turned out completely burnt.",
+            "Scrape off the burnt parts of the cake."
+        ]
+    },
+    {
+        "word": "breakfast",
+        "ipa": "/ˈbrekfəst/",
+        "meaning": "bữa sáng",
+        "examples": [
+            "I eat eggs and toast for breakfast.",
+            "Don't skip breakfast in the morning."
+        ]
+    },
+    {
+        "word": "lunch",
+        "ipa": "/lʌntʃ/",
+        "meaning": "bữa trưa",
+        "examples": [
+            "Let's meet for lunch at noon.",
+            "She packed a salad for lunch."
+        ]
+    },
+    {
+        "word": "dinner",
+        "ipa": "/ˈdɪnər/",
+        "meaning": "bữa tối",
+        "examples": [
+            "What are we having for dinner tonight?",
+            "We had a nice family dinner together."
+        ]
+    },
+    {
+        "word": "supper",
+        "ipa": "/ˈsʌpər/",
+        "meaning": "bữa ăn nhẹ buổi tối",
+        "examples": [
+            "They sat down for a light supper.",
+            "We usually have supper around 9 p.m."
+        ]
+    },
+    {
+        "word": "snack",
+        "ipa": "/snæk/",
+        "meaning": "đồ ăn nhẹ, món ăn vặt",
+        "examples": [
+            "Nuts make a healthy afternoon snack.",
+            "I grabbed a quick snack between meetings."
+        ]
+    },
+    {
+        "word": "appetizer",
+        "ipa": "/ˈæpɪtaɪzər/",
+        "meaning": "món khai vị",
+        "examples": [
+            "We ordered spring rolls as an appetizer.",
+            "Soup can be served as a warm appetizer."
+        ]
+    },
+    {
+        "word": "starter",
+        "ipa": "/ˈstɑːtər/",
+        "meaning": "món khởi đầu, món khai vị",
+        "examples": [
+            "I'll have garlic bread as a starter.",
+            "What starters do you recommend?"
+        ]
+    },
+    {
+        "word": "main course",
+        "ipa": "/ˌmeɪn ˈkɔːs/",
+        "meaning": "món chính",
+        "examples": [
+            "For the main course, I ordered grilled steak.",
+            "The main course arrived twenty minutes later."
+        ]
+    },
+    {
+        "word": "dessert",
+        "ipa": "/dɪˈzɜːt/",
+        "meaning": "món tráng miệng",
+        "examples": [
+            "Is anyone interested in ordering dessert?",
+            "Ice cream is my favorite dessert."
+        ]
+    },
+    {
+        "word": "beverage",
+        "ipa": "/ˈbevərɪdʒ/",
+        "meaning": "đồ uống, thức uống",
+        "examples": [
+            "Cold beverages are available at the bar.",
+            "Water is the most refreshing beverage."
+        ]
+    },
+    {
+        "word": "drink",
+        "ipa": "/drɪŋk/",
+        "meaning": "đồ uống / uống",
+        "examples": [
+            "Drink plenty of water on hot days.",
+            "Would you like something to drink?"
+        ]
+    },
+    {
+        "word": "water",
+        "ipa": "/ˈwɔːtər/",
+        "meaning": "nước",
+        "examples": [
+            "Always carry a bottle of water.",
+            "Could I get a glass of tap water?"
+        ]
+    },
+    {
+        "word": "tea",
+        "ipa": "/tiː/",
+        "meaning": "trà",
+        "examples": [
+            "I love drinking hot tea in the morning.",
+            "Would you like herbal tea or black tea?"
+        ]
+    },
+    {
+        "word": "coffee",
+        "ipa": "/ˈkɒfi/",
+        "meaning": "cà phê",
+        "examples": [
+            "He drinks two cups of coffee every day.",
+            "Freshly brewed coffee smells amazing."
+        ]
+    },
+    {
+        "word": "milk",
+        "ipa": "/mɪlk/",
+        "meaning": "sữa",
+        "examples": [
+            "Children should drink milk for strong bones.",
+            "Do you take milk in your tea?"
+        ]
+    },
+    {
+        "word": "juice",
+        "ipa": "/dʒuːs/",
+        "meaning": "nước ép",
+        "examples": [
+            "Fresh orange juice is rich in vitamin C.",
+            "She ordered a glass of apple juice."
+        ]
+    },
+    {
+        "word": "soda",
+        "ipa": "/ˈsəʊdə/",
+        "meaning": "nước ngọt có ga",
+        "examples": [
+            "Drinking too much soda is bad for teeth.",
+            "Can I get a can of cold soda?"
+        ]
+    },
+    {
+        "word": "smoothie",
+        "ipa": "/ˈsmuːði/",
+        "meaning": "sinh tố",
+        "examples": [
+            "A strawberry smoothie makes a healthy drink.",
+            "She blended banana and spinach into a smoothie."
+        ]
+    },
+    {
+        "word": "beer",
+        "ipa": "/bɪər/",
+        "meaning": "bia",
+        "examples": [
+            "They ordered cold beer at the pub.",
+            "He likes drinking beer while watching football."
+        ]
+    },
+    {
+        "word": "wine",
+        "ipa": "/waɪn/",
+        "meaning": "rượu vang",
+        "examples": [
+            "Red wine pairs well with steak.",
+            "We opened a bottle of white wine."
+        ]
+    },
+    {
+        "word": "cocktail",
+        "ipa": "/ˈkɒkteɪl/",
+        "meaning": "rượu cocktail",
+        "examples": [
+            "She ordered a fruity cocktail at the beach bar.",
+            "The bartender prepared a fresh cocktail."
+        ]
+    },
+    {
+        "word": "iced tea",
+        "ipa": "/ˌaɪst ˈtiː/",
+        "meaning": "trà đá",
+        "examples": [
+            "Iced tea is perfect on a hot summer day.",
+            "Add lemon slices to your iced tea."
+        ]
+    },
+    {
+        "word": "lemonade",
+        "ipa": "/ˌleməˈneɪd/",
+        "meaning": "nước chanh",
+        "examples": [
+            "Freshly squeezed lemonade is sweet and sour.",
+            "Kids sold lemonade on the sidewalk."
+        ]
+    },
+    {
+        "word": "restaurant",
+        "ipa": "/ˈrestrɒnt/",
+        "meaning": "nhà hàng",
+        "examples": [
+            "We ate at an Italian restaurant yesterday.",
+            "This restaurant has great customer reviews."
+        ]
+    },
+    {
+        "word": "cafe",
+        "ipa": "/ˈkæfeɪ/",
+        "meaning": "quán cà phê",
+        "examples": [
+            "Let's meet at the corner cafe.",
+            "The cafe serves fresh pastries and espresso."
+        ]
+    },
+    {
+        "word": "bakery",
+        "ipa": "/ˈbeɪkəri/",
+        "meaning": "tiệm bánh",
+        "examples": [
+            "The local bakery smells like fresh bread.",
+            "She bought croissants from the bakery."
+        ]
+    },
+    {
+        "word": "fast food",
+        "ipa": "/ˌfɑːst ˈfuːd/",
+        "meaning": "đồ ăn nhanh",
+        "examples": [
+            "Try not to eat fast food every week.",
+            "Burgers and fries are classic fast food."
+        ]
+    },
+    {
+        "word": "menu",
+        "ipa": "/ˈmenjuː/",
+        "meaning": "thực đơn",
+        "examples": [
+            "Could we see the menu, please?",
+            "The dessert menu has many options."
+        ]
+    },
+    {
+        "word": "order",
+        "ipa": "/ˈɔːdər/",
+        "meaning": "đặt món / đơn hàng",
+        "examples": [
+            "Are you ready to order your meal?",
+            "The waiter took our order quickly."
+        ]
+    },
+    {
+        "word": "waiter",
+        "ipa": "/ˈweɪtər/",
+        "meaning": "bồi bàn nam",
+        "examples": [
+            "The waiter brought us extra napkins.",
+            "Call the waiter to ask for the bill."
+        ]
+    },
+    {
+        "word": "waitress",
+        "ipa": "/ˈweɪtrəs/",
+        "meaning": "bồi bàn nữ",
+        "examples": [
+            "Our waitress was friendly and attentive.",
+            "The waitress recommended the fish dish."
+        ]
+    },
+    {
+        "word": "chef",
+        "ipa": "/ʃef/",
+        "meaning": "đầu bếp trưởng",
+        "examples": [
+            "The chef prepared a special tasting menu.",
+            "He works as a chef in a five-star hotel."
+        ]
+    },
+    {
+        "word": "bill",
+        "ipa": "/bɪl/",
+        "meaning": "hóa đơn",
+        "examples": [
+            "Can we have the bill, please?",
+            "Check the bill to make sure it's correct."
+        ]
+    },
+    {
+        "word": "tip",
+        "ipa": "/tɪp/",
+        "meaning": "tiền bồi dưỡng, tiền tip",
+        "examples": [
+            "Leave a tip for good service.",
+            "We left a generous tip on the table."
+        ]
+    },
+    {
+        "word": "reservation",
+        "ipa": "/ˌrezəˈveɪʃn/",
+        "meaning": "sự đặt bàn / đặt chỗ trước",
+        "examples": [
+            "I made a reservation for two at 7 p.m.",
+            "Do you have a reservation under this name?"
+        ]
+    },
+    {
+        "word": "book a table",
+        "ipa": "/bʊk ə ˈteɪbl/",
+        "meaning": "đặt bàn trước",
+        "examples": [
+            "It's better to book a table for Friday night.",
+            "She called the restaurant to book a table."
+        ]
+    },
+    {
+        "word": "buffet",
+        "ipa": "/ˈbʊfeɪ/",
+        "meaning": "tiệc ăn tự chọn, buffet",
+        "examples": [
+            "The hotel offers a breakfast buffet.",
+            "We ate so much food at the seafood buffet."
+        ]
+    },
+    {
+        "word": "takeout",
+        "ipa": "/ˈteɪkaʊt/",
+        "meaning": "đồ ăn mang về",
+        "examples": [
+            "Let's get takeout Chinese food tonight.",
+            "The restaurant offers free delivery for takeout."
+        ]
+    },
+    {
+        "word": "takeaway",
+        "ipa": "/ˈteɪkəweɪ/",
+        "meaning": "món ăn mua mang đi",
+        "examples": [
+            "I grabbed a coffee takeaway on my way to work.",
+            "Do you want to eat in or get takeaway?"
+        ]
+    },
+    {
+        "word": "eat in",
+        "ipa": "/iːt ɪn/",
+        "meaning": "ăn tại quán",
+        "examples": [
+            "Would you like to eat in or take it away?",
+            "We decided to eat in because it was raining."
+        ]
+    },
+    {
+        "word": "dine",
+        "ipa": "/daɪn/",
+        "meaning": "ăn tối (trang trọng)",
+        "examples": [
+            "They dined at a luxury restaurant near the river.",
+            "We plan to dine together this evening."
+        ]
+    },
+    {
+        "word": "dish",
+        "ipa": "/dɪʃ/",
+        "meaning": "món ăn / cái đĩa",
+        "examples": [
+            "Pho is a famous Vietnamese dish.",
+            "Wash the dirty dishes after dinner."
+        ]
+    },
+    {
+        "word": "cuisine",
+        "ipa": "/kwɪˈziːn/",
+        "meaning": "ẩm thực",
+        "examples": [
+            "Italian cuisine is famous for pasta and pizza.",
+            "I love exploring foreign cuisine when traveling."
+        ]
+    },
+    {
+        "word": "specialty",
+        "ipa": "/ˈspeʃəlti/",
+        "meaning": "món đặc sản",
+        "examples": [
+            "Grilled pork noodle is a regional specialty.",
+            "What is the house specialty here?"
+        ]
+    },
+    {
+        "word": "seafood",
+        "ipa": "/ˈsiːfuːd/",
+        "meaning": "hải sản",
+        "examples": [
+            "This coastal town is great for fresh seafood.",
+            "She ordered a platter of mixed seafood."
+        ]
+    },
+    {
+        "word": "meat",
+        "ipa": "/miːt/",
+        "meaning": "thịt",
+        "examples": [
+            "He cut down on red meat for health reasons.",
+            "Make sure the meat is thoroughly cooked."
+        ]
+    },
+    {
+        "word": "beef",
+        "ipa": "/biːf/",
+        "meaning": "thịt bò",
+        "examples": [
+            "We ordered beef noodle soup for breakfast.",
+            "Beef steak tastes best cooked medium."
+        ]
+    },
+    {
+        "word": "pork",
+        "ipa": "/pɔːk/",
+        "meaning": "thịt lợn, thịt heo",
+        "examples": [
+            "Pork chops are popular for dinner.",
+            "Season the pork with garlic and pepper."
+        ]
+    },
+    {
+        "word": "chicken",
+        "ipa": "/ˈtʃɪkɪn/",
+        "meaning": "thịt gà",
+        "examples": [
+            "Fried chicken is a favorite food for kids.",
+            "We had roast chicken and rice."
+        ]
+    },
+    {
+        "word": "lamb",
+        "ipa": "/læm/",
+        "meaning": "thịt cừu",
+        "examples": [
+            "Roast lamb is served with mint sauce.",
+            "The lamb chops were cooked perfectly."
+        ]
+    },
+    {
+        "word": "duck",
+        "ipa": "/dʌk/",
+        "meaning": "thịt vịt",
+        "examples": [
+            "Peking duck is a world-renowned dish.",
+            "We ordered roasted duck for dinner."
+        ]
+    },
+    {
+        "word": "fish",
+        "ipa": "/fɪʃ/",
+        "meaning": "cá",
+        "examples": [
+            "Eating fish twice a week is healthy.",
+            "Grill the fish with lemon and herbs."
+        ]
+    },
+    {
+        "word": "shrimp",
+        "ipa": "/ʃrɪmp/",
+        "meaning": "tôm",
+        "examples": [
+            "Stir-fry the shrimp with garlic and butter.",
+            "Fresh shrimp turn pink when cooked."
+        ]
+    },
+    {
+        "word": "crab",
+        "ipa": "/kræb/",
+        "meaning": "cua",
+        "examples": [
+            "Steamed crab is sweet and tasty.",
+            "Use a nutcracker to crack open crab legs."
+        ]
+    },
+    {
+        "word": "squid",
+        "ipa": "/skwɪd/",
+        "meaning": "mực",
+        "examples": [
+            "Fried squid rings are popular appetizers.",
+            "Grilled squid tastes amazing with chili sauce."
+        ]
+    },
+    {
+        "word": "lobster",
+        "ipa": "/ˈlɒbstər/",
+        "meaning": "tôm hùm",
+        "examples": [
+            "Lobster is often considered a luxury food.",
+            "They served steamed lobster with melted butter."
+        ]
+    },
+    {
+        "word": "clam",
+        "ipa": "/klæm/",
+        "meaning": "ngao, nghêu",
+        "examples": [
+            "Clam chowder is a classic thick soup.",
+            "Steam the clams until they pop open."
+        ]
+    },
+    {
+        "word": "oyster",
+        "ipa": "/ˈɔɪstər/",
+        "meaning": "hàu",
+        "examples": [
+            "Some people eat oysters raw with lemon juice.",
+            "Grilled oysters with scallion oil smell great."
+        ]
+    },
+    {
+        "word": "vegetable",
+        "ipa": "/ˈvedʒtəbl/",
+        "meaning": "rau củ",
+        "examples": [
+            "Eat plenty of fresh vegetables every day.",
+            "Green vegetables are packed with vitamins."
+        ]
+    },
+    {
+        "word": "fruit",
+        "ipa": "/fruːt/",
+        "meaning": "trái cây, hoa quả",
+        "examples": [
+            "Fresh fruit makes a wonderful dessert.",
+            "Bananas and apples are common fruits."
+        ]
+    },
+    {
+        "word": "salad",
+        "ipa": "/ˈsæləd/",
+        "meaning": "món xà lách, nộm",
+        "examples": [
+            "I ordered a fresh green salad as a side.",
+            "Mix olive oil and lemon for salad dressing."
+        ]
+    },
+    {
+        "word": "soup",
+        "ipa": "/suːp/",
+        "meaning": "món súp, canh",
+        "examples": [
+            "Hot soup feels nice on a cold day.",
+            "This vegetable soup is full of flavor."
+        ]
+    },
+    {
+        "word": "bread",
+        "ipa": "/bred/",
+        "meaning": "bánh mì",
+        "examples": [
+            "Buy a loaf of fresh bread from the store.",
+            "Toast the bread before making a sandwich."
+        ]
+    },
+    {
+        "word": "toast",
+        "ipa": "/təʊst/",
+        "meaning": "bánh mì nướng",
+        "examples": [
+            "I eat toast with butter and jam.",
+            "Toast two slices of white bread."
+        ]
+    },
+    {
+        "word": "sandwich",
+        "ipa": "/ˈsænwɪtʃ/",
+        "meaning": "bánh mì kẹp",
+        "examples": [
+            "She made a ham and cheese sandwich.",
+            "Pack a sandwich for your afternoon lunch."
+        ]
+    },
+    {
+        "word": "burger",
+        "ipa": "/ˈbɜːɡər/",
+        "meaning": "bánh burger",
+        "examples": [
+            "He ordered a cheeseburger and french fries.",
+            "Homemade burgers taste much better."
+        ]
+    },
+    {
+        "word": "pizza",
+        "ipa": "/ˈpiːtsə/",
+        "meaning": "bánh pizza",
+        "examples": [
+            "Let's order a large pepperoni pizza.",
+            "Thin crust pizza is very crispy."
+        ]
+    },
+    {
+        "word": "pasta",
+        "ipa": "/ˈpæstə/",
+        "meaning": "mì Ý, nui",
+        "examples": [
+            "Boil the pasta until it is al dente.",
+            "Italian pasta comes in many different shapes."
+        ]
+    },
+    {
+        "word": "noodle",
+        "ipa": "/ˈnuːdl/",
+        "meaning": "mì, bún, phở",
+        "examples": [
+            "Instant noodles are quick and easy to prepare.",
+            "Vietnamese noodle soup is famous worldwide."
+        ]
+    },
+    {
+        "word": "rice",
+        "ipa": "/raɪs/",
+        "meaning": "cơm, gạo",
+        "examples": [
+            "Steamed rice is eaten with almost every meal in Asia.",
+            "Fried rice with vegetables tastes delicious."
+        ]
+    },
+    {
+        "word": "porridge",
+        "ipa": "/ˈpɒrɪdʒ/",
+        "meaning": "cháo",
+        "examples": [
+            "Hot porridge is comforting when you're sick.",
+            "She made chicken porridge for breakfast."
+        ]
+    },
+    {
+        "word": "egg",
+        "ipa": "/eɡ/",
+        "meaning": "quả trứng",
+        "examples": [
+            "I had two boiled eggs this morning.",
+            "Whisk eggs before frying an omelet."
+        ]
+    },
+    {
+        "word": "cheese",
+        "ipa": "/tʃiːz/",
+        "meaning": "phô mai",
+        "examples": [
+            "Melted cheese makes pizza taste great.",
+            "Add a slice of cheese to your burger."
+        ]
+    },
+    {
+        "word": "yogurt",
+        "ipa": "/ˈjɒɡət/",
+        "meaning": "sữa chua",
+        "examples": [
+            "Greek yogurt with honey is a healthy snack.",
+            "Store the yogurt inside the fridge."
+        ]
+    },
+    {
+        "word": "butter",
+        "ipa": "/ˈbʌtər/",
+        "meaning": "bơ thực vật / bơ động vật",
+        "examples": [
+            "Melt butter in the pan over medium heat.",
+            "Spread butter evenly onto your toast."
+        ]
+    },
+    {
+        "word": "cream",
+        "ipa": "/kriːm/",
+        "meaning": "kem tươi, váng sữa",
+        "examples": [
+            "Add whipped cream on top of hot chocolate.",
+            "Cream makes pasta sauces rich and smooth."
+        ]
+    },
+    {
+        "word": "ice cream",
+        "ipa": "/ˌaɪs ˈkriːm/",
+        "meaning": "kem",
+        "examples": [
+            "Vanilla is my favorite ice cream flavor.",
+            "Eat ice cream before it melts in the sun."
+        ]
+    },
+    {
+        "word": "cake",
+        "ipa": "/keɪk/",
+        "meaning": "bánh ngọt",
+        "examples": [
+            "She baked a strawberry birthday cake.",
+            "Cut the cake into eight equal slices."
+        ]
+    },
+    {
+        "word": "cookie",
+        "ipa": "/ˈkʊki/",
+        "meaning": "bánh quy",
+        "examples": [
+            "Chocolate chip cookies taste great with milk.",
+            "Bake the cookies for ten minutes."
+        ]
+    },
+    {
+        "word": "pie",
+        "ipa": "/paɪ/",
+        "meaning": "bánh pie (bánh nướng có nhân)",
+        "examples": [
+            "Warm apple pie served with vanilla ice cream.",
+            "She made a savory chicken pie."
+        ]
+    },
+    {
+        "word": "candy",
+        "ipa": "/ˈkændi/",
+        "meaning": "kẹo",
+        "examples": [
+            "Too much candy can cause tooth decay.",
+            "Kids got lots of candy on Halloween."
+        ]
+    },
+    {
+        "word": "chocolate",
+        "ipa": "/ˈtʃɒklət/",
+        "meaning": "sô-cô-la",
+        "examples": [
+            "Dark chocolate is less sweet than milk chocolate.",
+            "He gave her a box of chocolates."
+        ]
+    },
+    {
+        "word": "pancake",
+        "ipa": "/ˈpænkeɪk/",
+        "meaning": "bánh kếp",
+        "examples": [
+            "We eat pancakes with maple syrup for breakfast.",
+            "Flip the pancake when bubbles appear."
+        ]
+    },
+    {
+        "word": "waffle",
+        "ipa": "/ˈwɒfl/",
+        "meaning": "bánh waffle (bánh tổ ong)",
+        "examples": [
+            "Crispy waffles topped with berries smell delicious.",
+            "Use a waffle maker to cook them evenly."
+        ]
+    },
+    {
+        "word": "jam",
+        "ipa": "/dʒæm/",
+        "meaning": "mứt",
+        "examples": [
+            "Spread strawberry jam on toast.",
+            "This homemade jam is delicious."
+        ]
+    },
+    {
+        "word": "honey",
+        "ipa": "/ˈhʌni/",
+        "meaning": "mật ong",
+        "examples": [
+            "Add a spoonful of honey to your warm tea.",
+            "Natural honey never spoils."
+        ]
+    },
+    {
+        "word": "nut",
+        "ipa": "/nʌt/",
+        "meaning": "hạt (hạnh nhân, óc chó...)",
+        "examples": [
+            "Roasted nuts make a crunchy, healthy snack.",
+            "Check if anyone has a nut allergy."
+        ]
+    },
+    {
+        "word": "peanut",
+        "ipa": "/ˈpiːnʌt/",
+        "meaning": "lạc, đậu phộng",
+        "examples": [
+            "I love spreading peanut butter on apples.",
+            "Salted peanuts go well with beer."
+        ]
+    },
+    {
+        "word": "almond",
+        "ipa": "/ˈɑːmənd/",
+        "meaning": "hạt hạnh nhân",
+        "examples": [
+            "Almond milk is a popular dairy alternative.",
+            "Eat a handful of raw almonds daily."
+        ]
+    },
+    {
+        "word": "cashew",
+        "ipa": "/ˈkæʃuː/",
+        "meaning": "hạt điều",
+        "examples": [
+            "Roasted cashews taste creamy and rich.",
+            "Add cashews to your chicken stir-fry."
+        ]
+    },
+    {
+        "word": "mushroom",
+        "ipa": "/ˈmʌʃruːm/",
+        "meaning": "nấm",
+        "examples": [
+            "Sauté mushrooms with garlic and butter.",
+            "Mushroom soup is warm and comforting."
+        ]
+    },
+    {
+        "word": "corn",
+        "ipa": "/kɔːn/",
+        "meaning": "ngô, bắp",
+        "examples": [
+            "Boiled corn on the cob is a sweet summer treat.",
+            "Add sweet corn to your salad."
+        ]
+    },
+    {
+        "word": "potato",
+        "ipa": "/pəˈteɪtəʊ/",
+        "meaning": "khoai tây",
+        "examples": [
+            "Mashed potatoes pair great with steak.",
+            "Bake the whole potato in foil."
+        ]
+    },
+    {
+        "word": "french fries",
+        "ipa": "/ˌfrentʃ ˈfraɪz/",
+        "meaning": "khoai tây chiên",
+        "examples": [
+            "Hot french fries served with ketchup.",
+            "I ordered a large portion of french fries."
+        ]
+    },
+    {
+        "word": "tomato",
+        "ipa": "/təˈmɑːtəʊ/",
+        "meaning": "cà chua",
+        "examples": [
+            "Slice fresh tomatoes for the sandwich.",
+            "Tomatoes are used to make pasta sauce."
+        ]
+    },
+    {
+        "word": "cucumber",
+        "ipa": "/ˈkjuːkʌmbər/",
+        "meaning": "dưa chuột, dưa leo",
+        "examples": [
+            "Cucumbers add a fresh crunch to salads.",
+            "Peel the cucumber before slicing."
+        ]
+    },
+    {
+        "word": "carrot",
+        "ipa": "/ˈkærət/",
+        "meaning": "cà rốt",
+        "examples": [
+            "Carrots are good for your eyesight.",
+            "Chop carrots into small rounds for soup."
+        ]
+    },
+    {
+        "word": "lettuce",
+        "ipa": "/ˈletɪs/",
+        "meaning": "rau xà lách",
+        "examples": [
+            "Wash lettuce leaves before making the salad.",
+            "Put crispy lettuce inside your burger."
+        ]
+    },
+    {
+        "word": "cabbage",
+        "ipa": "/ˈkæbɪdʒ/",
+        "meaning": "bắp cải",
+        "examples": [
+            "Shredded cabbage is used to make coleslaw.",
+            "Boiled cabbage has a mild flavor."
+        ]
+    },
+    {
+        "word": "spinach",
+        "ipa": "/ˈspɪnɪdʒ/",
+        "meaning": "rau chân vịt, cải bó xôi",
+        "examples": [
+            "Spinach is rich in iron and nutrients.",
+            "Add fresh spinach to your smoothie."
+        ]
+    },
+    {
+        "word": "broccoli",
+        "ipa": "/ˈbrɒkəli/",
+        "meaning": "súp lơ xanh, bông cải xanh",
+        "examples": [
+            "Steamed broccoli makes a healthy side dish.",
+            "Stir-fry broccoli with beef and garlic."
+        ]
+    },
+    {
+        "word": "apple",
+        "ipa": "/ˈæpl/",
+        "meaning": "quả táo",
+        "examples": [
+            "An apple a day keeps the doctor away.",
+            "She ate a sweet red apple."
+        ]
+    },
+    {
+        "word": "banana",
+        "ipa": "/bəˈnɑːnə/",
+        "meaning": "quả chuối",
+        "examples": [
+            "Bananas are rich in potassium.",
+            "Peel a banana for a quick snack."
+        ]
+    },
+    {
+        "word": "orange",
+        "ipa": "/ˈɒrɪndʒ/",
+        "meaning": "quả cam",
+        "examples": [
+            "Squeeze fresh oranges to make juice.",
+            "This orange is sweet and full of juice."
+        ]
+    },
+    {
+        "word": "lemon",
+        "ipa": "/ˈlemən/",
+        "meaning": "quả chanh vàng",
+        "examples": [
+            "Squeeze lemon juice over grilled fish.",
+            "Lemon adds a tart flavor to tea."
+        ]
+    },
+    {
+        "word": "lime",
+        "ipa": "/laɪm/",
+        "meaning": "quả chanh xanh",
+        "examples": [
+            "Garnish cocktails with a slice of lime.",
+            "Lime juice is essential for dipping sauce."
+        ]
+    },
+    {
+        "word": "strawberry",
+        "ipa": "/ˈstrɔːbəri/",
+        "meaning": "quả dâu tây",
+        "examples": [
+            "Fresh strawberries topped with cream.",
+            "I love strawberry flavored milk."
+        ]
+    },
+    {
+        "word": "grape",
+        "ipa": "/ɡreɪp/",
+        "meaning": "quả nho",
+        "examples": [
+            "Wash the grapes before eating.",
+            "Seedless grapes make a convenient snack."
+        ]
+    },
+    {
+        "word": "watermelon",
+        "ipa": "/ˈwɔːtəmelən/",
+        "meaning": "quả dưa hấu",
+        "examples": [
+            "Cold watermelon is perfect on hot days.",
+            "Slice the watermelon into triangles."
+        ]
+    },
+    {
+        "word": "pineapple",
+        "ipa": "/ˈpaɪnæpl/",
+        "meaning": "quả dứa, thơm",
+        "examples": [
+            "Sweet pineapple pairs great with pizza.",
+            "Cut off the rough skin of the pineapple."
+        ]
+    },
+    {
+        "word": "mango",
+        "ipa": "/ˈmæŋɡəʊ/",
+        "meaning": "quả xoài",
+        "examples": [
+            "Ripe mangoes are sweet and fragrant.",
+            "I love drinking fresh mango smoothies."
+        ]
+    },
+    {
+        "word": "peach",
+        "ipa": "/piːtʃ/",
+        "meaning": "quả đào",
+        "examples": [
+            "Peaches have soft fuzzy skin and sweet flesh.",
+            "I ordered iced peach tea."
+        ]
+    },
+    {
+        "word": "coconut",
+        "ipa": "/ˈkəʊkənʌt/",
+        "meaning": "quả dừa",
+        "examples": [
+            "Drink fresh coconut water on the beach.",
+            "Coconut milk makes curry thick and rich."
+        ]
+    },
+    {
+        "word": "avocado",
+        "ipa": "/ˌævəˈkɑːdəʊ/",
+        "meaning": "quả bơ",
+        "examples": [
+            "Spread mashed avocado on toasted bread.",
+            "Avocado is full of healthy fats."
+        ]
+    },
+    {
+        "word": "hungry",
+        "ipa": "/ˈhʌŋɡri/",
+        "meaning": "đói",
+        "examples": [
+            "I am so hungry after working all day.",
+            "Let's grab a meal before we get hungry."
+        ]
+    },
+    {
+        "word": "thirsty",
+        "ipa": "/ˈθɜːsti/",
+        "meaning": "khát",
+        "examples": [
+            "Drink some water if you feel thirsty.",
+            "Running in the sun made him very thirsty."
+        ]
+    },
+    {
+        "word": "full",
+        "ipa": "/fʊl/",
+        "meaning": "no, đầy",
+        "examples": [
+            "I'm completely full and can't eat dessert.",
+            "The restaurant was full of customers."
+        ]
+    },
+    {
+        "word": "starving",
+        "ipa": "/ˈstɑːvɪŋ/",
+        "meaning": "đói cồn cào, đói meo",
+        "examples": [
+            "What's for dinner? I am starving!",
+            "I missed lunch today so I'm starving."
+        ]
+    },
+    {
+        "word": "appetite",
+        "ipa": "/ˈæpɪtaɪt/",
+        "meaning": "sự ngon miệng, khẩu vị",
+        "examples": [
+            "Exercise gives you a good appetite.",
+            "I lost my appetite when I was sick."
+        ]
+    },
+    {
+        "word": "digest",
+        "ipa": "/daɪˈdʒest/",
+        "meaning": "tiêu hóa",
+        "examples": [
+            "Light foods are easier to digest.",
+            "It takes time for the body to digest heavy meals."
+        ]
+    },
+    {
+        "word": "chew",
+        "ipa": "/tʃuː/",
+        "meaning": "nhai",
+        "examples": [
+            "Chew your food slowly before swallowing.",
+            "The meat was tough and hard to chew."
+        ]
+    },
+    {
+        "word": "swallow",
+        "ipa": "/ˈswɒləʊ/",
+        "meaning": "nuốt",
+        "examples": [
+            "Take a sip of water to swallow the medicine.",
+            "Don't swallow large pieces of food."
+        ]
+    },
+    {
+        "word": "bite",
+        "ipa": "/baɪt/",
+        "meaning": "cắn / miếng ăn",
+        "examples": [
+            "Take a small bite of the cake.",
+            "Be careful not to bite your tongue."
+        ]
+    },
+    {
+        "word": "sip",
+        "ipa": "/sɪp/",
+        "meaning": "nhấp một ngụm",
+        "examples": [
+            "She took a quiet sip of her hot coffee.",
+            "Sip the tea slowly so you don't burn yourself."
+        ]
+    },
+    {
+        "word": "gulp",
+        "ipa": "/ɡʌlp/",
+        "meaning": "uống ừng ực, nuốt ực",
+        "examples": [
+            "He gulped down the whole glass of water.",
+            "Don't gulp your drinks too fast."
+        ]
+    },
+    {
+        "word": "leftovers",
+        "ipa": "/ˈleftəʊvəz/",
+        "meaning": "thức ăn thừa",
+        "examples": [
+            "We can heat up the leftovers for lunch.",
+            "Put the leftovers into a sealed container."
+        ]
+    },
+    {
+        "word": "diet",
+        "ipa": "/ˈdaɪət/",
+        "meaning": "chế độ ăn uống",
+        "examples": [
+            "A balanced diet is essential for good health.",
+            "He went on a low-carb diet to lose weight."
+        ]
+    },
+    {
+        "word": "vegetarian",
+        "ipa": "/ˌvedʒəˈteəriən/",
+        "meaning": "người ăn chay / món ăn chay",
+        "examples": [
+            "She has been a vegetarian for five years.",
+            "This cafe has many vegetarian options."
+        ]
+    },
+    {
+        "word": "vegan",
+        "ipa": "/ˈviːɡən/",
+        "meaning": "người ăn chay thuần (không ăn sản phẩm từ động vật)",
+        "examples": [
+            "Vegan diets exclude meat, milk, and eggs.",
+            "They ordered a delicious vegan pizza."
+        ]
+    },
+    {
+        "word": "calorie",
+        "ipa": "/ˈkæləri/",
+        "meaning": "calo",
+        "examples": [
+            "Apples are relatively low in calories.",
+            "Counting calories helps manage weight."
+        ]
+    },
+    {
+        "word": "nutrition",
+        "ipa": "/njuːˈtrɪʃn/",
+        "meaning": "dinh dưỡng",
+        "examples": [
+            "Good nutrition helps children grow healthy.",
+            "Vegetables provide essential nutrition."
+        ]
+    },
+    {
+        "word": "nutrient",
+        "ipa": "/ˈnjuːtriənt/",
+        "meaning": "chất dinh dưỡng",
+        "examples": [
+            "Nuts contain important nutrients and healthy fats.",
+            "Steaming preserves nutrients better than boiling."
+        ]
+    },
+    {
+        "word": "vitamin",
+        "ipa": "/ˈvɪtəmɪn/",
+        "meaning": "vitamin",
+        "examples": [
+            "Oranges are rich in vitamin C.",
+            "Take daily vitamin supplements if needed."
+        ]
+    },
+    {
+        "word": "protein",
+        "ipa": "/ˈprəʊtiːn/",
+        "meaning": "chất đạm, protein",
+        "examples": [
+            "Eggs and chicken breast are full of protein.",
+            "Athletes need plenty of protein in their diet."
+        ]
+    },
+    {
+        "word": "carbohydrate",
+        "ipa": "/ˌkɑːbəʊˈhaɪdreɪt/",
+        "meaning": "tinh bột, carbohydrate",
+        "examples": [
+            "Bread, pasta, and rice are high in carbohydrates.",
+            "Carbohydrates give your body energy."
+        ]
+    },
+    {
+        "word": "fat",
+        "ipa": "/fæt/",
+        "meaning": "chất béo",
+        "examples": [
+            "Avocados contain healthy natural fats.",
+            "Limit your intake of saturated fat."
+        ]
+    },
+    {
+        "word": "fiber",
+        "ipa": "/ˈfaɪbər/",
+        "meaning": "chất xơ",
+        "examples": [
+            "Whole grains provide plenty of dietary fiber.",
+            "Fiber helps keep your digestive system healthy."
+        ]
+    },
+    {
+        "word": "garnish",
+        "ipa": "/ˈɡɑːnɪʃ/",
+        "meaning": "trang trí món ăn",
+        "examples": [
+            "Garnish the dish with fresh cilantro leaves.",
+            "A lemon slice makes a nice garnish for fish."
+        ]
+    },
+    {
+        "word": "dip",
+        "ipa": "/dɪp/",
+        "meaning": "chấm / sốt chấm",
+        "examples": [
+            "Dip the spring rolls into the sauce.",
+            "Salsa is a popular dip for tortilla chips."
+        ]
+    },
+    {
+        "word": "drizzle",
+        "ipa": "/ˈdrɪzl/",
+        "meaning": "rưới (sốt/dầu) lên trên",
+        "examples": [
+            "Drizzle olive oil over the fresh salad.",
+            "Drizzle honey on top of your pancakes."
+        ]
+    },
+    {
+        "word": "sprinkle",
+        "ipa": "/ˈsprɪŋkl/",
+        "meaning": "rắc (muối, hạt, đường)",
+        "examples": [
+            "Sprinkle grated cheese over the baked pasta.",
+            "Sprinkle a pinch of cinnamon on the coffee."
+        ]
+    },
+    {
+        "word": "serve",
+        "ipa": "/sɜːv/",
+        "meaning": "phục vụ, dọn đồ ăn",
+        "examples": [
+            "Serve the soup while it is still hot.",
+            "The restaurant serves authentic Italian food."
+        ]
+    }
+]

@@ -1,0 +1,2069 @@
+[
+    {
+        "sentence": "Good morning, how are you doing today?",
+        "ipa": "/ɡʊd ˈmɔːnɪŋ, haʊ ɑːr juː ˈduːɪŋ təˈdeɪ/",
+        "structure": "Greeting + question",
+        "meaning": "Chào buổi sáng, hôm nay bạn thế nào?",
+        "examples": [
+            "Good morning, I am doing well, thank you.",
+            "Good morning, how was your weekend?"
+        ]
+    },
+    {
+        "sentence": "Nice to meet you for the first time.",
+        "ipa": "/naɪs tuː miːt juː fɔːr ðə fɜːst taɪm/",
+        "structure": "Adjective + to-infinitive + prepositional phrase",
+        "meaning": "Rất vui được gặp bạn lần đầu tiên.",
+        "examples": [
+            "It is very nice to meet you too.",
+            "Nice to meet you, hope to see you again soon."
+        ]
+    },
+    {
+        "sentence": "How is your family doing these days?",
+        "ipa": "/haʊ ɪz jɔːr ˈfæməli ˈduːɪŋ ðiːz deɪz/",
+        "structure": "How + be + possessive noun + verb-ing + time expression",
+        "meaning": "Dạo này gia đình bạn thế nào rồi?",
+        "examples": [
+            "My family is doing great, thanks for asking.",
+            "How are your parents doing these days?"
+        ]
+    },
+    {
+        "sentence": "I live with my parents and two younger brothers.",
+        "ipa": "/aɪ lɪv wɪð maɪ ˈpeərənts ænd tuː ˈjʌŋɡər ˈbrʌðəz/",
+        "structure": "Subject + verb + prepositional phrase",
+        "meaning": "Tôi sống cùng bố mẹ và hai em trai.",
+        "examples": [
+            "She lives with her grandmother in the city.",
+            "They live with their children in a small house."
+        ]
+    },
+    {
+        "sentence": "Where do you work at the moment?",
+        "ipa": "/wer duː juː wɜːk æt ðə ˈməʊmənt/",
+        "structure": "Where + do + subject + verb + prepositional phrase",
+        "meaning": "Hiện tại bạn đang làm việc ở đâu?",
+        "examples": [
+            "I work at an IT company in town.",
+            "Where does she work at the moment?"
+        ]
+    },
+    {
+        "sentence": "What is your main job responsibility?",
+        "ipa": "/wɒt ɪz jɔːr meɪn dʒɒb rɪˌspɒnsəˈbɪləti/",
+        "structure": "What + be + possessive noun phrase",
+        "meaning": "Trách nhiệm công việc chính của bạn là gì?",
+        "examples": [
+            "My main responsibility is managing the design team.",
+            "What is his daily role in the office?"
+        ]
+    },
+    {
+        "sentence": "I am studying computer science at university.",
+        "ipa": "/aɪ æm ˈstʌdɪɪŋ kəmˈpjuːtər ˈsaɪəns æt ˌjuːnɪˈvɜːsəti/",
+        "structure": "Subject + be + verb-ing + object + prepositional phrase",
+        "meaning": "Tôi đang học ngành khoa học máy tính tại trường đại học.",
+        "examples": [
+            "She is studying business management this semester.",
+            "They are studying English literature together."
+        ]
+    },
+    {
+        "sentence": "How much does this pair of shoes cost?",
+        "ipa": "/haʊ mʌtʃ dʌz ðɪs peər əv ʃuːz kɒst/",
+        "structure": "How much + does + noun phrase + verb",
+        "meaning": "Đôi giày này giá bao nhiêu?",
+        "examples": [
+            "How much does this winter coat cost?",
+            "How much do these trousers cost?"
+        ]
+    },
+    {
+        "sentence": "Can I have the menu, please?",
+        "ipa": "/kæn aɪ hæv ðə ˈmenjuː, pliːz/",
+        "structure": "Modal + subject + verb + object",
+        "meaning": "Cho tôi xem thực đơn được không?",
+        "examples": [
+            "Can I have a cup of coffee, please?",
+            "Can we have the bill, please?"
+        ]
+    },
+    {
+        "sentence": "I usually drink green tea after lunch.",
+        "ipa": "/aɪ ˈjuːʒuəli drɪŋk ɡriːn tiː ˈɑːftər lʌntʃ/",
+        "structure": "Subject + adverb + verb + object + prepositional phrase",
+        "meaning": "Tôi thường uống trà xanh sau bữa trưa.",
+        "examples": [
+            "She usually drinks warm water in the morning.",
+            "They usually drink coffee before work."
+        ]
+    },
+    {
+        "sentence": "Have a great day ahead!",
+        "ipa": "/hæv ə ɡreɪt deɪ əˈhed/",
+        "structure": "Imperative sentence",
+        "meaning": "Chúc bạn một ngày tuyệt vời nhé!",
+        "examples": [
+            "Have a wonderful weekend ahead!",
+            "Thank you, have a nice day too!"
+        ]
+    },
+    {
+        "sentence": "My elder sister got married last month.",
+        "ipa": "/maɪ ˈeldər ˈsɪstər ɡɒt ˈmærɪd lɑːst mʌnθ/",
+        "structure": "Subject + verb-past + time expression",
+        "meaning": "Chị gái tôi đã kết hôn vào tháng trước.",
+        "examples": [
+            "His cousin got married last weekend.",
+            "They got married two years ago."
+        ]
+    },
+    {
+        "sentence": "I have a meeting with my manager at 2 p.m.",
+        "ipa": "/aɪ hæv ə ˈmiːtɪŋ wɪð maɪ ˈmænɪdʒər æt tuː piː em/",
+        "structure": "Subject + verb + object + prepositional phrase",
+        "meaning": "Tôi có cuộc họp với sếp vào lúc 2 giờ chiều.",
+        "examples": [
+            "She has a meeting with the clients tomorrow.",
+            "We have a team meeting every Monday morning."
+        ]
+    },
+    {
+        "sentence": "What grade are you in this school year?",
+        "ipa": "/wɒt ɡreɪd ɑːr juː ɪn ðɪs skuːl jɪər/",
+        "structure": "What + noun + be + subject + preposition + noun phrase",
+        "meaning": "Năm học này bạn đang học lớp mấy?",
+        "examples": [
+            "My daughter is in grade 5 this year.",
+            "What class are you taking this semester?"
+        ]
+    },
+    {
+        "sentence": "Excuse me, where can I pay for these items?",
+        "ipa": "/ɪkˈskjuːz miː, wer kæn aɪ peɪ fɔːr ðiːz ˈaɪtəmz/",
+        "structure": "Exclamation + WH-question",
+        "meaning": "Xin lỗi, tôi có thể thanh toán những món đồ này ở đâu?",
+        "examples": [
+            "Excuse me, where is the cashier counter?",
+            "You can pay for your items at checkout number 3."
+        ]
+    },
+    {
+        "sentence": "Would you like to order food now?",
+        "ipa": "/wʊd juː laɪk tuː ˈɔːdər fuːd naʊ/",
+        "structure": "Would + subject + like + to-infinitive + object",
+        "meaning": "Bạn có muốn gọi đồ ăn ngay bây giờ không?",
+        "examples": [
+            "Would you like to order dessert first?",
+            "Yes, we are ready to order now."
+        ]
+    },
+    {
+        "sentence": "I take a shower every evening before bed.",
+        "ipa": "/aɪ teɪk ə ˈʃaʊər ˈevri ˈiːvnɪŋ bɪˈfɔːr bed/",
+        "structure": "Subject + verb + object + time expression",
+        "meaning": "Tôi tắm mỗi buổi tối trước khi đi ngủ.",
+        "examples": [
+            "He takes a cold shower every morning.",
+            "She takes a warm bath after work."
+        ]
+    },
+    {
+        "sentence": "Long time no see! How have you been?",
+        "ipa": "/lɒŋ taɪm nəʊ siː, haʊ hæv juː biːn/",
+        "structure": "Greeting phrase + Question in present perfect",
+        "meaning": "Lâu rồi không gặp! Dạo này bạn thế nào?",
+        "examples": [
+            "Long time no see! I have been very busy.",
+            "Long time no see! You look so great!"
+        ]
+    },
+    {
+        "sentence": "My uncle works as an engineer in London.",
+        "ipa": "/maɪ ˈʌŋkl wɜːks æz æn ˌendʒɪˈnɪər ɪn ˈlʌndən/",
+        "structure": "Subject + verb + as + job + prepositional phrase",
+        "meaning": "Chú của tôi làm kỹ sư ở Luân Đôn.",
+        "examples": [
+            "Her aunt works as a nurse in a city hospital.",
+            "My brother works as an accountant."
+        ]
+    },
+    {
+        "sentence": "Could you please send me the daily report?",
+        "ipa": "/kʊd juː pliːz send miː ðə ˈdeɪli rɪˈpɔːt/",
+        "structure": "Modal + subject + adverb + verb + indirect object + direct object",
+        "meaning": "Bạn có thể gửi cho tôi báo cáo hàng ngày được không?",
+        "examples": [
+            "Could you please send me the meeting notes?",
+            "I will send you the report shortly."
+        ]
+    },
+    {
+        "sentence": "I need to turn in my assignment by Friday.",
+        "ipa": "/aɪ niːd tuː tɜːn ɪn maɪ əˈsaɪnmənt baɪ ˈfraɪdeɪ/",
+        "structure": "Subject + verb + to-infinitive + object + prepositional phrase",
+        "meaning": "Tôi cần phải nộp bài tập trước thứ Sáu.",
+        "examples": [
+            "She needs to turn in her essay today.",
+            "They turned in their projects on time."
+        ]
+    },
+    {
+        "sentence": "Do you accept credit card payments here?",
+        "ipa": "/duː juː əkˈsept ˈkredɪt kɑːd ˈpeɪmənts hɪər/",
+        "structure": "Auxiliary + subject + verb + object + adverb",
+        "meaning": "Ở đây có nhận thanh toán bằng thẻ tín dụng không?",
+        "examples": [
+            "Do you accept cash payments?",
+            "We accept all major credit cards."
+        ]
+    },
+    {
+        "sentence": "I would like a table for two, please.",
+        "ipa": "/aɪ wʊd laɪk ə ˈteɪbl fɔːr tuː, pliːz/",
+        "structure": "Subject + would like + noun phrase",
+        "meaning": "Cho tôi đặt một bàn hai người nhé.",
+        "examples": [
+            "We would like a table near the window.",
+            "I would like a table for four at 7 p.m."
+        ]
+    },
+    {
+        "sentence": "I go for a short walk after dinner.",
+        "ipa": "/aɪ ɡəʊ fɔːr ə ʃɔːt wɔːk ˈɑːftər ˈdɪnər/",
+        "structure": "Subject + verb + prepositional phrase",
+        "meaning": "Tôi đi dạo một đoạn ngắn sau bữa tối.",
+        "examples": [
+            "He goes for a run in the morning.",
+            "She goes for a walk in the park."
+        ]
+    },
+    {
+        "sentence": "See you tomorrow at the office!",
+        "ipa": "/siː juː təˈmɒrəʊ æt ði ˈɒfɪs/",
+        "structure": "Phrase for farewell",
+        "meaning": "Hẹn gặp lại bạn vào ngày mai ở văn phòng nhé!",
+        "examples": ["See you tomorrow morning!", "See you later at the cafe!"]
+    },
+    {
+        "sentence": "My nephew is learning how to ride a bike.",
+        "ipa": "/maɪ ˈnevjuː ɪz ˈlɜːnɪŋ haʊ tuː raɪd ə baɪk/",
+        "structure": "Subject + be + verb-ing + clause",
+        "meaning": "Cháu trai của tôi đang học tập đi xe đạp.",
+        "examples": [
+            "Her niece is learning how to swim.",
+            "My son learned how to ride a bike last year."
+        ]
+    },
+    {
+        "sentence": "I have to work overtime tonight to finish this.",
+        "ipa": "/aɪ hæv tuː wɜːk ˈəʊvətaɪm təˈnaɪt tuː ˈfɪnɪʃ ðɪs/",
+        "structure": "Subject + have to + verb + adverb + to-infinitive",
+        "meaning": "Tối nay tôi phải làm thêm giờ để hoàn thành việc này.",
+        "examples": [
+            "He has to work overtime this weekend.",
+            "She rarely works overtime on Fridays."
+        ]
+    },
+    {
+        "sentence": "Our teacher explained the lesson very clearly.",
+        "ipa": "/aʊər ˈtiːtʃər ɪkˈspleɪnd ðə ˈlesn ˈveri ˈklɪəli/",
+        "structure": "Subject + verb-past + object + adverb",
+        "meaning": "Giáo viên của chúng tôi giải thích bài học rất rõ ràng.",
+        "examples": [
+            "The professor explained the grammar rules clearly.",
+            "She explains complex topics very well."
+        ]
+    },
+    {
+        "sentence": "Is there any discount on this jacket?",
+        "ipa": "/ɪz ðeər ˈeni ˈdɪskaʊnt ɒn ðɪs ˈdʒækɪt/",
+        "structure": "Is + there + noun phrase + prepositional phrase",
+        "meaning": "Chiếc áo khoác này có được giảm giá không?",
+        "examples": [
+            "Is there any discount for students?",
+            "We offer a ten percent discount today."
+        ]
+    },
+    {
+        "sentence": "This soup tastes a bit too salty.",
+        "ipa": "/ðɪs suːp teɪsts ə bɪt tuː ˈsɔːlti/",
+        "structure": "Subject + linking verb + adjective phrase",
+        "meaning": "Món súp này có vị hơi mặn một chút.",
+        "examples": [
+            "The dish tastes sweet and sour.",
+            "This sauce tastes delicious."
+        ]
+    },
+    {
+        "sentence": "I brush my teeth twice a day.",
+        "ipa": "/aɪ brʌʃ maɪ tiːθ twaɪs ə deɪ/",
+        "structure": "Subject + verb + object + frequency expression",
+        "meaning": "Tôi đánh răng hai lần một ngày.",
+        "examples": [
+            "She brushes her teeth after every meal.",
+            "Children should brush their teeth twice daily."
+        ]
+    },
+    {
+        "sentence": "What are your plans for this weekend?",
+        "ipa": "/wɒt ɑːr jɔːr plænz fɔːr ðɪs ˌwiːkˈend/",
+        "structure": "What + be + possessive noun + prepositional phrase",
+        "meaning": "Kế hoạch của bạn cho cuối tuần này là gì?",
+        "examples": [
+            "I plan to visit my hometown this weekend.",
+            "What are your plans for tonight?"
+        ]
+    },
+    {
+        "sentence": "My mother cooks delicious meals for our family.",
+        "ipa": "/maɪ ˈmʌðər kʊks dɪˈlɪʃəs miːlz fɔːr aʊər ˈfæməli/",
+        "structure": "Subject + verb-s + object + prepositional phrase",
+        "meaning": "Mẹ tôi nấu những bữa ăn rất ngon cho gia đình.",
+        "examples": [
+            "His father cooks dinner on Sundays.",
+            "She loves cooking meals for her kids."
+        ]
+    },
+    {
+        "sentence": "I submitted my job application yesterday morning.",
+        "ipa": "/aɪ səbˈmɪtɪd maɪ dʒɒb ˌæplɪˈkeɪʃn ˈjestədeɪ ˈmɔːnɪŋ/",
+        "structure": "Subject + verb-past + object + time expression",
+        "meaning": "Tôi đã nộp đơn xin việc vào sáng qua.",
+        "examples": [
+            "She submitted her application online.",
+            "Have you submitted your resume yet?"
+        ]
+    },
+    {
+        "sentence": "We passed the final exam with high scores.",
+        "ipa": "/wiː pɑːst ðə ˈfaɪnl ɪɡˈzæm wɪð haɪ skɔːz/",
+        "structure": "Subject + verb-past + object + prepositional phrase",
+        "meaning": "Chúng tôi đã vượt qua kỳ thi học kỳ với điểm số cao.",
+        "examples": [
+            "He passed the driving test yesterday.",
+            "She worked hard to pass the exam."
+        ]
+    },
+    {
+        "sentence": "Where is the fitting room in this store?",
+        "ipa": "/wer ɪz ðə ˈfɪtɪŋ ruːm ɪn ðɪs stɔːr/",
+        "structure": "Where + be + noun phrase + prepositional phrase",
+        "meaning": "Phòng thử đồ trong cửa hàng này ở đâu?",
+        "examples": [
+            "The fitting room is over there on the right.",
+            "Can I try this on in the fitting room?"
+        ]
+    },
+    {
+        "sentence": "Could I get a glass of tap water, please?",
+        "ipa": "/kʊd aɪ ɡet ə ɡlɑːs əv tæp ˈwɔːtər, pliːz/",
+        "structure": "Modal + subject + verb + object",
+        "meaning": "Cho tôi xin một cốc nước lọc được không?",
+        "examples": [
+            "Could I get a glass of iced water, please?",
+            "Here is your glass of water."
+        ]
+    },
+    {
+        "sentence": "I wash the dishes after finishing dinner.",
+        "ipa": "/aɪ wɒʃ ðə dɪʃɪz ˈɑːftər ˈfɪnɪʃɪŋ ˈdɪnər/",
+        "structure": "Subject + verb + object + prepositional phrase",
+        "meaning": "Tôi rửa bát sau khi ăn tối xong.",
+        "examples": [
+            "He washes the dishes every night.",
+            "She helped me wash the dishes."
+        ]
+    },
+    {
+        "sentence": "Catch you later! Take good care of yourself.",
+        "ipa": "/kætʃ juː ˈleɪtər, teɪk ɡʊd keər əv jɔːˈself/",
+        "structure": "Conversational farewell phrases",
+        "meaning": "Gặp lại bạn sau nhé! Giữ gìn sức khỏe nhé.",
+        "examples": [
+            "Catch you later! Have a safe flight.",
+            "Take care of yourself, see you soon!"
+        ]
+    },
+    {
+        "sentence": "My grandfather loves working in his garden.",
+        "ipa": "/maɪ ˈɡrænfɑːðər lʌvz ˈwɜːkɪŋ ɪn hɪz ˈɡɑːdn/",
+        "structure": "Subject + verb-s + gerund + prepositional phrase",
+        "meaning": "Ông tôi rất thích làm việc trong khu vườn của mình.",
+        "examples": [
+            "My grandmother loves growing fresh vegetables.",
+            "He spends hours working in the garden."
+        ]
+    },
+    {
+        "sentence": "I got a pay raise at work this month.",
+        "ipa": "/aɪ ɡɒt ə peɪ reɪz æt wɜːk ðɪs mʌnθ/",
+        "structure": "Subject + verb-past + object + time expression",
+        "meaning": "Tháng này tôi được tăng lương ở công ty.",
+        "examples": [
+            "She got a promotion and a pay raise.",
+            "Hard work will lead to a pay raise."
+        ]
+    },
+    {
+        "sentence": "The school library has a lot of useful books.",
+        "ipa": "/ðə skuːl ˈlaɪbrəri hæz ə lɒt əv ˈjuːsfl bʊks/",
+        "structure": "Subject + verb + object",
+        "meaning": "Thư viện trường học có rất nhiều sách hữu ích.",
+        "examples": [
+            "The university library opens at 8 a.m.",
+            "I borrow books from the library every week."
+        ]
+    },
+    {
+        "sentence": "Do you have this shirt in a smaller size?",
+        "ipa": "/duː juː hæv ðɪs ʃɜːt ɪn ə ˈsmɔːlər saɪz/",
+        "structure": "Auxiliary + subject + verb + object + prepositional phrase",
+        "meaning": "Bạn có chiếc áo sơ mi này kích cỡ nhỏ hơn không?",
+        "examples": [
+            "Do you have these shoes in size 8?",
+            "We have this shirt in medium and large."
+        ]
+    },
+    {
+        "sentence": "This steak is cooked to perfection.",
+        "ipa": "/ðɪs steɪk ɪz kʊkt tuː pəˈfekʃn/",
+        "structure": "Subject + be + verb-participle + prepositional phrase",
+        "meaning": "Miếng bò bít tết này được nấu hoàn hảo.",
+        "examples": [
+            "I like my steak medium rare.",
+            "The meat was cooked very well."
+        ]
+    },
+    {
+        "sentence": "I iron my clothes on Sunday evening.",
+        "ipa": "/aɪ ˈaɪən maɪ kləʊðz ɒn ˈsʌndeɪ ˈiːvnɪŋ/",
+        "structure": "Subject + verb + object + time expression",
+        "meaning": "Tôi là quần áo vào tối Chủ Nhật.",
+        "examples": [
+            "She irons her shirt before going to work.",
+            "He hates ironing his clothes."
+        ]
+    },
+    {
+        "sentence": "How was your day at work today?",
+        "ipa": "/haʊ wɒz jɔːr deɪ æt wɜːk təˈdeɪ/",
+        "structure": "How + be-past + possessive noun phrase",
+        "meaning": "Hôm nay ngày làm việc của bạn thế nào?",
+        "examples": [
+            "My day was quite busy but good.",
+            "How was your first day at school?"
+        ]
+    },
+    {
+        "sentence": "My parents live in a quiet countryside village.",
+        "ipa": "/maɪ ˈpeərənts lɪv ɪn ə ˈkwaɪət ˈkʌntrisaɪd ˈvɪlɪdʒ/",
+        "structure": "Subject + verb + prepositional phrase",
+        "meaning": "Bố mẹ tôi sống ở một ngôi làng quê yên bình.",
+        "examples": [
+            "They moved to a quiet village last year.",
+            "I love visiting my parents in the countryside."
+        ]
+    },
+    {
+        "sentence": "I sent an email to the client this morning.",
+        "ipa": "/aɪ sent æn ˈiːmeɪl tuː ðə ˈklaɪənt ðɪs ˈmɔːnɪŋ/",
+        "structure": "Subject + verb-past + object + prepositional phrase + time expression",
+        "meaning": "Tôi đã gửi email cho khách hàng vào sáng nay.",
+        "examples": [
+            "She sent an email regarding the project.",
+            "Did you receive the email I sent?"
+        ]
+    },
+    {
+        "sentence": "Students must wear uniforms from Monday to Friday.",
+        "ipa": "/ˈstjuːdnts mʌst weər ˈjuːnɪfɔːmz frəm ˈmʌndeɪ tuː ˈfraɪdeɪ/",
+        "structure": "Subject + modal + verb + object + time expression",
+        "meaning": "Học sinh phải mặc đồng phục từ thứ Hai đến thứ Sáu.",
+        "examples": [
+            "High school students wear uniforms every day.",
+            "We do not need to wear uniforms on Fridays."
+        ]
+    },
+    {
+        "sentence": "I bought these fresh fruits from the local market.",
+        "ipa": "/aɪ bɔːt ðiːz freʃ fruːts frəm ðə ˈləʊkl ˈmɑːkɪt/",
+        "structure": "Subject + verb-past + object + prepositional phrase",
+        "meaning": "Tôi đã mua những trái cây tươi này từ chợ địa phương.",
+        "examples": [
+            "She buys fresh vegetables at the market every morning.",
+            "The local market sells organic products."
+        ]
+    },
+    {
+        "sentence": "I am allergic to seafood and peanuts.",
+        "ipa": "/aɪ æm əˈlɜːdʒɪk tuː ˈsiːfuːd ænd ˈpiːnʌts/",
+        "structure": "Subject + be + adjective + prepositional phrase",
+        "meaning": "Tôi bị dị ứng với hải sản và đậu phụng.",
+        "examples": [
+            "Is anyone in your party allergic to dairy?",
+            "He is allergic to cat fur."
+        ]
+    },
+    {
+        "sentence": "I wake up at 6 a.m. every morning.",
+        "ipa": "/aɪ weɪk ʌp æt sɪks eɪ em ˈevri ˈmɔːnɪŋ/",
+        "structure": "Subject + phrasal verb + time expression",
+        "meaning": "Tôi thức dậy lúc 6 giờ sáng mỗi ngày.",
+        "examples": [
+            "She wakes up early on weekdays.",
+            "They wake up late on Sunday morning."
+        ]
+    },
+    {
+        "sentence": "It was really nice chatting with you!",
+        "ipa": "/ɪt wɒz ˈrɪəli naɪs ˈtʃætɪŋ wɪð juː/",
+        "structure": "It + be + adverb + adjective + gerund phrase",
+        "meaning": "Rất vui được trò chuyện với bạn!",
+        "examples": [
+            "It was nice chatting with you, let us catch up soon.",
+            "I enjoyed chatting with you at the party."
+        ]
+    },
+    {
+        "sentence": "My younger sister is studying abroad in Japan.",
+        "ipa": "/maɪ ˈjʌŋɡər ˈsɪstər ɪz ˈstʌdɪɪŋ əˈbrɔːd ɪn dʒəˈpæn/",
+        "structure": "Subject + be + verb-ing + adverb + prepositional phrase",
+        "meaning": "Em gái tôi đang đi du học ở Nhật Bản.",
+        "examples": [
+            "His brother is studying abroad in Australia.",
+            "She wants to study abroad next year."
+        ]
+    },
+    {
+        "sentence": "I need to print out these meeting documents.",
+        "ipa": "/aɪ niːd tuː prɪnt aʊt ðiːz ˈmiːtɪŋ ˈdɒkjumənts/",
+        "structure": "Subject + verb + to-infinitive + object",
+        "meaning": "Tôi cần in ra những tài liệu họp này.",
+        "examples": [
+            "Could you print out five copies for me?",
+            "He printed out the contract yesterday."
+        ]
+    },
+    {
+        "sentence": "Our class is going on a field trip tomorrow.",
+        "ipa": "/aʊər klɑːs ɪz ˈɡəʊɪŋ ɒn ə fiːld trɪp təˈmɒrəʊ/",
+        "structure": "Subject + be + verb-ing + prepositional phrase + time expression",
+        "meaning": "Lớp chúng tôi sẽ đi tham quan thực tế vào ngày mai.",
+        "examples": [
+            "The students went on a field trip to the museum.",
+            "We are preparing for our annual field trip."
+        ]
+    },
+    {
+        "sentence": "Where is the nearest supermarket around here?",
+        "ipa": "/wer ɪz ðə ˈnɪərɪst ˈsuːpəmɑːkɪt əˈraʊnd hɪər/",
+        "structure": "Where + be + noun phrase + prepositional phrase",
+        "meaning": "Siêu thị gần nhất quanh đây ở đâu?",
+        "examples": [
+            "The nearest supermarket is two blocks away.",
+            "Is there a 24-hour supermarket nearby?"
+        ]
+    },
+    {
+        "sentence": "Can we have separate bills, please?",
+        "ipa": "/kæn wiː hæv ˈseprət bɪlz, pliːz/",
+        "structure": "Modal + subject + verb + object",
+        "meaning": "Chúng tôi tính tiền riêng được không?",
+        "examples": [
+            "We would like to split the bill, please.",
+            "Can we pay separately for our meals?"
+        ]
+    },
+    {
+        "sentence": "I drink a glass of water right after waking up.",
+        "ipa": "/aɪ drɪŋk ə ɡlɑːs əv ˈwɔːtər raɪt ˈɑːftər ˈweɪkɪŋ ʌp/",
+        "structure": "Subject + verb + object + prepositional phrase",
+        "meaning": "Tôi uống một cốc nước ngay sau khi thức dậy.",
+        "examples": [
+            "Drinking water in the morning is healthy.",
+            "He drinks a glass of warm lemon water."
+        ]
+    },
+    {
+        "sentence": "Please keep in touch when you move away.",
+        "ipa": "/pliːz kiːp ɪn tʌtʃ wen juː muːv əˈweɪ/",
+        "structure": "Imperative clause + time clause",
+        "meaning": "Hãy giữ liên lạc khi bạn chuyển đi nhé.",
+        "examples": [
+            "Let us keep in touch via email.",
+            "We kept in touch for many years."
+        ]
+    },
+    {
+        "sentence": "My cousin opened a small bakery in town.",
+        "ipa": "/maɪ ˈkʌzn ˈəʊpənd ə smɔːl ˈbeɪkəri ɪn taʊn/",
+        "structure": "Subject + verb-past + object + prepositional phrase",
+        "meaning": "Anh họ tôi đã mở một tiệm bánh nhỏ trong thành phố.",
+        "examples": [
+            "She opened a flower shop last year.",
+            "They run a small bakery near the school."
+        ]
+    },
+    {
+        "sentence": "I need to discuss this project with my team.",
+        "ipa": "/aɪ niːd tuː dɪˈskʌs ðɪs ˈprɒdʒekt wɪð maɪ tiːm/",
+        "structure": "Subject + verb + to-infinitive + object + prepositional phrase",
+        "meaning": "Tôi cần thảo luận về dự án này với đội của mình.",
+        "examples": [
+            "We discussed the new budget during the meeting.",
+            "She discussed her ideas with the manager."
+        ]
+    },
+    {
+        "sentence": "I usually take notes during the lecture.",
+        "ipa": "/aɪ ˈjuːʒuəli teɪk nəʊts ˈdjʊərɪŋ ðə ˈlektʃər/",
+        "structure": "Subject + adverb + verb + object + prepositional phrase",
+        "meaning": "Tôi thường ghi chép trong suốt buổi giảng bài.",
+        "examples": [
+            "She takes detailed notes in every class.",
+            "Always take notes when the teacher explains."
+        ]
+    },
+    {
+        "sentence": "I would like to return this shirt for a refund.",
+        "ipa": "/aɪ wʊd laɪk tuː rɪˈtɜːn ðɪs ʃɜːt fɔːr ə ˈriːfʌnd/",
+        "structure": "Subject + would like + to-infinitive + object + prepositional phrase",
+        "meaning": "Tôi muốn trả lại chiếc áo sơ mi này để hoàn tiền.",
+        "examples": [
+            "Can I return this item within seven days?",
+            "She returned the dress because it was too large."
+        ]
+    },
+    {
+        "sentence": "This restaurant is famous for its grilled chicken.",
+        "ipa": "/ðɪs ˈrestrɒnt ɪz ˈfeɪməs fɔːr ɪts ɡrɪld ˈtʃɪkɪn/",
+        "structure": "Subject + be + adjective + prepositional phrase",
+        "meaning": "Nhà hàng này nổi tiếng với món gà nướng.",
+        "examples": [
+            "The city is famous for its delicious street food.",
+            "They are famous for traditional noodles."
+        ]
+    },
+    {
+        "sentence": "I pack my lunchbox before leaving for work.",
+        "ipa": "/aɪ pæk maɪ ˈlʌntʃbɒks bɪˈfɔːr ˈliːvɪŋ fɔːr wɜːk/",
+        "structure": "Subject + verb + object + time clause",
+        "meaning": "Tôi chuẩn bị hộp cơm trưa trước khi đi làm.",
+        "examples": [
+            "She packs lunchboxes for her children every morning.",
+            "He packed a healthy lunch for work."
+        ]
+    },
+    {
+        "sentence": "I am so glad we ran into each other today!",
+        "ipa": "/aɪ æm səʊ ɡlæd wiː ræn ˈɪntə iːtʃ ˈʌðər təˈdeɪ/",
+        "structure": "Subject + be + adjective + clause",
+        "meaning": "Tôi rất vui vì hôm nay chúng ta tình cờ gặp nhau!",
+        "examples": [
+            "I ran into an old friend at the supermarket.",
+            "It was great running into you!"
+        ]
+    },
+    {
+        "sentence": "My grandmother turns 80 years old this Sunday.",
+        "ipa": "/maɪ ˈɡrænmʌðər tɜːnz ˈeɪti jɪəz əʊld ðɪs ˈsʌndeɪ/",
+        "structure": "Subject + verb-s + age + time expression",
+        "meaning": "Bà tôi tròn 80 tuổi vào Chủ Nhật này.",
+        "examples": [
+            "My grandfather turned 85 last year.",
+            "We are holding a birthday party for her."
+        ]
+    },
+    {
+        "sentence": "I will send out the calendar invite shortly.",
+        "ipa": "/aɪ wɪl send aʊt ðə ˈkælɪndər ɪnˈvaɪt ˈʃɔːtli/",
+        "structure": "Subject + will + phrasal verb + object + adverb",
+        "meaning": "Tôi sẽ gửi lời mời trên lịch ngay bây giờ.",
+        "examples": [
+            "Did you receive the calendar invite for tomorrow?",
+            "She will send out the invite this afternoon."
+        ]
+    },
+    {
+        "sentence": "We need to study for the upcoming quiz.",
+        "ipa": "/wiː niːd tuː ˈstʌdi fɔːr ðɪ ˈʌpˌkʌmɪŋ kwɪz/",
+        "structure": "Subject + verb + to-infinitive + prepositional phrase",
+        "meaning": "Chúng ta cần học bài cho bài kiểm tra ngắn sắp tới.",
+        "examples": [
+            "They are studying together in the library.",
+            "The quiz will cover chapters 1 and 2."
+        ]
+    },
+    {
+        "sentence": "Can I exchange this dress for a different color?",
+        "ipa": "/kæn aɪ ɪksˈtʃeɪndʒ ðɪs dres fɔːr ə ˈdɪfrənt ˈkʌlər/",
+        "structure": "Modal + subject + verb + object + prepositional phrase",
+        "meaning": "Tôi có thể đổi chiếc váy này sang màu khác được không?",
+        "examples": [
+            "You can exchange items within 14 days with a receipt.",
+            "She exchanged the shoes for a bigger size."
+        ]
+    },
+    {
+        "sentence": "Could we order some tap water for the table?",
+        "ipa": "/kʊd wiː ˈɔːdər sʌm tæp ˈwɔːtər fɔːr ðə ˈteɪbl/",
+        "structure": "Modal + subject + verb + object + prepositional phrase",
+        "meaning": "Chúng tôi gọi một ít nước lọc cho bàn được không?",
+        "examples": [
+            "The waiter brought a jug of iced water.",
+            "We ordered two glasses of fruit juice."
+        ]
+    },
+    {
+        "sentence": "I walk my dog around the block every evening.",
+        "ipa": "/aɪ wɔːk maɪ dɒɡ əˈraʊnd ðə blɒk ˈevri ˈiːvnɪŋ/",
+        "structure": "Subject + verb + object + prepositional phrase + time expression",
+        "meaning": "Tôi dắt chó đi dạo quanh khu phố mỗi buổi tối.",
+        "examples": [
+            "He walks his dog in the park every morning.",
+            "Walking the dog is part of my daily routine."
+        ]
+    },
+    {
+        "sentence": "Give my best regards to your family!",
+        "ipa": "/ɡɪv maɪ best rɪˈɡɑːdz tuː jɔːr ˈfæməli/",
+        "structure": "Imperative sentence",
+        "meaning": "Cho tôi gửi lời hỏi thăm sức khỏe đến gia đình bạn nhé!",
+        "examples": [
+            "Please give my warm regards to your parents.",
+            "Pass on my best wishes to everyone at home."
+        ]
+    },
+    {
+        "sentence": "My brother-in-law works at a bank downtown.",
+        "ipa": "/maɪ ˈbrʌðər ɪn lɔː wɜːks æt ə bæŋk ˈdaʊntaʊn/",
+        "structure": "Subject + verb-s + prepositional phrase",
+        "meaning": "Anh rể tôi làm việc ở một ngân hàng trung tâm thành phố.",
+        "examples": [
+            "Her sister-in-law is a high school teacher.",
+            "He works downtown near the central park."
+        ]
+    },
+    {
+        "sentence": "Please review the attached contract before signing.",
+        "ipa": "/pliːz rɪˈvjuː ðɪ əˈtætʃt ˈkɒntrækt bɪˈfɔːr ˈsaɪnɪŋ/",
+        "structure": "Imperative clause + time clause",
+        "meaning": "Vui lòng xem lại hợp đồng đính kèm trước khi ký.",
+        "examples": [
+            "I have reviewed all the attached documents.",
+            "Please sign the contract and send it back."
+        ]
+    },
+    {
+        "sentence": "I borrowed this grammar book from my classmate.",
+        "ipa": "/aɪ ˈbɒrəʊd ðɪs ˈɡræmər bʊk frəm maɪ ˈklɑːsmeɪt/",
+        "structure": "Subject + verb-past + object + prepositional phrase",
+        "meaning": "Tôi đã mượn cuốn sách ngữ pháp này từ bạn cùng lớp.",
+        "examples": [
+            "Can I borrow your pen for a second?",
+            "She borrowed a bike to ride around town."
+        ]
+    },
+    {
+        "sentence": "These shoes are on sale with a twenty percent discount.",
+        "ipa": "/ðiːz ʃuːz ɑːr ɒn seɪl wɪð ə ˈtwenti pəˈsent ˈdɪskaʊnt/",
+        "structure": "Subject + be + prepositional phrase",
+        "meaning": "Những đôi giày này đang giảm giá 20%.",
+        "examples": [
+            "All winter coats are on sale this week.",
+            "I bought this dress on sale yesterday."
+        ]
+    },
+    {
+        "sentence": "Excuse me, where is the nearest restroom?",
+        "ipa": "/ɪkˈskjuːz miː, wer ɪz ðə ˈnɪərɪst ˈrestruːm/",
+        "structure": "Exclamation + WH-question",
+        "meaning": "Xin lỗi, nhà vệ sinh gần nhất ở đâu ạ?",
+        "examples": [
+            "The restroom is down the corridor on your left.",
+            "Is there a public restroom on this floor?"
+        ]
+    },
+    {
+        "sentence": "I fold my laundry after it dries in the sun.",
+        "ipa": "/aɪ fəʊld maɪ ˈlɔːndri ˈɑːftər ɪt draɪz ɪn ðə sʌn/",
+        "structure": "Subject + verb + object + time clause",
+        "meaning": "Tôi gấp quần áo sau khi phơi khô dưới nắng.",
+        "examples": [
+            "She helps her mother fold the laundry.",
+            "He folded his clothes and put them away."
+        ]
+    },
+    {
+        "sentence": "Take care and keep in touch!",
+        "ipa": "/teɪk keər ænd kiːp ɪn tʌtʃ/",
+        "structure": "Imperative phrase for goodbye",
+        "meaning": "Bảo trọng và giữ liên lạc nhé!",
+        "examples": [
+            "Take care! Hope to see you again soon.",
+            "Goodbye, take care on your way home."
+        ]
+    },
+    {
+        "sentence": "My mother-in-law makes the best apple pie.",
+        "ipa": "/maɪ ˈmʌðər ɪn lɔː meɪks ðə best ˈæpl paɪ/",
+        "structure": "Subject + verb-s + object",
+        "meaning": "Mẹ chồng/Mẹ vợ tôi làm món bánh táo ngon nhất.",
+        "examples": [
+            "Her mother-in-law is very kind and helpful.",
+            "We visited my mother-in-law last weekend."
+        ]
+    },
+    {
+        "sentence": "I received an email from human resources today.",
+        "ipa": "/aɪ rɪˈsiːvd æn ˈiːmeɪl frəm ˈhjuːmən rɪˈsɔːsɪz təˈdeɪ/",
+        "structure": "Subject + verb-past + object + prepositional phrase + time expression",
+        "meaning": "Hôm nay tôi nhận được email từ phòng nhân sự.",
+        "examples": [
+            "Human resources will contact you for an interview.",
+            "She works in the human resources department."
+        ]
+    },
+    {
+        "sentence": "We are preparing for the upcoming mid-term exams.",
+        "ipa": "/wiː ɑːr prɪˈpeərɪŋ fɔːr ðɪ ˈʌpˌkʌmɪŋ mɪd tɜːm ɪɡˈzæmz/",
+        "structure": "Subject + be + verb-ing + prepositional phrase",
+        "meaning": "Chúng tôi đang chuẩn bị cho kỳ thi giữa kỳ sắp tới.",
+        "examples": [
+            "Students are studying hard for mid-term exams.",
+            "The mid-term exam schedule was posted today."
+        ]
+    },
+    {
+        "sentence": "Do you have these pants in a larger size?",
+        "ipa": "/duː juː hæv ðiːz pænts ɪn ə ˈlɑːdʒər saɪz/",
+        "structure": "Auxiliary + subject + verb + object + prepositional phrase",
+        "meaning": "Bạn có chiếc quần này kích cỡ lớn hơn không?",
+        "examples": [
+            "These pants are a bit tight around the waist.",
+            "I need a larger size for these jeans."
+        ]
+    },
+    {
+        "sentence": "Is this table reserved for someone else?",
+        "ipa": "/ɪz ðɪs ˈteɪbl rɪˈzɜːvd fɔːr ˈsʌmwʌn els/",
+        "structure": "Auxiliary + subject + verb-participle + prepositional phrase",
+        "meaning": "Bàn này đã được đặt trước cho người khác chưa?",
+        "examples": [
+            "This table is reserved for a party of six.",
+            "Sorry, all tables by the window are reserved."
+        ]
+    },
+    {
+        "sentence": "I water the house plants every morning.",
+        "ipa": "/aɪ ˈwɔːtər ðə haʊs plɑːnts ˈevri ˈmɔːnɪŋ/",
+        "structure": "Subject + verb + object + time expression",
+        "meaning": "Tôi tưới cây trong nhà mỗi buổi sáng.",
+        "examples": [
+            "She waters the flowers in the balcony.",
+            "Do not forget to water the plants while I am away."
+        ]
+    },
+    {
+        "sentence": "Safe travels! Text me when you arrive.",
+        "ipa": "/seɪf ˈtrævlz, tekst miː wen juː əˈraɪv/",
+        "structure": "Exclamation + Imperative sentence + time clause",
+        "meaning": "Thượng lộ bình an nhé! Đến nơi nhớ nhắn tin cho tôi.",
+        "examples": [
+            "Safe travels on your journey to Japan!",
+            "Thank you, I will text you as soon as I land."
+        ]
+    },
+    {
+        "sentence": "My nephew loves playing with Lego blocks.",
+        "ipa": "/maɪ ˈnevjuː lʌvz ˈpleɪɪŋ wɪð ˈleɡəʊ blɒks/",
+        "structure": "Subject + verb-s + gerund phrase",
+        "meaning": "Cháu trai của tôi rất thích chơi xếp hình Lego.",
+        "examples": [
+            "I bought a set of Lego blocks for my nephew.",
+            "He can spend hours playing with Lego blocks."
+        ]
+    },
+    {
+        "sentence": "I need to request a few days off work.",
+        "ipa": "/aɪ niːd tuː rɪˈkwest ə fjuː deɪz ɒf wɜːk/",
+        "structure": "Subject + verb + to-infinitive + object",
+        "meaning": "Tôi cần xin nghỉ làm một vài ngày.",
+        "examples": [
+            "She requested three days off for her vacation.",
+            "Has your request for time off been approved?"
+        ]
+    },
+    {
+        "sentence": "Our school offers free tutoring sessions after class.",
+        "ipa": "/aʊər skuːl ˈɒfəz friː ˈtjuːtərɪŋ ˈseʃnz ˈɑːftər klɑːs/",
+        "structure": "Subject + verb-s + object + time expression",
+        "meaning": "Trường chúng tôi cung cấp các buổi phụ đạo miễn phí sau giờ học.",
+        "examples": [
+            "He attends math tutoring sessions twice a week.",
+            "The tutoring program helps struggling students."
+        ]
+    },
+    {
+        "sentence": "Can I try this jacket on in medium size?",
+        "ipa": "/kæn aɪ traɪ ðɪs ˈdʒækɪt ɒn ɪn ˈmiːdiəm saɪz/",
+        "structure": "Modal + subject + phrasal verb + object + prepositional phrase",
+        "meaning": "Tôi có thể thử chiếc áo khoác này cỡ vừa được không?",
+        "examples": [
+            "You can try it on in the fitting room over there.",
+            "She tried on three different dresses."
+        ]
+    },
+    {
+        "sentence": "What chef recommendations do you have today?",
+        "ipa": "/wɒt ʃef ˌrekəmənˈdeɪʃnz duː juː hæv təˈdeɪ/",
+        "structure": "What + noun phrase + do + subject + verb + time expression",
+        "meaning": "Hôm nay nhà hàng có món gì do đầu bếp gợi ý không?",
+        "examples": [
+            "Today's chef recommendation is fresh grilled salmon.",
+            "We highly recommend our special pasta dish."
+        ]
+    },
+    {
+        "sentence": "I set my alarm for 6:30 a.m. every night.",
+        "ipa": "/aɪ set maɪ əˈlɑːm fɔːr sɪks θɜːti eɪ em ˈevri naɪt/",
+        "structure": "Subject + verb + object + prepositional phrase + time expression",
+        "meaning": "Tôi đặt báo thức lúc 6 giờ 30 sáng mỗi tối.",
+        "examples": [
+            "Did you set your alarm for tomorrow morning?",
+            "My alarm went off early this morning."
+        ]
+    },
+    {
+        "sentence": "It was so wonderful seeing you after all this time!",
+        "ipa": "/ɪt wɒz səʊ ˈwʌndəfl ˈsiːɪŋ juː ˈɑːftər ɔːl ðɪs taɪm/",
+        "structure": "It + be + adverb + adjective + gerund phrase",
+        "meaning": "Thật tuyệt vời khi được gặp lại bạn sau ngần ấy thời gian!",
+        "examples": [
+            "It was wonderful seeing old friends at the reunion.",
+            "I hope we can meet up again very soon."
+        ]
+    },
+    {
+        "sentence": "My twin brother and I share the same room.",
+        "ipa": "/maɪ twɪn ˈbrʌðər ænd aɪ ʃeər ðə seɪm ruːm/",
+        "structure": "Subject + verb + object",
+        "meaning": "Tôi và anh/em trai sinh đôi của mình ở chung một phòng.",
+        "examples": [
+            "She has a twin sister who lives in New York.",
+            "They look almost identical to each other."
+        ]
+    },
+    {
+        "sentence": "I will send out the agenda before the meeting.",
+        "ipa": "/aɪ wɪl send aʊt ði əˈdʒendə bɪˈfɔːr ðə ˈmiːtɪŋ/",
+        "structure": "Subject + will + phrasal verb + object + time expression",
+        "meaning": "Tôi sẽ gửi chương trình cuộc họp trước khi bắt đầu.",
+        "examples": [
+            "Please read the meeting agenda in advance.",
+            "She prepared the agenda for our weekly team meeting."
+        ]
+    },
+    {
+        "sentence": "The school library closes at 8 p.m. every weekday.",
+        "ipa": "/ðə skuːl ˈlaɪbrəri ˈkləʊzɪz æt eɪt piː em ˈevri ˈwiːkdeɪ/",
+        "structure": "Subject + verb-s + time expression",
+        "meaning": "Thư viện trường đóng cửa lúc 8 giờ tối mỗi ngày trong tuần.",
+        "examples": [
+            "The library remains open late during exam week.",
+            "What time does the university library open?"
+        ]
+    },
+    {
+        "sentence": "Do you offer international shipping for online orders?",
+        "ipa": "/duː juː ˈɒfər ˌɪntəˈnæʃnəl ˈʃɪpɪŋ fɔːr ˈɒnˈlaɪn ˈɔːdəz/",
+        "structure": "Auxiliary + subject + verb + object + prepositional phrase",
+        "meaning": "Bạn có cung cấp dịch vụ giao hàng quốc tế cho các đơn trực tuyến không?",
+        "examples": [
+            "We offer free shipping on orders over fifty dollars.",
+            "How long does international shipping take?"
+        ]
+    },
+    {
+        "sentence": "Could I have a glass of orange juice with ice?",
+        "ipa": "/kʊd aɪ hæv ə ɡlɑːs əv ˈɒrɪndʒ dʒuːs wɪð aɪs/",
+        "structure": "Modal + subject + verb + object",
+        "meaning": "Cho tôi một cốc nước cam có đá được không?",
+        "examples": [
+            "I would like an iced apple juice, please.",
+            "Freshly squeezed orange juice is available."
+        ]
+    },
+    {
+        "sentence": "I usually make my bed as soon as I wake up.",
+        "ipa": "/aɪ ˈjuːʒuəli meɪk maɪ bed æz suːn æz aɪ weɪk ʌp/",
+        "structure": "Subject + adverb + verb + object + time clause",
+        "meaning": "Tôi thường dọn dẹp giường ngay sau khi thức dậy.",
+        "examples": [
+            "Making your bed in the morning sets a good habit.",
+            "He forgot to make his bed before leaving."
+        ]
+    },
+    {
+        "sentence": "Have a safe journey back home!",
+        "ipa": "/hæv ə seɪf ˈdʒɜːni bæk həʊm/",
+        "structure": "Imperative sentence",
+        "meaning": "Chúc bạn có một chuyến đi trở về nhà an toàn!",
+        "examples": [
+            "Thank you, I will call you when I get home.",
+            "Have a safe journey and enjoy your trip!"
+        ]
+    },
+    {
+        "sentence": "My godfather visited us on my birthday.",
+        "ipa": "/maɪ ˈɡɒdfɑːðər ˈvɪzɪtɪd ʌs ɒn maɪ ˈbɜːθdeɪ/",
+        "structure": "Subject + verb-past + object + time expression",
+        "meaning": "Cha đỡ đầu của tôi đã đến thăm chúng tôi vào sinh nhật tôi.",
+        "examples": [
+            "My godmother sent me a lovely birthday present.",
+            "He spent the holiday with his godparents."
+        ]
+    },
+    {
+        "sentence": "I received a promotion at work last week.",
+        "ipa": "/aɪ rɪˈsiːvd ə prəˈməʊʃn æt wɜːk lɑːst wiːk/",
+        "structure": "Subject + verb-past + object + time expression",
+        "meaning": "Tôi đã được thăng chức ở công ty vào tuần trước.",
+        "examples": [
+            "Congratulations on your well-deserved promotion!",
+            "She was promoted to senior manager position."
+        ]
+    },
+    {
+        "sentence": "Our university offers exchange programs in Europe.",
+        "ipa": "/aʊər ˌjuːnɪˈvɜːsəti ˈɒfəz ɪksˈtʃeɪndʒ ˈprəʊɡræmz ɪn ˈjʊərəp/",
+        "structure": "Subject + verb-s + object + prepositional phrase",
+        "meaning": "Trường đại học của chúng tôi cung cấp các chương trình trao đổi tại châu Âu.",
+        "examples": [
+            "He applied for a semester exchange program in Germany.",
+            "Exchange programs allow students to experience new cultures."
+        ]
+    },
+    {
+        "sentence": "Where is the customer service desk in this mall?",
+        "ipa": "/wer ɪz ðə ˈkʌstəmər ˈsɜːvɪs desk ɪn ðɪs mɔːl/",
+        "structure": "Where + be + noun phrase + prepositional phrase",
+        "meaning": "Bàn dịch vụ khách hàng trong trung tâm thương mại này ở đâu?",
+        "examples": [
+            "The customer service desk is located on the ground floor.",
+            "You can ask for information at customer service."
+        ]
+    },
+    {
+        "sentence": "The food here is absolutely delicious and fresh.",
+        "ipa": "/ðə fuːd hɪər ɪz ˈæbsəluːtli dɪˈlɪʃəs ænd freʃ/",
+        "structure": "Subject + be + adverb + adjective + conjunction + adjective",
+        "meaning": "Đồ ăn ở đây tuyệt đối thơm ngon và tươi mới.",
+        "examples": [
+            "Everything on the menu is fresh and homemade.",
+            "We really enjoyed the delicious dinner."
+        ]
+    },
+    {
+        "sentence": "I sweep the kitchen floor every night.",
+        "ipa": "/aɪ swiːp ðə ˈkɪtʃɪn flɔːr ˈevri naɪt/",
+        "structure": "Subject + verb + object + time expression",
+        "meaning": "Tôi quét sàn nhà bếp mỗi buổi tối.",
+        "examples": [
+            "She sweeps and mops the living room floor daily.",
+            "Don't forget to sweep up the breadcrumbs."
+        ]
+    },
+    {
+        "sentence": "It was great talking to you, let us meet again soon!",
+        "ipa": "/ɪt wɒz ɡreɪt ˈtɔːkɪŋ tuː juː, let ʌs miːt əˈɡeɪn suːn/",
+        "structure": "It + be + adjective + gerund phrase + imperative clause",
+        "meaning": "Rất tuyệt khi trò chuyện với bạn, chúng ta hãy sớm gặp lại nhé!",
+        "examples": [
+            "It was great talking to you! Keep in touch.",
+            "Let us get together for coffee next week."
+        ]
+    },
+    {
+        "sentence": "My stepbrother lives in New York City.",
+        "ipa": "/maɪ ˈstepbrʌðər lɪvz ɪn njuː jɔːk ˈsɪti/",
+        "structure": "Subject + verb-s + prepositional phrase",
+        "meaning": "Anh/Em kế của tôi sống ở thành phố New York.",
+        "examples": [
+            "Her stepsister is studying design in California.",
+            "We get along very well with our stepbrothers."
+        ]
+    },
+    {
+        "sentence": "I need to schedule a meeting for tomorrow morning.",
+        "ipa": "/aɪ niːd tuː ˈʃedjuːl ə ˈmiːtɪŋ fɔːr təˈmɒrəʊ ˈmɔːnɪŋ/",
+        "structure": "Subject + verb + to-infinitive + object + time expression",
+        "meaning": "Tôi cần lên lịch một cuộc họp vào sáng mai.",
+        "examples": [
+            "She scheduled a call with the prospective client.",
+            "Can we reschedule our appointment for Friday?"
+        ]
+    },
+    {
+        "sentence": "I passed all my final exams with top grades.",
+        "ipa": "/aɪ pɑːst ɔːl maɪ ˈfaɪnl ɪɡˈzæmz wɪð tɒp ɡreɪdz/",
+        "structure": "Subject + verb-past + object + prepositional phrase",
+        "meaning": "Tôi đã đỗ tất cả các bài thi học kỳ với điểm số cao nhất.",
+        "examples": [
+            "She was thrilled to receive top grades in physics.",
+            "Hard work paid off and he passed every exam."
+        ]
+    },
+    {
+        "sentence": "Can I pay by credit card or mobile app?",
+        "ipa": "/kæn aɪ peɪ baɪ ˈkredɪt kɑːd ɔː ˈməʊbaɪl æp/",
+        "structure": "Modal + subject + verb + prepositional phrase",
+        "meaning": "Tôi có thể thanh toán bằng thẻ tín dụng hoặc ứng dụng di động không?",
+        "examples": [
+            "You can pay using our mobile banking app.",
+            "We accept credit cards, cash, and digital wallets."
+        ]
+    },
+    {
+        "sentence": "Could I get the receipt for this purchase, please?",
+        "ipa": "/kʊd aɪ ɡet ðə rɪˈsiːt fɔːr ðɪs ˈpɜːtʃəs, pliːz/",
+        "structure": "Modal + subject + verb + object + prepositional phrase",
+        "meaning": "Cho tôi xin hóa đơn cho món đồ mua này được không?",
+        "examples": [
+            "Here is your receipt and change.",
+            "Please keep the receipt for warranty purposes."
+        ]
+    },
+    {
+        "sentence": "I feed my pet cat twice a day.",
+        "ipa": "/aɪ fiːd maɪ pet kæt twaɪs ə deɪ/",
+        "structure": "Subject + verb + object + frequency expression",
+        "meaning": "Tôi cho mèo cưng ăn hai lần một ngày.",
+        "examples": [
+            "Don't forget to feed the cat before you leave.",
+            "She feeds her pet dog every morning and evening."
+        ]
+    },
+    {
+        "sentence": "Give my best regards to your parents when you see them!",
+        "ipa": "/ɡɪv maɪ best rɪˈɡɑːdz tuː jɔːr ˈpeərənts wen juː siː ðəm/",
+        "structure": "Imperative sentence + time clause",
+        "meaning": "Cho tôi gửi lời hỏi thăm đến bố mẹ bạn khi bạn gặp họ nhé!",
+        "examples": [
+            "I will definitely give them your best regards.",
+            "Please convey my warm regards to your family."
+        ]
+    },
+    {
+        "sentence": "My sister-in-law opened a yoga studio recently.",
+        "ipa": "/maɪ ˈsɪstər ɪn lɔː ˈəʊpənd ə ˈjəʊɡə ˈstjuːdiəʊ ˈriːsntli/",
+        "structure": "Subject + verb-past + object + time expression",
+        "meaning": "Chị dâu/Em dâu tôi mới mở một phòng tập yoga gần đây.",
+        "examples": [
+            "She attends yoga classes at her sister-in-law's studio.",
+            "His sister-in-law is a certified yoga instructor."
+        ]
+    },
+    {
+        "sentence": "I sent out the project proposal to the management team.",
+        "ipa": "/aɪ sent aʊt ðə ˈprɒdʒekt prəˈpəʊzl tuː ðə ˈmænɪdʒmənt tiːm/",
+        "structure": "Subject + phrasal verb-past + object + prepositional phrase",
+        "meaning": "Tôi đã gửi bản đề xuất dự án cho ban quản lý.",
+        "examples": [
+            "The management team approved the project proposal.",
+            "She is drafting the new project proposal today."
+        ]
+    },
+    {
+        "sentence": "Our university library has thousands of online journals.",
+        "ipa": "/aʊər ˌjuːnɪˈvɜːsəti ˈlaɪbrəri hæz ˈθaʊzndz əv ˈɒnˈlaɪn ˈdʒɜːnlz/",
+        "structure": "Subject + verb + object",
+        "meaning": "Thư viện trường đại học của chúng tôi có hàng ngàn tạp chí trực tuyến.",
+        "examples": [
+            "Students can access academic journals for free.",
+            "I found the research paper in the online library database."
+        ]
+    },
+    {
+        "sentence": "Is there any discount if I buy three items?",
+        "ipa": "/ɪz ðeər ˈeni ˈdɪskaʊnt ɪf aɪ baɪ θriː ˈaɪtəmz/",
+        "structure": "Is + there + noun phrase + conditional clause",
+        "meaning": "Có giảm giá gì nếu tôi mua ba món đồ không?",
+        "examples": [
+            "Buy two items and get twenty percent off the third.",
+            "We offer special bulk discounts for large orders."
+        ]
+    },
+    {
+        "sentence": "I would like to order a black coffee without sugar.",
+        "ipa": "/aɪ wʊd laɪk tuː ˈɔːdər ə blæk ˈkɒfi wɪˈðaʊt ˈʃʊɡər/",
+        "structure": "Subject + would like + to-infinitive + object",
+        "meaning": "Tôi muốn gọi một ly cà phê đen không đường.",
+        "examples": [
+            "He prefers black coffee over latte.",
+            "Would you like sugar or milk in your coffee?"
+        ]
+    },
+    {
+        "sentence": "I do my laundry every Saturday morning.",
+        "ipa": "/aɪ duː maɪ ˈlɔːndri ˈevri ˈsætədeɪ ˈmɔːnɪŋ/",
+        "structure": "Subject + verb + object + time expression",
+        "meaning": "Tôi giặt quần áo vào mỗi sáng thứ Bảy.",
+        "examples": [
+            "Doing laundry takes a couple of hours.",
+            "She put the dirty clothes into the washing machine."
+        ]
+    },
+    {
+        "sentence": "I am so happy we caught up today!",
+        "ipa": "/aɪ æm səʊ ˈhæpi wiː kɔːt ʌp təˈdeɪ/",
+        "structure": "Subject + be + adjective + clause",
+        "meaning": "Tôi rất hạnh phúc vì hôm nay chúng ta đã gặp gỡ trò chuyện!",
+        "examples": [
+            "It was wonderful catching up with old friends.",
+            "Let us catch up again over lunch next week."
+        ]
+    },
+    {
+        "sentence": "My cousin is planning to study in Canada next year.",
+        "ipa": "/maɪ ˈkʌzn ɪz ˈplænɪŋ tuː ˈstʌdi ɪn ˈkænədə nekst jɪər/",
+        "structure": "Subject + be + verb-ing + to-infinitive + prepositional phrase + time expression",
+        "meaning": "Anh/Chị/Em họ tôi đang lên kế hoạch du học ở Canada vào năm tới.",
+        "examples": [
+            "She applied for a student visa to study in Canada.",
+            "Many international students choose to study in Canada."
+        ]
+    },
+    {
+        "sentence": "I am writing to inquire about your job opening.",
+        "ipa": "/aɪ æm ˈraɪtɪŋ tuː ɪnˈkwaɪər əˈbaʊt jɔːr dʒɒb ˈəʊpənɪŋ/",
+        "structure": "Subject + be + verb-ing + to-infinitive + prepositional phrase",
+        "meaning": "Tôi viết thư này để hỏi về vị trí tuyển dụng của quý công ty.",
+        "examples": [
+            "Thank you for inquiring about our career opportunities.",
+            "I am inquiring about the software engineer position."
+        ]
+    },
+    {
+        "sentence": "The professor gave a clear explanation of the topic.",
+        "ipa": "/ðə prəˈfesər ɡeɪv ə klɪər ˌekspləˈneɪʃn əv ðə ˈtɒpɪk/",
+        "structure": "Subject + verb-past + object + prepositional phrase",
+        "meaning": "Giáo sư đã giải thích rõ ràng về chủ đề này.",
+        "examples": [
+            "His explanation helped everyone understand the concept.",
+            "Could you give us a brief explanation?"
+        ]
+    },
+    {
+        "sentence": "Excuse me, where can I find the dairy products aisle?",
+        "ipa": "/ɪkˈskjuːz miː, wer kæn aɪ faɪnd ðə ˈdeəri ˈprɒdʌkts aɪl/",
+        "structure": "Exclamation + WH-question",
+        "meaning": "Xin lỗi, tôi có thể tìm gian hàng sản phẩm từ sữa ở đâu?",
+        "examples": [
+            "The dairy aisle is located in aisle number 4.",
+            "You will find fresh milk and cheese in the dairy aisle."
+        ]
+    },
+    {
+        "sentence": "I would like my steak well done, please.",
+        "ipa": "/aɪ wʊd laɪk maɪ steɪk wel dʌn, pliːz/",
+        "structure": "Subject + would like + object + adjective",
+        "meaning": "Cho tôi xin bít tết chín kỹ nhé.",
+        "examples": [
+            "How would you like your steak cooked?",
+            "She ordered her steak medium well."
+        ]
+    },
+    {
+        "sentence": "I take out the garbage every night before going to bed.",
+        "ipa": "/aɪ teɪk aʊt ðə ˈɡɑːbɪdʒ ˈevri naɪt bɪˈfɔːr ˈɡəʊɪŋ tuː bed/",
+        "structure": "Subject + phrasal verb + object + time expression + prepositional phrase",
+        "meaning": "Tôi đi đổ rác mỗi tối trước khi đi ngủ.",
+        "examples": [
+            "Don't forget to take out the trash tonight.",
+            "He takes out the recycling every Tuesday."
+        ]
+    },
+    {
+        "sentence": "Wish you all the best in your new journey!",
+        "ipa": "/wɪʃ juː ɔːl ðə best ɪn jɔːr njuː ˈdʒɜːni/",
+        "structure": "Verb + object + noun phrase + prepositional phrase",
+        "meaning": "Chúc bạn mọi điều tốt đẹp nhất trong hành trình mới!",
+        "examples": [
+            "We wish you all the best in your new job!",
+            "Thank you so much for your kind wishes!"
+        ]
+    },
+    {
+        "sentence": "My aunt works as a pharmacist in the central hospital.",
+        "ipa": "/maɪ ɑːnt wɜːks æz ə ˈfɑːməsɪst ɪn ðə ˈsentrəl ˈhɒspɪtl/",
+        "structure": "Subject + verb-s + as + job + prepositional phrase",
+        "meaning": "Dì tôi làm dược sĩ tại bệnh viện trung tâm.",
+        "examples": [
+            "She consulted the pharmacist about her medicine.",
+            "Pharmacists give advice on proper drug dosage."
+        ]
+    },
+    {
+        "sentence": "I sent the project files in the email attachment.",
+        "ipa": "/aɪ sent ðə ˈprɒdʒekt faɪlz ɪn ði ˈiːmeɪl əˈtætʃmənt/",
+        "structure": "Subject + verb-past + object + prepositional phrase",
+        "meaning": "Tôi đã gửi các tệp dự án trong tệp đính kèm email.",
+        "examples": [
+            "Please check the attachment for the full document.",
+            "Did you open the email attachment I sent?"
+        ]
+    },
+    {
+        "sentence": "We had a lively classroom discussion on global warming.",
+        "ipa": "/wiː hæd ə ˈlaɪvli ˈklɑːsruːm dɪˈskʌʃn ɒn ˈɡləʊbl ˈwɔːmɪŋ/",
+        "structure": "Subject + verb-past + object + prepositional phrase",
+        "meaning": "Chúng tôi đã có một buổi thảo luận sôi nổi ở lớp về sự nóng lên toàn cầu.",
+        "examples": [
+            "Classroom discussions encourage students to speak up.",
+            "The teacher moderated the discussion well."
+        ]
+    },
+    {
+        "sentence": "Can I try these shoes on in size eight?",
+        "ipa": "/kæn aɪ traɪ ðiːz ʃuːz ɒn ɪn saɪz eɪt/",
+        "structure": "Modal + subject + phrasal verb + object + prepositional phrase",
+        "meaning": "Tôi có thể thử đôi giày này cỡ số 8 được không?",
+        "examples": [
+            "Sure, let me check if we have size eight in stock.",
+            "She tried on size seven but it was too small."
+        ]
+    },
+    {
+        "sentence": "I am allergic to seafood, so I cannot eat shrimp.",
+        "ipa": "/aɪ æm əˈlɜːdʒɪk tuː ˈsiːfuːd, səʊ aɪ ˈkænɒt iːt ʃrɪmp/",
+        "structure": "Subject + be + adjective + prepositional phrase + conjunction + clause",
+        "meaning": "Tôi bị dị ứng với hải sản nên tôi không thể ăn tôm.",
+        "examples": [
+            "Does this meal contain any shrimp or shellfish?",
+            "Please inform the waiter about your seafood allergy."
+        ]
+    },
+    {
+        "sentence": "I clean the kitchen countertops after every meal.",
+        "ipa": "/aɪ kliːn ðə ˈkɪtʃɪn ˈkaʊntətɒps ˈɑːftər ˈevri miːl/",
+        "structure": "Subject + verb + object + time expression",
+        "meaning": "Tôi lau sạch mặt bàn bếp sau mỗi bữa ăn.",
+        "examples": [
+            "Keep the kitchen countertops clean and dry.",
+            "She wiped the countertops with a warm cloth."
+        ]
+    },
+    {
+        "sentence": "It was wonderful meeting you, let us keep in touch!",
+        "ipa": "/ɪt wɒz ˈwʌndəfl ˈmiːtɪŋ juː, let ʌs kiːp ɪn tʌtʃ/",
+        "structure": "It + be + adjective + gerund phrase + imperative clause",
+        "meaning": "Thật tuyệt vời khi được gặp bạn, chúng ta hãy giữ liên lạc nhé!",
+        "examples": [
+            "It was wonderful meeting your family today.",
+            "Let us stay connected via social media."
+        ]
+    },
+    {
+        "sentence": "My uncle is a surgeon at the regional hospital.",
+        "ipa": "/maɪ ˈʌŋkl ɪz ə ˈsɜːdʒən æt ðə ˈriːdʒənl ˈhɒspɪtl/",
+        "structure": "Subject + be + noun phrase + prepositional phrase",
+        "meaning": "Chú của tôi là một bác sĩ phẫu thuật ở bệnh viện khu vực.",
+        "examples": [
+            "The surgeon performed a successful operation.",
+            "He wants to become a pediatric surgeon."
+        ]
+    },
+    {
+        "sentence": "I will get back to you with the details by 5 p.m.",
+        "ipa": "/aɪ wɪl ɡet bæk tuː juː wɪð ðə ˈdiːteɪlz baɪ faɪv piː em/",
+        "structure": "Subject + will + phrasal verb + prepositional phrase + time expression",
+        "meaning": "Tôi sẽ phản hồi lại cho bạn thông tin chi tiết trước 5 giờ chiều.",
+        "examples": [
+            "I will get back to you as soon as I check the data.",
+            "Thank you, I look forward to hearing from you."
+        ]
+    },
+    {
+        "sentence": "Students are required to attend all mandatory lectures.",
+        "ipa": "/ˈstjuːdnts ɑːr rɪˈkwaɪəd tuː əˈtend ɔːl mænˈdætəri ˈlektʃəz/",
+        "structure": "Subject + be + passive verb + to-infinitive + object",
+        "meaning": "Học sinh/Sinh viên được yêu cầu tham dự tất cả các buổi giảng bắt buộc.",
+        "examples": [
+            "Attendance is mandatory for all university courses.",
+            "Did you attend the morning lecture on economics?"
+        ]
+    },
+    {
+        "sentence": "Can I return this product if it does not fit me?",
+        "ipa": "/kæn aɪ rɪˈtɜːn ðɪs ˈprɒdʌkt ɪf ɪt dʌz nɒt fɪt miː/",
+        "structure": "Modal + subject + verb + object + conditional clause",
+        "meaning": "Tôi có thể trả lại sản phẩm này nếu nó không vừa với tôi không?",
+        "examples": [
+            "You can return items within 30 days of purchase.",
+            "Make sure you keep the original receipt for returns."
+        ]
+    },
+    {
+        "sentence": "Do you have any vegetarian options on the menu?",
+        "ipa": "/duː juː hæv ˈeni ˌvedʒəˈteəriən ˈɒpʃnz ɒn ðə ˈmenjuː/",
+        "structure": "Auxiliary + subject + verb + object + prepositional phrase",
+        "meaning": "Trong thực đơn có món ăn chay nào không?",
+        "examples": [
+            "We have several delicious vegetarian dishes available.",
+            "She prefers vegetarian options over meat dishes."
+        ]
+    },
+    {
+        "sentence": "I charge my smartphone before going to sleep.",
+        "ipa": "/aɪ tʃɑːdʒ maɪ ˈsmɑːtfəʊn bɪˈfɔːr ˈɡəʊɪŋ tuː sliːp/",
+        "structure": "Subject + verb + object + prepositional phrase",
+        "meaning": "Tôi sạc điện thoại thông minh trước khi đi ngủ.",
+        "examples": [
+            "Don't forget to charge your phone battery overnight.",
+            "My phone is fully charged and ready to use."
+        ]
+    },
+    {
+        "sentence": "Good luck with your interview! You will do great.",
+        "ipa": "/ɡʊd lʌk wɪð jɔːr ˈɪntəvjuː, juː wɪl duː ɡreɪt/",
+        "structure": "Exclamation phrase + Subject + will + verb + adverb",
+        "meaning": "Chúc bạn may mắn với buổi phỏng vấn! Bạn sẽ làm rất tốt thôi.",
+        "examples": [
+            "Good luck with your upcoming driving test!",
+            "Thank you for your encouragement, I will do my best."
+        ]
+    },
+    {
+        "sentence": "My grandfather served in the navy for twenty years.",
+        "ipa": "/maɪ ˈɡrænfɑːðər sɜːvd ɪn ðə ˈneɪvi fɔːr ˈtwenti jɪəz/",
+        "structure": "Subject + verb-past + prepositional phrase + time expression",
+        "meaning": "Ông tôi từng phục vụ trong hải quân trong 20 năm.",
+        "examples": [
+            "His father was an officer in the navy.",
+            "They served their country with honor."
+        ]
+    },
+    {
+        "sentence": "Please confirm your attendance by replying to this email.",
+        "ipa": "/pliːz kənˈfɜːm jɔːr əˈtendəns baɪ rɪˈplaɪɪŋ tuː ðɪs ˈiːmeɪl/",
+        "structure": "Imperative clause + prepositional phrase",
+        "meaning": "Vui lòng xác nhận sự tham dự của bạn bằng cách trả lời email này.",
+        "examples": [
+            "I am writing to confirm my attendance for the event.",
+            "Please confirm your reservation as soon as possible."
+        ]
+    },
+    {
+        "sentence": "She received a university scholarship for academic excellence.",
+        "ipa": "/ʃiː rɪˈsiːvd ə ˌjuːnɪˈvɜːsəti ˈskɒləʃɪp fɔːr ˌækəˈdemɪk ˈeksələns/",
+        "structure": "Subject + verb-past + object + prepositional phrase",
+        "meaning": "Cô ấy đã nhận được học bổng đại học vì thành tích học tập xuất sắc.",
+        "examples": [
+            "Applying for a full scholarship requires high grades.",
+            "He was awarded a prestigious sports scholarship."
+        ]
+    },
+    {
+        "sentence": "Is this price inclusive of sales tax?",
+        "ipa": "/ɪz ðɪs praɪs ɪnˈkluːsɪv əv seɪlz tæks/",
+        "structure": "Auxiliary + subject + adjective phrase",
+        "meaning": "Giá này đã bao gồm thuế bán hàng chưa?",
+        "examples": [
+            "The price is inclusive of all taxes and fees.",
+            "Sales tax will be added at checkout."
+        ]
+    },
+    {
+        "sentence": "Could I have some additional ice cubes in my glass?",
+        "ipa": "/kʊd aɪ hæv sʌm əˈdɪʃənl aɪs kjuːbz ɪn maɪ ɡlɑːs/",
+        "structure": "Modal + subject + verb + object + prepositional phrase",
+        "meaning": "Cho tôi xin thêm vài viên đá vào cốc của tôi được không?",
+        "examples": [
+            "Could you bring some extra ice cubes for our drinks?",
+            "The waiter brought a bucket of ice cubes."
+        ]
+    },
+    {
+        "sentence": "I organize my workspace desk every Friday afternoon.",
+        "ipa": "/aɪ ˈɔːɡənaɪz maɪ ˈwɜːkspeɪs desk ˈevri ˈfraɪdeɪ ˌɑːftəˈnuːn/",
+        "structure": "Subject + verb + object + time expression",
+        "meaning": "Tôi sắp xếp bàn làm việc của mình vào mỗi chiều thứ Sáu.",
+        "examples": [
+            "A clean workspace improves your focus and productivity.",
+            "She organized her documents into color-coded folders."
+        ]
+    },
+    {
+        "sentence": "Have a wonderful weekend with your family!",
+        "ipa": "/hæv ə ˈwʌndəfl ˌwiːkˈend wɪð jɔːr ˈfæməli/",
+        "structure": "Imperative sentence",
+        "meaning": "Chúc bạn có một cuối tuần tuyệt vời bên gia đình!",
+        "examples": [
+            "Thank you! Have a great weekend too.",
+            "Enjoy your weekend with your loved ones!"
+        ]
+    },
+    {
+        "sentence": "My younger sister works as a graphic designer.",
+        "ipa": "/maɪ ˈjʌŋɡər ˈsɪstər wɜːks æz ə ˈɡræfɪk dɪˈzaɪnər/",
+        "structure": "Subject + verb-s + as + job",
+        "meaning": "Em gái tôi làm công việc thiết kế đồ họa.",
+        "examples": [
+            "A graphic designer creates visual concepts and logos.",
+            "She works as a freelance graphic designer."
+        ]
+    },
+    {
+        "sentence": "Please find the attached invoice for your order.",
+        "ipa": "/pliːz faɪnd ðɪ əˈtætʃt ˈɪnvɔɪs fɔːr jɔːr ˈɔːdər/",
+        "structure": "Imperative clause + prepositional phrase",
+        "meaning": "Vui lòng xem hóa đơn được đính kèm cho đơn hàng của bạn.",
+        "examples": [
+            "I have sent the invoice to the accounting department.",
+            "Please pay the invoice within thirty days."
+        ]
+    },
+    {
+        "sentence": "Our university campus has modern sports facilities.",
+        "ipa": "/aʊər ˌjuːnɪˈvɜːsəti ˈkæmpəs hæz ˈmɒdn spɔːts fəˈsɪlətiz/",
+        "structure": "Subject + verb + object",
+        "meaning": "Khuôn viên trường đại học của chúng tôi có các cơ sở thể thao hiện đại.",
+        "examples": [
+            "The campus includes a swimming pool and gym.",
+            "Students enjoy hanging out on campus between classes."
+        ]
+    },
+    {
+        "sentence": "Where can I find the customer service counter?",
+        "ipa": "/wer kæn aɪ faɪnd ðə ˈkʌstəmər ˈsɜːvɪs ˈkaʊntər/",
+        "structure": "Where + modal + subject + verb + object",
+        "meaning": "Tôi có thể tìm quầy dịch vụ khách hàng ở đâu?",
+        "examples": [
+            "The customer service counter is near the main entrance.",
+            "You can ask for a refund at the customer service counter."
+        ]
+    },
+    {
+        "sentence": "Can we order a bottle of sparkling water?",
+        "ipa": "/kæn wiː ˈɔːdər ə ˈbɒtl əv ˈspɑːklɪŋ ˈwɔːtər/",
+        "structure": "Modal + subject + verb + object",
+        "meaning": "Chúng tôi gọi một chai nước khoáng có ga được không?",
+        "examples": [
+            "Would you like still or sparkling water?",
+            "We ordered a bottle of cold sparkling water."
+        ]
+    },
+    {
+        "sentence": "I pack my backpack before going to bed.",
+        "ipa": "/aɪ pæk maɪ ˈbækpæk bɪˈfɔːr ˈɡəʊɪŋ tuː bed/",
+        "structure": "Subject + verb + object + prepositional phrase",
+        "meaning": "Tôi soạn ba lô của mình trước khi đi ngủ.",
+        "examples": [
+            "Don't forget to pack your textbooks and notebook.",
+            "He packed his backpack for tomorrow's class."
+        ]
+    },
+    {
+        "sentence": "Take care of yourself and have a safe trip!",
+        "ipa": "/teɪk keər əv jɔːˈself ænd hæv ə seɪf trɪp/",
+        "structure": "Imperative phrases for farewell",
+        "meaning": "Hãy chăm sóc bản thân và có một chuyến đi an toàn nhé!",
+        "examples": [
+            "Thank you so much! I will text you when I land.",
+            "Take care of yourself while traveling alone."
+        ]
+    },
+    {
+        "sentence": "My cousin works as a software engineer at Google.",
+        "ipa": "/maɪ ˈkʌzn wɜːks æz ə ˈsɒftweər ˌendʒɪˈnɪər æt ˈɡuːɡl/",
+        "structure": "Subject + verb-s + as + job + prepositional phrase",
+        "meaning": "Anh họ tôi làm kỹ sư phần mềm tại Google.",
+        "examples": [
+            "Software engineers design and develop applications.",
+            "She is studying hard to become a software engineer."
+        ]
+    },
+    {
+        "sentence": "Could you please clarify your question regarding the schedule?",
+        "ipa": "/kʊd juː pliːz ˈklærəfaɪ jɔːr ˈkwestʃən rɪˈɡɑːdɪŋ ðə ˈʃedjuːl/",
+        "structure": "Modal + subject + adverb + verb + object + prepositional phrase",
+        "meaning": "Bạn có thể làm rõ câu hỏi của mình về lịch trình được không?",
+        "examples": [
+            "I would like to clarify a few points in the document.",
+            "Thank you for clarifying the details for us."
+        ]
+    },
+    {
+        "sentence": "Students can join various extracurricular clubs on campus.",
+        "ipa": "/ˈstjuːdnts kæn dʒɔɪn ˈveəriəs ˌekstrəkəˈrɪkjələr klʌbz ɒn ˈkæmpəs/",
+        "structure": "Subject + modal + verb + object + prepositional phrase",
+        "meaning": "Học sinh/Sinh viên có thể tham gia nhiều câu lạc bộ ngoại khóa trong khuôn viên trường.",
+        "examples": [
+            "Joining extracurricular clubs helps you make new friends.",
+            "She is an active member of the drama club."
+        ]
+    },
+    {
+        "sentence": "Do you offer any promotional discounts this month?",
+        "ipa": "/duː juː ˈɒfər ˈeni prəˈməʊʃənl ˈdɪskaʊnts ðɪs mʌnθ/",
+        "structure": "Auxiliary + subject + verb + object + time expression",
+        "meaning": "Tháng này cửa hàng có ưu đãi giảm giá khuyến mãi nào không?",
+        "examples": [
+            "Check our website for monthly promotional discounts.",
+            "We offer a ten percent discount for new customers."
+        ]
+    },
+    {
+        "sentence": "I would like to reserve a table for four people tonight.",
+        "ipa": "/aɪ wʊd laɪk tuː rɪˈzɜːv ə ˈteɪbl fɔːr fɔːr ˈpiːpl təˈnaɪt/",
+        "structure": "Subject + would like + to-infinitive + object + time expression",
+        "meaning": "Tôi muốn đặt một bàn cho bốn người vào tối nay.",
+        "examples": [
+            "I reserved a table for 7 p.m. under my name.",
+            "Would you like to reserve an indoor or outdoor table?"
+        ]
+    },
+    {
+        "sentence": "I change my bed sheets once a week.",
+        "ipa": "/aɪ tʃeɪndʒ maɪ bed ʃiːts wʌns ə wiːk/",
+        "structure": "Subject + verb + object + frequency expression",
+        "meaning": "Tôi thay ga trải giường một tuần một lần.",
+        "examples": [
+            "Fresh bed sheets help you sleep much better.",
+            "She washed and changed the bed sheets yesterday."
+        ]
+    },
+    {
+        "sentence": "Wishing you all the success in your career!",
+        "ipa": "/ˈwɪʃɪŋ juː ɔːl ðə səkˈses ɪn jɔːr kəˈrɪər/",
+        "structure": "Participle phrase for well-wishing",
+        "meaning": "Chúc bạn gặt hái được mọi thành công trong sự nghiệp!",
+        "examples": [
+            "Thank you so much for your kind encouragement!",
+            "We wish you great success in your new venture."
+        ]
+    },
+    {
+        "sentence": "My uncle is a high school principal in my hometown.",
+        "ipa": "/maɪ ˈʌŋkl ɪz ə haɪ skuːl ˈprɪnsəpl ɪn maɪ ˈhəʊmtaʊn/",
+        "structure": "Subject + be + noun phrase + prepositional phrase",
+        "meaning": "Chú của tôi là hiệu trưởng trường cấp 3 ở quê nhà tôi.",
+        "examples": [
+            "The school principal delivered an inspiring speech.",
+            "She met with the principal to discuss the program."
+        ]
+    },
+    {
+        "sentence": "Please submit your completed report before the end of the day.",
+        "ipa": "/pliːz səbˈmɪt jɔːr kəmˈpliːtɪd rɪˈpɔːt bɪˈfɔːr ði end əv ðə deɪ/",
+        "structure": "Imperative clause + time expression",
+        "meaning": "Vui lòng nộp báo cáo đã hoàn thành của bạn trước khi kết thúc ngày.",
+        "examples": [
+            "All reports must be submitted by 5 p.m.",
+            "I submitted my report to the manager this morning."
+        ]
+    },
+    {
+        "sentence": "Our university offers free access to digital research databases.",
+        "ipa": "/aʊər ˌjuːnɪˈvɜːsəti ˈɒfəz friː ˈækses tuː ˈdɪdʒɪtl rɪˈsɜːtʃ ˈdeɪtəbeɪsɪz/",
+        "structure": "Subject + verb-s + object",
+        "meaning": "Trường đại học của chúng tôi truy cập miễn phí vào các cơ sở dữ liệu nghiên cứu kỹ thuật số.",
+        "examples": [
+            "Students can access academic papers from anywhere.",
+            "Use online databases to gather data for your thesis."
+        ]
+    },
+    {
+        "sentence": "Can I try this sweater on in a smaller size?",
+        "ipa": "/kæn aɪ traɪ ðɪs ˈswetər ɒn ɪn ə ˈsmɔːlər saɪz/",
+        "structure": "Modal + subject + phrasal verb + object + prepositional phrase",
+        "meaning": "Tôi có thể thử chiếc áo len này ở cỡ nhỏ hơn không?",
+        "examples": [
+            "Let me see if we have this sweater in small.",
+            "She tried on a blue sweater in medium."
+        ]
+    },
+    {
+        "sentence": "Excuse me, can we order two cups of hot tea?",
+        "ipa": "/ɪkˈskjuːz miː, kæn wiː ˈɔːdər tuː kʌps əv hɒt tiː/",
+        "structure": "Exclamation + Modal + subject + verb + object",
+        "meaning": "Xin lỗi, chúng tôi có thể gọi hai cốc trà nóng được không?",
+        "examples": [
+            "Would you prefer jasmine tea or green tea?",
+            "Two cups of hot tea coming right up!"
+        ]
+    },
+    {
+        "sentence": "I tidy up my desk after finishing work.",
+        "ipa": "/aɪ ˈtaɪdi ʌp maɪ desk ˈɑːftər ˈfɪnɪʃɪŋ wɜːk/",
+        "structure": "Subject + phrasal verb + object + time expression",
+        "meaning": "Tôi dọn dẹp bàn làm việc của mình sau khi hoàn thành công việc.",
+        "examples": [
+            "Tidying up your room keeps it neat and organized.",
+            "She tidied up her study area before sleeping."
+        ]
+    },
+    {
+        "sentence": "It was lovely seeing you! Stay in touch.",
+        "ipa": "/ɪt wɒz ˈlʌvli ˈsiːɪŋ juː, steɪ ɪn tʌtʃ/",
+        "structure": "It + be + adjective + gerund phrase + imperative clause",
+        "meaning": "Thật đáng yêu khi được gặp bạn! Giữ liên lạc nhé.",
+        "examples": [
+            "It was lovely meeting your family today.",
+            "I will definitely stay in touch via phone."
+        ]
+    },
+    {
+        "sentence": "My aunt runs a famous local coffee shop downtown.",
+        "ipa": "/maɪ ɑːnt rʌnz ə ˈfeɪməs ˈləʊkl ˈkɒfi ʃɒp ˈdaʊntaʊn/",
+        "structure": "Subject + verb-s + object + location",
+        "meaning": "Dì tôi điều hành một quán cà phê địa phương nổi tiếng ở trung tâm thành phố.",
+        "examples": [
+            "Her coffee shop serves delicious freshly brewed coffee.",
+            "I love sitting at her cafe on weekends."
+        ]
+    },
+    {
+        "sentence": "I am sending you the updated project presentation now.",
+        "ipa": "/aɪ æm ˈsendɪŋ juː ði ʌpˈdeɪtɪd ˈprɒdʒekt ˌpreznˈteɪʃn naʊ/",
+        "structure": "Subject + be + verb-ing + indirect object + direct object + time expression",
+        "meaning": "Bây giờ tôi đang gửi cho bạn bài thuyết trình dự án đã được cập nhật.",
+        "examples": [
+            "Please review the updated slides before our call.",
+            "Did you receive the presentation file?"
+        ]
+    },
+    {
+        "sentence": "Students are preparing for the university graduation ceremony.",
+        "ipa": "/ˈstjuːdnts ɑːr prɪˈpeərɪŋ fɔːr ðə ˌjuːnɪˈvɜːsəti ˌɡrædʒuˈeɪʃn ˈserəməni/",
+        "structure": "Subject + be + verb-ing + prepositional phrase",
+        "meaning": "Các sinh viên đang chuẩn bị cho lễ tốt nghiệp đại học.",
+        "examples": [
+            "The graduation ceremony will take place next month.",
+            "She wore a cap and gown for the ceremony."
+        ]
+    },
+    {
+        "sentence": "Are these shoes available in size nine?",
+        "ipa": "/ɑːr ðiːz ʃuːz əˈveɪləbl ɪn saɪz naɪn/",
+        "structure": "Auxiliary + subject + adjective + prepositional phrase",
+        "meaning": "Đôi giày này có sẵn ở cỡ số 9 không?",
+        "examples": [
+            "Let me check our warehouse for size nine.",
+            "Sorry, size nine is currently out of stock."
+        ]
+    },
+    {
+        "sentence": "What is the soup of the day today?",
+        "ipa": "/wɒt ɪz ðə suːp əv ðə deɪ təˈdeɪ/",
+        "structure": "What + be + noun phrase + time expression",
+        "meaning": "Món súp của ngày hôm nay là món gì?",
+        "examples": [
+            "Today's soup of the day is mushroom cream soup.",
+            "The soup of the day comes with fresh bread."
+        ]
+    },
+    {
+        "sentence": "I wipe down the dining table after eating.",
+        "ipa": "/aɪ waɪp daʊn ðə ˈdaɪnɪŋ ˈteɪbl ˈɑːftər ˈiːtɪŋ/",
+        "structure": "Subject + phrasal verb + object + time expression",
+        "meaning": "Tôi lau sạch bàn ăn sau khi ăn xong.",
+        "examples": [
+            "She wiped down the kitchen counter with a damp cloth.",
+            "Keep the dining surface clean after meals."
+        ]
+    },
+    {
+        "sentence": "All the best with your new job position!",
+        "ipa": "/ɔːl ðə best wɪð jɔːr njuː dʒɒb pəˈzɪʃn/",
+        "structure": "Phrase for well-wishing",
+        "meaning": "Chúc mọi điều tốt đẹp nhất đến với vị trí công việc mới của bạn!",
+        "examples": [
+            "Thank you so much! I start next Monday.",
+            "Wishing you success and happiness in your new position!"
+        ]
+    },
+    {
+        "sentence": "My brother works as a financial advisor at an investment firm.",
+        "ipa": "/maɪ ˈbrʌðər wɜːks æz ə faɪˈnænʃl ədˈvaɪzər æt æn ɪnˈvestmənt fɜːm/",
+        "structure": "Subject + verb-s + as + job + prepositional phrase",
+        "meaning": "Anh tôi làm việc với tư cách là một cố vấn tài chính tại một công ty đầu tư.",
+        "examples": [
+            "Financial advisors help clients manage their investments.",
+            "He consulted a financial advisor before buying property."
+        ]
+    },
+    {
+        "sentence": "Please confirm the time for our scheduled video call.",
+        "ipa": "/pliːz kənˈfɜːm ðə taɪm fɔːr aʊər ˈʃedjuːld ˈvɪdiəʊ kɔːl/",
+        "structure": "Imperative clause + prepositional phrase",
+        "meaning": "Vui lòng xác nhận thời gian cho cuộc gọi video đã lên lịch của chúng ta.",
+        "examples": [
+            "The video call is scheduled for 3 p.m.",
+            "I confirmed the call time via email."
+        ]
+    },
+    {
+        "sentence": "Students must complete their course registration by midnight.",
+        "ipa": "/ˈstjuːdnts mʌst kəmˈpliːt ðeər kɔːs ˌredʒɪˈstreɪʃn baɪ ˈmɪdnaɪt/",
+        "structure": "Subject + modal + verb + object + time expression",
+        "meaning": "Học sinh/Sinh viên phải hoàn thành việc đăng ký môn học trước nửa đêm.",
+        "examples": [
+            "Course registration opens tomorrow morning at 8 a.m.",
+            "Did you finish your course registration?"
+        ]
+    },
+    {
+        "sentence": "Is there a warranty included with this electronic product?",
+        "ipa": "/ɪz ðeər ə ˈwɒrənti ɪnˈkluːdɪd wɪð ðɪs ˌɪlekˈtrɒnɪk ˈprɒdʌkt/",
+        "structure": "Is + there + noun phrase + verb-participle + prepositional phrase",
+        "meaning": "Sản phẩm điện tử này có đi kèm chế độ bảo hành không?",
+        "examples": [
+            "This laptop comes with a two-year warranty.",
+            "Keep your receipt to claim warranty service."
+        ]
+    },
+    {
+        "sentence": "Could we have a jug of cold water for our table?",
+        "ipa": "/kʊd wiː hæv ə dʒʌɡ əv kəʊld ˈwɔːtər fɔːr aʊər ˈteɪbl/",
+        "structure": "Modal + subject + verb + object + prepositional phrase",
+        "meaning": "Cho chúng tôi một bình nước lạnh cho bàn được không?",
+        "examples": [
+            "The waiter brought a jug of cold water right away.",
+            "Can we get extra glasses for the water?"
+        ]
+    },
+    {
+        "sentence": "I clean out my refrigerator once every month.",
+        "ipa": "/aɪ kliːn aʊt maɪ rɪˈfrɪdʒəreɪtər wʌns ˈevri mʌnθ/",
+        "structure": "Subject + phrasal verb + object + frequency expression",
+        "meaning": "Tôi dọn dẹp tủ lạnh mỗi tháng một lần.",
+        "examples": [
+            "Throw away expired food when cleaning the fridge.",
+            "She cleaned out the refrigerator yesterday afternoon."
+        ]
+    },
+    {
+        "sentence": "Have a pleasant flight and see you soon!",
+        "ipa": "/hæv ə ˈpleznt flaɪt ænd siː juː suːn/",
+        "structure": "Imperative phrases for farewell",
+        "meaning": "Chúc bạn có một chuyến bay vui vẻ và hẹn sớm gặp lại!",
+        "examples": [
+            "Thank you! I will call you after landing.",
+            "Have a pleasant flight and enjoy your trip!"
+        ]
+    },
+    {
+        "sentence": "My uncle is a senior architect designing eco-friendly buildings.",
+        "ipa": "/maɪ ˈʌŋkl ɪz ə ˈsiːniər ˈɑːkɪtekt dɪˈzaɪnɪŋ ˈiːkəʊ ˈfrendli ˈbɪldɪŋz/",
+        "structure": "Subject + be + noun phrase + participle phrase",
+        "meaning": "Chú tôi là một kiến trúc sư cao cấp chuyên thiết kế các tòa nhà thân thiện với môi trường.",
+        "examples": [
+            "Architects design functional and beautiful spaces.",
+            "He works for an architectural firm downtown."
+        ]
+    },
+    {
+        "sentence": "I will send over the revised project timeline today.",
+        "ipa": "/aɪ wɪl send ˈəʊvər ðə rɪˈvaɪzd ˈprɒdʒekt ˈtaɪmlaɪn təˈdeɪ/",
+        "structure": "Subject + will + phrasal verb + object + time expression",
+        "meaning": "Tôi sẽ gửi tiến độ dự án đã được chỉnh sửa vào hôm nay.",
+        "examples": [
+            "Please check the revised project timeline in your inbox.",
+            "We updated the project timeline after our discussion."
+        ]
+    },
+    {
+        "sentence": "Students are required to wear safety glasses in the chemistry lab.",
+        "ipa": "/ˈstjuːdnts ɑːr rɪˈkwaɪəd tuː weər ˈseɪfti ˈɡlɑːsɪz ɪn ðə ˈkemɪstri læb/",
+        "structure": "Subject + be + passive verb + to-infinitive + object + prepositional phrase",
+        "meaning": "Học sinh được yêu cầu đeo kính bảo hộ trong phòng thí nghiệm hóa học.",
+        "examples": [
+            "Safety glasses protect your eyes from chemical splashes.",
+            "Always follow laboratory safety rules."
+        ]
+    },
+    {
+        "sentence": "Do you offer free gift wrapping for holiday purchases?",
+        "ipa": "/duː juː ˈɒfər friː ɡɪft ˈræpɪŋ fɔːr ˈhɒlədeɪ ˈpɜːtʃəsɪz/",
+        "structure": "Auxiliary + subject + verb + object + prepositional phrase",
+        "meaning": "Cửa hàng có gói quà miễn phí cho các sản phẩm mua dịp lễ không?",
+        "examples": [
+            "We offer complimentary gift wrapping service.",
+            "Would you like me to gift wrap this item for you?"
+        ]
+    },
+    {
+        "sentence": "Could you please bring us some extra napkins?",
+        "ipa": "/kʊd juː pliːz brɪŋ ʌs sʌm ˈekstrə ˈnæpkɪnz/",
+        "structure": "Modal + subject + adverb + verb + indirect object + direct object",
+        "meaning": "Bạn có thể mang thêm cho chúng tôi một vài chiếc khăn giấy được không?",
+        "examples": [
+            "The waiter brought extra napkins to our table.",
+            "Can I get a napkin, please?"
+        ]
+    },
+    {
+        "sentence": "I air out my bedroom every morning by opening the windows.",
+        "ipa": "/aɪ eər aʊt maɪ ˈbedruːm ˈevri ˈmɔːnɪŋ baɪ ˈəʊpənɪŋ ðə ˈwɪndəʊz/",
+        "structure": "Subject + phrasal verb + object + time expression + prepositional phrase",
+        "meaning": "Tôi thông thoáng phòng ngủ mỗi buổi sáng bằng cách mở cửa sổ.",
+        "examples": [
+            "Airing out the room lets in fresh air.",
+            "Opening windows improves indoor ventilation."
+        ]
+    },
+    {
+        "sentence": "Wishing you a speedy recovery and good health!",
+        "ipa": "/ˈwɪʃɪŋ juː ə ˈspiːdi rɪˈkʌvəri ænd ɡʊd helθ/",
+        "structure": "Participle phrase for well-wishing",
+        "meaning": "Chúc bạn nhanh chóng hồi phục và có sức khỏe tốt!",
+        "examples": [
+            "Thank you so much for your kind message!",
+            "Get well soon! We all miss you."
+        ]
+    },
+    {
+        "sentence": "My cousin works as a research scientist at a pharmaceutical company.",
+        "ipa": "/maɪ ˈkʌzn wɜːks æz ə rɪˈsɜːtʃ ˈsaɪəntɪst æt ə ˌfɑːməˈsjuːtɪkl ˈkʌmpəni/",
+        "structure": "Subject + verb-s + as + job + prepositional phrase",
+        "meaning": "Anh/Chị họ tôi làm nhà nghiên cứu khoa học tại một công ty dược phẩm.",
+        "examples": [
+            "Research scientists develop new medicines and treatments.",
+            "She conducts clinical trials in her laboratory."
+        ]
+    },
+    {
+        "sentence": "I will forward the client's email to your inbox shortly.",
+        "ipa": "/aɪ wɪl ˈfɔːwəd ðə ˈklaɪənts ˈiːmeɪl tuː jɔːr ˈɪnbɒks ˈʃɔːtli/",
+        "structure": "Subject + will + verb + object + prepositional phrase + adverb",
+        "meaning": "Tôi sẽ chuyển tiếp email của khách hàng vào hộp thư của bạn ngay.",
+        "examples": [
+            "Could you forward the meeting notes to the whole team?",
+            "I forwarded the invoice to accounting."
+        ]
+    },
+    {
+        "sentence": "The university host an orientation event for new international students.",
+        "ipa": "/ðə ˌjuːnɪˈvɜːsəti həʊst æn ˌɔːriənˈteɪʃn ɪˈvent fɔːr njuː ˌɪntəˈnæʃnəl ˈstjuːdnts/",
+        "structure": "Subject + verb + object + prepositional phrase",
+        "meaning": "Trường đại học tổ chức một sự kiện định hướng cho các tân sinh viên quốc tế.",
+        "examples": [
+            "Orientation week helps new students adjust to campus life.",
+            "She attended the orientation session yesterday."
+        ]
+    },
+    {
+        "sentence": "Can I pay using a contactless digital mobile wallet?",
+        "ipa": "/kæn aɪ peɪ ˈjuːzɪŋ ə ˈkɒntæktləs ˈdɪdʒɪtl ˈməʊbaɪl ˈwɒlɪt/",
+        "structure": "Modal + subject + verb + participle phrase",
+        "meaning": "Tôi có thể thanh toán bằng ví điện tử di động không tiếp xúc được không?",
+        "examples": [
+            "We accept payments via contactless mobile wallets.",
+            "Tap your phone on the terminal to pay."
+        ]
+    },
+    {
+        "sentence": "What is the recommended house specialty on the dinner menu?",
+        "ipa": "/wɒt ɪz ðə ˌrekəˈmendɪd haʊs ˈspeʃəlti ɒn ðə ˈdɪnər ˈmenjuː/",
+        "structure": "What + be + noun phrase + prepositional phrase",
+        "meaning": "Món đặc sản được gợi ý của nhà hàng trên thực đơn tối là gì?",
+        "examples": [
+            "Our house specialty is seafood paella.",
+            "I highly recommend ordering the house specialty."
+        ]
+    },
+    {
+        "sentence": "I organize my clothes closet at the start of every season.",
+        "ipa": "/aɪ ˈɔːɡənaɪz maɪ kləʊðz ˈklɒzɪt æt ðə stɑːt əv ˈevri ˈsiːzn/",
+        "structure": "Subject + verb + object + time expression",
+        "meaning": "Tôi sắp xếp tủ quần áo của mình vào đầu mỗi mùa.",
+        "examples": [
+            "Organizing your closet frees up extra space.",
+            "She donated clothes she no longer wore."
+        ]
+    },
+    {
+        "sentence": "Wishing you and your family a joyful holiday season!",
+        "ipa": "/ˈwɪʃɪŋ juː ænd jɔːr ˈfæməli ə ˈdʒɔɪfl ˈhɒlədeɪ ˈsiːzn/",
+        "structure": "Participle phrase for holiday greetings",
+        "meaning": "Chúc bạn và gia đình có một mùa nghỉ lễ tràn ngập niềm vui!",
+        "examples": [
+            "Thank you! Wishing you happy holidays as well.",
+            "Warmest holiday wishes from our family to yours!"
+        ]
+    },
+    {
+        "sentence": "My sister works as an HR manager at a multinational corporation.",
+        "ipa": "/maɪ ˈsɪstər wɜːks æz æn eɪtʃ ɑːr ˈmænɪdʒər æt ə ˌmʌltiˈnæʃnəl ˌkɔːpəˈreɪʃn/",
+        "structure": "Subject + verb-s + as + job + prepositional phrase",
+        "meaning": "Chị tôi làm quản lý nhân sự tại một tập đoàn đa quốc gia.",
+        "examples": [
+            "An HR manager oversees recruitment and employee welfare.",
+            "She leads the human resources team."
+        ]
+    },
+    {
+        "sentence": "Please review the updated project proposal and share your thoughts.",
+        "ipa": "/pliːz rɪˈvjuː ðɪ ʌpˈdeɪtɪd ˈprɒdʒekt prəˈpəʊzl ænd ʃeər jɔːr θɔːts/",
+        "structure": "Imperative sentence + conjunction + verb + object",
+        "meaning": "Vui lòng xem xét đề xuất dự án đã cập nhật và chia sẻ ý kiến của bạn.",
+        "examples": [
+            "I look forward to hearing your thoughts on the proposal.",
+            "She shared her thoughts during the review meeting."
+        ]
+    },
+    {
+        "sentence": "The professor scheduled extra office hours before the final exam.",
+        "ipa": "/ðə prəˈfesər ˈʃedjuːld ˈekstrə ˈɒfɪs ˈaʊəz bɪˈfɔːr ðə ˈfaɪnl ɪɡˈzæm/",
+        "structure": "Subject + verb-past + object + time expression",
+        "meaning": "Giáo sư đã lên lịch thêm giờ tiếp sinh viên trước kỳ thi cuối kỳ.",
+        "examples": [
+            "Students can visit during office hours for additional help.",
+            "I met the professor during his office hours today."
+        ]
+    },
+    {
+        "sentence": "Can I try this shirt on in a medium size, please?",
+        "ipa": "/kæn aɪ traɪ ðɪs ʃɜːt ɒn ɪn ə ˈmiːdiəm saɪz, pliːz/",
+        "structure": "Modal + subject + phrasal verb + object + prepositional phrase",
+        "meaning": "Tôi có thể thử chiếc áo sơ mi này ở cỡ vừa được không?",
+        "examples": [
+            "Sure, the fitting room is right around the corner.",
+            "Medium size fits you perfectly!"
+        ]
+    },
+    {
+        "sentence": "Could we order two portions of fresh seafood pasta?",
+        "ipa": "/kʊd wiː ˈɔːdər tuː ˈpɔːʃnz əv freʃ ˈsiːfuːd ˈpæstə/",
+        "structure": "Modal + subject + verb + object",
+        "meaning": "Chúng tôi gọi hai phần mì Ý hải sản tươi được không?",
+        "examples": [
+            "Seafood pasta is one of our most popular dishes.",
+            "We ordered two portions of homemade pasta."
+        ]
+    },
+    {
+        "sentence": "I mop the hard floors twice a week to keep them clean.",
+        "ipa": "/aɪ mɒp ðə hɑːd flɔːz twaɪs ə wiːk tuː kiːp ðəm kliːn/",
+        "structure": "Subject + verb + object + frequency expression + clause",
+        "meaning": "Tôi lau sàn nhà hai lần một tuần để giữ chúng sạch sẽ.",
+        "examples": [
+            "Mopping floors removes dust and dirt effectively.",
+            "She mopped the kitchen floor after dinner."
+        ]
+    },
+    {
+        "sentence": "Have a marvelous time on your vacation!",
+        "ipa": "/hæv ə ˈmɑːvələs taɪm ɒn jɔːr vəˈkeɪʃn/",
+        "structure": "Imperative phrase for farewell",
+        "meaning": "Chúc bạn có một thời gian tuyệt vời trong kỳ nghỉ nhé!",
+        "examples": [
+            "Thank you! We are very excited about the trip.",
+            "Enjoy every moment of your vacation!"
+        ]
+    }
+]

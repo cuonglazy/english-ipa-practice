@@ -1,0 +1,1415 @@
+[
+    {
+        "word": "travel",
+        "ipa": "/ˈtrævl/",
+        "meaning": "đi du lịch",
+        "examples": [
+            "I love to travel during summer vacation.",
+            "She travels for work every month."
+        ]
+    },
+    {
+        "word": "trip",
+        "ipa": "/trɪp/",
+        "meaning": "chuyến đi",
+        "examples": [
+            "We took a road trip to the mountains.",
+            "Have a safe trip back home!"
+        ]
+    },
+    {
+        "word": "journey",
+        "ipa": "/ˈdʒɜːni/",
+        "meaning": "hành trình",
+        "examples": [
+            "The train journey took five hours.",
+            "Enjoy every moment of your journey."
+        ]
+    },
+    {
+        "word": "tour",
+        "ipa": "/tʊər/",
+        "meaning": "chuyến tham quan",
+        "examples": [
+            "We booked a guided tour of the city.",
+            "They went on a boat tour around the island."
+        ]
+    },
+    {
+        "word": "tourism",
+        "ipa": "/ˈtʊərɪzəm/",
+        "meaning": "ngành du lịch",
+        "examples": [
+            "Tourism is vital for the local economy.",
+            "The island relies heavily on eco-tourism."
+        ]
+    },
+    {
+        "word": "tourist",
+        "ipa": "/ˈtʊərɪst/",
+        "meaning": "khách du lịch",
+        "examples": [
+            "The museum was crowded with tourists.",
+            "Many tourists visit the beach in summer."
+        ]
+    },
+    {
+        "word": "passenger",
+        "ipa": "/ˈpæsɪndʒər/",
+        "meaning": "hành khách",
+        "examples": [
+            "All passengers must fasten their seatbelts.",
+            "The bus carries forty passengers."
+        ]
+    },
+    {
+        "word": "destination",
+        "ipa": "/ˌdestɪˈneɪʃn/",
+        "meaning": "điểm đến",
+        "examples": [
+            "Paris is a popular travel destination.",
+            "We reached our destination before sunset."
+        ]
+    },
+    {
+        "word": "itinerary",
+        "ipa": "/aɪˈtɪnərəri/",
+        "meaning": "lịch trình chuyến đi",
+        "examples": [
+            "Check the itinerary for tomorrow's sightseeing.",
+            "She planned a detailed seven-day itinerary."
+        ]
+    },
+    {
+        "word": "luggage",
+        "ipa": "/ˈlʌɡɪdʒ/",
+        "meaning": "hành lý",
+        "examples": [
+            "Don't leave your luggage unattended.",
+            "He carried two pieces of heavy luggage."
+        ]
+    },
+    {
+        "word": "baggage",
+        "ipa": "/ˈbæɡɪdʒ/",
+        "meaning": "hành lý",
+        "examples": [
+            "Collect your baggage at carousel three.",
+            "They lost my checked baggage at the airport."
+        ]
+    },
+    {
+        "word": "suitcase",
+        "ipa": "/ˈsuːtkeɪs/",
+        "meaning": "va-li",
+        "examples": [
+            "I packed my clothes into a small suitcase.",
+            "Her suitcase was over the weight limit."
+        ]
+    },
+    {
+        "word": "backpack",
+        "ipa": "/ˈbækpæk/",
+        "meaning": "ba-lô",
+        "examples": [
+            "He travels light with just a single backpack.",
+            "Keep your water bottle in your backpack."
+        ]
+    },
+    {
+        "word": "backpacking",
+        "ipa": "/ˈbækpækɪŋ/",
+        "meaning": "du lịch ba-lô",
+        "examples": [
+            "Backpacking is popular among young travelers.",
+            "They went backpacking across Europe."
+        ]
+    },
+    {
+        "word": "passport",
+        "ipa": "/ˈpɑːspɔːt/",
+        "meaning": "hộ chiếu",
+        "examples": [
+            "Make sure your passport is valid for six months.",
+            "Show your passport at immigration control."
+        ]
+    },
+    {
+        "word": "visa",
+        "ipa": "/ˈviːzə/",
+        "meaning": "thị thực, visa",
+        "examples": [
+            "I need to apply for a tourist visa.",
+            "She received her entry visa yesterday."
+        ]
+    },
+    {
+        "word": "ticket",
+        "ipa": "/ˈtɪkɪt/",
+        "meaning": "vé",
+        "examples": [
+            "I bought a round-trip train ticket.",
+            "Show your ticket to the inspector."
+        ]
+    },
+    {
+        "word": "boarding pass",
+        "ipa": "/ˈbɔːdɪŋ pɑːs/",
+        "meaning": "thẻ lên máy bay",
+        "examples": [
+            "Print your boarding pass at the kiosk.",
+            "Keep your boarding pass and ID handy."
+        ]
+    },
+    {
+        "word": "airport",
+        "ipa": "/ˈeəpɔːt/",
+        "meaning": "sân bay",
+        "examples": [
+            "Arrive at the airport two hours early.",
+            "We took a taxi directly to the airport."
+        ]
+    },
+    {
+        "word": "airline",
+        "ipa": "/ˈeəlaɪn/",
+        "meaning": "hãng hàng không",
+        "examples": [
+            "Which airline are you flying with?",
+            "The airline offers free snacks on board."
+        ]
+    },
+    {
+        "word": "flight",
+        "ipa": "/flaɪt/",
+        "meaning": "chuyến bay",
+        "examples": [
+            "Our flight was delayed by two hours.",
+            "I fell asleep during the long flight."
+        ]
+    },
+    {
+        "word": "terminal",
+        "ipa": "/ˈtɜːmɪnl/",
+        "meaning": "nhà ga sân bay",
+        "examples": [
+            "International flights depart from terminal two.",
+            "Follow the signs to the arrival terminal."
+        ]
+    },
+    {
+        "word": "gate",
+        "ipa": "/ɡeɪt/",
+        "meaning": "cổng lên máy bay",
+        "examples": [
+            "Boarding starts at gate fifteen.",
+            "Please proceed to your gate immediately."
+        ]
+    },
+    {
+        "word": "check-in",
+        "ipa": "/ˈtʃek ɪn/",
+        "meaning": "làm thủ tục đăng ký",
+        "examples": [
+            "You can check in online 24 hours before flight.",
+            "The check-in desk closes forty minutes prior to departure."
+        ]
+    },
+    {
+        "word": "check-out",
+        "ipa": "/ˈtʃek aʊt/",
+        "meaning": "làm thủ tục trả phòng",
+        "examples": [
+            "Check-out time is before 11 a.m.",
+            "Leave your room key at reception upon check-out."
+        ]
+    },
+    {
+        "word": "security check",
+        "ipa": "/sɪˈkjʊərəti tʃek/",
+        "meaning": "kiểm tra an ninh",
+        "examples": [
+            "Take off your jacket for the security check.",
+            "Liquids must be scanned at security check."
+        ]
+    },
+    {
+        "word": "customs",
+        "ipa": "/ˈkʌstəmz/",
+        "meaning": "hải quan",
+        "examples": [
+            "You must declare goods at customs.",
+            "Officers checked my bags at customs."
+        ]
+    },
+    {
+        "word": "immigration",
+        "ipa": "/ˌɪmɪˈɡreɪʃn/",
+        "meaning": "sự nhập cảnh, phòng quản lý xuất nhập cảnh",
+        "examples": [
+            "There was a long line at immigration.",
+            "The officer stamped my passport at immigration."
+        ]
+    },
+    {
+        "word": "duty-free",
+        "ipa": "/ˌdjuːti ˈfriː/",
+        "meaning": "miễn thuế",
+        "examples": [
+            "She bought perfume at the duty-free shop.",
+            "Duty-free items are available for international travelers."
+        ]
+    },
+    {
+        "word": "departure",
+        "ipa": "/dɪˈpɑːtʃər/",
+        "meaning": "sự khởi hành, giờ đi",
+        "examples": [
+            "Check the departure board for gate changes.",
+            "Our departure time is scheduled for 8 a.m."
+        ]
+    },
+    {
+        "word": "arrival",
+        "ipa": "/əˈraɪvl/",
+        "meaning": "sự đến nơi, giờ đến",
+        "examples": [
+            "The estimated time of arrival is 5 p.m.",
+            "Meet your driver in the arrival hall."
+        ]
+    },
+    {
+        "word": "take off",
+        "ipa": "/teɪk ɒf/",
+        "meaning": "cất cánh",
+        "examples": [
+            "The plane will take off in ten minutes.",
+            "Turn off your phone when the plane takes off."
+        ]
+    },
+    {
+        "word": "land",
+        "ipa": "/lænd/",
+        "meaning": "hạ cánh",
+        "examples": [
+            "The aircraft landed safely despite heavy rain.",
+            "Remain seated until the plane lands."
+        ]
+    },
+    {
+        "word": "layover",
+        "ipa": "/ˈleɪəʊvər/",
+        "meaning": "thời gian quá cảnh, trạm dừng nghỉ",
+        "examples": [
+            "We had a three-hour layover in Tokyo.",
+            "I rested at the lounge during the layover."
+        ]
+    },
+    {
+        "word": "transfer",
+        "ipa": "/ˈtrænsfɜːr/",
+        "meaning": "chuyển tiếp (chuyến bay/xe)",
+        "examples": [
+            "Transfer to line two at the central station.",
+            "The hotel provides free airport transfers."
+        ]
+    },
+    {
+        "word": "direct flight",
+        "ipa": "/dəˈrekt flaɪt/",
+        "meaning": "chuyến bay thẳng",
+        "examples": [
+            "I booked a direct flight to save time.",
+            "Direct flights are usually more expensive."
+        ]
+    },
+    {
+        "word": "connecting flight",
+        "ipa": "/kəˈnektɪŋ flaɪt/",
+        "meaning": "chuyến bay chuyển tiếp",
+        "examples": [
+            "We almost missed our connecting flight.",
+            "Your luggage goes straight to the connecting flight."
+        ]
+    },
+    {
+        "word": "seatbelt",
+        "ipa": "/ˈsiːtbelt/",
+        "meaning": "dây an toàn",
+        "examples": [
+            "Keep your seatbelt fastened during turbulence.",
+            "Unbuckle your seatbelt after the light turns off."
+        ]
+    },
+    {
+        "word": "window seat",
+        "ipa": "/ˈwɪndəʊ siːt/",
+        "meaning": "chỗ ngồi cạnh cửa sổ",
+        "examples": [
+            "I prefer a window seat to enjoy the view.",
+            "She booked a window seat for the flight."
+        ]
+    },
+    {
+        "word": "aisle seat",
+        "ipa": "/ˈaɪl siːt/",
+        "meaning": "chỗ ngồi cạnh lối đi",
+        "examples": [
+            "An aisle seat makes it easy to walk around.",
+            "He requested an aisle seat near the front."
+        ]
+    },
+    {
+        "word": "overhead bin",
+        "ipa": "/ˈəʊvəhed bɪn/",
+        "meaning": "ngăn hành lý trên cao",
+        "examples": [
+            "Place your carry-on bag in the overhead bin.",
+            "The overhead bin is completely full."
+        ]
+    },
+    {
+        "word": "carry-on",
+        "ipa": "/ˈkæri ɒn/",
+        "meaning": "hành lý xách tay",
+        "examples": [
+            "Each passenger is allowed one carry-on item.",
+            "Pack essential medicines in your carry-on."
+        ]
+    },
+    {
+        "word": "checked baggage",
+        "ipa": "/tʃekt ˈbæɡɪdʒ/",
+        "meaning": "hành lý ký gửi",
+        "examples": [
+            "Your checked baggage will be weighed at check-in.",
+            "Avoid packing valuables in checked baggage."
+        ]
+    },
+    {
+        "word": "excess baggage",
+        "ipa": "/ɪkˈses ˈbæɡɪdʒ/",
+        "meaning": "hành lý quá cước",
+        "examples": [
+            "You must pay extra for excess baggage.",
+            "Pack less to avoid excess baggage fees."
+        ]
+    },
+    {
+        "word": "hotel",
+        "ipa": "/həʊˈtel/",
+        "meaning": "khách sạn",
+        "examples": [
+            "We stayed at a cozy beachfront hotel.",
+            "The hotel provides free breakfast daily."
+        ]
+    },
+    {
+        "word": "resort",
+        "ipa": "/rɪˈzɔːt/",
+        "meaning": "khu nghỉ dưỡng",
+        "examples": [
+            "They spent their honeymoon at a luxury resort.",
+            "The resort has three swimming pools."
+        ]
+    },
+    {
+        "word": "hostel",
+        "ipa": "/ˈhɒstl/",
+        "meaning": "nhà trọ du lịch, ktx du lịch",
+        "examples": [
+            "Hostels are great for budget travelers.",
+            "She shared a dorm room in a hostel."
+        ]
+    },
+    {
+        "word": "homestay",
+        "ipa": "/ˈhəʊmsteɪ/",
+        "meaning": "hình thức ở nhà dân",
+        "examples": [
+            "Staying at a homestay offers a local culture experience.",
+            "We booked a homestay in the countryside."
+        ]
+    },
+    {
+        "word": "motel",
+        "ipa": "/məʊˈtel/",
+        "meaning": "khách sạn dọc đường (cho người đi xe)",
+        "examples": [
+            "We stopped at a roadside motel for the night.",
+            "The motel had free parking in front."
+        ]
+    },
+    {
+        "word": "reception",
+        "ipa": "/rɪˈsepʃn/",
+        "meaning": "quầy lễ tân",
+        "examples": [
+            "Ask the staff at reception for extra towels.",
+            "The reception desk is open 24 hours."
+        ]
+    },
+    {
+        "word": "receptionist",
+        "ipa": "/rɪˈsepʃənɪst/",
+        "meaning": "nhân viên lễ tân",
+        "examples": [
+            "The receptionist handed us the room key.",
+            "She works as a night receptionist."
+        ]
+    },
+    {
+        "word": "reservation",
+        "ipa": "/ˌrezəˈveɪʃn/",
+        "meaning": "sự đặt chỗ trước",
+        "examples": [
+            "I have a hotel reservation under the name Smith.",
+            "Confirm your room reservation online."
+        ]
+    },
+    {
+        "word": "book",
+        "ipa": "/bʊk/",
+        "meaning": "đặt (vé, phòng)",
+        "examples": [
+            "Book your hotel early to get discount rates.",
+            "I booked a table by the window."
+        ]
+    },
+    {
+        "word": "cancel",
+        "ipa": "/ˈkænsl/",
+        "meaning": "hủy bỏ",
+        "examples": [
+            "You can cancel your booking for free within 24 hours.",
+            "Bad weather forced them to cancel the flight."
+        ]
+    },
+    {
+        "word": "single room",
+        "ipa": "/ˈsɪŋɡl ruːm/",
+        "meaning": "phòng đơn",
+        "examples": [
+            "I reserved a quiet single room for my business trip.",
+            "Single rooms are equipped with one small bed."
+        ]
+    },
+    {
+        "word": "double room",
+        "ipa": "/ˈdʌbl ruːm/",
+        "meaning": "phòng đôi (một giường lớn)",
+        "examples": [
+            "The double room features a king-size bed.",
+            "They booked a double room with an ocean view."
+        ]
+    },
+    {
+        "word": "twin room",
+        "ipa": "/twɪn ruːm/",
+        "meaning": "phòng hai giường đơn",
+        "examples": [
+            "We chose a twin room for two friends travelling together.",
+            "Twin rooms come with two separate single beds."
+        ]
+    },
+    {
+        "word": "suite",
+        "ipa": "/swiːt/",
+        "meaning": "phòng thượng hạng, suite",
+        "examples": [
+            "The honeymoon suite has a balcony Jacuzzi.",
+            "They upgraded us to a spacious executive suite."
+        ]
+    },
+    {
+        "word": "amenity",
+        "ipa": "/əˈmiːnəti/",
+        "meaning": "tiện nghi (khách sạn, nơi ở)",
+        "examples": [
+            "Hotel amenities include Wi-Fi and a fitness center.",
+            "The room offers basic bathroom amenities."
+        ]
+    },
+    {
+        "word": "room service",
+        "ipa": "/ruːm ˈsɜːvɪs/",
+        "meaning": "dịch vụ phục vụ tại phòng",
+        "examples": [
+            "We ordered late-night snacks through room service.",
+            "Room service is available until midnight."
+        ]
+    },
+    {
+        "word": "housekeeping",
+        "ipa": "/ˈhaʊskiːpɪŋ/",
+        "meaning": "dịch vụ dọn phòng",
+        "examples": [
+            "Housekeeping cleans the rooms every morning.",
+            "Call housekeeping if you need extra pillows."
+        ]
+    },
+    {
+        "word": "key card",
+        "ipa": "/kiː kɑːd/",
+        "meaning": "thẻ chìa khóa mở phòng",
+        "examples": [
+            "Tap your key card on the door handle.",
+            "Don't lose your hotel key card."
+        ]
+    },
+    {
+        "word": "lobby",
+        "ipa": "/ˈlɒbi/",
+        "meaning": "sảnh chờ",
+        "examples": [
+            "Meet me in the hotel lobby at 8 a.m.",
+            "The lobby was decorated with fresh flowers."
+        ]
+    },
+    {
+        "word": "transportation",
+        "ipa": "/ˌtrænspɔːˈteɪʃn/",
+        "meaning": "phương tiện giao thông, sự vận chuyển",
+        "examples": [
+            "Public transportation in this city is fast and cheap.",
+            "We arranged private transportation to the hotel."
+        ]
+    },
+    {
+        "word": "bus",
+        "ipa": "/bʌs/",
+        "meaning": "xe buýt",
+        "examples": [
+            "Catch the city bus at the central terminal.",
+            "The tour bus leaves early in the morning."
+        ]
+    },
+    {
+        "word": "train",
+        "ipa": "/treɪn/",
+        "meaning": "tàu hỏa",
+        "examples": [
+            "Taking the train is a scenic way to travel.",
+            "The express train arrives in two hours."
+        ]
+    },
+    {
+        "word": "subway",
+        "ipa": "/ˈsʌbweɪ/",
+        "meaning": "tàu điện ngầm",
+        "examples": [
+            "The subway is the fastest way to travel during rush hour.",
+            "Buy a subway token at the station entrance."
+        ]
+    },
+    {
+        "word": "metro",
+        "ipa": "/ˈmetrəʊ/",
+        "meaning": "hệ thống tàu điện ngầm",
+        "examples": [
+            "Paris has an extensive metro network.",
+            "Take the metro to reach the historical museum."
+        ]
+    },
+    {
+        "word": "taxi",
+        "ipa": "/ˈtæksi/",
+        "meaning": "xe taxi",
+        "examples": [
+            "Hail a taxi outside the station.",
+            "The taxi driver knew a shortcut to the hotel."
+        ]
+    },
+    {
+        "word": "cab",
+        "ipa": "/kæb/",
+        "meaning": "xe taxi (từ ngắn gọn)",
+        "examples": [
+            "Let's call a cab to get home.",
+            "He jumped into a cab and left."
+        ]
+    },
+    {
+        "word": "ferry",
+        "ipa": "/ˈferi/",
+        "meaning": "phà, tàu chở khách ngắn",
+        "examples": [
+            "Take the passenger ferry across the harbor.",
+            "The ferry operates every half hour."
+        ]
+    },
+    {
+        "word": "cruise",
+        "ipa": "/kruːz/",
+        "meaning": "chuyến du thuyền",
+        "examples": [
+            "They went on a luxury Caribbean cruise.",
+            "Enjoy dinner on a river cruise boat."
+        ]
+    },
+    {
+        "word": "rental car",
+        "ipa": "/ˈrentl kɑːr/",
+        "meaning": "xe ô tô thuê",
+        "examples": [
+            "We picked up our rental car at the airport.",
+            "Driving a rental car gives you freedom to explore."
+        ]
+    },
+    {
+        "word": "scooter",
+        "ipa": "/ˈskuːtər/",
+        "meaning": "xe tay ga, xe scooter",
+        "examples": [
+            "Renting a scooter is popular on tourist islands.",
+            "Always wear a helmet when riding a scooter."
+        ]
+    },
+    {
+        "word": "bicycle",
+        "ipa": "/ˈbaɪsɪkl/",
+        "meaning": "xe đạp",
+        "examples": [
+            "Exploring small villages by bicycle is fun.",
+            "You can rent bicycles near the beach park."
+        ]
+    },
+    {
+        "word": "fare",
+        "ipa": "/feər/",
+        "meaning": "tiền xe, giá vé",
+        "examples": [
+            "Pay the bus fare when you step inside.",
+            "Taxi fares increase late at night."
+        ]
+    },
+    {
+        "word": "route",
+        "ipa": "/ruːt/",
+        "meaning": "tuyến đường, lộ trình",
+        "examples": [
+            "Choose a scenic driving route along the coast.",
+            "This bus route connects the airport to downtown."
+        ]
+    },
+    {
+        "word": "schedule",
+        "ipa": "/ˈʃedjuːl/",
+        "meaning": "lịch trình, thời gian biểu",
+        "examples": [
+            "Check the train schedule before heading out.",
+            "The ferry operates on a strict schedule."
+        ]
+    },
+    {
+        "word": "delay",
+        "ipa": "/dɪˈleɪ/",
+        "meaning": "sự trì hoãn, hoãn lại",
+        "examples": [
+            "Flight delays were caused by heavy fog.",
+            "Sorry for the temporary delay."
+        ]
+    },
+    {
+        "word": "on time",
+        "ipa": "/ɒn taɪm/",
+        "meaning": "đúng giờ",
+        "examples": [
+            "The flight landed right on time.",
+            "Ensure you arrive at the station on time."
+        ]
+    },
+    {
+        "word": "direction",
+        "ipa": "/dəˈrekʃn/",
+        "meaning": "hướng đi, sự chỉ đường",
+        "examples": [
+            "Ask a local resident for directions.",
+            "You are driving in the wrong direction."
+        ]
+    },
+    {
+        "word": "map",
+        "ipa": "/mæp/",
+        "meaning": "bản đồ",
+        "examples": [
+            "Use an offline digital map when traveling abroad.",
+            "He unfolded a paper city map."
+        ]
+    },
+    {
+        "word": "gps",
+        "ipa": "/ˌdʒiː piː ˈes/",
+        "meaning": "hệ thống định vị toàn cầu GPS",
+        "examples": [
+            "Set your destination on the GPS device.",
+            "GPS navigation makes driving in new cities easy."
+        ]
+    },
+    {
+        "word": "guidebook",
+        "ipa": "/ˈɡaɪdbʊk/",
+        "meaning": "sách hướng dẫn du lịch",
+        "examples": [
+            "Read the travel guidebook for top local spots.",
+            "The guidebook listed great traditional restaurants."
+        ]
+    },
+    {
+        "word": "tour guide",
+        "ipa": "/tʊər ɡaɪd/",
+        "meaning": "hướng dẫn viên du lịch",
+        "examples": [
+            "The tour guide explained historical facts clearly.",
+            "She works as a licensed tour guide."
+        ]
+    },
+    {
+        "word": "sightseeing",
+        "ipa": "/ˈsaɪtsiːɪŋ/",
+        "meaning": "sự ngắm cảnh, tham quan",
+        "examples": [
+            "We spent the morning sightseeing in the old town.",
+            "Double-decker buses are ideal for sightseeing."
+        ]
+    },
+    {
+        "word": "attraction",
+        "ipa": "/əˈtrækʃn/",
+        "meaning": "điểm thu hút khách du lịch",
+        "examples": [
+            "The Eiffel Tower is a famous landmark attraction.",
+            "The city has many historical attractions."
+        ]
+    },
+    {
+        "word": "landmark",
+        "ipa": "/ˈlændmɑːk/",
+        "meaning": "địa danh nổi tiếng, mốc lịch sử",
+        "examples": [
+            "This ancient church is an iconic city landmark.",
+            "We visited key historical landmarks on the tour."
+        ]
+    },
+    {
+        "word": "souvenir",
+        "ipa": "/ˌsuːvəˈnɪər/",
+        "meaning": "quà lưu niệm",
+        "examples": [
+            "I bought a handcrafted magnet as a souvenir.",
+            "Souvenir shops line the main walking street."
+        ]
+    },
+    {
+        "word": "monument",
+        "ipa": "/ˈmɒnjumənt/",
+        "meaning": "đài tưởng niệm, di tích",
+        "examples": [
+            "Flowers were placed at the historical monument.",
+            "The stone monument honors national heroes."
+        ]
+    },
+    {
+        "word": "museum",
+        "ipa": "/mjuːˈziːəm/",
+        "meaning": "bảo tàng",
+        "examples": [
+            "The art museum displays paintings by famous masters.",
+            "Entry to the national museum is free on Sundays."
+        ]
+    },
+    {
+        "word": "excursion",
+        "ipa": "/ɪkˈskɜːʃn/",
+        "meaning": "chuyến tham quan dã ngoại",
+        "examples": [
+            "They booked a day excursion to the countryside.",
+            "The cruise includes inland excursions at each port."
+        ]
+    },
+    {
+        "word": "expedition",
+        "ipa": "/ˌekspəˈdɪʃn/",
+        "meaning": "cuộc thám hiểm",
+        "examples": [
+            "Explorers set off on an Arctic expedition.",
+            "The mountain expedition required specialized gear."
+        ]
+    },
+    {
+        "word": "adventure",
+        "ipa": "/ədˈventʃər/",
+        "meaning": "cuộc phiêu lưu",
+        "examples": [
+            "Hiking through the jungle was a thrilling adventure.",
+            "She loves outdoor sports full of adventure."
+        ]
+    },
+    {
+        "word": "country",
+        "ipa": "/ˈkʌntri/",
+        "meaning": "quốc gia, đất nước",
+        "examples": [
+            "How many foreign countries have you visited?",
+            "Japan is a beautiful country to travel across."
+        ]
+    },
+    {
+        "word": "abroad",
+        "ipa": "/əˈbrɔːd/",
+        "meaning": "ở/đi nước ngoài",
+        "examples": [
+            "I plan to study and work abroad next year.",
+            "Travelling abroad broadens your worldview."
+        ]
+    },
+    {
+        "word": "overseas",
+        "ipa": "/ˌəʊvəˈsiːz/",
+        "meaning": "ở hải ngoại, nước ngoài",
+        "examples": [
+            "They booked an overseas trip for their anniversary.",
+            "She has lived overseas for three years."
+        ]
+    },
+    {
+        "word": "border",
+        "ipa": "/ˈbɔːdər/",
+        "meaning": "biên giới",
+        "examples": [
+            "Show your travel documents at the country border.",
+            "We crossed the border into Canada by car."
+        ]
+    },
+    {
+        "word": "currency",
+        "ipa": "/ˈkʌrənsi/",
+        "meaning": "tiền tệ",
+        "examples": [
+            "The local currency in Japan is the Yen.",
+            "Check the exchange rate before converting currency."
+        ]
+    },
+    {
+        "word": "exchange rate",
+        "ipa": "/ɪksˈtʃeɪndʒ reɪt/",
+        "meaning": "tỷ giá hối đoái",
+        "examples": [
+            "The bank offers favorable currency exchange rates.",
+            "Exchange rates fluctuate daily."
+        ]
+    },
+    {
+        "word": "cash",
+        "ipa": "/kæʃ/",
+        "meaning": "tiền mặt",
+        "examples": [
+            "Carry some cash for small street purchases.",
+            "Some local markets accept cash only."
+        ]
+    },
+    {
+        "word": "credit card",
+        "ipa": "/ˈkredɪt kɑːd/",
+        "meaning": "thẻ tín dụng",
+        "examples": [
+            "Most hotels accept major international credit cards.",
+            "Pay for your flight with a credit card online."
+        ]
+    },
+    {
+        "word": "atm",
+        "ipa": "/ˌeɪ tiː ˈem/",
+        "meaning": "máy rút tiền tự động ATM",
+        "examples": [
+            "I withdrew cash from an ATM near the station.",
+            "ATMs are widely available in cities."
+        ]
+    },
+    {
+        "word": "insurance",
+        "ipa": "/ɪnˈʃʊərəns/",
+        "meaning": "bảo hiểm",
+        "examples": [
+            "Travel insurance covers medical emergencies abroad.",
+            "Never travel internationally without health insurance."
+        ]
+    },
+    {
+        "word": "vaccination",
+        "ipa": "/ˌvæksɪˈneɪʃn/",
+        "meaning": "sự tiêm chủng vắc-xin",
+        "examples": [
+            "Some countries require specific travel vaccinations.",
+            "Keep your yellow fever vaccination certificate ready."
+        ]
+    },
+    {
+        "word": "jet lag",
+        "ipa": "/ˈdʒet læɡ/",
+        "meaning": "cảm giác mệt mỏi do lệch múi giờ",
+        "examples": [
+            "I suffered from jet lag after the twelve-hour flight.",
+            "Drinking water helps ease jet lag symptoms."
+        ]
+    },
+    {
+        "word": "time zone",
+        "ipa": "/ˈtaɪm zəʊn/",
+        "meaning": "múi giờ",
+        "examples": [
+            "London is in a different time zone from New York.",
+            "Adjust your watch to the local time zone upon landing."
+        ]
+    },
+    {
+        "word": "explore",
+        "ipa": "/ɪkˈsplɔːr/",
+        "meaning": "khám phá",
+        "examples": [
+            "We love exploring hidden alleys in old cities.",
+            "Spend the afternoon exploring local markets."
+        ]
+    },
+    {
+        "word": "discover",
+        "ipa": "/dɪˈskʌvər/",
+        "meaning": "phát hiện, phát kiến",
+        "examples": [
+            "Discover new cultures and traditional food.",
+            "They discovered a quiet scenic beach."
+        ]
+    },
+    {
+        "word": "lost",
+        "ipa": "/lɒst/",
+        "meaning": "bị lạc",
+        "examples": [
+            "We got lost in the narrow winding streets.",
+            "Use a GPS map if you get lost."
+        ]
+    },
+    {
+        "word": "ask for directions",
+        "ipa": "/ɑːsk fɔːr dəˈrekʃnz/",
+        "meaning": "hỏi đường",
+        "examples": [
+            "Don't hesitate to ask for directions from locals.",
+            "She stopped at a shop to ask for directions."
+        ]
+    },
+    {
+        "word": "pack",
+        "ipa": "/pæk/",
+        "meaning": "đóng gói hành lý",
+        "examples": [
+            "Pack light clothes for tropical warm weather.",
+            "I packed my bags the night before the trip."
+        ]
+    },
+    {
+        "word": "unpack",
+        "ipa": "/ˌʌnˈpæk/",
+        "meaning": "mở hành lý",
+        "examples": [
+            "Unpack your belongings as soon as you reach the room.",
+            "He unpacked his suitcase and hung his shirts."
+        ]
+    },
+    {
+        "word": "relax",
+        "ipa": "/rɪˈlæks/",
+        "meaning": "thư giãn",
+        "examples": [
+            "Relax on the beach with a cold drink.",
+            "Vacations are meant for you to rest and relax."
+        ]
+    },
+    {
+        "word": "sunbathe",
+        "ipa": "/ˈsʌnbeɪð/",
+        "meaning": "tắm nắng",
+        "examples": [
+            "Many tourists love to sunbathe on sandy beaches.",
+            "Apply sunscreen before you sunbathe."
+        ]
+    },
+    {
+        "word": "sunscreen",
+        "ipa": "/ˈsʌnskriːn/",
+        "meaning": "kem chống nắng",
+        "examples": [
+            "Reapply sunscreen every two hours outdoors.",
+            "Sunscreen protects your skin from sunburn."
+        ]
+    },
+    {
+        "word": "sunburn",
+        "ipa": "/ˈsʌnbɜːn/",
+        "meaning": "cháy nắng",
+        "examples": [
+            "Wear a wide hat to prevent severe sunburn.",
+            "Aloe vera gel soothes painful sunburn."
+        ]
+    },
+    {
+        "word": "sunglasses",
+        "ipa": "/ˈsʌnɡlɑːsɪz/",
+        "meaning": "kính râm",
+        "examples": [
+            "Put on your sunglasses on bright sunny days.",
+            "She bought new polarized sunglasses for the trip."
+        ]
+    },
+    {
+        "word": "scenery",
+        "ipa": "/ˈsiːnəri/",
+        "meaning": "phong cảnh",
+        "examples": [
+            "The mountain scenery was breathtaking and beautiful.",
+            "Enjoy the passing coastal scenery from the train."
+        ]
+    },
+    {
+        "word": "view",
+        "ipa": "/vjuː/",
+        "meaning": "tầm nhìn, khung cảnh",
+        "examples": [
+            "Our hotel room has a magnificent ocean view.",
+            "Climb to the rooftop for a panoramic city view."
+        ]
+    },
+    {
+        "word": "breathtaking",
+        "ipa": "/ˈbreθteɪkɪŋ/",
+        "meaning": "đẹp ngoạn mục, ngoạn mục",
+        "examples": [
+            "The waterfall created a breathtaking sight.",
+            "Enjoy breathtaking sunsets from the cliff."
+        ]
+    },
+    {
+        "word": "picturesque",
+        "ipa": "/ˌpɪktʃəˈresk/",
+        "meaning": "đẹp như trong tranh",
+        "examples": [
+            "They stayed in a picturesque mountain village.",
+            "The town features picturesque stone bridges."
+        ]
+    },
+    {
+        "word": "crowded",
+        "ipa": "/ˈkraʊdɪd/",
+        "meaning": "đông đúc",
+        "examples": [
+            "Popular tourist spots get very crowded in peak season.",
+            "The street market was loud and crowded."
+        ]
+    },
+    {
+        "word": "quiet",
+        "ipa": "/ˈkwaɪət/",
+        "meaning": "yên tĩnh",
+        "examples": [
+            "We preferred a quiet beach away from city noise.",
+            "The hotel is located in a quiet residential area."
+        ]
+    },
+    {
+        "word": "peaceful",
+        "ipa": "/ˈpiːsfl/",
+        "meaning": "thanh bình, hòa bình",
+        "examples": [
+            "Walking in the rural countryside felt peaceful.",
+            "Enjoy a peaceful morning by the lake."
+        ]
+    },
+    {
+        "word": "exotic",
+        "ipa": "/ɪɡˈzɒtɪk/",
+        "meaning": "độc đáo, từ nước ngoài xa xôi",
+        "examples": [
+            "They loved trying exotic tropical fruits.",
+            "The market sold exotic spices and fabrics."
+        ]
+    },
+    {
+        "word": "local",
+        "ipa": "/ˈləʊkl/",
+        "meaning": "địa phương",
+        "examples": [
+            "Try eating at local food stalls for authentic taste.",
+            "Local residents were helpful and friendly."
+        ]
+    },
+    {
+        "word": "native",
+        "ipa": "/ˈneɪtɪv/",
+        "meaning": "bản địa, bản xứ",
+        "examples": [
+            "Learn basic phrases in the native language.",
+            "The guide is a native of the island."
+        ]
+    },
+    {
+        "word": "culture",
+        "ipa": "/ˈkʌltʃər/",
+        "meaning": "văn hóa",
+        "examples": [
+            "Experiencing different cultures expands your mind.",
+            "Respect local customs and culture when traveling."
+        ]
+    },
+    {
+        "word": "custom",
+        "ipa": "/ˈkʌstəm/",
+        "meaning": "phong tục tập quán",
+        "examples": [
+            "Remove your shoes inside houses according to local custom.",
+            "Every country has unique wedding customs."
+        ]
+    },
+    {
+        "word": "hospitality",
+        "ipa": "/ˌhɒspɪˈtæləti/",
+        "meaning": "lòng hiếu khách",
+        "examples": [
+            "We were touched by the warm hospitality of the locals.",
+            "The hotel is renowned for excellent service and hospitality."
+        ]
+    },
+    {
+        "word": "peak season",
+        "ipa": "/piːk ˈsiːzn/",
+        "meaning": "mùa cao điểm du lịch",
+        "examples": [
+            "Prices for flights double during peak season.",
+            "Book months in advance if traveling in peak season."
+        ]
+    },
+    {
+        "word": "off-peak season",
+        "ipa": "/ˌɒf ˈpiːk ˈsiːzn/",
+        "meaning": "mùa thấp điểm du lịch",
+        "examples": [
+            "Off-peak season offers cheaper rates and fewer crowds.",
+            "We prefer traveling during off-peak season."
+        ]
+    },
+    {
+        "word": "budget",
+        "ipa": "/ˈbʌdʒɪt/",
+        "meaning": "ngân sách",
+        "examples": [
+            "Set a realistic daily budget for your trip.",
+            "They chose budget accommodation to save money."
+        ]
+    },
+    {
+        "word": "affordable",
+        "ipa": "/əˈfɔːdəbl/",
+        "meaning": "giá cả phải chăng",
+        "examples": [
+            "The hotel offers clean and affordable rooms.",
+            "Public buses are an affordable travel option."
+        ]
+    },
+    {
+        "word": "expensive",
+        "ipa": "/ɪkˈspensɪv/",
+        "meaning": "đắt đỏ",
+        "examples": [
+            "Taxi fares from the airport were quite expensive.",
+            "Dining at luxury restaurants can be expensive."
+        ]
+    },
+    {
+        "word": "luxury",
+        "ipa": "/ˈlʌkʃəri/",
+        "meaning": "sang trọng, xa xỉ",
+        "examples": [
+            "They stayed at a five-star luxury hotel.",
+            "Enjoy luxury amenities like private infinity pools."
+        ]
+    },
+    {
+        "word": "cruise ship",
+        "ipa": "/kruːz ʃɪp/",
+        "meaning": "tàu du lịch hạng sang",
+        "examples": [
+            "The cruise ship docked at the tropical harbor.",
+            "A cruise ship features pools, theaters, and restaurants."
+        ]
+    },
+    {
+        "word": "harbor",
+        "ipa": "/ˈhɑːbər/",
+        "meaning": "bến cảng",
+        "examples": [
+            "Fishing boats anchored safely in the harbor.",
+            "Enjoy seafood dinners overlooking the harbor."
+        ]
+    },
+    {
+        "word": "port",
+        "ipa": "/pɔːt/",
+        "meaning": "cảng biển",
+        "examples": [
+            "The ferry departed from the main sea port.",
+            "Goods arrive daily at the busy container port."
+        ]
+    },
+    {
+        "word": "station",
+        "ipa": "/ˈsteɪʃn/",
+        "meaning": "nhà ga (tàu, xe)",
+        "examples": [
+            "Meet me outside the central train station.",
+            "The bus station is located downtown."
+        ]
+    },
+    {
+        "word": "platform",
+        "ipa": "/ˈplætfɔːm/",
+        "meaning": "sân ga, thềm ga",
+        "examples": [
+            "The train to London arrives at platform four.",
+            "Wait behind the yellow line on the platform."
+        ]
+    },
+    {
+        "word": "stopover",
+        "ipa": "/ˈstɒpəʊvər/",
+        "meaning": "điểm dừng chân qua đêm trên đường",
+        "examples": [
+            "We enjoyed a one-night stopover in Singapore.",
+            "A stopover allows you to explore an extra city."
+        ]
+    },
+    {
+        "word": "commute",
+        "ipa": "/kəˈmjuːt/",
+        "meaning": "đi lại hàng ngày (đi làm/đi học)",
+        "examples": [
+            "He commutes to work by train every morning.",
+            "My daily commute takes forty minutes."
+        ]
+    },
+    {
+        "word": "passenger seat",
+        "ipa": "/ˈpæsɪndʒər siːt/",
+        "meaning": "ghế hành khách (trong xe)",
+        "examples": [
+            "She sat in the front passenger seat.",
+            "Adjust the passenger seat for comfort."
+        ]
+    },
+    {
+        "word": "driver's license",
+        "ipa": "/ˈdraɪvəz ˈlaɪsns/",
+        "meaning": "bằng lái xe",
+        "examples": [
+            "Carry an international driver's license to rent a car.",
+            "Show your driver's license at the rental desk."
+        ]
+    },
+    {
+        "word": "highway",
+        "ipa": "/ˈhaɪweɪ/",
+        "meaning": "đường cao tốc",
+        "examples": [
+            "Drive carefully on the rainy highway.",
+            "The highway connects two major metropolitan cities."
+        ]
+    },
+    {
+        "word": "scenic route",
+        "ipa": "/ˈsiːnɪk ruːt/",
+        "meaning": "tuyến đường có cảnh đẹp",
+        "examples": [
+            "We took the scenic route through mountain passes.",
+            "The scenic route takes longer but offers great views."
+        ]
+    },
+    {
+        "word": "road trip",
+        "ipa": "/rəʊd trɪp/",
+        "meaning": "chuyến du lịch đường bộ bằng ô tô",
+        "examples": [
+            "We packed snacks and music for our weekend road trip.",
+            "A cross-country road trip is an unforgettable experience."
+        ]
+    },
+    {
+        "word": "hitchhike",
+        "ipa": "/ˈhɪtʃhaɪk/",
+        "meaning": "đi nhờ xe",
+        "examples": [
+            "They managed to hitchhike across the island.",
+            "Hitchhiking requires safety precautions."
+        ]
+    },
+    {
+        "word": "wander",
+        "ipa": "/ˈwɒndər/",
+        "meaning": "đi lang thang, tản bộ",
+        "examples": [
+            "I love to wander through old European markets.",
+            "They wandered around the city streets all afternoon."
+        ]
+    },
+    {
+        "word": "roam",
+        "ipa": "/rəʊm/",
+        "meaning": "đi rong chơi, du ngoạn",
+        "examples": [
+            "Wild horses roam freely in the valley.",
+            "We spent days roaming through historic ruins."
+        ]
+    },
+    {
+        "word": "set off",
+        "ipa": "/set ɒf/",
+        "meaning": "khởi hành lên đường",
+        "examples": [
+            "We set off early at dawn to avoid traffic.",
+            "They set off on a journey around the world."
+        ]
+    },
+    {
+        "word": "check out of",
+        "ipa": "/tʃek aʊt əv/",
+        "meaning": "trả phòng (khách sạn)",
+        "examples": [
+            "We checked out of the hotel at 10 a.m.",
+            "Remember to check out of your room before noon."
+        ]
+    },
+    {
+        "word": "getaway",
+        "ipa": "/ˈɡetəweɪ/",
+        "meaning": "kỳ nghỉ ngắn, chuyến trốn khỏi công việc",
+        "examples": [
+            "A beach resort is perfect for a weekend getaway.",
+            "They planned a quick mountain getaway."
+        ]
+    },
+    {
+        "word": "staycation",
+        "ipa": "/steɪˈkeɪʃn/",
+        "meaning": "kỳ nghỉ tại chỗ (nghỉ tại nhà/thành phố mình)",
+        "examples": [
+            "We enjoyed a relaxing staycation at a local hotel.",
+            "A staycation saves travel time and flight expenses."
+        ]
+    },
+    {
+        "word": "safe travels",
+        "ipa": "/seɪf ˈtrævlz/",
+        "meaning": "chúc chuyến đi an toàn",
+        "examples": [
+            "Safe travels on your flight to London!",
+            "We wished them safe travels before they left."
+        ]
+    }
+]

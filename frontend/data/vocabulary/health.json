@@ -1,0 +1,2098 @@
+[
+    {
+        "word": "headache",
+        "ipa": "/ˈhedeɪk/",
+        "meaning": "đau đầu",
+        "examples": [
+            "I have a terrible headache today.",
+            "Take some rest if you have a headache."
+        ]
+    },
+    {
+        "word": "fever",
+        "ipa": "/ˈfiːvər/",
+        "meaning": "sốt",
+        "examples": [
+            "She stayed home because she had a high fever.",
+            "Drink plenty of water when you have a fever."
+        ]
+    },
+    {
+        "word": "cough",
+        "ipa": "/kɒf/",
+        "meaning": "ho",
+        "examples": [
+            "He has a dry cough that won't go away.",
+            "Cover your mouth when you cough."
+        ]
+    },
+    {
+        "word": "sore throat",
+        "ipa": "/sɔːr θrəʊt/",
+        "meaning": "đau họng",
+        "examples": [
+            "Drinking warm tea helps soothe a sore throat.",
+            "I woke up with a sore throat this morning."
+        ]
+    },
+    {
+        "word": "runny nose",
+        "ipa": "/ˈrʌni nəʊz/",
+        "meaning": "sổ mũi",
+        "examples": [
+            "He has a runny nose due to his cold.",
+            "Keep tissues handy if you have a runny nose."
+        ]
+    },
+    {
+        "word": "toothache",
+        "ipa": "/ˈtuːθeɪk/",
+        "meaning": "đau răng",
+        "examples": [
+            "I need to see a dentist for my toothache.",
+            "Eating sweets made his toothache worse."
+        ]
+    },
+    {
+        "word": "stomachache",
+        "ipa": "/ˈstʌmək-eɪk/",
+        "meaning": "đau bụng",
+        "examples": [
+            "Eating too fast gave her a stomachache.",
+            "Lie down if you feel a severe stomachache."
+        ]
+    },
+    {
+        "word": "backache",
+        "ipa": "/ˈbækeɪk/",
+        "meaning": "đau lưng",
+        "examples": [
+            "Sitting all day causes a backache.",
+            "He does stretching exercises to ease his backache."
+        ]
+    },
+    {
+        "word": "dizzy",
+        "ipa": "/ˈdɪzi/",
+        "meaning": "chóng mặt",
+        "examples": [
+            "I felt dizzy after standing up too quickly.",
+            "Sit down immediately if you feel dizzy."
+        ]
+    },
+    {
+        "word": "nausea",
+        "ipa": "/ˈnɔːziə/",
+        "meaning": "buồn nôn",
+        "examples": [
+            "Motion sickness often causes nausea.",
+            "Ginger tea can help relieve nausea."
+        ]
+    },
+    {
+        "word": "fatigue",
+        "ipa": "/fəˈtiːɡ/",
+        "meaning": "mệt mỏi, kiệt sức",
+        "examples": [
+            "Lack of sleep leads to chronic fatigue.",
+            "She felt intense fatigue after the long workout."
+        ]
+    },
+    {
+        "word": "allergy",
+        "ipa": "/ˈælədʒi/",
+        "meaning": "dị ứng",
+        "examples": [
+            "He has a pollen allergy in the spring.",
+            "Tell the doctor if you have a peanut allergy."
+        ]
+    },
+    {
+        "word": "allergic",
+        "ipa": "/əˈlɜːdʒɪk/",
+        "meaning": "bị dị ứng",
+        "examples": ["I am allergic to seafood.", "She is allergic to cat fur."]
+    },
+    {
+        "word": "sneeze",
+        "ipa": "/sniːz/",
+        "meaning": "hắt hơi",
+        "examples": [
+            "Dust makes me sneeze repeatedly.",
+            "Bless you when someone sneezes!"
+        ]
+    },
+    {
+        "word": "insomnia",
+        "ipa": "/ɪnˈsɒmniə/",
+        "meaning": "mất ngủ",
+        "examples": [
+            "Stress can be a primary cause of insomnia.",
+            "She suffers from insomnia almost every night."
+        ]
+    },
+    {
+        "word": "flu",
+        "ipa": "/fluː/",
+        "meaning": "cúm",
+        "examples": [
+            "Get a flu shot before the winter starts.",
+            "He caught the flu and stayed in bed."
+        ]
+    },
+    {
+        "word": "cold",
+        "ipa": "/kəʊld/",
+        "meaning": "cảm lạnh",
+        "examples": [
+            "Drink warm water when you catch a cold.",
+            "She has a mild cold this week."
+        ]
+    },
+    {
+        "word": "infection",
+        "ipa": "/ɪnˈfekʃn/",
+        "meaning": "sự nhiễm trùng",
+        "examples": [
+            "Clean the wound to prevent an infection.",
+            "Antibiotics are used to treat bacterial infections."
+        ]
+    },
+    {
+        "word": "virus",
+        "ipa": "/ˈvaɪrəs/",
+        "meaning": "vi-rút",
+        "examples": [
+            "Wash your hands to protect against viruses.",
+            "The common cold is caused by a virus."
+        ]
+    },
+    {
+        "word": "bacteria",
+        "ipa": "/bækˈtɪəriə/",
+        "meaning": "vi khuẩn",
+        "examples": [
+            "Soap kills harmful bacteria on hands.",
+            "Not all bacteria are bad for your body."
+        ]
+    },
+    {
+        "word": "blood pressure",
+        "ipa": "/blʌd ˈpreʃər/",
+        "meaning": "huyết áp",
+        "examples": [
+            "Exercise helps lower high blood pressure.",
+            "Check your blood pressure regularly."
+        ]
+    },
+    {
+        "word": "heart rate",
+        "ipa": "/hɑːt reɪt/",
+        "meaning": "nhịp tim",
+        "examples": [
+            "Running increases your heart rate.",
+            "A normal resting heart rate is around 70 bpm."
+        ]
+    },
+    {
+        "word": "diabetes",
+        "ipa": "/ˌdaɪəˈbiːtiːz/",
+        "meaning": "bệnh tiểu đường",
+        "examples": [
+            "Limiting sugar intake helps manage diabetes.",
+            "He was diagnosed with diabetes last year."
+        ]
+    },
+    {
+        "word": "asthma",
+        "ipa": "/ˈæsmə/",
+        "meaning": "bệnh hen suyễn",
+        "examples": [
+            "He carries an inhaler because he has asthma.",
+            "Cold air can trigger an asthma attack."
+        ]
+    },
+    {
+        "word": "crampt",
+        "word": "cramp",
+        "ipa": "/kræmp/",
+        "meaning": "chuột rút",
+        "examples": [
+            "He got a muscle cramp while swimming.",
+            "Stretch your legs to avoid getting a cramp."
+        ]
+    },
+    {
+        "word": "swelling",
+        "ipa": "/ˈswelɪŋ/",
+        "meaning": "sự sưng tấy",
+        "examples": [
+            "Apply ice to reduce the swelling.",
+            "The swelling on his ankle went down."
+        ]
+    },
+    {
+        "word": "bruise",
+        "ipa": "/bruːz/",
+        "meaning": "vết bầm tím",
+        "examples": [
+            "She got a big bruise on her leg after falling.",
+            "The bruise slowly faded away."
+        ]
+    },
+    {
+        "word": "cut",
+        "ipa": "/kʌt/",
+        "meaning": "vết cắt, vết thương",
+        "examples": [
+            "Put a bandage on that small cut.",
+            "He got a minor cut while chopping food."
+        ]
+    },
+    {
+        "word": "burn",
+        "ipa": "/bɜːn/",
+        "meaning": "vết bỏng",
+        "examples": [
+            "Run cool water over the mild burn.",
+            "Be careful not to burn your hands on the stove."
+        ]
+    },
+    {
+        "word": "wound",
+        "ipa": "/wuːnd/",
+        "meaning": "vết thương sâu",
+        "examples": [
+            "The doctor disinfected the open wound.",
+            "It took weeks for the wound to heal completely."
+        ]
+    },
+    {
+        "word": "scratched",
+        "word": "scratch",
+        "ipa": "/skrætʃ/",
+        "meaning": "vết trầy xước",
+        "examples": [
+            "The cat gave him a minor scratch.",
+            "Clean the scratch with soap and water."
+        ]
+    },
+    {
+        "word": "sprain",
+        "ipa": "/spreɪn/",
+        "meaning": "bong gân",
+        "examples": [
+            "He sprained his wrist playing basketball.",
+            "Rest your foot if you have an ankle sprain."
+        ]
+    },
+    {
+        "word": "fracture",
+        "ipa": "/ˈfræktʃər/",
+        "meaning": "rạn/gãy xương",
+        "examples": [
+            "The X-ray showed a bone fracture.",
+            "It takes months to recover from a leg fracture."
+        ]
+    },
+    {
+        "word": "bleed",
+        "ipa": "/bliːd/",
+        "meaning": "chảy máu",
+        "examples": [
+            "Press firmly on the wound to stop it from bleeding.",
+            "His nose started to bleed suddenly."
+        ]
+    },
+    {
+        "word": "faint",
+        "ipa": "/feɪnt/",
+        "meaning": "ngất xỉu",
+        "examples": [
+            "She felt weak and nearly fainted.",
+            "Standing in the heat caused him to faint."
+        ]
+    },
+    {
+        "word": "vomit",
+        "ipa": "/ˈvɒmɪt/",
+        "meaning": "nôn mửa",
+        "examples": [
+            "Food poisoning made him vomit.",
+            "Drink clear fluids after vomiting."
+        ]
+    },
+    {
+        "word": "diarrhea",
+        "ipa": "/ˌdaɪəˈriːə/",
+        "meaning": "tiêu chảy",
+        "examples": [
+            "Contaminated water can cause diarrhea.",
+            "Drink electrolytes to recover from diarrhea."
+        ]
+    },
+    {
+        "word": "constipation",
+        "ipa": "/ˌkɒnstɪˈpeɪʃn/",
+        "meaning": "táo bón",
+        "examples": [
+            "Eating fiber prevents constipation.",
+            "Drink more water to relieve constipation."
+        ]
+    },
+    {
+        "word": "indigestion",
+        "ipa": "/ˌɪndɪˈdʒestʃən/",
+        "meaning": "khó tiêu",
+        "examples": [
+            "Eating late at night causes indigestion.",
+            "Take an antacid to ease indigestion."
+        ]
+    },
+    {
+        "word": "dehydration",
+        "ipa": "/ˌdiːhaɪˈdreɪʃn/",
+        "meaning": "sự mất nước",
+        "examples": [
+            "Severe dehydration requires medical attention.",
+            "Drink fluids to prevent dehydration on hot days."
+        ]
+    },
+    {
+        "word": "hydrated",
+        "ipa": "/haɪˈdreɪtɪd/",
+        "meaning": "đủ nước",
+        "examples": [
+            "Stay hydrated during long workouts.",
+            "Water keeps your skin healthy and hydrated."
+        ]
+    },
+    {
+        "word": "obesity",
+        "ipa": "/əʊˈbiːsəti/",
+        "meaning": "bệnh béo phì",
+        "examples": [
+            "A healthy diet prevents obesity.",
+            "Obesity increases the risk of heart disease."
+        ]
+    },
+    {
+        "word": "overweight",
+        "ipa": "/ˌəʊvəˈweɪt/",
+        "meaning": "thừa cân",
+        "examples": [
+            "He became overweight from eating junk food.",
+            "Regular exercise helps if you are overweight."
+        ]
+    },
+    {
+        "word": "underweight",
+        "ipa": "/ˌʌndəˈweɪt/",
+        "meaning": "thiếu cân",
+        "examples": [
+            "She eats nutritious food because she is underweight.",
+            "Being severely underweight affects your immune system."
+        ]
+    },
+    {
+        "word": "prescription",
+        "ipa": "/prɪˈskrɪpʃn/",
+        "meaning": "đơn thuốc",
+        "examples": [
+            "The doctor gave me a prescription for antibiotics.",
+            "Get your prescription filled at the pharmacy."
+        ]
+    },
+    {
+        "word": "medicine",
+        "ipa": "/ˈmedsn/",
+        "meaning": "thuốc",
+        "examples": [
+            "Take your medicine after meals.",
+            "Keep all medicine out of reach of children."
+        ]
+    },
+    {
+        "word": "pill",
+        "ipa": "/pɪl/",
+        "meaning": "viên thuốc",
+        "examples": [
+            "Swallow the pill with a glass of water.",
+            "I take a vitamin pill every morning."
+        ]
+    },
+    {
+        "word": "tablet",
+        "ipa": "/ˈtæblət/",
+        "meaning": "viên nén",
+        "examples": [
+            "Take two tablets every six hours.",
+            "Dissolve the tablet in warm water."
+        ]
+    },
+    {
+        "word": "capsule",
+        "ipa": "/ˈkæpsjuːl/",
+        "meaning": "viên nhộng",
+        "examples": [
+            "Do not break the capsule open.",
+            "She swallowed the antibiotic capsule."
+        ]
+    },
+    {
+        "word": "painkiller",
+        "ipa": "/ˈpeɪnkɪlər/",
+        "meaning": "thuốc giảm đau",
+        "examples": [
+            "A painkiller helped relieve my headache.",
+            "Don't take too many painkillers."
+        ]
+    },
+    {
+        "word": "antibiotic",
+        "ipa": "/ˌæntibaɪˈɒtɪk/",
+        "meaning": "thuốc kháng sinh",
+        "examples": [
+            "Finish the full course of your antibiotics.",
+            "Antibiotics kill bacterial infections."
+        ]
+    },
+    {
+        "word": "ointment",
+        "ipa": "/ˈɔɪntmənt/",
+        "meaning": "thuốc mỡ",
+        "examples": [
+            "Apply the ointment directly to the skin rash.",
+            "This soothing ointment speeds up healing."
+        ]
+    },
+    {
+        "word": "syrup",
+        "ipa": "/ˈsɪrəp/",
+        "meaning": "thuốc si-rô",
+        "examples": [
+            "The doctor gave the child cough syrup.",
+            "Take one spoonful of syrup twice a day."
+        ]
+    },
+    {
+        "word": "bandage",
+        "ipa": "/ˈbændɪdʒ/",
+        "meaning": "băng cá nhân, băng gạc",
+        "examples": [
+            "Wrap a clean bandage around the injury.",
+            "Change the bandage daily to keep it clean."
+        ]
+    },
+    {
+        "word": "plaster",
+        "ipa": "/ˈplɑːstər/",
+        "meaning": "băng dán cá nhân",
+        "examples": [
+            "Put a plaster on the small cut on your finger.",
+            "Do you have a spare plaster?"
+        ]
+    },
+    {
+        "word": "first-aid kit",
+        "ipa": "/ˌfɜːst ˈeɪd kɪt/",
+        "meaning": "hộp sơ cứu",
+        "examples": [
+            "Every home should have a first-aid kit.",
+            "Keep a first-aid kit in your car."
+        ]
+    },
+    {
+        "word": "thermometer",
+        "ipa": "/θəˈmɒmɪtər/",
+        "meaning": "nhiệt kế",
+        "examples": [
+            "Use a thermometer to measure your body temperature.",
+            "The thermometer reads 38 degrees Celsius."
+        ]
+    },
+    {
+        "word": "injection",
+        "ipa": "/ɪnˈdʒekʃn/",
+        "meaning": "mũi tiêm",
+        "examples": [
+            "The nurse gave him a pain-relieving injection.",
+            "Some vaccines are given by injection."
+        ]
+    },
+    {
+        "word": "vaccine",
+        "ipa": "/ˈvæksiːn/",
+        "meaning": "vắc-xin",
+        "examples": [
+            "Vaccines protect us against dangerous diseases.",
+            "Get your annual flu vaccine early."
+        ]
+    },
+    {
+        "word": "vaccinate",
+        "ipa": "/ˈvæksɪneɪt/",
+        "meaning": "tiêm vắc-xin",
+        "examples": [
+            "It is important to vaccinate children on time.",
+            "She was vaccinated against measles."
+        ]
+    },
+    {
+        "word": "side effect",
+        "ipa": "/ˈsaɪd ɪfekt/",
+        "meaning": "tác dụng phụ",
+        "examples": [
+            "Drowsiness is a common side effect of this drug.",
+            "Read the label to check for potential side effects."
+        ]
+    },
+    {
+        "word": "dose",
+        "ipa": "/dəʊs/",
+        "meaning": "liều lượng thuốc",
+        "examples": [
+            "Never exceed the recommended dose.",
+            "Take a single dose of medicine before bed."
+        ]
+    },
+    {
+        "word": "dosage",
+        "ipa": "/ˈdəʊsɪdʒ/",
+        "meaning": "liều dùng",
+        "examples": [
+            "Follow the doctor's instructions for the correct dosage.",
+            "Children require a smaller dosage than adults."
+        ]
+    },
+    {
+        "word": "pharmacy",
+        "ipa": "/ˈfɑːməsi/",
+        "meaning": "hiệu thuốc",
+        "examples": [
+            "I bought this cough syrup at the pharmacy.",
+            "Where is the nearest 24-hour pharmacy?"
+        ]
+    },
+    {
+        "word": "pharmacist",
+        "ipa": "/ˈfɑːməsɪst/",
+        "meaning": "dược sĩ",
+        "examples": [
+            "The pharmacist explained how to take the pills.",
+            "Ask the pharmacist for non-prescription advice."
+        ]
+    },
+    {
+        "word": "hospital",
+        "ipa": "/ˈhɒspɪtl/",
+        "meaning": "bệnh viện",
+        "examples": [
+            "He was rushed to the hospital after the accident.",
+            "She works at a children's hospital."
+        ]
+    },
+    {
+        "word": "clinic",
+        "ipa": "/ˈklɪnɪk/",
+        "meaning": "phòng khám",
+        "examples": [
+            "I made an appointment at the dental clinic.",
+            "The local health clinic is open daily."
+        ]
+    },
+    {
+        "word": "doctor",
+        "ipa": "/ˈdɒktər/",
+        "meaning": "bác sĩ",
+        "examples": [
+            "Consult a doctor if your symptoms persist.",
+            "The doctor examined the patient carefully."
+        ]
+    },
+    {
+        "word": "nurse",
+        "ipa": "/nɜːs/",
+        "meaning": "y tá",
+        "examples": [
+            "The nurse checked my blood pressure.",
+            "Nurses work long hours to care for patients."
+        ]
+    },
+    {
+        "word": "patient",
+        "ipa": "/ˈpeɪʃnt/",
+        "meaning": "bệnh nhân",
+        "examples": [
+            "The doctor spent thirty minutes with each patient.",
+            "Patients must rest after surgery."
+        ]
+    },
+    {
+        "word": "surgeon",
+        "ipa": "/ˈsɜːdʒən/",
+        "meaning": "bác sĩ phẫu thuật",
+        "examples": [
+            "A skilled surgeon performed the heart operation.",
+            "The surgeon answered all our questions."
+        ]
+    },
+    {
+        "word": "dentist",
+        "ipa": "/ˈdentɪst/",
+        "meaning": "nha sĩ",
+        "examples": [
+            "Visit the dentist twice a year for a checkup.",
+            "The dentist cleaned my teeth."
+        ]
+    },
+    {
+        "word": "therapist",
+        "ipa": "/ˈθerəpɪst/",
+        "meaning": "bác sĩ trị liệu",
+        "examples": [
+            "She sees a physical therapist for her knee injury.",
+            "The therapist helped him recover his speech."
+        ]
+    },
+    {
+        "word": "paramedic",
+        "ipa": "/ˌpærəˈmedɪk/",
+        "meaning": "nhân viên cấp cứu",
+        "examples": [
+            "Paramedics arrived quickly at the scene.",
+            "Paramedics performed CPR on the victim."
+        ]
+    },
+    {
+        "word": "ambulance",
+        "ipa": "/ˈæmbjələns/",
+        "meaning": "xe cấp cứu",
+        "examples": [
+            "Call an ambulance immediately in an emergency!",
+            "The ambulance siren sounded in the street."
+        ]
+    },
+    {
+        "word": "emergency room",
+        "ipa": "/ɪˈmɜːdʒənsi ruːm/",
+        "meaning": "phòng cấp cứu",
+        "examples": [
+            "He was taken straight to the emergency room.",
+            "The emergency room is busy tonight."
+        ]
+    },
+    {
+        "word": "checkup",
+        "ipa": "/ˈtʃek-ʌp/",
+        "meaning": "cuộc kiểm tra sức khỏe tổng quát",
+        "examples": [
+            "I go for a medical checkup every year.",
+            "The doctor gave her a routine checkup."
+        ]
+    },
+    {
+        "word": "diagnosis",
+        "ipa": "/ˌdaɪəɡˈnəʊsɪs/",
+        "meaning": "sự chẩn đoán",
+        "examples": [
+            "Early diagnosis increases the chances of recovery.",
+            "The doctor confirmed the diagnosis after testing."
+        ]
+    },
+    {
+        "word": "diagnose",
+        "ipa": "/ˈdaɪəɡnəʊz/",
+        "meaning": "chẩn đoán",
+        "examples": [
+            "She was diagnosed with a rare condition.",
+            "Doctors use X-rays to diagnose fractures."
+        ]
+    },
+    {
+        "word": "treatment",
+        "ipa": "/ˈtriːtmənt/",
+        "meaning": "phương pháp điều trị",
+        "examples": [
+            "This disease responds well to medical treatment.",
+            "He receives ongoing treatment for back pain."
+        ]
+    },
+    {
+        "word": "treat",
+        "ipa": "/triːt/",
+        "meaning": "điều trị, chữa trị",
+        "examples": [
+            "Antibiotics are used to treat bacterial infections.",
+            "Doctors treated his injuries immediately."
+        ]
+    },
+    {
+        "word": "cure",
+        "ipa": "/kjʊər/",
+        "meaning": "chữa khỏi / phương thuốc chữa khỏi",
+        "examples": [
+            "Scientists are searching for a cure for cancer.",
+            "Rest and liquids help cure a mild cold."
+        ]
+    },
+    {
+        "word": "heal",
+        "ipa": "/hiːl/",
+        "meaning": "lành lại (vết thương)",
+        "examples": [
+            "The cut on my arm is starting to heal.",
+            "Proper care helps wounds heal faster."
+        ]
+    },
+    {
+        "word": "recover",
+        "ipa": "/rɪˈkʌvər/",
+        "meaning": "hồi phục",
+        "examples": [
+            "It took him two weeks to recover from the flu.",
+            "She is recovering well after the surgery."
+        ]
+    },
+    {
+        "word": "recovery",
+        "ipa": "/rɪˈkʌvəri/",
+        "meaning": "sự hồi phục",
+        "examples": [
+            "We wish you a speedy recovery!",
+            "Physical therapy aids in motor recovery."
+        ]
+    },
+    {
+        "word": "surgery",
+        "ipa": "/ˈsɜːdʒəri/",
+        "meaning": "ca phẫu thuật",
+        "examples": [
+            "He underwent knee surgery last Monday.",
+            "The surgery was completely successful."
+        ]
+    },
+    {
+        "word": "operation",
+        "ipa": "/ˌɒpəˈreɪʃn/",
+        "meaning": "ca mổ, phẫu thuật",
+        "examples": [
+            "The operation lasted four hours.",
+            "She was nervous before her eye operation."
+        ]
+    },
+    {
+        "word": "examination",
+        "ipa": "/ɪɡˌzæmɪˈneɪʃn/",
+        "meaning": "sự thăm khám",
+        "examples": [
+            "A thorough physical examination is required.",
+            "The doctor performed a quick eye examination."
+        ]
+    },
+    {
+        "word": "examine",
+        "ipa": "/ɪɡˈzæmɪn/",
+        "meaning": "thăm khám, kiểm tra",
+        "examples": [
+            "The physician examined his throat carefully.",
+            "Let the doctor examine your injury."
+        ]
+    },
+    {
+        "word": "symptom",
+        "ipa": "/ˈsɪmptəm/",
+        "meaning": "triệu chứng",
+        "examples": [
+            "A high fever is a common symptom of flu.",
+            "Report any new symptoms to your doctor."
+        ]
+    },
+    {
+        "word": "disease",
+        "ipa": "/dɪˈziːz/",
+        "meaning": "bệnh tật",
+        "examples": [
+            "Vaccines prevent many dangerous diseases.",
+            "Heart disease is a leading health issue."
+        ]
+    },
+    {
+        "word": "illness",
+        "ipa": "/ˈɪlnəs/",
+        "meaning": "căn bệnh, sự ốm đau",
+        "examples": [
+            "She missed school due to a sudden illness.",
+            "Eating healthy reduces the risk of illness."
+        ]
+    },
+    {
+        "word": "sick",
+        "ipa": "/sɪk/",
+        "meaning": "ốm, bệnh",
+        "examples": [
+            "I felt sick and stayed home yesterday.",
+            "Call in sick if you have a fever."
+        ]
+    },
+    {
+        "word": "unwell",
+        "ipa": "/ʌnˈwel/",
+        "meaning": "không khỏe",
+        "examples": [
+            "She went home early because she felt unwell.",
+            "Please stay in bed if you are unwell."
+        ]
+    },
+    {
+        "word": "healthy",
+        "ipa": "/ˈhelθi/",
+        "meaning": "khỏe mạnh",
+        "examples": [
+            "Eating fruits keeps your body healthy.",
+            "He maintains a healthy lifestyle."
+        ]
+    },
+    {
+        "word": "unhealthy",
+        "ipa": "/ʌnˈhelθi/",
+        "meaning": "không lành mạnh, không khỏe",
+        "examples": [
+            "Fast food daily is an unhealthy habit.",
+            "Smoking causes severe unhealthy conditions."
+        ]
+    },
+    {
+        "word": "fit",
+        "ipa": "/fɪt/",
+        "meaning": "vừa vặn, cân đối, khỏe mạnh",
+        "examples": [
+            "Working out daily keeps him fit.",
+            "She runs to stay physically fit."
+        ]
+    },
+    {
+        "word": "fitness",
+        "ipa": "/ˈfɪtnəs/",
+        "meaning": "sự rèn luyện thể lực",
+        "examples": [
+            "He joined a gym to improve his fitness.",
+            "Fitness requires consistency and good nutrition."
+        ]
+    },
+    {
+        "word": "exercise",
+        "ipa": "/ˈeksəsaɪz/",
+        "meaning": "tập thể dục",
+        "examples": [
+            "Exercise for 30 minutes every day.",
+            "Regular exercise strengthens your heart."
+        ]
+    },
+    {
+        "word": "workout",
+        "ipa": "/ˈwɜːkaʊt/",
+        "meaning": "buổi tập luyện",
+        "examples": [
+            "I do a intense cardio workout in the morning.",
+            "Drink water after your workout."
+        ]
+    },
+    {
+        "word": "gym",
+        "ipa": "/dʒɪm/",
+        "meaning": "phòng tập thể hình",
+        "examples": [
+            "He goes to the gym three times a week.",
+            "The gym has modern fitness equipment."
+        ]
+    },
+    {
+        "word": "jogging",
+        "ipa": "/ˈdʒɒɡɪŋ/",
+        "meaning": "chạy bộ thư giãn",
+        "examples": [
+            "I go jogging in the park every morning.",
+            "Jogging is a great way to stay healthy."
+        ]
+    },
+    {
+        "word": "running",
+        "ipa": "/ˈrʌnɪŋ/",
+        "meaning": "chạy bộ",
+        "examples": [
+            "Running helps burn calories fast.",
+            "Wear comfortable shoes for running."
+        ]
+    },
+    {
+        "word": "swimming",
+        "ipa": "/ˈswɪmɪŋ/",
+        "meaning": "bơi lội",
+        "examples": [
+            "Swimming works out all muscle groups.",
+            "We go swimming in the pool on weekends."
+        ]
+    },
+    {
+        "word": "cycling",
+        "ipa": "/ˈsaɪklɪŋ/",
+        "meaning": "đi xe đạp",
+        "examples": [
+            "Cycling builds leg strength effectively.",
+            "She loves cycling around the lake."
+        ]
+    },
+    {
+        "word": "yoga",
+        "ipa": "/ˈjəʊɡə/",
+        "meaning": "tập yoga",
+        "examples": [
+            "Yoga improves flexibility and reduces stress.",
+            "I attend a yoga class twice a week."
+        ]
+    },
+    {
+        "word": "meditation",
+        "ipa": "/ˌmedɪˈteɪʃn/",
+        "meaning": "thiền định",
+        "examples": [
+            "Daily meditation calms your mind.",
+            "She practices meditation every evening."
+        ]
+    },
+    {
+        "word": "stretching",
+        "ipa": "/ˈstretʃɪŋ/",
+        "meaning": "vươn vai, giãn cơ",
+        "examples": [
+            "Do some stretching before running.",
+            "Stretching prevents muscle stiffness."
+        ]
+    },
+    {
+        "word": "warm-up",
+        "ipa": "/ˈwɔːm ʌp/",
+        "meaning": "khởi động",
+        "examples": [
+            "A proper warm-up prevents athletic injuries.",
+            "Always warm up before lifting weights."
+        ]
+    },
+    {
+        "word": "cool-down",
+        "ipa": "/ˈkuːl daʊn/",
+        "meaning": "thả lỏng sau khi tập",
+        "examples": [
+            "Walk for five minutes as a cool-down.",
+            "Cooling down slowly lowers your heart rate."
+        ]
+    },
+    {
+        "word": "muscle",
+        "ipa": "/ˈmʌsl/",
+        "meaning": "cơ bắp",
+        "examples": [
+            "Lifting weights builds arm muscles.",
+            "His muscles felt sore after the workout."
+        ]
+    },
+    {
+        "word": "bone",
+        "ipa": "/bəʊn/",
+        "meaning": "xương",
+        "examples": [
+            "Calcium is necessary for strong bones.",
+            "He broke a bone in his arm during the fall."
+        ]
+    },
+    {
+        "word": "joint",
+        "ipa": "/dʒɔɪnt/",
+        "meaning": "khớp xương",
+        "examples": [
+            "Glucosamine helps relieve joint pain.",
+            "Aging can cause stiff joints."
+        ]
+    },
+    {
+        "word": "skin",
+        "ipa": "/skɪn/",
+        "meaning": "làn da",
+        "examples": [
+            "Drink water to keep your skin clear.",
+            "Apply sunscreen to protect your skin."
+        ]
+    },
+    {
+        "word": "blood",
+        "ipa": "/blʌd/",
+        "meaning": "máu",
+        "examples": [
+            "Donate blood to help save lives.",
+            "The nurse drew blood for testing."
+        ]
+    },
+    {
+        "word": "brain",
+        "ipa": "/breɪn/",
+        "meaning": "bộ não",
+        "examples": [
+            "Sleep is essential for brain health.",
+            "Puzzles keep your brain active."
+        ]
+    },
+    {
+        "word": "heart",
+        "ipa": "/hɑːt/",
+        "meaning": "trái tim",
+        "examples": [
+            "Cardio exercises strengthen your heart.",
+            "A healthy diet protects your heart."
+        ]
+    },
+    {
+        "word": "lung",
+        "ipa": "/lʌŋ/",
+        "meaning": "lá phổi",
+        "examples": [
+            "Smoking damages your lungs severely.",
+            "Take a deep breath to fill your lungs."
+        ]
+    },
+    {
+        "word": "stomach",
+        "ipa": "/ˈstʌmək/",
+        "meaning": "dạ dày, bụng",
+        "examples": [
+            "An empty stomach can cause discomfort.",
+            "Digestive juices are produced in the stomach."
+        ]
+    },
+    {
+        "word": "liver",
+        "ipa": "/ˈlɪvər/",
+        "meaning": "gan",
+        "examples": [
+            "The liver filters toxins from your body.",
+            "Excessive alcohol harms the liver."
+        ]
+    },
+    {
+        "word": "kidney",
+        "ipa": "/ˈkɪdni/",
+        "meaning": "quả thận",
+        "examples": [
+            "Water is vital for kidney function.",
+            "Kidney stones cause intense pain."
+        ]
+    },
+    {
+        "word": "immune system",
+        "ipa": "/ɪˈmjuːn ˈsɪstəm/",
+        "meaning": "hệ miễn dịch",
+        "examples": [
+            "Vitamin C boosts your immune system.",
+            "A strong immune system fights off diseases."
+        ]
+    },
+    {
+        "word": "immunity",
+        "ipa": "/ɪˈmjuːnəti/",
+        "meaning": "khả năng miễn dịch",
+        "examples": [
+            "Vaccines help build long-term immunity.",
+            "Lack of sleep weakens your body's immunity."
+        ]
+    },
+    {
+        "word": "hygiene",
+        "ipa": "/ˈhaɪdʒiːn/",
+        "meaning": "vệ sinh cá nhân",
+        "examples": [
+            "Good personal hygiene prevents illness.",
+            "Wash your hands to maintain hygiene."
+        ]
+    },
+    {
+        "word": "sanitizer",
+        "ipa": "/ˈsænɪtaɪzər/",
+        "meaning": "dung dịch sát khuẩn",
+        "examples": [
+            "Use hand sanitizer when soap isn't available.",
+            "Carry a bottle of sanitizer in your bag."
+        ]
+    },
+    {
+        "word": "disinfect",
+        "ipa": "/ˌdɪsɪnˈfekt/",
+        "meaning": "khử trùng",
+        "examples": [
+            "Disinfect surfaces regularly to kill germs.",
+            "Clean and disinfect the wound thoroughly."
+        ]
+    },
+    {
+        "word": "germ",
+        "ipa": "/dʒɜːm/",
+        "meaning": "mầm bệnh, vi trùng",
+        "examples": [
+            "Washing hands removes germs.",
+            "Germs spread easily in crowded spaces."
+        ]
+    },
+    {
+        "word": "contagious",
+        "ipa": "/kənˈteɪdʒəs/",
+        "meaning": "dễ lây lan",
+        "examples": [
+            "The flu is highly contagious.",
+            "Stay home if you have a contagious infection."
+        ]
+    },
+    {
+        "word": "quarantine",
+        "ipa": "/ˈkwɒrəntiːn/",
+        "meaning": "sự cách ly",
+        "examples": [
+            "Travelers were placed in quarantine.",
+            "Stay in quarantine until you test negative."
+        ]
+    },
+    {
+        "word": "outbreak",
+        "ipa": "/ˈaʊtbreɪk/",
+        "meaning": "sự bùng phát dịch bệnh",
+        "examples": [
+            "An outbreak of measles occurred in the town.",
+            "Authorities contained the disease outbreak."
+        ]
+    },
+    {
+        "word": "epidemic",
+        "ipa": "/ˌepɪˈdemɪk/",
+        "meaning": "bệnh dịch, dịch bệnh",
+        "examples": [
+            "Health workers fought against the epidemic.",
+            "Obesity has reached epidemic levels in some areas."
+        ]
+    },
+    {
+        "word": "pandemic",
+        "ipa": "/pænˈdemɪk/",
+        "meaning": "đại dịch toàn cầu",
+        "examples": [
+            "The pandemic affected global travel.",
+            "Precautionary measures were taken during the pandemic."
+        ]
+    },
+    {
+        "word": "mental health",
+        "ipa": "/ˈmentl helθ/",
+        "meaning": "sức khỏe tinh thần",
+        "examples": [
+            "Take care of your mental health daily.",
+            "Meditation is great for mental health."
+        ]
+    },
+    {
+        "word": "stress",
+        "ipa": "/stres/",
+        "meaning": "sự căng thẳng, áp lực",
+        "examples": [
+            "High stress levels impair sleep quality.",
+            "Find healthy ways to manage stress."
+        ]
+    },
+    {
+        "word": "anxiety",
+        "ipa": "/æŋˈzaɪəti/",
+        "meaning": "sự lo âu, trăn trở",
+        "examples": [
+            "Deep breathing helps reduce anxiety.",
+            "She experiences social anxiety in large groups."
+        ]
+    },
+    {
+        "word": "depression",
+        "ipa": "/dɪˈpreʃn/",
+        "meaning": "bệnh trầm cảm",
+        "examples": [
+            "Therapy is effective in treating depression.",
+            "Do not suffer from depression in silence."
+        ]
+    },
+    {
+        "word": "well-being",
+        "ipa": "/ˌwel ˈbiːɪŋ/",
+        "meaning": "trạng thái hạnh phúc và khỏe mạnh",
+        "examples": [
+            "Exercise promotes overall physical well-being.",
+            "A good work-life balance enhances well-being."
+        ]
+    },
+    {
+        "word": "rest",
+        "ipa": "/rest/",
+        "meaning": "sự nghỉ ngơi",
+        "examples": [
+            "Get plenty of rest when you feel sick.",
+            "Rest allows your muscles to recover."
+        ]
+    },
+    {
+        "word": "sleep",
+        "ipa": "/sliːp/",
+        "meaning": "giấc ngủ",
+        "examples": [
+            "Adults need 7 to 8 hours of sleep.",
+            "Good sleep improves focus and mood."
+        ]
+    },
+    {
+        "word": "nap",
+        "ipa": "/næp/",
+        "meaning": "giấc ngủ ngắn",
+        "examples": [
+            "A 20-minute power nap boosts energy.",
+            "He takes a short nap after lunch."
+        ]
+    },
+    {
+        "word": "diet",
+        "ipa": "/ˈdaɪət/",
+        "meaning": "chế độ ăn kiêng, ăn uống",
+        "examples": [
+            "Follow a balanced diet for long-term health.",
+            "She went on a low-sugar diet."
+        ]
+    },
+    {
+        "word": "nutrition",
+        "ipa": "/njuːˈtrɪʃn/",
+        "meaning": "dinh dưỡng",
+        "examples": [
+            "Proper nutrition is key to peak performance.",
+            "Fresh food provides better nutrition than processed snacks."
+        ]
+    },
+    {
+        "word": "calories",
+        "ipa": "/ˈkæləriz/",
+        "meaning": "lượng calo",
+        "examples": [
+            "Burn calories by going for a walk.",
+            "Check the calories on the food label."
+        ]
+    },
+    {
+        "word": "supplements",
+        "ipa": "/ˈsʌplɪmənts/",
+        "meaning": "thực phẩm bổ sung",
+        "examples": [
+            "He takes daily vitamin D supplements.",
+            "Supplements should not replace real meals."
+        ]
+    },
+    {
+        "word": "detox",
+        "ipa": "/ˈdiːtɒks/",
+        "meaning": "thải độc cơ thể",
+        "examples": [
+            "Drinking green tea helps your body detox.",
+            "She started a three-day juice detox."
+        ]
+    },
+    {
+        "word": "stamina",
+        "ipa": "/ˈstæmɪnə/",
+        "meaning": "sức bền, thể lực",
+        "examples": [
+            "Cardio workouts build physical stamina.",
+            "It takes stamina to run a marathon."
+        ]
+    },
+    {
+        "word": "endurance",
+        "ipa": "/ɪnˈdjʊərəns/",
+        "meaning": "sự chịu đựng, độ bền",
+        "examples": [
+            "Long-distance cycling improves endurance.",
+            "She tested her endurance during the hike."
+        ]
+    },
+    {
+        "word": "strength",
+        "ipa": "/streŋθ/",
+        "meaning": "sức mạnh, sức khỏe",
+        "examples": [
+            "Resistance training builds muscle strength.",
+            "Eat protein to regain your strength."
+        ]
+    },
+    {
+        "word": "flexibility",
+        "ipa": "/ˌfleksəˈbɪləti/",
+        "meaning": "sự dẻo dai, linh hoạt",
+        "examples": [
+            "Yoga enhances body flexibility.",
+            "Stretching daily maintains joint flexibility."
+        ]
+    },
+    {
+        "word": "balance",
+        "ipa": "/ˈbæləns/",
+        "meaning": "sự thăng bằng / sự cân bằng",
+        "examples": [
+            "Core exercises improve your balance.",
+            "Maintain a good balance between work and rest."
+        ]
+    },
+    {
+        "word": "posture",
+        "ipa": "/ˈpɒstʃər/",
+        "meaning": "tư thế (ngồi, đứng)",
+        "examples": [
+            "Good posture prevents back pain.",
+            "Sit up straight to keep a healthy posture."
+        ]
+    },
+    {
+        "word": "lifestyle",
+        "ipa": "/ˈlaɪfstaɪl/",
+        "meaning": "lối sống",
+        "examples": [
+            "Adopt an active and healthy lifestyle.",
+            "A sedentary lifestyle increases disease risks."
+        ]
+    },
+    {
+        "word": "sedentary",
+        "ipa": "/ˈsedntri/",
+        "meaning": "thụ động, ngồi nhiều",
+        "examples": [
+            "Avoid a sedentary lifestyle by taking walks.",
+            "Desk jobs can lead to a sedentary routine."
+        ]
+    },
+    {
+        "word": "habit",
+        "ipa": "/ˈhæbɪt/",
+        "meaning": "thói quen",
+        "examples": [
+            "Brossing your teeth twice daily is a good habit.",
+            "Smoking is a harmful habit to quit."
+        ]
+    },
+    {
+        "word": "quit",
+        "ipa": "/kwɪt/",
+        "meaning": "từ bỏ (thói quen)",
+        "examples": [
+            "He decided to quit smoking for good.",
+            "Quit eating junk food late at night."
+        ]
+    },
+    {
+        "word": "addiction",
+        "ipa": "/əˈdɪkʃn/",
+        "meaning": "sự nghiện ngập",
+        "examples": [
+            "Sugar addiction is a common problem.",
+            "He sought help to overcome his alcohol addiction."
+        ]
+    },
+    {
+        "word": "overcome",
+        "ipa": "/ˌəʊvəˈkʌm/",
+        "meaning": "vượt qua (bệnh tật/khó khăn)",
+        "examples": [
+            "She overcame her illness through proper care.",
+            "Positive thinking helps overcome stress."
+        ]
+    },
+    {
+        "word": "prevent",
+        "ipa": "/prɪˈvent/",
+        "meaning": "phòng ngừa, ngăn chặn",
+        "examples": [
+            "Washing hands prevents the spread of germs.",
+            "A good diet helps prevent chronic diseases."
+        ]
+    },
+    {
+        "word": "prevention",
+        "ipa": "/prɪˈvenʃn/",
+        "meaning": "sự phòng bệnh",
+        "examples": [
+            "Prevention is better than cure.",
+            "Health education plays a big role in disease prevention."
+        ]
+    },
+    {
+        "word": "protect",
+        "ipa": "/prəˈtekt/",
+        "meaning": "bảo vệ",
+        "examples": [
+            "Wear a helmet to protect your head.",
+            "Sunscreen protects skin from ultraviolet rays."
+        ]
+    },
+    {
+        "word": "boost",
+        "ipa": "/buːst/",
+        "meaning": "tăng cường, đẩy mạnh",
+        "examples": [
+            "Citrus fruits boost your energy levels.",
+            "Exercise helps boost your mood."
+        ]
+    },
+    {
+        "word": "maintain",
+        "ipa": "/meɪnˈteɪn/",
+        "meaning": "duy trì",
+        "examples": [
+            "Drink water to maintain healthy skin.",
+            "Maintain a steady routine for good sleep."
+        ]
+    },
+    {
+        "word": "improve",
+        "ipa": "/ɪmˈpruːv/",
+        "meaning": "cải thiện",
+        "examples": [
+            "Cardio exercises improve heart function.",
+            "Eat well to improve your health."
+        ]
+    },
+    {
+        "word": "reduce",
+        "ipa": "/ɪmˈpruːv/",
+        "meaning": "giảm bớt",
+        "examples": [
+            "Reduce your salt intake to lower blood pressure.",
+            "Meditation helps reduce mental stress."
+        ]
+    },
+    {
+        "word": "relieve",
+        "ipa": "/rɪˈliːv/",
+        "meaning": "làm dịu, xoa dịu (cơn đau)",
+        "examples": [
+            "Take an aspirin to relieve pain.",
+            "A warm bath relieves muscle tension."
+        ]
+    },
+    {
+        "word": "prescribe",
+        "ipa": "/prɪˈskraɪb/",
+        "meaning": "kê đơn thuốc",
+        "examples": [
+            "The doctor prescribed pain medication.",
+            "Only take drugs prescribed by a physician."
+        ]
+    },
+    {
+        "word": "consult",
+        "ipa": "/kənˈsʌlt/",
+        "meaning": "hỏi ý kiến, tham vấn bác sĩ",
+        "examples": [
+            "Consult a doctor before starting a new diet.",
+            "She consulted a specialist regarding her knee."
+        ]
+    },
+    {
+        "word": "incurable",
+        "ipa": "/ɪnˈkjʊərəbl/",
+        "meaning": "không thể chữa khỏi",
+        "examples": [
+            "Some rare genetic diseases are incurable.",
+            "Medical research aims to treat incurable conditions."
+        ]
+    },
+    {
+        "word": "chronic",
+        "ipa": "/ˈkrɒnɪk/",
+        "meaning": "mãn tính",
+        "examples": [
+            "He suffers from chronic back pain.",
+            "Diabetes is a common chronic condition."
+        ]
+    },
+    {
+        "word": "acute",
+        "ipa": "/əˈkjuːt/",
+        "meaning": "cấp tính, nhức nhối",
+        "examples": [
+            "He experienced acute pain in his chest.",
+            "An acute infection requires immediate treatment."
+        ]
+    },
+    {
+        "word": "mild",
+        "ipa": "/maɪld/",
+        "meaning": "nhẹ (triệu chứng, bệnh)",
+        "examples": [
+            "She has a mild cold and a slight fever.",
+            "The side effects were very mild."
+        ]
+    },
+    {
+        "word": "severe",
+        "ipa": "/sɪˈvɪər/",
+        "meaning": "trầm trọng, nặng",
+        "examples": [
+            "He suffered a severe allergic reaction.",
+            "Seek emergency care for severe chest pain."
+        ]
+    },
+    {
+        "word": "painful",
+        "ipa": "/ˈpeɪnfl/",
+        "meaning": "đau đớn",
+        "examples": [
+            "Swallowing was extremely painful for her.",
+            "The ankle injury was quite painful."
+        ]
+    },
+    {
+        "word": "painless",
+        "ipa": "/ˈpeɪnləs/",
+        "meaning": "không đau",
+        "examples": [
+            "The laser procedure was fast and painless.",
+            "Most routine blood tests are relatively painless."
+        ]
+    },
+    {
+        "word": "rash",
+        "ipa": "/ræʃ/",
+        "meaning": "phát ban",
+        "examples": [
+            "Poison ivy causes a red itchy rash.",
+            "Apply cream to soothe the skin rash."
+        ]
+    },
+    {
+        "word": "itchy",
+        "ipa": "/ˈɪtʃi/",
+        "meaning": "ngứa ngáy",
+        "examples": [
+            "Insect bites leave itchy red spots.",
+            "My eyes get dry and itchy during spring."
+        ]
+    },
+    {
+        "word": "scratch",
+        "ipa": "/skrætʃ/",
+        "meaning": "gãi (ngứa)",
+        "examples": [
+            "Try not to scratch mosquito bites.",
+            "Scratching your skin can cause an infection."
+        ]
+    },
+    {
+        "word": "bandage",
+        "ipa": "/ˈbændɪdʒ/",
+        "meaning": "băng bó",
+        "examples": [
+            "The nurse bandaged his cut leg.",
+            "Keep the injury clean and bandaged."
+        ]
+    },
+    {
+        "word": "disinfectant",
+        "ipa": "/ˌdɪsɪnˈfektənt/",
+        "meaning": "chất khử trùng",
+        "examples": [
+            "Clean hospital floors with a strong disinfectant.",
+            "Apply disinfectant before patching a cut."
+        ]
+    },
+    {
+        "word": "cotton pad",
+        "ipa": "/ˈkɒtn pæd/",
+        "meaning": "bông tẩy trang, bông y tế",
+        "examples": [
+            "Use a soft cotton pad to apply antiseptic.",
+            "Gently clean the skin with a cotton pad."
+        ]
+    },
+    {
+        "word": "antiseptic",
+        "ipa": "/ˌæntɪˈseptɪk/",
+        "meaning": "thuốc sát trùng",
+        "examples": [
+            "Put antiseptic cream on the open cut.",
+            "Antiseptics kill harmful microbes on skin."
+        ]
+    },
+    {
+        "word": "wheelchair",
+        "ipa": "/ˈwiːltʃeər/",
+        "meaning": "xe lăn",
+        "examples": [
+            "He used a wheelchair after breaking his leg.",
+            "The clinic provides ramps for wheelchairs."
+        ]
+    },
+    {
+        "word": "crutches",
+        "ipa": "/ˈkrʌtʃɪz/",
+        "meaning": "đôi nạng",
+        "examples": [
+            "She walked on crutches for a month.",
+            "Using crutches takes physical effort."
+        ]
+    },
+    {
+        "word": "stretcher",
+        "ipa": "/ˈstretʃər/",
+        "meaning": "cái cáng thương",
+        "examples": [
+            "Paramedics carried the patient on a stretcher.",
+            "The injured player left on a stretcher."
+        ]
+    },
+    {
+        "word": "X-ray",
+        "ipa": "/ˈeks reɪ/",
+        "meaning": "chụp X-quang",
+        "examples": [
+            "The doctor ordered an X-ray of his chest.",
+            "X-rays help check for broken bones."
+        ]
+    },
+    {
+        "word": "ultrasound",
+        "ipa": "/ˈʌltrəsaʊnd/",
+        "meaning": "siêu âm",
+        "examples": [
+            "An ultrasound scan showed a healthy baby.",
+            "The doctor performed an abdominal ultrasound."
+        ]
+    },
+    {
+        "word": "blood test",
+        "ipa": "/blʌd test/",
+        "meaning": "xét nghiệm máu",
+        "examples": [
+            "A routine blood test measures cholesterol.",
+            "Fast overnight before your morning blood test."
+        ]
+    },
+    {
+        "word": "cholesterol",
+        "ipa": "/kəˈlestərɒl/",
+        "meaning": "cholesterol (mỡ máu)",
+        "examples": [
+            "Avoid fried foods to lower bad cholesterol.",
+            "High cholesterol increases heart risks."
+        ]
+    },
+    {
+        "word": "calorie burn",
+        "ipa": "/ˈkæləri bɜːn/",
+        "meaning": "sự đốt cháy calo",
+        "examples": [
+            "Running maximizes calorie burn during workouts.",
+            "Track your daily calorie burn with a smartwatch."
+        ]
+    },
+    {
+        "word": "heart attack",
+        "ipa": "/hɑːt əˈtæk/",
+        "meaning": "cơn đau tim",
+        "examples": [
+            "Recognize the early signs of a heart attack.",
+            "Emergency treatment is critical during a heart attack."
+        ]
+    },
+    {
+        "word": "stroke",
+        "ipa": "/strəʊk/",
+        "meaning": "cơn đột quỵ",
+        "examples": [
+            "High blood pressure increases the risk of a stroke.",
+            "Act FAST if someone shows signs of a stroke."
+        ]
+    },
+    {
+        "word": "cancer",
+        "ipa": "/ˈkænsər/",
+        "meaning": "bệnh ung thư",
+        "examples": [
+            "Early detection helps treat many forms of cancer.",
+            "Avoiding smoking reduces lung cancer risk."
+        ]
+    },
+    {
+        "word": "tumor",
+        "ipa": "/ˈtjuːmər/",
+        "meaning": "khối u",
+        "examples": [
+            "Biopsy results showed the tumor was benign.",
+            "Surgeons removed the small brain tumor."
+        ]
+    },
+    {
+        "word": "paralyzed",
+        "ipa": "/ˈpærəlaɪzd/",
+        "meaning": "bị liệt",
+        "examples": [
+            "His legs were paralyzed after the accident.",
+            "Physical therapy helped the paralyzed muscles move."
+        ]
+    },
+    {
+        "word": "numb",
+        "ipa": "/nʌm/",
+        "meaning": "tê dại, mất cảm giác",
+        "examples": [
+            "My fingers went numb in the freezing cold.",
+            "The dentist made my mouth feel completely numb."
+        ]
+    },
+    {
+        "word": "tingling",
+        "ipa": "/ˈtɪŋɡlɪŋ/",
+        "meaning": "cảm giác châm châm, tê tê",
+        "examples": [
+            "He felt a tingling sensation in his foot.",
+            "Poor circulation causes tingling in toes."
+        ]
+    },
+    {
+        "word": "pulse",
+        "ipa": "/pʌls/",
+        "meaning": "mạch đập",
+        "examples": [
+            "The nurse placed two fingers on his wrist to check his pulse.",
+            "His pulse was fast after sprinting."
+        ]
+    },
+    {
+        "word": "respiration",
+        "ipa": "/ˌrespəˈreɪʃn/",
+        "meaning": "sự hô hấp",
+        "examples": [
+            "Deep respiration relaxes your nervous system.",
+            "The doctor monitored the patient's respiration rate."
+        ]
+    },
+    {
+        "word": "inhale",
+        "ipa": "/ɪnˈheɪl/",
+        "meaning": "hít vào",
+        "examples": [
+            "Inhale deeply through your nose.",
+            "Do not inhale toxic chemical fumes."
+        ]
+    },
+    {
+        "word": "exhale",
+        "ipa": "/eksˈheɪl/",
+        "meaning": "thở ra",
+        "examples": [
+            "Exhale slowly through your mouth during yoga.",
+            "Inhale confidence and exhale your stress."
+        ]
+    },
+    {
+        "word": "sweat",
+        "ipa": "/swet/",
+        "meaning": "mồ hôi / đổ mồ hôi",
+        "examples": [
+            "Sweat cools down your body temperature.",
+            "I sweat a lot during summer workouts."
+        ]
+    },
+    {
+        "word": "shiver",
+        "ipa": "/ˈʃɪvər/",
+        "meaning": "run rẩy (vì lạnh hoặc sốt)",
+        "examples": [
+            "He started to shiver in the freezing cold.",
+            "A high fever made her shiver uncontrollably."
+        ]
+    },
+    {
+        "word": "chills",
+        "ipa": "/tʃɪlz/",
+        "meaning": "cảm giác ớn lạnh",
+        "examples": [
+            "Fever is often accompanied by body chills.",
+            "Drink warm fluids if you experience chills."
+        ]
+    },
+    {
+        "word": "decongestant",
+        "ipa": "/ˌdiːkənˈdʒestənt/",
+        "meaning": "thuốc thông mũi",
+        "examples": [
+            "Take a decongestant to unblock a nose.",
+            "The nasal decongestant spray brought fast relief."
+        ]
+    },
+    {
+        "word": "antacid",
+        "ipa": "/æntˈæsɪd/",
+        "meaning": "thuốc trung hòa axit dạ dày",
+        "examples": [
+            "An antacid relieves heartburn quickly.",
+            "Chew an antacid tablet after spicy meals."
+        ]
+    },
+    {
+        "word": "laxative",
+        "ipa": "/ˈlæksətɪv/",
+        "meaning": "thuốc nhuận tràng",
+        "examples": [
+            "A mild laxative treats temporary constipation.",
+            "Do not rely on laxatives regularly."
+        ]
+    },
+    {
+        "word": "sedative",
+        "ipa": "/ˈsedətɪv/",
+        "meaning": "thuốc an thần",
+        "examples": [
+            "The doctor prescribed a mild sedative for rest.",
+            "Sedatives calm severe anxiety before surgery."
+        ]
+    },
+    {
+        "word": "medicate",
+        "ipa": "/ˈmedɪkeɪt/",
+        "meaning": "dùng thuốc điều trị",
+        "examples": [
+            "Do not self-medicate without professional advice.",
+            "Patients are medicated according to doctor orders."
+        ]
+    },
+    {
+        "word": "sanitary",
+        "ipa": "/ˈsænətəri/",
+        "meaning": "sạch sẽ, hợp vệ sinh",
+        "examples": [
+            "Keep medical tools in sanitary conditions.",
+            "Ensure food preparation is clean and sanitary."
+        ]
+    },
+    {
+        "word": "outpatient",
+        "ipa": "/ˈaʊtpeɪʃnt/",
+        "meaning": "bệnh nhân ngoại trú",
+        "examples": [
+            "The minor procedure was done on an outpatient basis.",
+            "Outpatients return home on the same day."
+        ]
+    },
+    {
+        "word": "inpatient",
+        "ipa": "/ˈɪnpeɪʃnt/",
+        "meaning": "bệnh nhân nội trú",
+        "examples": [
+            "Inpatients stay in the hospital overnight.",
+            "The hospital provides 24-hour care for inpatients."
+        ]
+    },
+    {
+        "word": "ward",
+        "ipa": "/wɔːd/",
+        "meaning": "phòng bệnh, khoa bệnh",
+        "examples": [
+            "She was transferred to the maternity ward.",
+            "Visitors are allowed in the ward until 8 p.m."
+        ]
+    },
+    {
+        "word": "intensive care",
+        "ipa": "/ɪnˈtensɪv keər/",
+        "meaning": "chăm sóc tích cực (ICU)",
+        "examples": [
+            "The critically ill patient was moved to intensive care.",
+            "Intensive care units monitor patients around the clock."
+        ]
+    },
+    {
+        "word": "vital signs",
+        "ipa": "/ˈvaɪtl saɪnz/",
+        "meaning": "chỉ số sinh tồn",
+        "examples": [
+            "Nurses check vital signs every two hours.",
+            "Body temperature and pulse are key vital signs."
+        ]
+    },
+    {
+        "word": "first aid",
+        "ipa": "/ˌfɜːst ˈeɪd/",
+        "meaning": "sơ cứu",
+        "examples": [
+            "Learning first aid helps you handle emergencies.",
+            "Administer basic first aid before the ambulance arrives."
+        ]
+    },
+    {
+        "word": "CPR",
+        "ipa": "/ˌsiː piː ˈɑːr/",
+        "meaning": "hồi sức tim phổi",
+        "examples": [
+            "Perform CPR if the victim stops breathing.",
+            "She took a certified CPR training course."
+        ]
+    },
+    {
+        "word": "life expectancy",
+        "ipa": "/ˈlaɪf ɪkspektənsi/",
+        "meaning": "tuổi thọ trung bình",
+        "examples": [
+            "Better healthcare increases overall life expectancy.",
+            "Healthy habits contribute to a longer life expectancy."
+        ]
+    },
+    {
+        "word": "burnout",
+        "ipa": "/ˈbɜːnaʊt/",
+        "meaning": "sự kiệt sức do làm việc quá độ",
+        "examples": [
+            "Overworking can easily lead to job burnout.",
+            "Take regular vacations to prevent mental burnout."
+        ]
+    },
+    {
+        "word": "hydration",
+        "ipa": "/haɪˈdreɪʃn/",
+        "meaning": "sự nạp nước, sự giữ nước",
+        "examples": [
+            "Proper hydration improves athletic performance.",
+            "Maintain hydration by drinking water throughout the day."
+        ]
+    },
+    {
+        "word": "rehab",
+        "ipa": "/ˈriːhæb/",
+        "meaning": "sự cai nghiện / sự phục hồi chức năng",
+        "examples": [
+            "He spent three months in rehab for alcohol addiction.",
+            "Physical rehab helps patients walk again after stroke."
+        ]
+    },
+    {
+        "word": "rehabilitation",
+        "ipa": "/ˌriːhəˌbɪlɪˈteɪʃn/",
+        "meaning": "quá trình phục hồi chức năng",
+        "examples": [
+            "Knee surgery is followed by months of rehabilitation.",
+            "Rehabilitation centers assist in sports recovery."
+        ]
+    },
+    {
+        "word": "relapse",
+        "ipa": "/rɪˈlæps/",
+        "meaning": "sự tái phát bệnh",
+        "examples": [
+            "Take precautions to avoid a disease relapse.",
+            "He suffered a mild relapse after stopping his medication."
+        ]
+    },
+    {
+        "word": "remission",
+        "ipa": "/rɪˈmɪʃn/",
+        "meaning": "sự thuyên giảm bệnh",
+        "examples": [
+            "Her cancer has been in complete remission for three years.",
+            "Doctors aim to put chronic illnesses into remission."
+        ]
+    },
+    {
+        "word": "well-nourished",
+        "ipa": "/ˌwel ˈnʌrɪʃt/",
+        "meaning": "được nuôi dưỡng đầy đủ",
+        "examples": [
+            "A well-nourished body resists infections effectively.",
+            "Children need nutritious food to stay well-nourished."
+        ]
+    },
+    {
+        "word": "malnutrition",
+        "ipa": "/ˌmælnjuːˈtrɪʃn/",
+        "meaning": "sự suy dinh dưỡng",
+        "examples": [
+            "Malnutrition affects millions of children in poor regions.",
+            "Lack of vitamins causes severe malnutrition."
+        ]
+    },
+    {
+        "word": "deficiency",
+        "ipa": "/dɪˈfɪʃnsi/",
+        "meaning": "sự thiếu hụt (chất/vitamin)",
+        "examples": [
+            "Iron deficiency causes feeling tired and weak.",
+            "Take supplements to correct a vitamin deficiency."
+        ]
+    },
+    {
+        "word": "toxic",
+        "ipa": "/ˈtɒksɪk/",
+        "meaning": "độc hại",
+        "examples": [
+            "Do not swallow toxic chemical liquids.",
+            "The liver neutralizes toxic substances in food."
+        ]
+    },
+    {
+        "word": "detoxification",
+        "ipa": "/diːˌtɒksɪfɪˈkeɪʃn/",
+        "meaning": "quá trình giải độc",
+        "examples": [
+            "The kidneys play a crucial role in detoxification.",
+            "Natural juices support your body's detoxification."
+        ]
+    },
+    {
+        "word": "saliva",
+        "ipa": "/səˈlaɪvə/",
+        "meaning": "nước bọt",
+        "examples": [
+            "Saliva helps break down food in your mouth.",
+            "Enzymes in saliva begin digestion."
+        ]
+    },
+    {
+        "word": "perspiration",
+        "ipa": "/ˌpɜːspəˈreɪʃn/",
+        "meaning": "mồ hôi (từ trang trọng)",
+        "examples": [
+            "Heavy perspiration occurs during intense exercise.",
+            "Perspiration helps regulate your internal heat."
+        ]
+    },
+    {
+        "word": "tear",
+        "ipa": "/tɪər/",
+        "meaning": "nước mắt",
+        "examples": [
+            "Tears keep your eyes moist and clean.",
+            "Onion fumes cause tears to stream down your cheeks."
+        ]
+    },
+    {
+        "word": "contagion",
+        "ipa": "/kənˈteɪdʒən/",
+        "meaning": "sự lây bệnh",
+        "examples": [
+            "Wearing masks reduces the risk of contagion.",
+            "Wash hands to stop the contagion of cold viruses."
+        ]
+    },
+    {
+        "word": "wellness",
+        "ipa": "/ˈwelnəs/",
+        "meaning": "sức khỏe toàn diện",
+        "examples": [
+            "She attends a weekend wellness retreat.",
+            "Corporate wellness programs encourage healthy living."
+        ]
+    }
+]

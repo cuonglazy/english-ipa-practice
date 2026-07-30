@@ -1,0 +1,1955 @@
+[
+    {
+        "word": "school",
+        "ipa": "/skuːl/",
+        "meaning": "trường học",
+        "examples": [
+            "Children go to school every weekday.",
+            "Our school has a big playground."
+        ]
+    },
+    {
+        "word": "university",
+        "ipa": "/ˌjuːnɪˈvɜːsəti/",
+        "meaning": "trường đại học",
+        "examples": [
+            "She wants to study medicine at university.",
+            "The university campus is very beautiful."
+        ]
+    },
+    {
+        "word": "college",
+        "ipa": "/ˈkɒlɪdʒ/",
+        "meaning": "trường cao đẳng / đại học",
+        "examples": [
+            "He applies to a local community college.",
+            "She graduated from college last year."
+        ]
+    },
+    {
+        "word": "high school",
+        "ipa": "/haɪ skuːl/",
+        "meaning": "trường trung học phổ thông",
+        "examples": [
+            "High school students prepare for final exams.",
+            "We met when we were in high school."
+        ]
+    },
+    {
+        "word": "middle school",
+        "ipa": "/ˈmɪdl skuːl/",
+        "meaning": "trường trung học cơ sở",
+        "examples": [
+            "My younger brother attends middle school.",
+            "Middle school usually lasts three to four years."
+        ]
+    },
+    {
+        "word": "primary school",
+        "ipa": "/ˈpraɪməri skuːl/",
+        "meaning": "trường tiểu học",
+        "examples": [
+            "Kids learn basic math in primary school.",
+            "Her daughter is starting primary school this fall."
+        ]
+    },
+    {
+        "word": "kindergarten",
+        "ipa": "/ˈkɪndəɡɑːtn/",
+        "meaning": "trường mầm non",
+        "examples": [
+            "The children play games in kindergarten.",
+            "She works as a kindergarten teacher."
+        ]
+    },
+    {
+        "word": "classroom",
+        "ipa": "/ˈklɑːsruːm/",
+        "meaning": "lớp học",
+        "examples": [
+            "The students sat quietly in the classroom.",
+            "Our classroom is equipped with a projector."
+        ]
+    },
+    {
+        "word": "library",
+        "ipa": "/ˈlaɪbrəri/",
+        "meaning": "thư viện",
+        "examples": [
+            "I often borrow books from the library.",
+            "Silence must be maintained in the library."
+        ]
+    },
+    {
+        "word": "laboratory",
+        "ipa": "/ləˈbɒrətri/",
+        "meaning": "phòng thí nghiệm",
+        "examples": [
+            "Students conduct chemistry experiments in the laboratory.",
+            "Wear safety goggles in the science laboratory."
+        ]
+    },
+    {
+        "word": "cafeteria",
+        "ipa": "/ˌkæfəˈtɪəriə/",
+        "meaning": "nhà ăn trường học",
+        "examples": [
+            "We eat lunch together in the school cafeteria.",
+            "The cafeteria offers a variety of fresh meals."
+        ]
+    },
+    {
+        "word": "playground",
+        "ipa": "/ˈpleɪɡraʊnd/",
+        "meaning": "sân chơi",
+        "examples": [
+            "Children run around the playground during break time.",
+            "The school built a new soccer field on the playground."
+        ]
+    },
+    {
+        "word": "principal",
+        "ipa": "/ˈprɪnsəpl/",
+        "meaning": "hiệu trưởng",
+        "examples": [
+            "The principal gave a speech at the opening ceremony.",
+            "Students respect our school principal."
+        ]
+    },
+    {
+        "word": "teacher",
+        "ipa": "/ˈtiːtʃər/",
+        "meaning": "giáo viên",
+        "examples": [
+            "The teacher explains the lesson clearly.",
+            "Our English teacher is very patient."
+        ]
+    },
+    {
+        "word": "professor",
+        "ipa": "/prəˈfesər/",
+        "meaning": "giáo sư",
+        "examples": [
+            "The history professor gave a fascinating lecture.",
+            "He asked his professor for research guidance."
+        ]
+    },
+    {
+        "word": "student",
+        "ipa": "/ˈstjuːdnt/",
+        "meaning": "học sinh / sinh viên",
+        "examples": [
+            "Every student must complete the assignment.",
+            "She is a dedicated medical student."
+        ]
+    },
+    {
+        "word": "classmate",
+        "ipa": "/ˈklɑːsmeɪt/",
+        "meaning": "bạn cùng lớp",
+        "examples": [
+            "I study for exams with my classmates.",
+            "She helped her classmate solve the math problem."
+        ]
+    },
+    {
+        "word": "tutor",
+        "ipa": "/ˈtjuːtər/",
+        "meaning": "gia sư",
+        "examples": [
+            "His parents hired a tutor to help with math.",
+            "She works as a private English tutor."
+        ]
+    },
+    {
+        "word": "subject",
+        "ipa": "/ˈsʌbdʒɪkt/",
+        "meaning": "môn học",
+        "examples": [
+            "What is your favorite school subject?",
+            "Mathematics is an important core subject."
+        ]
+    },
+    {
+        "word": "mathematics",
+        "ipa": "/ˌmæθəˈmætɪks/",
+        "meaning": "môn toán học",
+        "examples": [
+            "Mathematics requires logical thinking and practice.",
+            "She excels at advanced mathematics."
+        ]
+    },
+    {
+        "word": "science",
+        "ipa": "/ˈsaɪəns/",
+        "meaning": "khoa học",
+        "examples": [
+            "Science helps us understand the natural world.",
+            "We learned about gravity in science class."
+        ]
+    },
+    {
+        "word": "physics",
+        "ipa": "/ˈfɪzɪks/",
+        "meaning": "vật lý",
+        "examples": [
+            "Physics studies matter and energy.",
+            "He finds physics concepts challenging but interesting."
+        ]
+    },
+    {
+        "word": "chemistry",
+        "ipa": "/ˈkemɪstri/",
+        "meaning": "hóa học",
+        "examples": [
+            "We do experiments in our chemistry class.",
+            "Chemistry involves learning chemical formulas."
+        ]
+    },
+    {
+        "word": "biology",
+        "ipa": "/baɪˈɒlədʒi/",
+        "meaning": "sinh học",
+        "examples": [
+            "Biology is the study of living organisms.",
+            "She examined plant cells in biology class."
+        ]
+    },
+    {
+        "word": "history",
+        "ipa": "/ˈhɪstri/",
+        "meaning": "lịch sử",
+        "examples": [
+            "Learning history teaches us about past events.",
+            "He reads books about ancient history."
+        ]
+    },
+    {
+        "word": "geography",
+        "ipa": "/dʒiˈɒɡrəfi/",
+        "meaning": "địa lý",
+        "examples": [
+            "Geography lessons teach us about countries and maps.",
+            "She drew a map for her geography project."
+        ]
+    },
+    {
+        "word": "literature",
+        "ipa": "/ˈlɪtrətʃər/",
+        "meaning": "văn học",
+        "examples": [
+            "We read classic novels in literature class.",
+            "Literature inspires deep reflection."
+        ]
+    },
+    {
+        "word": "art",
+        "ipa": "/ɑːt/",
+        "meaning": "mỹ thuật",
+        "examples": [
+            "Students draw and paint in art class.",
+            "She loves expressing her ideas through art."
+        ]
+    },
+    {
+        "word": "music",
+        "ipa": "/ˈmjuːzɪk/",
+        "meaning": "âm nhạc",
+        "examples": [
+            "They learn to read notes in music class.",
+            "Music education boosts creativity."
+        ]
+    },
+    {
+        "word": "physical education",
+        "ipa": "/ˈfɪzɪkl ˌedʒuˈkeɪʃn/",
+        "meaning": "môn giáo dục thể chất",
+        "examples": [
+            "Students play basketball during physical education.",
+            "Physical education helps kids stay active."
+        ]
+    },
+    {
+        "word": "lesson",
+        "ipa": "/ˈlesn/",
+        "meaning": "bài học",
+        "examples": [
+            "Pay attention during the English lesson.",
+            "The teacher prepared an engaging lesson."
+        ]
+    },
+    {
+        "word": "lecture",
+        "ipa": "/ˈlektʃər/",
+        "meaning": "bài giảng đại học",
+        "examples": [
+            "The professor gave a two-hour lecture.",
+            "Students took detailed notes during the lecture."
+        ]
+    },
+    {
+        "word": "homework",
+        "ipa": "/ˈhəʊmwɜːk/",
+        "meaning": "bài tập về nhà",
+        "examples": [
+            "I must finish my math homework tonight.",
+            "The teacher assigned homework for the weekend."
+        ]
+    },
+    {
+        "word": "assignment",
+        "ipa": "/əˈsaɪnmənt/",
+        "meaning": "nhiệm vụ / bài tập được giao",
+        "examples": [
+            "Submit your assignment before Friday.",
+            "She worked late to complete her writing assignment."
+        ]
+    },
+    {
+        "word": "project",
+        "ipa": "/ˈprɒdʒekt/",
+        "meaning": "dự án, đề tài nghiên cứu",
+        "examples": [
+            "We are working on a group science project.",
+            "Her presentation for the history project was excellent."
+        ]
+    },
+    {
+        "word": "essay",
+        "ipa": "/ˈeseɪ/",
+        "meaning": "bài văn, bài luận",
+        "examples": [
+            "Write a 500-word essay on environmental protection.",
+            "He proofread his essay carefully before submitting."
+        ]
+    },
+    {
+        "word": "exam",
+        "ipa": "/ɪɡˈzæm/",
+        "meaning": "kỳ thi",
+        "examples": [
+            "Students review their notes before the final exam.",
+            "She passed the entrance exam with high scores."
+        ]
+    },
+    {
+        "word": "test",
+        "ipa": "/test/",
+        "meaning": "bài kiểm tra",
+        "examples": [
+            "We have a short spelling test every Monday.",
+            "He got a perfect score on his vocabulary test."
+        ]
+    },
+    {
+        "word": "quiz",
+        "ipa": "/kwɪz/",
+        "meaning": "bài kiểm tra ngắn",
+        "examples": [
+            "The teacher gave us a pop quiz this morning.",
+            "I got full marks on the geography quiz."
+        ]
+    },
+    {
+        "word": "grade",
+        "ipa": "/ɡreɪd/",
+        "meaning": "điểm số / lớp học",
+        "examples": [
+            "She received an A grade on her research paper.",
+            "My son is currently in fifth grade."
+        ]
+    },
+    {
+        "word": "mark",
+        "ipa": "/mɑːk/",
+        "meaning": "điểm thi",
+        "examples": [
+            "He worked hard to get good marks in all subjects.",
+            "The teacher corrected tests and gave marks."
+        ]
+    },
+    {
+        "word": "score",
+        "ipa": "/skɔːr/",
+        "meaning": "điểm số",
+        "examples": [
+            "What was your final score on the test?",
+            "She achieved a high score in English."
+        ]
+    },
+    {
+        "word": "degree",
+        "ipa": "/dɪˈɡriː/",
+        "meaning": "bằng cấp đại học",
+        "examples": [
+            "He earned a bachelor's degree in engineering.",
+            "A university degree can broaden your career choices."
+        ]
+    },
+    {
+        "word": "diploma",
+        "ipa": "/dɪˈpləʊmə/",
+        "meaning": "bằng tốt nghiệp / chứng chỉ",
+        "examples": [
+            "She received her high school diploma yesterday.",
+            "He was awarded a diploma in graphic design."
+        ]
+    },
+    {
+        "word": "certificate",
+        "ipa": "/səˈtɪfɪkət/",
+        "meaning": "chứng chỉ",
+        "examples": [
+            "You will receive a certificate after completing the course.",
+            "An English language certificate is required for the job."
+        ]
+    },
+    {
+        "word": "scholarship",
+        "ipa": "/ˈskɒləʃɪp/",
+        "meaning": "học bổng",
+        "examples": [
+            "She won a full scholarship to study abroad.",
+            "Applying for a scholarship requires high academic scores."
+        ]
+    },
+    {
+        "word": "tuition fee",
+        "ipa": "/tjuˈɪʃn fiː/",
+        "meaning": "học phí",
+        "examples": [
+            "The university increased its tuition fee this year.",
+            "Many students work part-time to pay their tuition fee."
+        ]
+    },
+    {
+        "word": "semester",
+        "ipa": "/sɪˈmestər/",
+        "meaning": "học kỳ",
+        "examples": [
+            "The first semester ends in December.",
+            "She is taking four courses this semester."
+        ]
+    },
+    {
+        "word": "term",
+        "ipa": "/tɜːm/",
+        "meaning": "kỳ học",
+        "examples": [
+            "Students have a break at the end of each term.",
+            "The school term begins in September."
+        ]
+    },
+    {
+        "word": "course",
+        "ipa": "/kɔːs/",
+        "meaning": "khóa học",
+        "examples": [
+            "I enrolled in an online programming course.",
+            "The course lasts for three months."
+        ]
+    },
+    {
+        "word": "syllabus",
+        "ipa": "/ˈsɪləbəs/",
+        "meaning": "đề cương môn học",
+        "examples": [
+            "The professor distributed the syllabus on the first day.",
+            "Check the syllabus for exam dates."
+        ]
+    },
+    {
+        "word": "textbook",
+        "ipa": "/ˈtekstbʊk/",
+        "meaning": "sách giáo khoa",
+        "examples": [
+            "Open your textbook to page 45.",
+            "He bought a second-hand math textbook."
+        ]
+    },
+    {
+        "word": "notebook",
+        "ipa": "/ˈnəʊtbʊk/",
+        "meaning": "vở ghi chép",
+        "examples": [
+            "Write important key points in your notebook.",
+            "She bought a new colorful notebook."
+        ]
+    },
+    {
+        "word": "whiteboard",
+        "ipa": "/ˈwaɪtbɔːd/",
+        "meaning": "bảng trắng",
+        "examples": [
+            "The teacher wrote the solution on the whiteboard.",
+            "Please erase the whiteboard after class."
+        ]
+    },
+    {
+        "word": "marker",
+        "ipa": "/ˈmɑːkər/",
+        "meaning": "bút viết bảng",
+        "examples": [
+            "Use a black marker to write on the board.",
+            "The marker ran out of ink."
+        ]
+    },
+    {
+        "word": "chalk",
+        "ipa": "/tʃɔːk/",
+        "meaning": "phấn viết bảng",
+        "examples": [
+            "The teacher used white chalk to draw a diagram.",
+            "Chalk dust covers the desk."
+        ]
+    },
+    {
+        "word": "blackboard",
+        "ipa": "/ˈblækbɔːd/",
+        "meaning": "bảng đen",
+        "examples": [
+            "The teacher wrote homework instructions on the blackboard.",
+            "Look at the blackboard for the daily schedule."
+        ]
+    },
+    {
+        "word": "eraser",
+        "ipa": "/ɪˈreɪzər/",
+        "meaning": "cục tẩy / mút xóa bảng",
+        "examples": [
+            "I need an eraser to fix my drawing mistake.",
+            "Pass me the board eraser, please."
+        ]
+    },
+    {
+        "word": "ruler",
+        "ipa": "/ˈruːlər/",
+        "meaning": "thước kẻ",
+        "examples": [
+            "Use a ruler to draw straight lines.",
+            "A standard ruler is 30 centimeters long."
+        ]
+    },
+    {
+        "word": "calculator",
+        "ipa": "/ˈkælkjuleɪtər/",
+        "meaning": "máy tính cầm tay",
+        "examples": [
+            "Calculators are allowed during the math exam.",
+            "He used a scientific calculator for physics calculations."
+        ]
+    },
+    {
+        "word": "backpack",
+        "ipa": "/ˈbækpæk/",
+        "meaning": "ba lô học sinh",
+        "examples": [
+            "Put your textbooks inside your backpack.",
+            "Her school backpack is heavy with books."
+        ]
+    },
+    {
+        "word": "pencil case",
+        "ipa": "/ˈpensl keɪs/",
+        "meaning": "hộp bút",
+        "examples": [
+            "Keep your pens and pencils inside your pencil case.",
+            "She bought a cute pencil case for school."
+        ]
+    },
+    {
+        "word": "sharpener",
+        "ipa": "/ˈʃɑːpnər/",
+        "meaning": "gọt bút chì",
+        "examples": [
+            "I need a sharpener because my pencil tip broke.",
+            "Keep a pencil sharpener in your pencil case."
+        ]
+    },
+    {
+        "word": "glue",
+        "ipa": "/ɡluː/",
+        "meaning": "keo dán, hồ dán",
+        "examples": [
+            "Use glue to stick the paper onto the poster.",
+            "The teacher handed out glue sticks for the art project."
+        ]
+    },
+    {
+        "word": "scissors",
+        "ipa": "/ˈsɪzəz/",
+        "meaning": "kéo",
+        "examples": [
+            "Cut the paper carefully with round-tip scissors.",
+            "Be cautious when handling sharp scissors."
+        ]
+    },
+    {
+        "word": "uniform",
+        "ipa": "/ˈjuːnɪfɔːm/",
+        "meaning": "đồng phục trường",
+        "examples": [
+            "Students must wear a clean uniform every school day.",
+            "Our school uniform includes a white shirt and dark trousers."
+        ]
+    },
+    {
+        "word": "study",
+        "ipa": "/ˈstʌdi/",
+        "meaning": "học, nghiên cứu",
+        "examples": [
+            "I study English for two hours every day.",
+            "She studies late at night in the library."
+        ]
+    },
+    {
+        "word": "learn",
+        "ipa": "/lɜːn/",
+        "meaning": "học hỏi, tiếp thu",
+        "examples": [
+            "Children learn best through interactive games.",
+            "He wants to learn how to play guitar."
+        ]
+    },
+    {
+        "word": "teach",
+        "ipa": "/tiːtʃ/",
+        "meaning": "giảng dạy",
+        "examples": [
+            "Teachers instruct and teach students valuable knowledge.",
+            "She teaches mathematics at a local high school."
+        ]
+    },
+    {
+        "word": "instruct",
+        "ipa": "/ɪnˈstrʌkt/",
+        "meaning": "hướng dẫn, truyền thụ",
+        "examples": [
+            "The teacher instructed the class to turn to page ten.",
+            "Follow the instructions carefully."
+        ]
+    },
+    {
+        "word": "read",
+        "ipa": "/riːd/",
+        "meaning": "đọc",
+        "examples": [
+            "Reading books improves your vocabulary.",
+            "She reads a chapter before going to sleep."
+        ]
+    },
+    {
+        "word": "write",
+        "ipa": "/raɪt/",
+        "meaning": "viết",
+        "examples": [
+            "Write your answers clearly on the test sheet.",
+            "He is writing a short story."
+        ]
+    },
+    {
+        "word": "listen",
+        "ipa": "/ˈlɪsn/",
+        "meaning": "lắng nghe",
+        "examples": [
+            "Listen carefully to the teacher's instructions.",
+            "She listens to audio files to practice listening."
+        ]
+    },
+    {
+        "word": "speak",
+        "ipa": "/spiːk/",
+        "meaning": "nói",
+        "examples": [
+            "Practice speaking English with your classmates.",
+            "He spoke confidently in front of the audience."
+        ]
+    },
+    {
+        "word": "memorize",
+        "ipa": "/ˈmeməraɪz/",
+        "meaning": "ghi nhớ, học thuộc lòng",
+        "examples": [
+            "Try to memorize ten new vocabulary words daily.",
+            "She memorized the poem for her literature class."
+        ]
+    },
+    {
+        "word": "review",
+        "ipa": "/rɪˈvjuː/",
+        "meaning": "ôn tập",
+        "examples": [
+            "Review your notes regularly to prepare for tests.",
+            "We reviewed key concepts before the final exam."
+        ]
+    },
+    {
+        "word": "revise",
+        "ipa": "/rɪˈvaɪz/",
+        "meaning": "ôn lại bài, sửa lại",
+        "examples": [
+            "It is important to revise before taking an exam.",
+            "She revised her essay to improve its structure."
+        ]
+    },
+    {
+        "word": "concentrate",
+        "ipa": "/ˈkɒnsntreɪt/",
+        "meaning": "tập trung",
+        "examples": [
+            "Turn off your phone so you can concentrate on studying.",
+            "He found it hard to concentrate with noise outside."
+        ]
+    },
+    {
+        "word": "comprehend",
+        "ipa": "/ˌkɒmprɪˈhend/",
+        "meaning": "hiểu thấu đáo",
+        "examples": [
+            "Read slowly to comprehend complex passages.",
+            "She struggled to comprehend the quantum physics theory."
+        ]
+    },
+    {
+        "word": "comprehension",
+        "ipa": "/ˌkɒmprɪˈhenʃn/",
+        "meaning": "sự hiểu, năng lực đọc hiểu",
+        "examples": [
+            "Reading comprehension tests evaluate your understanding.",
+            "The exam includes a listening comprehension part."
+        ]
+    },
+    {
+        "word": "knowledge",
+        "ipa": "/ˈnɒlɪdʒ/",
+        "meaning": "kiến thức",
+        "examples": [
+            "Knowledge is power when used correctly.",
+            "Reading helps you gain broad general knowledge."
+        ]
+    },
+    {
+        "word": "understanding",
+        "ipa": "/ˌʌndəˈstændɪŋ/",
+        "meaning": "sự hiểu biết",
+        "examples": [
+            "A clear understanding of basics is essential.",
+            "He showed a deep understanding of history."
+        ]
+    },
+    {
+        "word": "education",
+        "ipa": "/ˌedʒuˈkeɪʃn/",
+        "meaning": "nền giáo dục / sự học hành",
+        "examples": [
+            "Education creates better employment opportunities.",
+            "Quality education should be accessible to everyone."
+        ]
+    },
+    {
+        "word": "educational",
+        "ipa": "/ˌedʒuˈkeɪʃənl/",
+        "meaning": "mang tính giáo dục",
+        "examples": [
+            "Educational games make learning fun for children.",
+            "We watched an educational documentary about nature."
+        ]
+    },
+    {
+        "word": "literacy",
+        "ipa": "/ˈlɪtərəsi/",
+        "meaning": "trình độ biết đọc biết viết",
+        "examples": [
+            "The adult literacy rate has increased significantly.",
+            "Literacy is fundamental for personal empowerment."
+        ]
+    },
+    {
+        "word": "illiteracy",
+        "ipa": "/ɪˈlɪtərəsi/",
+        "meaning": "nạn mù chữ",
+        "examples": [
+            "Programs were started to eliminate illiteracy in rural areas.",
+            "Illiteracy holds communities back from economic growth."
+        ]
+    },
+    {
+        "word": "illiterate",
+        "ipa": "/ɪˈlɪtərət/",
+        "meaning": "mù chữ",
+        "examples": [
+            "Teaching illiterate adults to read changes their lives.",
+            "The program helps illiterate individuals learn basic math."
+        ]
+    },
+    {
+        "word": "academic",
+        "ipa": "/ˌækəˈdemɪk/",
+        "meaning": "thuộc về học thuật / học tập",
+        "examples": [
+            "She received an award for academic excellence.",
+            "The school year is divided into academic terms."
+        ]
+    },
+    {
+        "word": "curriculum",
+        "ipa": "/kəˈrɪkjələm/",
+        "meaning": "chương trình giảng dạy",
+        "examples": [
+            "The national curriculum includes STEM subjects.",
+            "Schools are updating their computer science curriculum."
+        ]
+    },
+    {
+        "word": "pedagogy",
+        "ipa": "/ˈpedəɡɒdʒi/",
+        "meaning": "phương pháp sư phạm",
+        "examples": [
+            "Modern pedagogy emphasizes student-centered learning.",
+            "Teachers study pedagogy to improve teaching skills."
+        ]
+    },
+    {
+        "word": "discipline",
+        "ipa": "/ˈdɪsəplɪn/",
+        "meaning": "kỷ luật school",
+        "examples": [
+            "School discipline maintains a good learning environment.",
+            "Self-discipline helps students finish tasks on time."
+        ]
+    },
+    {
+        "word": "attendance",
+        "ipa": "/əˈtendəns/",
+        "meaning": "sự điểm danh / chuyên cần",
+        "examples": [
+            "The teacher takes attendance every morning.",
+            "High attendance is required to pass the course."
+        ]
+    },
+    {
+        "word": "absent",
+        "ipa": "/ˈæbsənt/",
+        "meaning": "vắng mặt",
+        "examples": [
+            "He was absent from school due to fever.",
+            "Please inform the teacher if you will be absent."
+        ]
+    },
+    {
+        "word": "present",
+        "ipa": "/ˈpreznt/",
+        "meaning": "có mặt",
+        "examples": [
+            "All students were present for the final presentation.",
+            "Answer 'present' when your name is called."
+        ]
+    },
+    {
+        "word": "punctual",
+        "ipa": "/ˈpʌŋktʃuəl/",
+        "meaning": "đúng giờ",
+        "examples": [
+            "Students should be punctual for all classes.",
+            "Being punctual shows respect for the teacher."
+        ]
+    },
+    {
+        "word": "tardy",
+        "ipa": "/ˈtɑːdi/",
+        "meaning": "đi muộn",
+        "examples": [
+            "Three tardy marks result in a warning.",
+            "He was marked tardy because of heavy traffic."
+        ]
+    },
+    {
+        "word": "suspension",
+        "ipa": "/səˈspenʃn/",
+        "meaning": "sự đình chỉ học",
+        "examples": [
+            "Breaking school rules led to a three-day suspension.",
+            "The principal issued a temporary suspension."
+        ]
+    },
+    {
+        "word": "expulsion",
+        "ipa": "/ɪkˈspʌlʃn/",
+        "meaning": "sự đuổi học",
+        "examples": [
+            "Severe cheating can lead to expulsion from university.",
+            "Expulsion is the ultimate disciplinary action."
+        ]
+    },
+    {
+        "word": "graduate",
+        "ipa": "/ˈɡrædʒueɪt/",
+        "meaning": "tốt nghiệp",
+        "examples": [
+            "She will graduate from high school next month.",
+            "Over 500 students graduated this year."
+        ]
+    },
+    {
+        "word": "graduation",
+        "ipa": "/ˌɡrædʒuˈeɪʃn/",
+        "meaning": "lễ tốt nghiệp",
+        "examples": [
+            "Parents attended the graduation ceremony with pride.",
+            "She wore a cap and gown for graduation."
+        ]
+    },
+    {
+        "word": "alumni",
+        "ipa": "/əˈlʌmnaɪ/",
+        "meaning": "cựu học sinh / sinh viên",
+        "examples": [
+            "The university invited prominent alumni for a reunion.",
+            "An alumni association helps support current students."
+        ]
+    },
+    {
+        "word": "enroll",
+        "ipa": "/ɪnˈrəʊl/",
+        "meaning": "đăng ký học",
+        "examples": [
+            "You can enroll in courses online.",
+            "He enrolled in an advanced Spanish class."
+        ]
+    },
+    {
+        "word": "enrollment",
+        "ipa": "/ɪnˈrəʊlmənt/",
+        "meaning": "sự nhập học / số lượng ghi danh",
+        "examples": [
+            "Student enrollment increased significantly this term.",
+            "Complete your enrollment form before the deadline."
+        ]
+    },
+    {
+        "word": "register",
+        "ipa": "/ˈredʒɪstər/",
+        "meaning": "đăng ký môn học",
+        "examples": [
+            "Register early to secure a place in the class.",
+            "Students register for exams online."
+        ]
+    },
+    {
+        "word": "registration",
+        "ipa": "/ˌredʒɪˈstreɪʃn/",
+        "meaning": "việc đăng ký",
+        "examples": [
+            "The registration deadline is tomorrow afternoon.",
+            "Bring your ID card to the registration desk."
+        ]
+    },
+    {
+        "word": "drop out",
+        "ipa": "/drɒp aʊt/",
+        "meaning": "bỏ học giữa chừng",
+        "examples": [
+            "He decided to drop out of university to start a business.",
+            "Programs were designed to help students not drop out."
+        ]
+    },
+    {
+        "word": "dropout",
+        "ipa": "/ˈdrɒpaʊt/",
+        "meaning": "người bỏ học",
+        "examples": [
+            "Some famous entrepreneurs were college dropouts.",
+            "The school is trying to lower the dropout rate."
+        ]
+    },
+    {
+        "word": "academic year",
+        "ipa": "/ˌækəˈdemɪk jɪər/",
+        "meaning": "năm học",
+        "examples": [
+            "The new academic year starts in autumn.",
+            "She performed well throughout the academic year."
+        ]
+    },
+    {
+        "word": "break",
+        "ipa": "/breɪk/",
+        "meaning": "giờ giải lao / nghỉ hè",
+        "examples": [
+            "Students chat and eat snacks during the 15-minute break.",
+            "Summer break is a great time to travel."
+        ]
+    },
+    {
+        "word": "recess",
+        "ipa": "/rɪˈses/",
+        "meaning": "giờ ra chơi",
+        "examples": [
+            "Children love playing games outdoors at recess.",
+            "The teacher supervised the playground during recess."
+        ]
+    },
+    {
+        "word": "vacation",
+        "ipa": "/vəˈkeɪʃn/",
+        "meaning": "kỳ nghỉ dài",
+        "examples": [
+            "Winter vacation lasts for two weeks.",
+            "We planned a family trip during summer vacation."
+        ]
+    },
+    {
+        "word": "orientation",
+        "ipa": "/ˌɔːriənˈteɪʃn/",
+        "meaning": "buổi định hướng tân sinh viên",
+        "examples": [
+            "Freshmen attend an orientation session before classes begin.",
+            "The orientation program introduces campus resources."
+        ]
+    },
+    {
+        "word": "freshman",
+        "ipa": "/ˈfreʃmən/",
+        "meaning": "sinh viên năm nhất",
+        "examples": [
+            "Freshmen often need time to adapt to university life.",
+            "He is a freshman studying computer science."
+        ]
+    },
+    {
+        "word": "sophomore",
+        "ipa": "/ˈsɒfəmɔːr/",
+        "meaning": "sinh viên năm hai",
+        "examples": [
+            "As a sophomore, she began selecting her major courses.",
+            "Sophomores usually live in campus dormitories."
+        ]
+    },
+    {
+        "word": "junior",
+        "ipa": "/ˈdʒuːniər/",
+        "meaning": "sinh viên năm ba",
+        "examples": [
+            "Junior students start applying for internships.",
+            "He is a junior majoring in business administration."
+        ]
+    },
+    {
+        "word": "senior",
+        "ipa": "/ˈsiːniər/",
+        "meaning": "sinh viên năm cuối",
+        "examples": [
+            "Seniors are busy preparing graduation theses.",
+            "She will start her career after senior year."
+        ]
+    },
+    {
+        "word": "major",
+        "ipa": "/ˈmeɪdʒər/",
+        "meaning": "chuyên ngành chính",
+        "examples": [
+            "Her major is English linguistics.",
+            "He decided to major in economics."
+        ]
+    },
+    {
+        "word": "minor",
+        "ipa": "/ˈmaɪnər/",
+        "meaning": "chuyên ngành phụ",
+        "examples": [
+            "She took a minor in psychology alongside her major.",
+            "A minor allows you to explore an additional field."
+        ]
+    },
+    {
+        "word": "elective",
+        "ipa": "/ɪˈlektɪv/",
+        "meaning": "môn học tự chọn",
+        "examples": [
+            "Students can choose two elective courses this semester.",
+            "Photography is a popular creative elective."
+        ]
+    },
+    {
+        "word": "credit",
+        "ipa": "/ˈkredɪt/",
+        "meaning": "tín chỉ học tập",
+        "examples": [
+            "You need 120 credits to complete the degree.",
+            "This science course is worth four credits."
+        ]
+    },
+    {
+        "word": "prerequisite",
+        "ipa": "/ˌpriːˈrekwəzɪt/",
+        "meaning": "môn học điều kiện tiên quyết",
+        "examples": [
+            "Basic Algebra is a prerequisite for Calculus.",
+            "Check prerequisite requirements before enrolling."
+        ]
+    },
+    {
+        "word": "thesis",
+        "ipa": "/ˈθiːsɪs/",
+        "meaning": "luận văn tốt nghiệp",
+        "examples": [
+            "She spent six months writing her master's thesis.",
+            "He successfully defended his doctoral thesis."
+        ]
+    },
+    {
+        "word": "dissertation",
+        "ipa": "/ˌdɪsəˈteɪʃn/",
+        "meaning": "luận án tiến sĩ",
+        "examples": [
+            "Writing a Ph.D. dissertation requires extensive research.",
+            "His dissertation was published as a book."
+        ]
+    },
+    {
+        "word": "research",
+        "ipa": "/rɪˈsɜːtʃ/",
+        "meaning": "nghiên cứu khoa học",
+        "examples": [
+            "The professor conducts medical research at the university.",
+            "Conducting thorough research is key to writing good papers."
+        ]
+    },
+    {
+        "word": "experiment",
+        "ipa": "/ɪkˈsperɪmənt/",
+        "meaning": "thí nghiệm",
+        "examples": [
+            "The science experiment yielded unexpected results.",
+            "Students perform chemistry experiments carefully."
+        ]
+    },
+    {
+        "word": "theory",
+        "ipa": "/ˈθɪəri/",
+        "meaning": "lý thuyết",
+        "examples": [
+            "The course covers both theory and practical application.",
+            "Einstein developed the theory of relativity."
+        ]
+    },
+    {
+        "word": "practice",
+        "ipa": "/ˈpræktɪs/",
+        "meaning": "thực hành",
+        "examples": [
+            "Practice makes perfect in language learning.",
+            "Students need more practical lab practice."
+        ]
+    },
+    {
+        "word": "internship",
+        "ipa": "/ˈɪntɜːnʃɪp/",
+        "meaning": "kỳ thực tập",
+        "examples": [
+            "She completed a summer internship at a law firm.",
+            "An internship provides hands-on work experience."
+        ]
+    },
+    {
+        "word": "intern",
+        "ipa": "/ˈɪntɜːn/",
+        "meaning": "thực tập sinh",
+        "examples": [
+            "The company hired five college interns for the summer.",
+            "He works as a marketing intern."
+        ]
+    },
+    {
+        "word": "campus",
+        "ipa": "/ˈkæmpəs/",
+        "meaning": "khuôn viên trường đại học",
+        "examples": [
+            "The university campus has modern sports facilities.",
+            "Students walk across campus between lectures."
+        ]
+    },
+    {
+        "word": "dormitory",
+        "ipa": "/ˈdɔːmətri/",
+        "meaning": "ký túc xá",
+        "examples": [
+            "Many freshmen live in the campus dormitory.",
+            "Her dormitory room is shared with two roommates."
+        ]
+    },
+    {
+        "word": "auditorium",
+        "ipa": "/ˌɔːdɪˈtɔːriəm/",
+        "meaning": "giảng đường lớn / hội trường",
+        "examples": [
+            "The orientation assembly was held in the auditorium.",
+            "The university auditorium seats over a thousand people."
+        ]
+    },
+    {
+        "word": "hall",
+        "ipa": "/hɔːl/",
+        "meaning": "hội trường / đại sảnh",
+        "examples": [
+            "Students gathered in the main hall for the announcement.",
+            "Exams are conducted in the examination hall."
+        ]
+    },
+    {
+        "word": "faculty",
+        "ipa": "/ˈfæklti/",
+        "meaning": "khoa / đội ngũ giảng viên",
+        "examples": [
+            "She joined the faculty of Science last year.",
+            "The university faculty consists of experienced scholars."
+        ]
+    },
+    {
+        "word": "department",
+        "ipa": "/dɪˈpɑːtmənt/",
+        "meaning": "bộ môn / khoa chuyên ngành",
+        "examples": [
+            "The Department of Computer Science offers great programs.",
+            "Contact the English department for course details."
+        ]
+    },
+    {
+        "word": "dean",
+        "ipa": "/diːn/",
+        "meaning": "trưởng khoa đại học",
+        "examples": [
+            "The dean of the medical school praised the research team.",
+            "She made an appointment to meet the dean."
+        ]
+    },
+    {
+        "word": "advisor",
+        "ipa": "/ədˈvaɪzər/",
+        "meaning": "cố vấn học tập",
+        "examples": [
+            "Consult your academic advisor before changing majors.",
+            "My advisor helped me choose my final subjects."
+        ]
+    },
+    {
+        "word": "mentor",
+        "ipa": "/ˈmentɔːr/",
+        "meaning": "người hướng dẫn / cố vấn",
+        "examples": [
+            "A good mentor helps guide your academic path.",
+            "The professor served as a mentor to young researchers."
+        ]
+    },
+    {
+        "word": "scholar",
+        "ipa": "/ˈskɒlər/",
+        "meaning": "học giả / nhà nghiên cứu",
+        "examples": [
+            "Famous scholars were invited to speak at the conference.",
+            "He spent years in libraries becoming a history scholar."
+        ]
+    },
+    {
+        "word": "intellectual",
+        "ipa": "/ˌɪntəˈlektʃuəl/",
+        "meaning": "trí thức / thuộc về trí tuệ",
+        "examples": [
+            "University provides an intellectually stimulating environment.",
+            "She enjoys deep intellectual debates with peers."
+        ]
+    },
+    {
+        "word": "intelligence",
+        "ipa": "/ɪnˈtelɪdʒəns/",
+        "meaning": "trí thông minh",
+        "examples": [
+            "Emotional intelligence is as important as academic skill.",
+            "Tests measure logical intelligence in children."
+        ]
+    },
+    {
+        "word": "talent",
+        "ipa": "/ˈtælənt/",
+        "meaning": "tài năng",
+        "examples": [
+            "The student showed an extraordinary talent for mathematics.",
+            "Teachers help nurture natural talent."
+        ]
+    },
+    {
+        "word": "gifted",
+        "ipa": "/ˈɡɪftɪd/",
+        "meaning": "năng khiếu, thiên bẩm",
+        "examples": [
+            "He attends a special class for gifted students.",
+            "She is a gifted musician at a young age."
+        ]
+    },
+    {
+        "word": "ability",
+        "ipa": "/əˈbɪləti/",
+        "meaning": "khả năng, năng lực",
+        "examples": [
+            "Practice improves your language abilities.",
+            "The test evaluates analytical ability."
+        ]
+    },
+    {
+        "word": "skill",
+        "ipa": "/skɪl/",
+        "meaning": "kỹ năng",
+        "examples": [
+            "Critical thinking is a crucial life skill.",
+            "Students develop presentation skills in class."
+        ]
+    },
+    {
+        "word": "competence",
+        "ipa": "/ˈkɒmpɪtəns/",
+        "meaning": "năng lực, trình độ",
+        "examples": [
+            "The exam tests language competence.",
+            "She demonstrated high technical competence."
+        ]
+    },
+    {
+        "word": "presentation",
+        "ipa": "/ˌpreznˈteɪʃn/",
+        "meaning": "bài thuyết trình",
+        "examples": [
+            "Each group will give a 10-minute presentation.",
+            "She created clear slides for her presentation."
+        ]
+    },
+    {
+        "word": "debate",
+        "ipa": "/dɪˈbeɪt/",
+        "meaning": "tranh luận",
+        "examples": [
+            "The debate club meets every Tuesday after school.",
+            "Students debated the pros and cons of technology."
+        ]
+    },
+    {
+        "word": "group work",
+        "ipa": "/ɡruːp wɜːk/",
+        "meaning": "làm việc nhóm",
+        "examples": [
+            "Group work teaches collaboration and communication.",
+            "We divided tasks fairly for group work."
+        ]
+    },
+    {
+        "word": "collaboration",
+        "ipa": "/kəˌlæbəˈreɪʃn/",
+        "meaning": "sự hợp tác",
+        "examples": [
+            "Successful projects require good collaboration.",
+            "The schools established a research collaboration."
+        ]
+    },
+    {
+        "word": "discussion",
+        "ipa": "/dɪˈskʌʃn/",
+        "meaning": "thảo luận",
+        "examples": [
+            "We had a lively discussion about poetry.",
+            "Participating in classroom discussions builds confidence."
+        ]
+    },
+    {
+        "word": "brainstorm",
+        "ipa": "/ˈbreɪnstɔːm/",
+        "meaning": "động não, tìm ý tưởng",
+        "examples": [
+            "Let's brainstorm ideas for our presentation.",
+            "The team brainstormed solutions to the problem."
+        ]
+    },
+    {
+        "word": "critical thinking",
+        "ipa": "/ˈkrɪtɪkl ˈθɪŋkɪŋ/",
+        "meaning": "tư duy phản biện",
+        "examples": [
+            "Higher education fosters critical thinking.",
+            "Questioning assumptions is part of critical thinking."
+        ]
+    },
+    {
+        "word": "problem solving",
+        "ipa": "/ˈprɒbləm ˈsɒlvɪŋ/",
+        "meaning": "giải quyết vấn đề",
+        "examples": [
+            "Mathematics develops problem-solving abilities.",
+            "Employers value strong problem-solving skills."
+        ]
+    },
+    {
+        "word": "analysis",
+        "ipa": "/əˈnæləsɪs/",
+        "meaning": "sự phân tích",
+        "examples": [
+            "Conduct a thorough analysis of the text.",
+            "Data analysis is essential in scientific research."
+        ]
+    },
+    {
+        "word": "analyze",
+        "ipa": "/ˈænəlaɪz/",
+        "meaning": "phân tích",
+        "examples": [
+            "Students must analyze the results of their experiment.",
+            "She analyzed historical documents for her paper."
+        ]
+    },
+    {
+        "word": "evaluate",
+        "ipa": "/ɪˈvæljueɪt/",
+        "meaning": "đánh giá",
+        "examples": [
+            "Teachers evaluate student progress through tests.",
+            "Evaluate the evidence before forming a conclusion."
+        ]
+    },
+    {
+        "word": "evaluation",
+        "ipa": "/ɪˌvæljuˈeɪʃn/",
+        "meaning": "sự đánh giá",
+        "examples": [
+            "The final evaluation includes class participation.",
+            "Course evaluations help teachers improve lessons."
+        ]
+    },
+    {
+        "word": "assessment",
+        "ipa": "/əˈsesmənt/",
+        "meaning": "bài/sự kiểm tra đánh giá",
+        "examples": [
+            "Continuous assessment encourages regular study.",
+            "The teacher prepared a written assessment."
+        ]
+    },
+    {
+        "word": "feedback",
+        "ipa": "/ˈfiːdbæk/",
+        "meaning": "nhận xét, phản hồi",
+        "examples": [
+            "The professor provided constructive feedback on my essay.",
+            "Listen to feedback to improve your work."
+        ]
+    },
+    {
+        "word": "constructive criticism",
+        "ipa": "/kənˈstrʌktɪv ˈkrɪtɪsɪzəm/",
+        "meaning": "góp ý mang tính xây dựng",
+        "examples": [
+            "Constructive criticism helps students grow.",
+            "Accept constructive criticism with an open mind."
+        ]
+    },
+    {
+        "word": "plagiarism",
+        "ipa": "/ˈpleɪdʒərɪzəm/",
+        "meaning": "đạo văn",
+        "examples": [
+            "Plagiarism is a serious violation of academic integrity.",
+            "Always cite your sources to avoid plagiarism."
+        ]
+    },
+    {
+        "word": "cite",
+        "ipa": "/saɪt/",
+        "meaning": "trích dẫn nguồn",
+        "examples": [
+            "Remember to cite all author references in your paper.",
+            "She cited three scientific articles in her report."
+        ]
+    },
+    {
+        "word": "citation",
+        "ipa": "/saɪˈteɪʃn/",
+        "meaning": "trích dẫn / nguồn tham khảo",
+        "examples": [
+            "Include a bibliography of all citations at the end.",
+            "Correct citations prevent academic dishonesty."
+        ]
+    },
+    {
+        "word": "reference",
+        "ipa": "/ˈrefrəns/",
+        "meaning": "tài liệu tham khảo",
+        "examples": [
+            "Use reference books from the library for your research.",
+            "List your references at the end of the paper."
+        ]
+    },
+    {
+        "word": "bibliography",
+        "ipa": "/ˌbɪbliˈɒɡrəfi/",
+        "meaning": "danh mục tài liệu tham khảo",
+        "examples": [
+            "Check that your bibliography follows the required format.",
+            "The bibliography includes books, journal articles, and websites."
+        ]
+    },
+    {
+        "word": "journal",
+        "ipa": "/ˈdʒɜːnl/",
+        "meaning": "tạp chí khoa học / học thuật",
+        "examples": [
+            "Her article was published in a prestigious medical journal.",
+            "Scholars read academic journals to stay updated."
+        ]
+    },
+    {
+        "word": "publication",
+        "ipa": "/ˌpʌblɪˈkeɪʃn/",
+        "meaning": "ấn phẩm công bố khoa học",
+        "examples": [
+            "The professor has over twenty scientific publications.",
+            "Publication of research findings takes time."
+        ]
+    },
+    {
+        "word": "e-learning",
+        "ipa": "/ˈiː lɜːnɪŋ/",
+        "meaning": "học trực tuyến",
+        "examples": [
+            "E-learning allows students to study from home.",
+            "Many universities offer e-learning platforms."
+        ]
+    },
+    {
+        "word": "distance learning",
+        "ipa": "/ˈdɪstəns ˈlɜːnɪŋ/",
+        "meaning": "đào tạo từ xa",
+        "examples": [
+            "Distance learning provides flexible study schedules.",
+            "She completed her degree through distance learning."
+        ]
+    },
+    {
+        "word": "online course",
+        "ipa": "/ˌɒnˈlaɪn kɔːs/",
+        "meaning": "khóa học online",
+        "examples": [
+            "He registered for an online course in digital marketing.",
+            "Online courses offer video lectures and forums."
+        ]
+    },
+    {
+        "word": "virtual classroom",
+        "ipa": "/ˈvɜːtʃuəl ˈklɑːsruːm/",
+        "meaning": "lớp học ảo",
+        "examples": [
+            "Students joined the virtual classroom via video call.",
+            "The virtual classroom was interactive and organized."
+        ]
+    },
+    {
+        "word": "educational app",
+        "ipa": "/ˌedʒuˈkeɪʃənl æp/",
+        "meaning": "ứng dụng học tập",
+        "examples": [
+            "This educational app helps users learn pronunciation.",
+            "Many children learn languages using educational apps."
+        ]
+    },
+    {
+        "word": "flashcard",
+        "ipa": "/ˈflæʃkɑːd/",
+        "meaning": "thẻ ghi nhớ từ vựng",
+        "examples": [
+            "Using vocabulary flashcards makes memorization easier.",
+            "She creates digital flashcards on her phone."
+        ]
+    },
+    {
+        "word": "study habit",
+        "ipa": "/ˈstʌdi ˈhæbɪt/",
+        "meaning": "thói quen học tập",
+        "examples": [
+            "Developing good study habits leads to exam success.",
+            "Consistent study habits prevent stress before tests."
+        ]
+    },
+    {
+        "word": "time management",
+        "ipa": "/taɪm ˈmænɪdʒmənt/",
+        "meaning": "quản lý thời gian",
+        "examples": [
+            "Time management is crucial when balancing study and work.",
+            "Good time management helps avoid late submissions."
+        ]
+    },
+    {
+        "word": "procrastination",
+        "ipa": "/prəˌkræstɪˈneɪʃn/",
+        "meaning": "sự trì hoãn",
+        "examples": [
+            "Overcoming procrastination is a key to academic success.",
+            "Procrastination often leads to last-minute exam cramming."
+        ]
+    },
+    {
+        "word": "cram",
+        "ipa": "/kræm/",
+        "meaning": "học nhồi nhét",
+        "examples": [
+            "Don't cram all night before the final test.",
+            "He crammed for his history exam until dawn."
+        ]
+    },
+    {
+        "word": "all-nighter",
+        "ipa": "/ˌɔːl ˈnaɪtər/",
+        "meaning": "thức trắng đêm học bài",
+        "examples": [
+            "She pulled an all-nighter to finish her research paper.",
+            "Pulling all-nighters can make you exhausted on exam day."
+        ]
+    },
+    {
+        "word": "burnout",
+        "ipa": "/ˈbɜːnaʊt/",
+        "meaning": "sự kiệt sức do quá tải",
+        "examples": [
+            "Taking breaks prevents academic burnout.",
+            "Studying without rest leads to mental burnout."
+        ]
+    },
+    {
+        "word": "stress",
+        "ipa": "/stres/",
+        "meaning": "sự căng thẳng học tập",
+        "examples": [
+            "Exam stress is common among final-year students.",
+            "Exercise helps reduce study-related stress."
+        ]
+    },
+    {
+        "word": "peer pressure",
+        "ipa": "/pɪər ˈpreʃər/",
+        "meaning": "áp lực bạn bè đồng lứa",
+        "examples": [
+            "Teenagers often face peer pressure at school.",
+            "Learn to make your own choices despite peer pressure."
+        ]
+    },
+    {
+        "word": "extracurricular activity",
+        "ipa": "/ˌekstrəkəˈrɪkjələr ækˈtɪvəti/",
+        "meaning": "hoạt động ngoại khóa",
+        "examples": [
+            "Participating in extracurricular activities builds social skills.",
+            "She joined the debate club as an extracurricular activity."
+        ]
+    },
+    {
+        "word": "club",
+        "ipa": "/klʌb/",
+        "meaning": "câu lạc bộ trường học",
+        "examples": [
+            "He joined the university chess club.",
+            "Clubs offer a great place to meet new friends."
+        ]
+    },
+    {
+        "word": "volunteer",
+        "ipa": "/ˌvɒlənˈtɪər/",
+        "meaning": "tình nguyện viên / làm tình nguyện",
+        "examples": [
+            "Many students volunteer at local community centers.",
+            "Volunteering enriches your university application."
+        ]
+    },
+    {
+        "word": "community service",
+        "ipa": "/kəˈmjuːnəti ˈsɜːvɪs/",
+        "meaning": "hoạt động phục vụ cộng đồng",
+        "examples": [
+            "Doing community service teaches empathy and responsibility.",
+            "High school requires 20 hours of community service."
+        ]
+    },
+    {
+        "word": "exchange program",
+        "ipa": "/ɪksˈtʃeɪndʒ ˈprəʊɡræm/",
+        "meaning": "chương trình trao đổi sinh viên",
+        "examples": [
+            "She spent a semester in France on an exchange program.",
+            "Student exchange programs enhance cultural understanding."
+        ]
+    },
+    {
+        "word": "study abroad",
+        "ipa": "/ˈstʌdi əˈbrɔːd/",
+        "meaning": "du học",
+        "examples": [
+            "Studying abroad exposes you to new cultures and perspectives.",
+            "He is preparing his application to study abroad next year."
+        ]
+    },
+    {
+        "word": "international student",
+        "ipa": "/ˌɪntəˈnæʃnəl ˈstjuːdnt/",
+        "meaning": "du học sinh quốc tế",
+        "examples": [
+            "The university welcomed thousands of international students.",
+            "International students bring diverse perspectives to class."
+        ]
+    },
+    {
+        "word": "scholar",
+        "ipa": "/ˈskɒlər/",
+        "meaning": "học giả / học sinh nhận học bổng",
+        "examples": [
+            "The university awarded the young scholar for research excellence.",
+            "She proved herself as a dedicated scholar."
+        ]
+    },
+    {
+        "word": "honor student",
+        "ipa": "/ˈɒnər ˈstjuːdnt/",
+        "meaning": "học sinh sinh viên xuất sắc",
+        "examples": [
+            "As an honor student, he received an academic certificate.",
+            "Honor students maintain high grades throughout the year."
+        ]
+    },
+    {
+        "word": "valedictorian",
+        "ipa": "/ˌvælɪdɪkˈtɔːriən/",
+        "meaning": "thủ khoa đầu ra / người đọc diễn văn tốt nghiệp",
+        "examples": [
+            "She was named valedictorian of her graduating class.",
+            "The valedictorian delivered an inspiring speech."
+        ]
+    },
+    {
+        "word": "salutatorian",
+        "ipa": "/səˌluːtəˈtɔːriən/",
+        "meaning": "á khoa tốt nghiệp",
+        "examples": [
+            "The salutatorian welcomed guests at the ceremony.",
+            "He worked hard to earn his position as salutatorian."
+        ]
+    },
+    {
+        "word": "lifelong learning",
+        "ipa": "/ˈlaɪflɒŋ ˈlɜːnɪŋ/",
+        "meaning": "học tập suốt đời",
+        "examples": [
+            "Lifelong learning keeps your mind sharp and curious.",
+            "Modern careers demand a commitment to lifelong learning."
+        ]
+    },
+    {
+        "word": "self-study",
+        "ipa": "/self ˈstʌdi/",
+        "meaning": "tự học",
+        "examples": [
+            "Self-study requires high discipline and clear motivation.",
+            "She learned coding through effective self-study."
+        ]
+    },
+    {
+        "word": "autodidact",
+        "ipa": "/ˌɔːtəʊdɪˈdækt/",
+        "meaning": "người tự học không qua trường lớp",
+        "examples": [
+            "Leonardo da Vinci was a famous autodidact.",
+            "As an autodidact, he taught himself five foreign languages."
+        ]
+    },
+    {
+        "word": "knowledgeable",
+        "ipa": "/ˈnɒlɪdʒəbl/",
+        "meaning": "có hiểu biết sâu rộng",
+        "examples": [
+            "Our professor is extremely knowledgeable in world history.",
+            "Reading widely makes you more knowledgeable."
+        ]
+    },
+    {
+        "word": "educated",
+        "ipa": "/ˈedʒukeɪtɪd/",
+        "meaning": "có học thức, được giáo dục",
+        "examples": [
+            "An educated person respects diverse viewpoints.",
+            "She comes from a highly educated family."
+        ]
+    },
+    {
+        "word": "scholarly",
+        "ipa": "/ˈskɒlərli/",
+        "meaning": "mang tính uyên bác / học thuật",
+        "examples": [
+            "He published a scholarly paper on economics.",
+            "The library contains a vast collection of scholarly works."
+        ]
+    },
+    {
+        "word": "inquisitive",
+        "ipa": "/ɪnˈkwɪzətɪv/",
+        "meaning": "ham học hỏi, tò mò khám phá",
+        "examples": [
+            "Inquisitive students ask insightful questions in class.",
+            "Nurture an inquisitive mind from a young age."
+        ]
+    },
+    {
+        "word": "curiosity",
+        "ipa": "/ˌkjʊəriˈɒsəti/",
+        "meaning": "sự tò mò, lòng ham hiểu biết",
+        "examples": [
+            "Scientific discovery is driven by human curiosity.",
+            "Curiosity motivates students to explore new topics."
+        ]
+    },
+    {
+        "word": "enlighten",
+        "ipa": "/ɪnˈlaɪtn/",
+        "meaning": "khai sáng, làm sáng tỏ",
+        "examples": [
+            "Good teachers enlighten students with new ideas.",
+            "The lecture enlightened us on global environmental issues."
+        ]
+    },
+    {
+        "word": "enlightenment",
+        "ipa": "/ɪnˈlaɪtnmənt/",
+        "meaning": "sự khai sáng, sự nâng cao nhạn thức",
+        "examples": [
+            "Education leads to personal growth and intellectual enlightenment.",
+            "The Renaissance was an era of cultural enlightenment."
+        ]
+    },
+    {
+        "word": "empowerment",
+        "ipa": "/ɪmˈpaʊərmənt/",
+        "meaning": "sự tiếp sức / trao quyền qua giáo dục",
+        "examples": [
+            "Education is the most powerful tool for social empowerment.",
+            "Literacy brings economic empowerment to women."
+        ]
+    },
+    {
+        "word": "growth mindset",
+        "ipa": "/ɡrəʊθ ˈmaɪndset/",
+        "meaning": "tư duy phát triển",
+        "examples": [
+            "A growth mindset helps students embrace challenges.",
+            "People with a growth mindset believe intelligence can be developed."
+        ]
+    },
+    {
+        "word": "learning style",
+        "ipa": "/ˈlɜːnɪŋ staɪl/",
+        "meaning": "phương pháp/phong cách học",
+        "examples": [
+            "Identify your personal learning style to study effectively.",
+            "Visual learners prefer charts and diagrams as their learning style."
+        ]
+    },
+    {
+        "word": "visual learner",
+        "ipa": "/ˈvɪʒuəl ˈlɜːnər/",
+        "meaning": "người học qua hình ảnh",
+        "examples": [
+            "Visual learners benefit from mind maps and color-coded notes.",
+            "He is a visual learner who remembers diagrams easily."
+        ]
+    },
+    {
+        "word": "auditory learner",
+        "ipa": "/ˈɔːdətəri ˈlɜːnər/",
+        "meaning": "người học qua thính giác / âm thanh",
+        "examples": [
+            "Auditory learners learn best by listening to lectures and podcasts.",
+            "She prefers audiobooks because she is an auditory learner."
+        ]
+    },
+    {
+        "word": "kinesthetic learner",
+        "ipa": "/ˌkɪnɪsˈθetɪk ˈlɜːnər/",
+        "meaning": "người học qua vận động / thực hành",
+        "examples": [
+            "Kinesthetic learners absorb information through hands-on activities.",
+            "As a kinesthetic learner, he enjoys science experiments."
+        ]
+    },
+    {
+        "word": "mind map",
+        "ipa": "/maɪnd mæp/",
+        "meaning": "sơ đồ tư duy",
+        "examples": [
+            "Draw a mind map to organize your essay ideas.",
+            "Creating mind maps makes reviewing complex subjects simpler."
+        ]
+    },
+    {
+        "word": "mnemonics",
+        "ipa": "/nɪˈmɒnɪks/",
+        "meaning": "phương pháp ghi nhớ mẹo",
+        "examples": [
+            "Using mnemonics helps students remember lists of terms.",
+            "The acronym acronym 'PEMDAS' is a mnemonic for math operations."
+        ]
+    },
+    {
+        "word": "comprehend concepts",
+        "ipa": "/ˌkɒmprɪˈhend ˈkɒnsepts/",
+        "meaning": "nắm vững khái niệm",
+        "examples": [
+            "Make sure you comprehend basic concepts before moving on.",
+            "The tutor helped her comprehend key physics concepts."
+        ]
+    },
+    {
+        "word": "pass an exam",
+        "ipa": "/pɑːs æn ɪɡˈzæm/",
+        "meaning": "đỗ kỳ thi",
+        "examples": [
+            "She studied hard to pass the final exam.",
+            "Congratulations on passing your entrance exam!"
+        ]
+    },
+    {
+        "word": "fail an exam",
+        "ipa": "/feɪl æn ɪɡˈzæm/",
+        "meaning": "trượt kỳ thi",
+        "examples": [
+            "If you don't revise, you might fail the exam.",
+            "Failing an exam is a chance to learn from mistakes."
+        ]
+    },
+    {
+        "word": "retake",
+        "ipa": "/ˌriːˈteɪk/",
+        "meaning": "thi lại / học lại",
+        "examples": [
+            "He had to retake the chemistry test to improve his grade.",
+            "Students who failed can retake the exam next month."
+        ]
+    },
+    {
+        "word": "cheat",
+        "ipa": "/tʃiːt/",
+        "meaning": "gian lận thi cử",
+        "examples": [
+            "Cheating on an exam results in an automatic zero score.",
+            "He was caught cheating during the test."
+        ]
+    },
+    {
+        "word": "academic integrity",
+        "ipa": "/ˌækəˈdemɪk ɪnˈteɡrəti/",
+        "meaning": "liêm chính học thuật",
+        "examples": [
+            "Universities strictly enforce academic integrity policies.",
+            "Honesty in research is essential for academic integrity."
+        ]
+    }
+]

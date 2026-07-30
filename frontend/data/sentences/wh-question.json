@@ -1,0 +1,1939 @@
+[
+    {
+        "sentence": "What is your name?",
+        "ipa": "/wɒt ɪz jɔːr neɪm/",
+        "structure": "What + be + possessive pronoun + noun",
+        "meaning": "Tên bạn là gì?",
+        "examples": ["What is your full name?", "What is his sister's name?"]
+    },
+    {
+        "sentence": "What do you do for a living?",
+        "ipa": "/wɒt duː juː duː fɔːr ə ˈlɪvɪŋ/",
+        "structure": "What + do + subject + do + prepositional phrase",
+        "meaning": "Bạn làm nghề gì để kiếm sống?",
+        "examples": [
+            "What does your father do for a living?",
+            "What do they do for work?"
+        ]
+    },
+    {
+        "sentence": "What time does the train leave?",
+        "ipa": "/wɒt taɪm dʌz ðə treɪn liːv/",
+        "structure": "What + noun + does + subject + verb",
+        "meaning": "Mấy giờ chuyến tàu khởi hành?",
+        "examples": [
+            "What time does the store open?",
+            "What time does your flight arrive?"
+        ]
+    },
+    {
+        "sentence": "What are you doing right now?",
+        "ipa": "/wɒt ɑːr juː ˈduːɪŋ raɪt naʊ/",
+        "structure": "What + be + subject + verb-ing",
+        "meaning": "Bạn đang làm gì ngay lúc này?",
+        "examples": [
+            "What is she cooking right now?",
+            "What are they studying in the room?"
+        ]
+    },
+    {
+        "sentence": "What kind of music do you like?",
+        "ipa": "/wɒt kaɪnd əv ˈmjuːzɪk duː juː laɪk/",
+        "structure": "What + noun phrase + do + subject + verb",
+        "meaning": "Bạn thích loại nhạc nào?",
+        "examples": [
+            "What kind of movies do you watch?",
+            "What kind of sports does he play?"
+        ]
+    },
+    {
+        "sentence": "What happened to your car?",
+        "ipa": "/wɒt ˈhæpənd tuː jɔːr kɑːr/",
+        "structure": "What + verb-past + prepositional phrase",
+        "meaning": "Chuyện gì đã xảy ra với xe của bạn vậy?",
+        "examples": [
+            "What happened at school yesterday?",
+            "What happened to your phone screen?"
+        ]
+    },
+    {
+        "sentence": "What would you like to drink?",
+        "ipa": "/wɒt wʊd juː laɪk tuː drɪŋk/",
+        "structure": "What + would + subject + like + to-infinitive",
+        "meaning": "Bạn muốn uống đồ uống gì?",
+        "examples": [
+            "What would you like to eat for dinner?",
+            "What would she like for her birthday?"
+        ]
+    },
+    {
+        "sentence": "What makes you feel happy?",
+        "ipa": "/wɒt meɪks juː fiːl ˈhæpi/",
+        "structure": "What + verb-s + object + bare-infinitive + adjective",
+        "meaning": "Điều gì làm bạn cảm thấy hạnh phúc?",
+        "examples": [
+            "What makes him feel stressed?",
+            "What makes this place so special?"
+        ]
+    },
+    {
+        "sentence": "What did you buy at the supermarket?",
+        "ipa": "/wɒt dɪd juː baɪ æt ðə ˈsuːpəmɑːkɪt/",
+        "structure": "What + did + subject + verb",
+        "meaning": "Bạn đã mua gì ở siêu thị?",
+        "examples": [
+            "What did she say to you?",
+            "What did they learn in class today?"
+        ]
+    },
+    {
+        "sentence": "What should I wear to the party?",
+        "ipa": "/wɒt ʃʊd aɪ weər tuː ðə ˈpɑːti/",
+        "structure": "What + modal + subject + verb",
+        "meaning": "Tôi nên mặc gì đến bữa tiệc?",
+        "examples": [
+            "What should we do this weekend?",
+            "What should he bring to the interview?"
+        ]
+    },
+    {
+        "sentence": "What is your favorite color?",
+        "ipa": "/wɒt ɪz jɔːr ˈfeɪvərɪt ˈkʌlər/",
+        "structure": "What + be + possessive pronoun + adjective + noun",
+        "meaning": "Màu sắc yêu thích của bạn là gì?",
+        "examples": [
+            "What is her favorite dish?",
+            "What is your favorite season of the year?"
+        ]
+    },
+    {
+        "sentence": "What do you mean by that?",
+        "ipa": "/wɒt duː juː miːn baɪ ðæt/",
+        "structure": "What + do + subject + mean + prepositional phrase",
+        "meaning": "Ý bạn là sao khi nói như vậy?",
+        "examples": [
+            "What does this word mean?",
+            "What do you mean by this statement?"
+        ]
+    },
+    {
+        "sentence": "What size of shoes do you wear?",
+        "ipa": "/wɒt saɪz əv ʃuːz duː juː weər/",
+        "structure": "What + noun phrase + do + subject + verb",
+        "meaning": "Bạn đi giày cỡ bao nhiêu?",
+        "examples": [
+            "What size shirt do you need?",
+            "What color jacket does she wear?"
+        ]
+    },
+    {
+        "sentence": "What is the weather like today?",
+        "ipa": "/wɒt ɪz ðə ˈweðər laɪk təˈdeɪ/",
+        "structure": "What + be + subject + like",
+        "meaning": "Thời tiết hôm nay thế nào?",
+        "examples": [
+            "What is the city like in winter?",
+            "What is your new teacher like?"
+        ]
+    },
+    {
+        "sentence": "What are your main goals for this year?",
+        "ipa": "/wɒt ɑːr jɔːr meɪn ɡəʊlz fɔːr ðɪs jɪər/",
+        "structure": "What + be + possessive pronoun + noun",
+        "meaning": "Các mục tiêu chính của bạn trong năm nay là gì?",
+        "examples": [
+            "What are your plans for tomorrow?",
+            "What are his duties at the company?"
+        ]
+    },
+    {
+        "sentence": "What seems to be the problem here?",
+        "ipa": "/wɒt siːmz tuː biː ðə ˈprɒbləm hɪər/",
+        "structure": "What + seems + to-infinitive + noun phrase",
+        "meaning": "Dường như có vấn đề gì ở đây vậy?",
+        "examples": [
+            "What seems to be wrong with the engine?",
+            "What appears to be the main cause?"
+        ]
+    },
+    {
+        "sentence": "What time are we meeting tomorrow?",
+        "ipa": "/wɒt taɪm ɑːr wiː ˈmiːtɪŋ təˈmɒrəʊ/",
+        "structure": "What + time + be + subject + verb-ing",
+        "meaning": "Mấy giờ chúng ta gặp nhau vào ngày mai?",
+        "examples": [
+            "What time are they leaving the office?",
+            "What time is she arriving at the airport?"
+        ]
+    },
+    {
+        "sentence": "What made you change your mind?",
+        "ipa": "/wɒt meɪd juː tʃeɪndʒ jɔːr maɪnd/",
+        "structure": "What + verb-past + object + bare-infinitive",
+        "meaning": "Điều gì đã khiến bạn thay đổi ý định?",
+        "examples": [
+            "What made him choose this career?",
+            "What made them decide to move abroad?"
+        ]
+    },
+    {
+        "sentence": "What is the best way to learn English?",
+        "ipa": "/wɒt ɪz ðə best weɪ tuː lɜːn ˈɪŋɡlɪʃ/",
+        "structure": "What + be + noun phrase + to-infinitive",
+        "meaning": "Cách tốt nhất để học tiếng Anh là gì?",
+        "examples": [
+            "What is the fastest way to get to the station?",
+            "What is the easiest method to solve this?"
+        ]
+    },
+    {
+        "sentence": "What do you usually eat for breakfast?",
+        "ipa": "/wɒt duː juː ˈjuːʒuəli iːt fɔːr ˈbrekfəst/",
+        "structure": "What + do + subject + adverb + verb",
+        "meaning": "Bạn thường ăn gì vào bữa sáng?",
+        "examples": [
+            "What do you usually do on Sundays?",
+            "What does she usually read in the evening?"
+        ]
+    },
+    {
+        "sentence": "What language do they speak in Brazil?",
+        "ipa": "/wɒt ˈlæŋɡwɪdʒ duː ðeɪ spiːk ɪn brəˈzɪl/",
+        "structure": "What + noun + do + subject + verb",
+        "meaning": "Họ nói ngôn ngữ gì ở Brazil?",
+        "examples": [
+            "What language do people speak in Canada?",
+            "What dialect does he speak at home?"
+        ]
+    },
+    {
+        "sentence": "What time do you go to bed?",
+        "ipa": "/wɒt taɪm duː juː ɡəʊ tuː bed/",
+        "structure": "What + time + do + subject + verb",
+        "meaning": "Mấy giờ bạn đi ngủ?",
+        "examples": [
+            "What time do you wake up every morning?",
+            "What time does he finish work?"
+        ]
+    },
+    {
+        "sentence": "Where do you live?",
+        "ipa": "/wer duː juː lɪv/",
+        "structure": "Where + do + subject + verb",
+        "meaning": "Bạn sống ở đâu?",
+        "examples": [
+            "Where does your family live?",
+            "Where do they work during the week?"
+        ]
+    },
+    {
+        "sentence": "Where did you go on vacation last summer?",
+        "ipa": "/wer dɪd juː ɡəʊ ɒn vəˈkeɪʃn lɑːst ˈsʌmər/",
+        "structure": "Where + did + subject + verb",
+        "meaning": "Bạn đã đi đâu nghỉ mát vào mùa hè năm ngoái?",
+        "examples": [
+            "Where did she study university?",
+            "Where did you buy that beautiful sweater?"
+        ]
+    },
+    {
+        "sentence": "Where is the nearest bus stop?",
+        "ipa": "/wer ɪz ðə ˈnɪərɪst bʌs stɒp/",
+        "structure": "Where + be + noun phrase",
+        "meaning": "Trạm xe buýt gần nhất ở đâu?",
+        "examples": [
+            "Where is the main hospital located?",
+            "Where is the nearest automated teller machine?"
+        ]
+    },
+    {
+        "sentence": "Where can I park my car?",
+        "ipa": "/wer kæn aɪ pɑːk maɪ kɑːr/",
+        "structure": "Where + modal + subject + verb",
+        "meaning": "Tôi có thể đỗ xe ô tô ở đâu?",
+        "examples": [
+            "Where can we buy fresh vegetables?",
+            "Where can I find a quiet place to study?"
+        ]
+    },
+    {
+        "sentence": "Where were you born?",
+        "ipa": "/wer wɜːr juː bɔːn/",
+        "structure": "Where + be-past + subject + verb-participle",
+        "meaning": "Bạn sinh ra ở đâu?",
+        "examples": [
+            "Where was your grandfather born?",
+            "Where were those shoes made?"
+        ]
+    },
+    {
+        "sentence": "Where are you going right now?",
+        "ipa": "/wer ɑːr juː ˈɡəʊɪŋ raɪt naʊ/",
+        "structure": "Where + be + subject + verb-ing",
+        "meaning": "Bây giờ bạn đang đi đâu thế?",
+        "examples": [
+            "Where is she travelling next week?",
+            "Where are they heading after the movie?"
+        ]
+    },
+    {
+        "sentence": "Where do you usually buy your clothes?",
+        "ipa": "/wer duː juː ˈjuːʒuəli baɪ jɔːr kləʊðz/",
+        "structure": "Where + do + subject + adverb + verb",
+        "meaning": "Bạn thường mua quần áo ở đâu?",
+        "examples": [
+            "Where do you usually spend your holidays?",
+            "Where does he usually exercise in the morning?"
+        ]
+    },
+    {
+        "sentence": "Where should we meet for lunch?",
+        "ipa": "/wer ʃʊd wiː miːt fɔːr lʌntʃ/",
+        "structure": "Where + modal + subject + verb",
+        "meaning": "Chúng ta nên gặp nhau ở đâu để ăn trưa?",
+        "examples": [
+            "Where should I put these heavy boxes?",
+            "Where should they submit the application form?"
+        ]
+    },
+    {
+        "sentence": "Where have you been all day?",
+        "ipa": "/wer hæv juː biːn ɔːl deɪ/",
+        "structure": "Where + have + subject + been",
+        "meaning": "Cả ngày hôm nay bạn đã ở đâu vậy?",
+        "examples": [
+            "Where has she worked before this job?",
+            "Where have they hidden the keys?"
+        ]
+    },
+    {
+        "sentence": "Where is the rest room in this building?",
+        "ipa": "/wer ɪz ðə rest ruːm ɪn ðɪs ˈbɪldɪŋ/",
+        "structure": "Where + be + noun phrase + prepositional phrase",
+        "meaning": "Nhà vệ sinh ở đâu trong tòa nhà này?",
+        "examples": [
+            "Where is the emergency exit on this floor?",
+            "Where is the customer service desk?"
+        ]
+    },
+    {
+        "sentence": "Where do these keys belong?",
+        "ipa": "/wer duː ðiːz kiːz bɪˈlɒŋ/",
+        "structure": "Where + do + subject + verb",
+        "meaning": "Những chiếc chìa khóa này thuộc về chỗ nào?",
+        "examples": [
+            "Where do these books belong on the shelf?",
+            "Where does this document go?"
+        ]
+    },
+    {
+        "sentence": "Where did you hide the extra money?",
+        "ipa": "/wer dɪd juː haɪd ði ˈekstrə ˈmʌni/",
+        "structure": "Where + did + subject + verb",
+        "meaning": "Bạn đã giấu số tiền dư ở đâu?",
+        "examples": [
+            "Where did he put his passport?",
+            "Where did she leave her handbag?"
+        ]
+    },
+    {
+        "sentence": "Where will you live after graduation?",
+        "ipa": "/wer wɪl juː lɪv ˈɑːftər ˌɡrædʒuˈeɪʃn/",
+        "structure": "Where + will + subject + verb",
+        "meaning": "Bạn sẽ sống ở đâu sau khi tốt nghiệp?",
+        "examples": [
+            "Where will they build the new station?",
+            "Where will she stay during her trip?"
+        ]
+    },
+    {
+        "sentence": "Where does this bus lead to?",
+        "ipa": "/wer dʌz ðɪs bʌs liːd tuː/",
+        "structure": "Where + does + subject + verb + preposition",
+        "meaning": "Chuyến xe buýt này dẫn đến đâu?",
+        "examples": [
+            "Where does this highway go?",
+            "Where does this narrow path lead?"
+        ]
+    },
+    {
+        "sentence": "Where can we get the tickets?",
+        "ipa": "/wer kæn wiː ɡet ðə ˈtɪkɪts/",
+        "structure": "Where + modal + subject + verb",
+        "meaning": "Chúng ta có thể lấy vé ở đâu?",
+        "examples": [
+            "Where can I exchange money here?",
+            "Where can she rent a bicycle?"
+        ]
+    },
+    {
+        "sentence": "Where were you at 8 p.m yesterday?",
+        "ipa": "/wer wɜːr juː æt eɪt piː em ˈjestədeɪ/",
+        "structure": "Where + be-past + subject + prepositional phrase",
+        "meaning": "Bạn đã ở đâu lúc 8 giờ tối qua?",
+        "examples": [
+            "Where was he when the phone rang?",
+            "Where were they when the power went out?"
+        ]
+    },
+    {
+        "sentence": "Where are my reading glasses?",
+        "ipa": "/wer ɑːr maɪ ˈriːdɪŋ ˈɡlɑːsɪz/",
+        "structure": "Where + be + possessive pronoun + noun",
+        "meaning": "Kính đọc sách của tôi đang ở đâu?",
+        "examples": [
+            "Where are your car keys?",
+            "Where are his documents stored?"
+        ]
+    },
+    {
+        "sentence": "Where did you spend your childhood?",
+        "ipa": "/wer dɪd juː spend jɔːr ˈtʃaɪldhʊd/",
+        "structure": "Where + did + subject + verb",
+        "meaning": "Bạn đã trải qua thời thơ ấu ở đâu?",
+        "examples": [
+            "Where did she grow up?",
+            "Where did they spend their winter holiday?"
+        ]
+    },
+    {
+        "sentence": "Where is the best coffee shop around here?",
+        "ipa": "/wer ɪz ðə best ˈkɒfi ʃɒp əˈraʊnd hɪər/",
+        "structure": "Where + be + noun phrase",
+        "meaning": "Quán cà phê ngon nhất quanh đây ở đâu?",
+        "examples": [
+            "Where is the nearest Italian restaurant?",
+            "Where is the quietest park in town?"
+        ]
+    },
+    {
+        "sentence": "Where do you plan to go this evening?",
+        "ipa": "/wer duː juː plæn tuː ɡəʊ ðɪs ˈiːvnɪŋ/",
+        "structure": "Where + do + subject + verb + to-infinitive",
+        "meaning": "Tối nay bạn dự định đi đâu?",
+        "examples": [
+            "Where does she intend to travel next?",
+            "Where do they plan to hold the conference?"
+        ]
+    },
+    {
+        "sentence": "When is your birthday?",
+        "ipa": "/wen ɪz jɔːr ˈbɜːθdeɪ/",
+        "structure": "When + be + possessive pronoun + noun",
+        "meaning": "Khi nào là sinh nhật của bạn?",
+        "examples": [
+            "When is their wedding anniversary?",
+            "When is the official national holiday?"
+        ]
+    },
+    {
+        "sentence": "When does the library close?",
+        "ipa": "/wen dʌz ðə ˈlaɪbrəri kləʊz/",
+        "structure": "When + does + subject + verb",
+        "meaning": "Khi nào thư viện đóng cửa?",
+        "examples": [
+            "When does the museum open in the morning?",
+            "When does the supermarket close on Sundays?"
+        ]
+    },
+    {
+        "sentence": "When did you graduate from college?",
+        "ipa": "/wen dɪd juː ˈɡrædʒueɪt frəm ˈkɒlɪdʒ/",
+        "structure": "When + did + subject + verb",
+        "meaning": "Bạn đã tốt nghiệp đại học khi nào?",
+        "examples": [
+            "When did she start working at the firm?",
+            "When did they move into this house?"
+        ]
+    },
+    {
+        "sentence": "When will the meeting start?",
+        "ipa": "/wen wɪl ðə ˈmiːtɪŋ stɑːt/",
+        "structure": "When + will + subject + verb",
+        "meaning": "Khi nào cuộc họp sẽ bắt đầu?",
+        "examples": [
+            "When will the train arrive at the station?",
+            "When will the new hospital open?"
+        ]
+    },
+    {
+        "sentence": "When are you going to visit your parents?",
+        "ipa": "/wen ɑːr juː ˈɡəʊɪŋ tuː ˈvɪzɪt jɔːr ˈpeərənts/",
+        "structure": "When + be + subject + going to + verb",
+        "meaning": "Khi nào bạn dự định đi thăm bố mẹ?",
+        "examples": [
+            "When is she going to submit her thesis?",
+            "When are they going to fix the road?"
+        ]
+    },
+    {
+        "sentence": "When is the deadline for this project?",
+        "ipa": "/wen ɪz ðə ˈdedlaɪn fɔːr ðɪs ˈprɒdʒekt/",
+        "structure": "When + be + noun phrase + prepositional phrase",
+        "meaning": "Khi nào là hạn chót cho dự án này?",
+        "examples": [
+            "When is the deadline for application?",
+            "When is the final date for submission?"
+        ]
+    },
+    {
+        "sentence": "When do you usually wake up on weekends?",
+        "ipa": "/wen duː juː ˈjuːʒuəli weɪk ʌp ɒn ˌwiːkˈendz/",
+        "structure": "When + do + subject + adverb + verb",
+        "meaning": "Bạn thường thức dậy khi nào vào cuối tuần?",
+        "examples": [
+            "When do you usually exercise during the day?",
+            "When does he usually leave for work?"
+        ]
+    },
+    {
+        "sentence": "When was the last time you saw him?",
+        "ipa": "/wen wɒz ðə lɑːst taɪm juː sɔː hɪm/",
+        "structure": "When + be-past + noun phrase + subject + verb-past",
+        "meaning": "Lần cuối cùng bạn gặp anh ấy là khi nào?",
+        "examples": [
+            "When was the last time she called you?",
+            "When was the last time they went abroad?"
+        ]
+    },
+    {
+        "sentence": "When can I expect your reply?",
+        "ipa": "/wen kæn aɪ ɪkˈspekt jɔːr rɪˈplaɪ/",
+        "structure": "When + modal + subject + verb",
+        "meaning": "Khi nào tôi có thể trông chờ câu trả lời của bạn?",
+        "examples": [
+            "When can we collect the results?",
+            "When can she start her new job?"
+        ]
+    },
+    {
+        "sentence": "When did it start raining?",
+        "ipa": "/wen dɪd ɪt stɑːt ˈreɪnɪŋ/",
+        "structure": "When + did + subject + verb + verb-ing",
+        "meaning": "Trời đã bắt đầu mưa từ khi nào?",
+        "examples": [
+            "When did the snow start falling?",
+            "When did the concert begin?"
+        ]
+    },
+    {
+        "sentence": "When does the plane take off?",
+        "ipa": "/wen dʌz ðə pleɪn teɪk ɒf/",
+        "structure": "When + does + subject + phrasal verb",
+        "meaning": "Khi nào máy bay cất cánh?",
+        "examples": [
+            "When does the bus depart from the terminal?",
+            "When does the boat set sail?"
+        ]
+    },
+    {
+        "sentence": "When will you return my book?",
+        "ipa": "/wen wɪl juː rɪˈtɜːn maɪ bʊk/",
+        "structure": "When + will + subject + verb",
+        "meaning": "Khi nào bạn sẽ trả lại sách cho tôi?",
+        "examples": [
+            "When will he finish repairing the roof?",
+            "When will she pay back the loan?"
+        ]
+    },
+    {
+        "sentence": "When are they arriving at the hotel?",
+        "ipa": "/wen ɑːr ðeɪ əˈraɪvɪŋ æt ðə həʊˈtel/",
+        "structure": "When + be + subject + verb-ing",
+        "meaning": "Khi nào họ sẽ đến khách sạn?",
+        "examples": [
+            "When is the manager coming back?",
+            "When are the guests landing at the airport?"
+        ]
+    },
+    {
+        "sentence": "When should we turn off the lights?",
+        "ipa": "/wen ʃʊd wiː tɜːn ɒf ðə laɪts/",
+        "structure": "When + modal + subject + phrasal verb",
+        "meaning": "Khi nào chúng ta nên tắt đèn?",
+        "examples": [
+            "When should I stop taking this medication?",
+            "When should they submit their reports?"
+        ]
+    },
+    {
+        "sentence": "When did you first meet your best friend?",
+        "ipa": "/wen dɪd juː fɜːst miːt jɔːr best frend/",
+        "structure": "When + did + subject + adverb + verb",
+        "meaning": "Lần đầu tiên bạn gặp người bạn thân nhất là khi nào?",
+        "examples": [
+            "When did she first learn to drive?",
+            "When did they first visit this city?"
+        ]
+    },
+    {
+        "sentence": "When is the next train to London?",
+        "ipa": "/wen ɪz ðə nekst treɪn tuː ˈlʌndən/",
+        "structure": "When + be + noun phrase + prepositional phrase",
+        "meaning": "Khi nào có chuyến tàu tiếp theo đi Luân Đôn?",
+        "examples": [
+            "When is the next departure to Paris?",
+            "When is the next available appointment?"
+        ]
+    },
+    {
+        "sentence": "When does school break up for summer?",
+        "ipa": "/wen dʌz skuːl breɪk ʌp fɔːr ˈsʌmər/",
+        "structure": "When + does + subject + phrasal verb",
+        "meaning": "Khi nào trường học nghỉ hè?",
+        "examples": [
+            "When does the festival start this month?",
+            "When does the semester end?"
+        ]
+    },
+    {
+        "sentence": "When were these photos taken?",
+        "ipa": "/wen wɜːr ðiːz ˈfəʊtəʊz ˈteɪkən/",
+        "structure": "When + be-past + subject + verb-participle",
+        "meaning": "Những bức ảnh này được chụp từ khi nào?",
+        "examples": [
+            "When was this castle built?",
+            "When were these documents written?"
+        ]
+    },
+    {
+        "sentence": "When will the doctor be available?",
+        "ipa": "/wen wɪl ðə ˈdɒktər biː əˈveɪləbl/",
+        "structure": "When + will + subject + be + adjective",
+        "meaning": "Khi nào bác sĩ sẽ có mặt?",
+        "examples": [
+            "When will the manager be free?",
+            "When will the room be ready for check-in?"
+        ]
+    },
+    {
+        "sentence": "When do you feel most productive?",
+        "ipa": "/wen duː juː fiːl məʊst prəˈdʌktɪv/",
+        "structure": "When + do + subject + feel + adjective",
+        "meaning": "Bạn cảm thấy làm việc năng suất nhất vào khi nào?",
+        "examples": [
+            "When does he feel most relaxed?",
+            "When do you feel most creative?"
+        ]
+    },
+    {
+        "sentence": "Why are you so late today?",
+        "ipa": "/waɪ ɑːr juː səʊ leɪt təˈdeɪ/",
+        "structure": "Why + be + subject + adjective",
+        "meaning": "Tại sao hôm nay bạn lại đến muộn thế?",
+        "examples": [
+            "Why is she so tired this morning?",
+            "Why are they so excited about the trip?"
+        ]
+    },
+    {
+        "sentence": "Why did you choose to study medicine?",
+        "ipa": "/waɪ dɪd juː tʃuːz tuː ˈstʌdi ˈmedsn/",
+        "structure": "Why + did + subject + verb + to-infinitive",
+        "meaning": "Tại sao bạn lại chọn học ngành y?",
+        "examples": [
+            "Why did he decide to quit his job?",
+            "Why did she move to another city?"
+        ]
+    },
+    {
+        "sentence": "Why isn't the computer working?",
+        "ipa": "/waɪ ˈɪznt ðə kəmˈpjuːtər ˈwɜːkɪŋ/",
+        "structure": "Why + be-negative + subject + verb-ing",
+        "meaning": "Tại sao chiếc máy tính lại không hoạt động?",
+        "examples": [
+            "Why isn't the air conditioner turning on?",
+            "Why aren't they answering the phone?"
+        ]
+    },
+    {
+        "sentence": "Why do leaves turn yellow in autumn?",
+        "ipa": "/waɪ duː liːvz tɜːn ˈjeləʊ ɪn ˈɔːtəm/",
+        "structure": "Why + do + subject + verb + adjective",
+        "meaning": "Tại sao lá cây lại chuyển sang màu vàng vào mùa thu?",
+        "examples": [
+            "Why do birds fly south for winter?",
+            "Why does ice float on water?"
+        ]
+    },
+    {
+        "sentence": "Why did she leave the meeting early?",
+        "ipa": "/waɪ dɪd ʃiː liːv ðə ˈmiːtɪŋ ˈɜːli/",
+        "structure": "Why + did + subject + verb",
+        "meaning": "Tại sao cô ấy lại rời cuộc họp sớm?",
+        "examples": [
+            "Why did you sell your old bicycle?",
+            "Why did they cancel the outdoor event?"
+        ]
+    },
+    {
+        "sentence": "Why do you think English is important?",
+        "ipa": "/waɪ duː juː θɪŋk ˈɪŋɡlɪʃ ɪz ɪmˈpɔːtnt/",
+        "structure": "Why + do + subject + think + clause",
+        "meaning": "Tại sao bạn nghĩ tiếng Anh lại quan trọng?",
+        "examples": [
+            "Why do you think he was angry?",
+            "Why do you think this plan will fail?"
+        ]
+    },
+    {
+        "sentence": "Why should we hire you for this position?",
+        "ipa": "/waɪ ʃʊd wiː ˈhaɪər juː fɔːr ðɪs pəˈzɪʃn/",
+        "structure": "Why + modal + subject + verb + object",
+        "meaning": "Tại sao chúng tôi nên tuyển dụng bạn vào vị trí này?",
+        "examples": [
+            "Why should consumers buy this product?",
+            "Why should they change the system?"
+        ]
+    },
+    {
+        "sentence": "Why are you laughing at me?",
+        "ipa": "/waɪ ɑːr juː ˈlɑːfɪŋ æt miː/",
+        "structure": "Why + be + subject + verb-ing + prepositional phrase",
+        "meaning": "Tại sao bạn lại cười tôi?",
+        "examples": [
+            "Why is he staring at the wall?",
+            "Why are they shouting in the hallway?"
+        ]
+    },
+    {
+        "sentence": "Why didn't you inform me earlier?",
+        "ipa": "/waɪ ˈdɪdnt juː ɪnˈfɔːm miː ˈɜːliər/",
+        "structure": "Why + did-negative + subject + verb",
+        "meaning": "Tại sao bạn không báo cho tôi biết sớm hơn?",
+        "examples": [
+            "Why didn't she attend the lecture?",
+            "Why didn't they complete the task on time?"
+        ]
+    },
+    {
+        "sentence": "Why is prices going up so fast?",
+        "ipa": "/waɪ ɪz ˈpraɪsɪz ˈɡəʊɪŋ ʌp səʊ fɑːst/",
+        "structure": "Why + be + subject + phrasal verb-ing",
+        "meaning": "Tại sao giá cả lại tăng nhanh như vậy?",
+        "examples": [
+            "Why is rent increasing every year?",
+            "Why is the population growing rapidly?"
+        ]
+    },
+    {
+        "sentence": "Why don't we take a break now?",
+        "ipa": "/waɪ dəʊnt wiː teɪk ə breɪk naʊ/",
+        "structure": "Why + do-negative + subject + verb",
+        "meaning": "Tại sao chúng ta không nghỉ giải lao ngay bây giờ nhỉ?",
+        "examples": [
+            "Why don't you try calling her again?",
+            "Why don't we eat out tonight?"
+        ]
+    },
+    {
+        "sentence": "Why did you change your phone number?",
+        "ipa": "/waɪ dɪd juː tʃeɪndʒ jɔːr fəʊn ˈnʌmbər/",
+        "structure": "Why + did + subject + verb",
+        "meaning": "Tại sao bạn lại thay đổi số điện thoại?",
+        "examples": [
+            "Why did he close his social media account?",
+            "Why did she switch her college major?"
+        ]
+    },
+    {
+        "sentence": "Why are you wearing a heavy coat in summer?",
+        "ipa": "/waɪ ɑːr juː ˈweərɪŋ ə ˈhevi kəʊt ɪn ˈsʌmər/",
+        "structure": "Why + be + subject + verb-ing + object",
+        "meaning": "Tại sao bạn lại mặc áo khoác dày vào mùa hè?",
+        "examples": [
+            "Why is he carrying a large umbrella on a sunny day?",
+            "Why are they wearing formal suits today?"
+        ]
+    },
+    {
+        "sentence": "Why does she look so upset today?",
+        "ipa": "/waɪ dʌz ʃiː lʊk səʊ ʌpˈset təˈdeɪ/",
+        "structure": "Why + does + subject + feel/look + adjective",
+        "meaning": "Tại sao trông cô ấy lại buồn rầu như vậy hôm nay?",
+        "examples": [
+            "Why does he look so worried about the news?",
+            "Why do they look so happy today?"
+        ]
+    },
+    {
+        "sentence": "Why was the flight canceled last night?",
+        "ipa": "/waɪ wɒz ðə flaɪt ˈkænsəld lɑːst naɪt/",
+        "structure": "Why + be-past + subject + verb-participle",
+        "meaning": "Tại sao chuyến bay lại bị hủy vào tối qua?",
+        "examples": [
+            "Why was the football match postponed?",
+            "Why were the concert tickets sold out so quickly?"
+        ]
+    },
+    {
+        "sentence": "Why do you always drink coffee in the evening?",
+        "ipa": "/waɪ duː juː ˈɔːlweɪz drɪŋk ˈkɒfi ɪn ði ˈiːvnɪŋ/",
+        "structure": "Why + do + subject + adverb + verb",
+        "meaning": "Tại sao bạn luôn uống cà phê vào buổi tối?",
+        "examples": [
+            "Why does she always arrive ten minutes early?",
+            "Why do they always argue over small things?"
+        ]
+    },
+    {
+        "sentence": "Why didn't you lock the back door?",
+        "ipa": "/waɪ ˈdɪdnt juː lɒk ðə bæk dɔːr/",
+        "structure": "Why + did-negative + subject + verb",
+        "meaning": "Tại sao bạn không khóa cửa sau?",
+        "examples": [
+            "Why didn't he turn off the stove?",
+            "Why didn't she save her document before closing?"
+        ]
+    },
+    {
+        "sentence": "Why is it important to save energy?",
+        "ipa": "/waɪ ɪz ɪt ɪmˈpɔːtnt tuː seɪv ˈenədʒi/",
+        "structure": "Why + be + it + adjective + to-infinitive",
+        "meaning": "Tại sao việc tiết kiệm năng lượng lại quan trọng?",
+        "examples": [
+            "Why is it necessary to sleep eight hours?",
+            "Why is it difficult to learn a new skill?"
+        ]
+    },
+    {
+        "sentence": "Why will they close the bridge tomorrow?",
+        "ipa": "/waɪ wɪl ðeɪ kləʊz ðə brɪdʒ təˈmɒrəʊ/",
+        "structure": "Why + will + subject + verb",
+        "meaning": "Tại sao họ sẽ đóng cửa cây cầu vào ngày mai?",
+        "examples": [
+            "Why will the price of petrol rise next week?",
+            "Why will the school remain shut on Monday?"
+        ]
+    },
+    {
+        "sentence": "Why do we need to exercise regularly?",
+        "ipa": "/waɪ duː wiː niːd tuː ˈeksəsaɪz ˈreɡjələli/",
+        "structure": "Why + do + subject + need + to-infinitive",
+        "meaning": "Tại sao chúng ta cần tập thể dục đều đặn?",
+        "examples": [
+            "Why do people need to drink water daily?",
+            "Why does she need to get a passport?"
+        ]
+    },
+    {
+        "sentence": "Who is your favorite English teacher?",
+        "ipa": "/huː ɪz jɔːr ˈfeɪvərɪt ˈɪŋɡlɪʃ ˈtiːtʃər/",
+        "structure": "Who + be + possessive pronoun + noun",
+        "meaning": "Ai là giáo viên tiếng Anh yêu thích của bạn?",
+        "examples": [
+            "Who is your favorite movie director?",
+            "Who is his primary doctor?"
+        ]
+    },
+    {
+        "sentence": "Who broke the glass vase on the table?",
+        "ipa": "/huː brəʊk ðə ɡlɑːs vɑːz ɒn ðə ˈteɪbl/",
+        "structure": "Who + verb-past + object + prepositional phrase",
+        "meaning": "Ai đã làm vỡ chiếc bình thủy tinh trên bàn?",
+        "examples": [
+            "Who left the window open all night?",
+            "Who dropped the keys under the couch?"
+        ]
+    },
+    {
+        "sentence": "Who are you waiting for at the station?",
+        "ipa": "/huː ɑːr juː ˈweɪtɪŋ fɔːr æt ðə ˈsteɪʃn/",
+        "structure": "Who + be + subject + verb-ing + preposition",
+        "meaning": "Bạn đang chờ ai ở nhà ga vậy?",
+        "examples": [
+            "Who is she looking for in the crowd?",
+            "Who are they talking to near the gate?"
+        ]
+    },
+    {
+        "sentence": "Who will lead the team in this project?",
+        "ipa": "/huː wɪl liːd ðə tiːm ɪn ðɪs ˈprɒdʒekt/",
+        "structure": "Who + will + verb + object",
+        "meaning": "Ai sẽ dẫn dắt đội trong dự án này?",
+        "examples": [
+            "Who will present the report tomorrow?",
+            "Who will organize the annual event?"
+        ]
+    },
+    {
+        "sentence": "Who did you invite to your birthday party?",
+        "ipa": "/huː dɪd juː ɪnˈvaɪt tuː jɔːr ˈbɜːθdeɪ ˈpɑːti/",
+        "structure": "Who + did + subject + verb",
+        "meaning": "Bạn đã mời những ai tới bữa tiệc sinh nhật của mình?",
+        "examples": [
+            "Who did she meet at the conference?",
+            "Who did they consult before making the choice?"
+        ]
+    },
+    {
+        "sentence": "Who left this red jacket on the chair?",
+        "ipa": "/huː left ðɪs red ˈdʒækɪt ɒn ðə tʃeər/",
+        "structure": "Who + verb-past + object + prepositional phrase",
+        "meaning": "Ai đã để chiếc áo khoác màu đỏ này trên ghế?",
+        "examples": [
+            "Who brought these delicious pastries?",
+            "Who wrote this note on the whiteboard?"
+        ]
+    },
+    {
+        "sentence": "Who is responsible for managing this department?",
+        "ipa": "/huː ɪz rɪˈspɒnsəbl fɔːr ˈmænɪdʒɪŋ ðɪs dɪˈpɑːtmənt/",
+        "structure": "Who + be + adjective + prepositional phrase",
+        "meaning": "Ai chịu trách nhiệm quản lý phòng ban này?",
+        "examples": [
+            "Who is responsible for organizing the workshop?",
+            "Who is in charge of customer support?"
+        ]
+    },
+    {
+        "sentence": "Who told you about the secret news?",
+        "ipa": "/huː təʊld juː əˈbaʊt ðə ˈsiːkrət njuːz/",
+        "structure": "Who + verb-past + object + prepositional phrase",
+        "meaning": "Ai đã nói với bạn về tin tức bí mật này?",
+        "examples": [
+            "Who taught you how to play chess?",
+            "Who showed her how to operate the machine?"
+        ]
+    },
+    {
+        "sentence": "Who is knocking at the front door?",
+        "ipa": "/huː ɪz ˈnɒkɪŋ æt ðə frʌnt dɔːr/",
+        "structure": "Who + be + verb-ing + prepositional phrase",
+        "meaning": "Ai đang gõ cửa trước vậy?",
+        "examples": [
+            "Who is calling you at this late hour?",
+            "Who is playing the piano downstairs?"
+        ]
+    },
+    {
+        "sentence": "Who solved this difficult math problem?",
+        "ipa": "/huː sɒlvd ðɪs ˈdɪfɪkəlt mæθ ˈprɒbləm/",
+        "structure": "Who + verb-past + object",
+        "meaning": "Ai đã giải bài toán khó này?",
+        "examples": [
+            "Who designed this modern building?",
+            "Who invented the light bulb?"
+        ]
+    },
+    {
+        "sentence": "Who do you think will win the match?",
+        "ipa": "/huː duː juː θɪŋk wɪl wɪn ðə mætʃ/",
+        "structure": "Who + do + subject + think + clause",
+        "meaning": "Bạn nghĩ ai sẽ thắng trận đấu này?",
+        "examples": [
+            "Who do you think took the file?",
+            "Who do you think will be elected?"
+        ]
+    },
+    {
+        "sentence": "Who can help me carry these heavy bags?",
+        "ipa": "/huː kæn help miː ˈkæri ðiːz ˈhevi bæɡz/",
+        "structure": "Who + modal + verb + object + bare-infinitive",
+        "meaning": "Ai có thể giúp tôi xách những chiếc túi nặng này?",
+        "examples": [
+            "Who can answer this question?",
+            "Who can translate this document for me?"
+        ]
+    },
+    {
+        "sentence": "Who was sitting next to you at dinner?",
+        "ipa": "/huː wɒz ˈsɪtɪŋ nekst tuː juː æt ˈdɪnər/",
+        "structure": "Who + be-past + verb-ing + prepositional phrase",
+        "meaning": "Ai đã ngồi cạnh bạn trong bữa ăn tối?",
+        "examples": [
+            "Who was driving the car during the crash?",
+            "Who was speaking on stage earlier?"
+        ]
+    },
+    {
+        "sentence": "Who should I speak to regarding the refund?",
+        "ipa": "/huː ʃʊd aɪ spiːk tuː rɪˈɡɑːdɪŋ ðə ˈriːfʌnd/",
+        "structure": "Who + modal + subject + verb + preposition",
+        "meaning": "Tôi nên nói chuyện với ai về việc hoàn tiền?",
+        "examples": [
+            "Who should we contact for technical support?",
+            "Who should she consult about the contract?"
+        ]
+    },
+    {
+        "sentence": "Who knows the answer to this question?",
+        "ipa": "/huː nəʊz ðə ˈɑːnsər tuː ðɪs ˈkwestʃən/",
+        "structure": "Who + verb-s + object",
+        "meaning": "Ai biết câu trả lời cho câu hỏi này?",
+        "examples": [
+            "Who knows the way to the museum?",
+            "Who knows where the meeting room is?"
+        ]
+    },
+    {
+        "sentence": "Who painted this incredible portrait?",
+        "ipa": "/huː ˈpeɪntɪd ðɪs ɪnˈkredəbl ˈpɔːtreɪt/",
+        "structure": "Who + verb-past + object",
+        "meaning": "Ai đã vẽ bức chân dung tuyệt vời này?",
+        "examples": [
+            "Who composed this classical symphony?",
+            "Who wrote this bestselling novel?"
+        ]
+    },
+    {
+        "sentence": "Who did you go to the cinema with?",
+        "ipa": "/huː dɪd juː ɡəʊ tuː ðə ˈsɪnəmɑː wɪð/",
+        "structure": "Who + did + subject + verb + preposition",
+        "meaning": "Bạn đã đi xem phim cùng với ai?",
+        "examples": [
+            "Who did she travel to Italy with?",
+            "Who did they play tennis with yesterday?"
+        ]
+    },
+    {
+        "sentence": "Who is the owner of this red sports car?",
+        "ipa": "/huː ɪz ði ˈəʊnər əv ðɪs red spɔːts kɑːr/",
+        "structure": "Who + be + noun phrase",
+        "meaning": "Ai là chủ sở hữu của chiếc xe thể thao màu đỏ này?",
+        "examples": [
+            "Who is the author of this famous book?",
+            "Who is the CEO of this corporation?"
+        ]
+    },
+    {
+        "sentence": "Who has taken my dictionary from the desk?",
+        "ipa": "/huː hæz ˈteɪkən maɪ ˈdɪkʃənri frəm ðə desk/",
+        "structure": "Who + have/has + verb-participle + object",
+        "meaning": "Ai đã lấy cuốn từ điển của tôi khỏi bàn làm việc?",
+        "examples": [
+            "Who has eaten the last slice of cake?",
+            "Who has moved my paperwork?"
+        ]
+    },
+    {
+        "sentence": "Who wants some fresh orange juice?",
+        "ipa": "/huː wɒnts sʌm freʃ ˈɒrɪndʒ dʒuːs/",
+        "structure": "Who + verb-s + object",
+        "meaning": "Ai muốn uống một ít nước cam tươi nào?",
+        "examples": [
+            "Who wants to join our football team?",
+            "Who wants an extra slice of pizza?"
+        ]
+    },
+    {
+        "sentence": "Which shirt looks better on me?",
+        "ipa": "/wɪtʃ ʃɜːt lʊks ˈbetər ɒn miː/",
+        "structure": "Which + noun + verb-s + adjective",
+        "meaning": "Chiếc áo sơ mi nào trông hợp với tôi hơn?",
+        "examples": [
+            "Which color suits her best?",
+            "Which dress fits you better?"
+        ]
+    },
+    {
+        "sentence": "Which route is faster to the airport?",
+        "ipa": "/wɪtʃ ruːt ɪz ˈfɑːstər tuː ði ˈeəpɔːt/",
+        "structure": "Which + noun + be + adjective-comparative",
+        "meaning": "Tuyến đường nào đi đến sân bay nhanh hơn?",
+        "examples": [
+            "Which train is cheaper to take?",
+            "Which hotel is closer to the beach?"
+        ]
+    },
+    {
+        "sentence": "Which book did you choose to read?",
+        "ipa": "/wɪtʃ bʊk dɪd juː tʃuːz tuː riːd/",
+        "structure": "Which + noun + did + subject + verb",
+        "meaning": "Bạn đã chọn đọc cuốn sách nào?",
+        "examples": [
+            "Which movie did they decide to watch?",
+            "Which seat did she select on the plane?"
+        ]
+    },
+    {
+        "sentence": "Which country would you like to visit first?",
+        "ipa": "/wɪtʃ ˈkʌntri wʊd juː laɪk tuː ˈvɪzɪt fɜːst/",
+        "structure": "Which + noun + would + subject + like + to-infinitive",
+        "meaning": "Bạn muốn đến thăm quốc gia nào đầu tiên?",
+        "examples": [
+            "Which university would he like to attend?",
+            "Which language would she like to learn?"
+        ]
+    },
+    {
+        "sentence": "Which bus goes directly to the city center?",
+        "ipa": "/wɪtʃ bʌs ɡəʊz dəˈrektli tuː ðə ˈsɪti ˈsentər/",
+        "structure": "Which + noun + verb-s + adverb",
+        "meaning": "Tuyến xe buýt nào đi thẳng đến trung tâm thành phố?",
+        "examples": [
+            "Which road leads to the train station?",
+            "Which flight arrives earlier in the evening?"
+        ]
+    },
+    {
+        "sentence": "Which floor is your office located on?",
+        "ipa": "/wɪtʃ flɔːr ɪz jɔːr ˈɒfɪs ləʊˈkeɪtɪd ɒn/",
+        "structure": "Which + noun + be + subject + verb-participle + preposition",
+        "meaning": "Văn phòng của bạn nằm ở tầng mấy?",
+        "examples": [
+            "Which side of the road is the museum on?",
+            "Which shelf are those files kept on?"
+        ]
+    },
+    {
+        "sentence": "Which flavor of ice cream do you prefer?",
+        "ipa": "/wɪtʃ ˈfleɪvər əv aɪs kriːm duː juː prɪˈfɜːr/",
+        "structure": "Which + noun phrase + do + subject + verb",
+        "meaning": "Bạn thích hương vị kem nào hơn?",
+        "examples": [
+            "Which brand of coffee do you buy?",
+            "Which type of accommodation do they prefer?"
+        ]
+    },
+    {
+        "sentence": "Which of these two laptops is more powerful?",
+        "ipa": "/wɪtʃ əv ðiːz tuː ˈlæptɒps ɪz mɔːr ˈpaʊəfl/",
+        "structure": "Which of + noun phrase + be + comparative adjective",
+        "meaning": "Chiếc máy tính xách tay nào trong hai chiếc này mạnh hơn?",
+        "examples": [
+            "Which of these phones has a better camera?",
+            "Which of those cars is more fuel-efficient?"
+        ]
+    },
+    {
+        "sentence": "Which team won the championship last year?",
+        "ipa": "/wɪtʃ tiːm wʌn ðə ˈtʃæmpiənʃɪp lɑːst jɪər/",
+        "structure": "Which + noun + verb-past + object",
+        "meaning": "Đội nào đã giành chức vô địch vào năm ngoái?",
+        "examples": [
+            "Which candidate received the most votes?",
+            "Which company launched the new product?"
+        ]
+    },
+    {
+        "sentence": "Which laptop belong to the new employee?",
+        "ipa": "/wɪtʃ ˈlæptɒp bɪˈlɒŋ tuː ðə njuː ɪmˈplɔɪiː/",
+        "structure": "Which + noun + verb + prepositional phrase",
+        "meaning": "Chiếc máy tính xách tay nào thuộc về nhân viên mới?",
+        "examples": [
+            "Which umbrella belongs to you?",
+            "Which set of keys belongs to the manager?"
+        ]
+    },
+    {
+        "sentence": "Which size fits you better, medium or large?",
+        "ipa": "/wɪtʃ saɪz fɪts juː ˈbetər, ˈmiːdiəm ɔː lɑːdʒ/",
+        "structure": "Which + noun + verb + object + comparative",
+        "meaning": "Kích cỡ nào vừa với bạn hơn, vừa hay lớn?",
+        "examples": [
+            "Which color suits the room better, white or blue?",
+            "Which option works better for your schedule?"
+        ]
+    },
+    {
+        "sentence": "Which key unlocks the front entrance?",
+        "ipa": "/wɪtʃ kiː ʌnˈlɒks ðə frʌnt ˈentrəns/",
+        "structure": "Which + noun + verb-s + object",
+        "meaning": "Chiếc chìa khóa nào mở được cửa chính?",
+        "examples": [
+            "Which button turns off the display?",
+            "Which pedal controls the vehicle speed?"
+        ]
+    },
+    {
+        "sentence": "Which song are you listening to right now?",
+        "ipa": "/wɪtʃ sɒŋ ɑːr juː ˈlɪsnɪŋ tuː raɪt naʊ/",
+        "structure": "Which + noun + be + subject + verb-ing + preposition",
+        "meaning": "Bạn đang nghe bài hát nào ngay lúc này?",
+        "examples": [
+            "Which channel are you watching on TV?",
+            "Which podcast is she listening to?"
+        ]
+    },
+    {
+        "sentence": "Which subject do you find most difficult?",
+        "ipa": "/wɪtʃ ˈsʌbdʒɪkt duː juː faɪnd məʊst ˈdɪfɪkəlt/",
+        "structure": "Which + noun + do + subject + find + superlative",
+        "meaning": "Bạn thấy môn học nào là khó nhất?",
+        "examples": [
+            "Which topic do you find most interesting?",
+            "Which task do they find most challenging?"
+        ]
+    },
+    {
+        "sentence": "Which restaurant serves the best seafood in town?",
+        "ipa": "/wɪtʃ ˈrestrɒnt sɜːvz ðə best ˈsiːfuːd ɪn taʊn/",
+        "structure": "Which + noun + verb-s + object",
+        "meaning": "Nhà hàng nào phục vụ đồ hải sản ngon nhất trong thành phố?",
+        "examples": [
+            "Which bakery sells fresh sourdough bread?",
+            "Which shop offers the best discounts on shoes?"
+        ]
+    },
+    {
+        "sentence": "Which train should we take to get there on time?",
+        "ipa": "/wɪtʃ treɪn ʃʊd wiː teɪk tuː ɡet ðeər ɒn taɪm/",
+        "structure": "Which + noun + modal + subject + verb",
+        "meaning": "Chúng ta nên bắt chuyến tàu nào để đến đó đúng giờ?",
+        "examples": [
+            "Which flight should they book for the conference?",
+            "Which platform should I wait on?"
+        ]
+    },
+    {
+        "sentence": "Which dish did you order for dinner?",
+        "ipa": "/wɪtʃ dɪʃ dɪd juː ˈɔːdər fɔːr ˈdɪnər/",
+        "structure": "Which + noun + did + subject + verb",
+        "meaning": "Bạn đã gọi món ăn nào cho bữa tối?",
+        "examples": [
+            "Which dessert did she choose from the menu?",
+            "Which drink did he order at the bar?"
+        ]
+    },
+    {
+        "sentence": "Which day of the week works best for you?",
+        "ipa": "/wɪtʃ deɪ əv ðə wiːk wɜːks best fɔːr juː/",
+        "structure": "Which + noun phrase + verb-s + superlative",
+        "meaning": "Ngày nào trong tuần là thuận tiện nhất cho bạn?",
+        "examples": [
+            "Which time slot suits your schedule best?",
+            "Which afternoon is free for our meeting?"
+        ]
+    },
+    {
+        "sentence": "Which doctor did you consult about your back pain?",
+        "ipa": "/wɪtʃ ˈdɒktər dɪd juː kənˈsʌlt əˈbaʊt jɔːr bæk peɪn/",
+        "structure": "Which + noun + did + subject + verb + prepositional phrase",
+        "meaning": "Bạn đã tham vấn bác sĩ nào về tình trạng đau lưng của mình?",
+        "examples": [
+            "Which specialist did she see yesterday?",
+            "Which lawyer did they hire for the case?"
+        ]
+    },
+    {
+        "sentence": "Which university offers the best computer science program?",
+        "ipa": "/wɪtʃ ˌjuːnɪˈvɜːsəti ˈɒfəz ðə best kəmˈpjuːtər ˈsaɪəns ˈprəʊɡræm/",
+        "structure": "Which + noun + verb-s + object",
+        "meaning": "Trường đại học nào cung cấp chương trình khoa học máy tính tốt nhất?",
+        "examples": [
+            "Which college has the best sports facilities?",
+            "Which institute offers online degrees?"
+        ]
+    },
+    {
+        "sentence": "How do you commute to work every day?",
+        "ipa": "/haʊ duː juː kəˈmjuːt tuː wɜːk ˈevri deɪ/",
+        "structure": "How + do + subject + verb + prepositional phrase",
+        "meaning": "Bạn đi làm bằng phương tiện gì mỗi ngày?",
+        "examples": [
+            "How does she travel to school?",
+            "How do they commute during winter?"
+        ]
+    },
+    {
+        "sentence": "How much does this leather jacket cost?",
+        "ipa": "/haʊ mʌtʃ dʌz ðɪs ˈleðər ˈdʒækɪt kɒst/",
+        "structure": "How much + does + subject + verb",
+        "meaning": "Chiếc áo khoác da này giá bao nhiêu?",
+        "examples": [
+            "How much does a ticket to New York cost?",
+            "How much does this smartphone cost here?"
+        ]
+    },
+    {
+        "sentence": "How many languages can you speak fluently?",
+        "ipa": "/haʊ ˈmeni ˈlæŋɡwɪdʒɪz kæn juː spiːk ˈfluːəntli/",
+        "structure": "How many + plural noun + modal + subject + verb",
+        "meaning": "Bạn có thể nói trôi chảy bao nhiêu ngôn ngữ?",
+        "examples": [
+            "How many students are in your classroom?",
+            "How many countries has she visited so far?"
+        ]
+    },
+    {
+        "sentence": "How far is it from here to the train station?",
+        "ipa": "/haʊ fɑːr ɪz ɪt frəm hɪər tuː ðə treɪn ˈsteɪʃn/",
+        "structure": "How far + be + it + prepositional phrase",
+        "meaning": "Từ đây đến ga tàu bao xa?",
+        "examples": [
+            "How far is the beach from our hotel?",
+            "How far is it to the nearest hospital?"
+        ]
+    },
+    {
+        "sentence": "How long have you lived in this city?",
+        "ipa": "/haʊ lɒŋ hæv juː lɪvd ɪn ðɪs ˈsɪti/",
+        "structure": "How long + have + subject + verb-participle",
+        "meaning": "Bạn đã sống ở thành phố này bao lâu rồi?",
+        "examples": [
+            "How long has she worked for this corporation?",
+            "How long have they been married?"
+        ]
+    },
+    {
+        "sentence": "How often do you go to the gym?",
+        "ipa": "/haʊ ˈɒfn duː juː ɡəʊ tuː ðə dʒɪm/",
+        "structure": "How often + do + subject + verb + prepositional phrase",
+        "meaning": "Bao lâu thì bạn đi đến phòng tập gym một lần?",
+        "examples": [
+            "How often does he visit his grandparents?",
+            "How often do they clean the swimming pool?"
+        ]
+    },
+    {
+        "sentence": "How old is your younger brother?",
+        "ipa": "/haʊ əʊld ɪz jɔːr ˈjʌŋɡər ˈbrʌðər/",
+        "structure": "How old + be + possessive pronoun + noun",
+        "meaning": "Em trai của bạn bao nhiêu tuổi?",
+        "examples": [
+            "How old is this historic building?",
+            "How old are your children now?"
+        ]
+    },
+    {
+        "sentence": "How do I turn on this coffee machine?",
+        "ipa": "/haʊ duː aɪ tɜːn ɒn ðɪs ˈkɒfi məˈʃiːn/",
+        "structure": "How + do + subject + phrasal verb + object",
+        "meaning": "Làm thế nào để tôi bật chiếc máy pha cà phê này?",
+        "examples": [
+            "How do I reset my account password?",
+            "How do I connect to the local Wi-Fi?"
+        ]
+    },
+    {
+        "sentence": "How was your trip to Japan last month?",
+        "ipa": "/haʊ wɒz jɔːr trɪp tuː dʒəˈpæn lɑːst mʌnθ/",
+        "structure": "How + be-past + possessive pronoun + noun",
+        "meaning": "Chuyến đi Nhật Bản của bạn vào tháng trước thế nào?",
+        "examples": [
+            "How was your job interview yesterday?",
+            "How was the concert last night?"
+        ]
+    },
+    {
+        "sentence": "How can we solve this complex problem?",
+        "ipa": "/haʊ kæn wiː sɒlv ðɪs ˈkɒmpleks ˈprɒbləm/",
+        "structure": "How + modal + subject + verb + object",
+        "meaning": "Làm cách nào chúng ta có thể giải quyết vấn đề phức tạp này?",
+        "examples": [
+            "How can I improve my English pronunciation?",
+            "How can she reduce her daily expenses?"
+        ]
+    },
+    {
+        "sentence": "How tall is the tallest building in the world?",
+        "ipa": "/haʊ tɔːl ɪz ðə ˈtɔːlɪst ˈbɪldɪŋ ɪn ðə wɜːld/",
+        "structure": "How tall + be + noun phrase",
+        "meaning": "Tòa nhà cao nhất thế giới cao bao nhiêu?",
+        "examples": [
+            "How tall is your father?",
+            "How tall are those oak trees?"
+        ]
+    },
+    {
+        "sentence": "How heavy is this package you received?",
+        "ipa": "/haʊ ˈhevi ɪz ðɪs ˈpækɪdʒ juː rɪˈsiːvd/",
+        "structure": "How heavy + be + noun phrase",
+        "meaning": "Gói hàng bạn nhận được nặng bao nhiêu?",
+        "examples": [
+            "How heavy is your luggage bag?",
+            "How heavy is that piece of furniture?"
+        ]
+    },
+    {
+        "sentence": "How deep is the swimming pool at the resort?",
+        "ipa": "/haʊ diːp ɪz ðə ˈswɪmɪŋ puːl æt ðə rɪˈzɔːt/",
+        "structure": "How deep + be + noun phrase",
+        "meaning": "Hồ bơi ở khu nghỉ dưỡng sâu bao nhiêu?",
+        "examples": [
+            "How deep is this river near the valley?",
+            "How deep is the ocean at this point?"
+        ]
+    },
+    {
+        "sentence": "How fast can this sports car drive?",
+        "ipa": "/haʊ fɑːst kæn ðɪs spɔːts kɑːr draɪv/",
+        "structure": "How fast + modal + noun phrase + verb",
+        "meaning": "Chiếc xe thể thao này có thể chạy nhanh tới mức nào?",
+        "examples": [
+            "How fast can an cheetah run?",
+            "How fast does this train travel?"
+        ]
+    },
+    {
+        "sentence": "How many people were attending the seminar?",
+        "ipa": "/haʊ ˈmeni ˈpiːpl wɜːr əˈtendɪŋ ðə ˈsemɪnɑːr/",
+        "structure": "How many + plural noun + be-past + verb-ing",
+        "meaning": "Có bao nhiêu người đã tham dự buổi thảo luận?",
+        "examples": [
+            "How many guests were invited to the dinner?",
+            "How many candidates were interviewed today?"
+        ]
+    },
+    {
+        "sentence": "How much sugar do you take in your tea?",
+        "ipa": "/haʊ mʌtʃ ˈʃʊɡər duː juː teɪk ɪn jɔːr tiː/",
+        "structure": "How much + uncountable noun + do + subject + verb",
+        "meaning": "Bạn cho bao nhiêu đường vào trà?",
+        "examples": [
+            "How much water should I drink daily?",
+            "How much money did he spend on books?"
+        ]
+    },
+    {
+        "sentence": "How long does it take to travel to London by train?",
+        "ipa": "/haʊ lɒŋ dʌz ɪt teɪk tuː ˈtrævl tuː ˈlʌndən baɪ treɪn/",
+        "structure": "How long + does + it + take + to-infinitive",
+        "meaning": "Mất bao lâu để đi đến Luân Đôn bằng tàu hỏa?",
+        "examples": [
+            "How long does it take to cook this dish?",
+            "How long does it take to fly from Paris to Tokyo?"
+        ]
+    },
+    {
+        "sentence": "How late is the supermarket open tonight?",
+        "ipa": "/haʊ leɪt ɪz ðə ˈsuːpəmɑːkɪt ˈəʊpən təˈnaɪt/",
+        "structure": "How late + be + subject + adjective",
+        "meaning": "Tối nay siêu thị mở cửa đến muộn thế nào?",
+        "examples": [
+            "How late does the pharmacy stay open on Saturdays?",
+            "How late can we check into the hotel?"
+        ]
+    },
+    {
+        "sentence": "How early do you have to leave for work?",
+        "ipa": "/haʊ ˈɜːli duː juː hæv tuː liːv fɔːr wɜːk/",
+        "structure": "How early + do + subject + have to + verb",
+        "meaning": "Bạn phải đi làm sớm từ mấy giờ?",
+        "examples": [
+            "How early does the bakery open in the morning?",
+            "How early should we arrive at the airport terminal?"
+        ]
+    },
+    {
+        "sentence": "How come you didn't call me last night?",
+        "ipa": "/haʊ kʌm juː ˈdɪdnt kɔːl miː lɑːst naɪt/",
+        "structure": "How come + subject + verb-past",
+        "meaning": "Làm sao mà tối qua bạn không gọi điện cho tôi?",
+        "examples": [
+            "How come she didn't attend the party?",
+            "How come they moved without telling anyone?"
+        ]
+    },
+    {
+        "sentence": "What time do you usually have lunch?",
+        "ipa": "/wɒt taɪm duː juː ˈjuːʒuəli hæv lʌntʃ/",
+        "structure": "What time + do + subject + adverb + verb",
+        "meaning": "Mấy giờ bạn thường ăn trưa?",
+        "examples": [
+            "What time do they serve dinner at the hotel?",
+            "What time does she finish her afternoon shift?"
+        ]
+    },
+    {
+        "sentence": "What is the capital city of Australia?",
+        "ipa": "/wɒt ɪz ðə ˈkæpɪtl ˈsɪti əv ɒˈstreɪliə/",
+        "structure": "What + be + noun phrase",
+        "meaning": "Thành phố thủ đô của Úc là gì?",
+        "examples": [
+            "What is the capital city of Japan?",
+            "What is the largest island in the world?"
+        ]
+    },
+    {
+        "sentence": "What kind of car do you drive?",
+        "ipa": "/wɒt kaɪnd əv kɑːr duː juː draɪv/",
+        "structure": "What + noun phrase + do + subject + verb",
+        "meaning": "Bạn lái loại xe ô tô nào?",
+        "examples": [
+            "What kind of computer do you use at work?",
+            "What kind of books does she read?"
+        ]
+    },
+    {
+        "sentence": "Where did you buy this beautiful painting?",
+        "ipa": "/wer dɪd juː baɪ ðɪs ˈbjuːtɪfl ˈpeɪntɪŋ/",
+        "structure": "Where + did + subject + verb + object",
+        "meaning": "Bạn đã mua bức tranh đẹp này ở đâu?",
+        "examples": [
+            "Where did she find that vintage dress?",
+            "Where did they purchase their wooden table?"
+        ]
+    },
+    {
+        "sentence": "Where are you planning to spend Christmas?",
+        "ipa": "/wer ɑːr juː ˈplænɪŋ tuː spend ˈkrɪsməs/",
+        "structure": "Where + be + subject + verb-ing + to-infinitive",
+        "meaning": "Bạn đang lên kế hoạch đón Giáng sinh ở đâu?",
+        "examples": [
+            "Where is he planning to go after graduation?",
+            "Where are they planning to set up the new office?"
+        ]
+    },
+    {
+        "sentence": "When will the construction project be finished?",
+        "ipa": "/wen wɪl ðə kənˈstrʌkʃn ˈprɒdʒekt biː ˈfɪnɪʃt/",
+        "structure": "When + will + subject + be + verb-participle",
+        "meaning": "Khi nào dự án xây dựng sẽ hoàn thành?",
+        "examples": [
+            "When will the new bridge be opened to traffic?",
+            "When will the website update be completed?"
+        ]
+    },
+    {
+        "sentence": "When do you plan to retire from your job?",
+        "ipa": "/wen duː juː plæn tuː rɪˈtaɪər frəm jɔːr dʒɒb/",
+        "structure": "When + do + subject + plan + to-infinitive",
+        "meaning": "Khi nào bạn dự định nghỉ hưu khỏi công việc của mình?",
+        "examples": [
+            "When does he plan to sell his house?",
+            "When do they plan to launch their company?"
+        ]
+    },
+    {
+        "sentence": "Why did the company cancel the launch event?",
+        "ipa": "/waɪ dɪd ðə ˈkʌmpəni ˈkænsəl ðə lɔːntʃ ɪˈvent/",
+        "structure": "Why + did + subject + verb + object",
+        "meaning": "Tại sao công ty lại hủy sự kiện ra mắt?",
+        "examples": [
+            "Why did the airline delay the morning flight?",
+            "Why did the school close the sports ground?"
+        ]
+    },
+    {
+        "sentence": "Why do you prefer working remotely from home?",
+        "ipa": "/waɪ duː juː prɪˈfɜːr ˈwɜːkɪŋ rɪˈməʊtli frəm həʊm/",
+        "structure": "Why + do + subject + prefer + verb-ing",
+        "meaning": "Tại sao bạn thích làm việc từ xa tại nhà hơn?",
+        "examples": [
+            "Why does she prefer living in the countryside?",
+            "Why do they prefer taking the train over driving?"
+        ]
+    },
+    {
+        "sentence": "Who is going to present the keynote speech?",
+        "ipa": "/huː ɪz ˈɡəʊɪŋ tuː prɪˈzent ðə ˈkiːnəʊt spiːtʃ/",
+        "structure": "Who + be + going to + verb + object",
+        "meaning": "Ai sẽ là người trình bày bài phát biểu chính?",
+        "examples": [
+            "Who is going to host the annual awards?",
+            "Who is going to clean up after the party?"
+        ]
+    },
+    {
+        "sentence": "Who won the gold medal in the marathon?",
+        "ipa": "/huː wʌn ðə ɡəʊld ˈmedl ɪn ðə ˈmærəθən/",
+        "structure": "Who + verb-past + object + prepositional phrase",
+        "meaning": "Ai đã giành huy chương vàng môn chạy marathon?",
+        "examples": [
+            "Who won the first prize in the singing contest?",
+            "Who took home the trophy last night?"
+        ]
+    },
+    {
+        "sentence": "Which hotel did you stay at during your stay?",
+        "ipa": "/wɪtʃ həʊˈtel dɪd juː steɪ æt ˈdjʊərɪŋ jɔːr steɪ/",
+        "structure": "Which + noun + did + subject + verb + preposition",
+        "meaning": "Bạn đã ở khách sạn nào trong thời gian lưu trú?",
+        "examples": [
+            "Which apartment did she choose to rent?",
+            "Which resort did they pick for their holiday?"
+        ]
+    },
+    {
+        "sentence": "Which course do you think is more useful for my career?",
+        "ipa": "/wɪtʃ kɔːs duː juː θɪŋk ɪz mɔːr ˈjuːsfl fɔːr maɪ kəˈrɪər/",
+        "structure": "Which + noun + do + subject + think + clause",
+        "meaning": "Bạn nghĩ khóa học nào hữu ích hơn cho sự nghiệp của tôi?",
+        "examples": [
+            "Which certificate do you think is better recognized?",
+            "Which language do you think is easier to master?"
+        ]
+    },
+    {
+        "sentence": "How do you manage to stay fit with a busy schedule?",
+        "ipa": "/haʊ duː juː ˈmænɪdʒ tuː steɪ fɪt wɪð ə ˈbɪzi ˈʃedjuːl/",
+        "structure": "How + do + subject + manage + to-infinitive",
+        "meaning": "Làm thế nào bạn có thể giữ vóc dáng cân đối với một lịch trình bận rộn?",
+        "examples": [
+            "How does she manage to study and work simultaneously?",
+            "How do they manage to stay calm under stress?"
+        ]
+    },
+    {
+        "sentence": "How much energy does this refrigerator consume per year?",
+        "ipa": "/haʊ mʌtʃ ˈenədʒi dʌz ðɪs rɪˈfrɪdʒəreɪtər kənˈsjuːm pɜːr jɪər/",
+        "structure": "How much + noun + does + subject + verb",
+        "meaning": "Tủ lạnh này tiêu thụ bao nhiêu năng lượng mỗi năm?",
+        "examples": [
+            "How much fuel does this truck use per mile?",
+            "How much water does this washing machine need?"
+        ]
+    },
+    {
+        "sentence": "What subjects do you study at school?",
+        "ipa": "/wɒt ˈsʌbdʒɪkts duː juː ˈstʌdi æt skuːl/",
+        "structure": "What + plural noun + do + subject + verb",
+        "meaning": "Bạn học những môn học nào ở trường?",
+        "examples": [
+            "What modules do you take this semester?",
+            "What skills do you learn in this course?"
+        ]
+    },
+    {
+        "sentence": "What is the main reason for your visit?",
+        "ipa": "/wɒt ɪz ðə meɪn ˈriːzn fɔːr jɔːr ˈvɪzɪt/",
+        "structure": "What + be + noun phrase + prepositional phrase",
+        "meaning": "Lý do chính cho chuyến thăm của bạn là gì?",
+        "examples": [
+            "What is the primary purpose of this meeting?",
+            "What is the main advantage of this technology?"
+        ]
+    },
+    {
+        "sentence": "Where did you leave your umbrella yesterday?",
+        "ipa": "/wer dɪd juː liːv jɔːr ʌmˈbrelə ˈjestədeɪ/",
+        "structure": "Where + did + subject + verb + object",
+        "meaning": "Bạn đã để quên chiếc ô của mình ở đâu vào ngày hôm qua?",
+        "examples": [
+            "Where did he lose his wallet?",
+            "Where did she park her bicycle this morning?"
+        ]
+    },
+    {
+        "sentence": "Where do you usually go for a quiet walk?",
+        "ipa": "/wer duː juː ˈjuːʒuəli ɡəʊ fɔːr ə ˈkwaɪət wɔːk/",
+        "structure": "Where + do + subject + adverb + verb",
+        "meaning": "Bạn thường đi đâu để đi dạo yên tĩnh?",
+        "examples": [
+            "Where does he usually go to read books?",
+            "Where do they usually meet after work?"
+        ]
+    },
+    {
+        "sentence": "When will the results of the examination be published?",
+        "ipa": "/wen wɪl ðə rɪˈzʌlts əv ði ɪɡˌzæmɪˈneɪʃn biː ˈpʌblɪʃt/",
+        "structure": "When + will + noun phrase + be + verb-participle",
+        "meaning": "Khi nào kết quả của kỳ thi sẽ được công bố?",
+        "examples": [
+            "When will the winner of the contest be announced?",
+            "When will the final report be released?"
+        ]
+    },
+    {
+        "sentence": "When do you plan to complete the assignment?",
+        "ipa": "/wen duː juː plæn tuː kəmˈpliːt ðɪ əˈsaɪnmənt/",
+        "structure": "When + do + subject + plan + to-infinitive",
+        "meaning": "Khi nào bạn dự định hoàn thành bài tập?",
+        "examples": [
+            "When does she plan to finish writing her paper?",
+            "When do they plan to send out the invoices?"
+        ]
+    },
+    {
+        "sentence": "Why did you decide to learn English online?",
+        "ipa": "/waɪ dɪd juː dɪˈsaɪd tuː lɜːn ˈɪŋɡlɪʃ ˌɒnˈlaɪn/",
+        "structure": "Why + did + subject + decide + to-infinitive",
+        "meaning": "Tại sao bạn lại quyết định học tiếng Anh trực tuyến?",
+        "examples": [
+            "Why did he choose to study coding at home?",
+            "Why did she decide to buy a house in the suburbs?"
+        ]
+    },
+    {
+        "sentence": "Why is the road closed to traffic today?",
+        "ipa": "/waɪ ɪz ðə rəʊd kləʊzd tuː ˈtræfɪk təˈdeɪ/",
+        "structure": "Why + be + subject + adjective + prepositional phrase",
+        "meaning": "Tại sao con đường lại cấm xe lưu thông vào hôm nay?",
+        "examples": [
+            "Why is the park shut to visitors this week?",
+            "Why is the main hall restricted today?"
+        ]
+    },
+    {
+        "sentence": "Who is responsible for taking care of the office plants?",
+        "ipa": "/huː ɪz rɪˈspɒnsəbl fɔːr ˈteɪkɪŋ keər əv ði ˈɒfɪs plɑːnts/",
+        "structure": "Who + be + adjective + preposition + verb-ing",
+        "meaning": "Ai chịu trách nhiệm chăm sóc cây cảnh ở văn phòng?",
+        "examples": [
+            "Who is responsible for cleaning the kitchen area?",
+            "Who is responsible for locking the doors at night?"
+        ]
+    },
+    {
+        "sentence": "Who did you consult about setting up your business?",
+        "ipa": "/huː dɪd juː kənˈsʌlt əˈbaʊt ˈsetɪŋ ʌp jɔːr ˈbɪznəs/",
+        "structure": "Who + did + subject + verb + prepositional phrase",
+        "meaning": "Bạn đã tham khảo ý kiến của ai về việc thành lập doanh nghiệp?",
+        "examples": [
+            "Who did she ask about buying a new home?",
+            "Who did they speak with regarding financial support?"
+        ]
+    },
+    {
+        "sentence": "Which airline offers the best customer service?",
+        "ipa": "/wɪtʃ ˈeəlaɪn ˈɒfəz ðə best ˈkʌstəmər ˈsɜːvɪs/",
+        "structure": "Which + noun + verb-s + object",
+        "meaning": "Hãng hàng không nào cung cấp dịch vụ khách hàng tốt nhất?",
+        "examples": [
+            "Which bank offers the highest interest rate?",
+            "Which mobile operator provides the fastest internet?"
+        ]
+    },
+    {
+        "sentence": "Which university degree did you pursue?",
+        "ipa": "/wɪtʃ ˌjuːnɪˈvɜːsəti dɪˈɡriː dɪd juː pəˈsjuː/",
+        "structure": "Which + noun phrase + did + subject + verb",
+        "meaning": "Bạn đã theo học bằng đại học nào?",
+        "examples": [
+            "Which professional path did she follow?",
+            "Which specialization did he choose in medical school?"
+        ]
+    },
+    {
+        "sentence": "How many hours of sleep do you get every night?",
+        "ipa": "/haʊ ˈmeni ˈaʊəz əv sliːp duː juː ɡet ˈevri naɪt/",
+        "structure": "How many + plural noun + do + subject + verb",
+        "meaning": "Bạn ngủ bao nhiêu tiếng mỗi đêm?",
+        "examples": [
+            "How many cups of water do you drink daily?",
+            "How many miles do you run each morning?"
+        ]
+    },
+    {
+        "sentence": "How long will the repair work take?",
+        "ipa": "/haʊ lɒŋ wɪl ðə rɪˈpeər wɜːk teɪk/",
+        "structure": "How long + will + noun phrase + verb",
+        "meaning": "Công việc sửa chữa sẽ mất bao lâu?",
+        "examples": [
+            "How long will the flight delay last?",
+            "How long will the construction process continue?"
+        ]
+    },
+    {
+        "sentence": "What time does the morning workout class start?",
+        "ipa": "/wɒt taɪm dʌz ðə ˈmɔːnɪŋ ˈwɜːkaʊt klɑːs stɑːt/",
+        "structure": "What time + does + noun phrase + verb",
+        "meaning": "Mấy giờ lớp tập thể dục buổi sáng bắt đầu?",
+        "examples": [
+            "What time does the afternoon session begin?",
+            "What time does the evening show commence?"
+        ]
+    },
+    {
+        "sentence": "Where can I register for the upcoming conference?",
+        "ipa": "/wer kæn aɪ ˈredʒɪstər fɔːr ði ˈʌpˌkʌmɪŋ ˈkɒnfərəns/",
+        "structure": "Where + modal + subject + verb + prepositional phrase",
+        "meaning": "Tôi có thể đăng ký tham dự hội thảo sắp tới ở đâu?",
+        "examples": [
+            "Where can she apply for a student visa?",
+            "Where can they sign up for the marathon?"
+        ]
+    },
+    {
+        "sentence": "When will the new version of the application be released?",
+        "ipa": "/wen wɪl ðə njuː ˈvɜːʃn əv ði ˌæplɪˈkeɪʃn biː rɪˈliːst/",
+        "structure": "When + will + noun phrase + be + verb-participle",
+        "meaning": "Khi nào phiên bản mới của ứng dụng sẽ được phát hành?",
+        "examples": [
+            "When will the updated software be deployed?",
+            "When will the official statement be published?"
+        ]
+    },
+    {
+        "sentence": "Why did you choose this specific English course?",
+        "ipa": "/waɪ dɪd juː tʃuːz ðɪs spəˈsɪfɪk ˈɪŋɡlɪʃ kɔːs/",
+        "structure": "Why + did + subject + verb + object",
+        "meaning": "Tại sao bạn chọn khóa học tiếng Anh cụ thể này?",
+        "examples": [
+            "Why did he select this university program?",
+            "Why did she pick this training institute?"
+        ]
+    },
+    {
+        "sentence": "Who is currently managing the sales team?",
+        "ipa": "/huː ɪz ˈkʌrəntli ˈmænɪdʒɪŋ ðə seɪlz tiːm/",
+        "structure": "Who + be + adverb + verb-ing + object",
+        "meaning": "Ai hiện đang quản lý đội ngũ bán hàng?",
+        "examples": [
+            "Who is currently leading the research project?",
+            "Who is currently directing the marketing campaign?"
+        ]
+    },
+    {
+        "sentence": "Which option is best suited for beginners?",
+        "ipa": "/wɪtʃ ˈɒpʃn ɪz best ˈsjuːtɪd fɔːr bɪˈɡɪnəz/",
+        "structure": "Which + noun + be + superlative + suited + prepositional phrase",
+        "meaning": "Lựa chọn nào phù hợp nhất cho người mới bắt đầu?",
+        "examples": [
+            "Which class is best tailored for intermediate learners?",
+            "Which software is best designed for young students?"
+        ]
+    },
+    {
+        "sentence": "How often do you review your vocabulary notes?",
+        "ipa": "/haʊ ˈɒfn duː juː rɪˈvjuː jɔːr vəˈkæbjələri nəʊts/",
+        "structure": "How often + do + subject + verb + object",
+        "meaning": "Bao lâu thì bạn ôn tập lại ghi chú từ vựng của mình một lần?",
+        "examples": [
+            "How often do you practice pronunciation with recordings?",
+            "How often does she test her listening skills?"
+        ]
+    },
+    {
+        "sentence": "How far is the nearest train station from your house?",
+        "ipa": "/haʊ fɑːr ɪz ðə ˈnɪərɪst treɪn ˈsteɪʃn frəm jɔːr haʊs/",
+        "structure": "How far + be + noun phrase + prepositional phrase",
+        "meaning": "Trạm xe lửa gần nhất cách nhà bạn bao xa?",
+        "examples": [
+            "How far is the international airport from the city center?",
+            "How far is the secondary school from your neighborhood?"
+        ]
+    },
+    {
+        "sentence": "What features make this smartphone stand out?",
+        "ipa": "/wɒt ˈfiːtʃəz meɪk ðɪs ˈsmɑːtfəʊn stænd aʊt/",
+        "structure": "What + plural noun + verb + object + phrasal verb",
+        "meaning": "Những tính năng nào làm cho chiếc điện thoại thông minh này nổi bật?",
+        "examples": [
+            "What qualities make him a successful manager?",
+            "What aspects make this city attractive to tourists?"
+        ]
+    },
+    {
+        "sentence": "Where do you store your backup files safely?",
+        "ipa": "/wer duː juː stɔːr jɔːr ˈbækʌp faɪlz ˈseɪfli/",
+        "structure": "Where + do + subject + verb + object + adverb",
+        "meaning": "Bạn lưu trữ các tệp sao lưu của mình ở đâu một cách an toàn?",
+        "examples": [
+            "Where does she keep her important documents?",
+            "Where do they save their digital photo collections?"
+        ]
+    },
+    {
+        "sentence": "When are you planning to renew your driving license?",
+        "ipa": "/wen ɑːr juː ˈplænɪŋ tuː rɪˈnjuː jɔːr ˈdraɪvɪŋ ˈlaɪsns/",
+        "structure": "When + be + subject + verb-ing + to-infinitive",
+        "meaning": "Khi nào bạn định gia hạn bằng lái xe của mình?",
+        "examples": [
+            "When is she planning to extend her passport validity?",
+            "When are they planning to upgrade their service contract?"
+        ]
+    },
+    {
+        "sentence": "Why did the electricity go off suddenly?",
+        "ipa": "/waɪ dɪd ði ɪˌlekˈtrɪsəti ɡəʊ ɒf ˈsʌdənli/",
+        "structure": "Why + did + subject + phrasal verb + adverb",
+        "meaning": "Tại sao điện đột ngột bị cúp vậy?",
+        "examples": [
+            "Why did the system shut down unexpectedly?",
+            "Why did the alarm sound automatically?"
+        ]
+    },
+    {
+        "sentence": "Who wrote the documentation for this application?",
+        "ipa": "/huː rəʊt ðə ˌdɒkjumenˈteɪʃn fɔːr ðɪs ˌæplɪˈkeɪʃn/",
+        "structure": "Who + verb-past + object + prepositional phrase",
+        "meaning": "Ai đã viết tài liệu hướng dẫn cho ứng dụng này?",
+        "examples": [
+            "Who designed the user interface for this website?",
+            "Who prepared the training manual for new employees?"
+        ]
+    },
+    {
+        "sentence": "Which methodology do you follow for project management?",
+        "ipa": "/wɪtʃ ˌmeθəˈdɒlədʒi duː juː ˈfɒləʊ fɔːr ˈprɒdʒekt ˈmænɪdʒmənt/",
+        "structure": "Which + noun + do + subject + verb + prepositional phrase",
+        "meaning": "Bạn làm theo phương pháp luận nào để quản lý dự án?",
+        "examples": [
+            "Which framework do they use for software development?",
+            "Which strategy does the company employ for marketing?"
+        ]
+    },
+    {
+        "sentence": "How can I improve my English grammar effectively?",
+        "ipa": "/haʊ kæn aɪ ɪmˈpruːv maɪ ˈɪŋɡlɪʃ ˈɡræmər ɪˈfektɪvli/",
+        "structure": "How + modal + subject + verb + object + adverb",
+        "meaning": "Làm thế nào tôi có thể cải thiện ngữ pháp tiếng Anh của mình một cách hiệu quả?",
+        "examples": [
+            "How can she enhance her vocabulary retention?",
+            "How can we boost our reading comprehension speed?"
+        ]
+    },
+    {
+        "sentence": "What time does the international flight take off?",
+        "ipa": "/wɒt taɪm dʌz ðə ˌɪntəˈnæʃnəl flaɪt teɪk ɒf/",
+        "structure": "What time + does + noun phrase + phrasal verb",
+        "meaning": "Mấy giờ chuyến bay quốc tế cất cánh?",
+        "examples": [
+            "What time does the express train depart?",
+            "What time does the long-distance bus leave?"
+        ]
+    },
+    {
+        "sentence": "Where should I submit the completed registration form?",
+        "ipa": "/wer ʃʊd aɪ səbˈmɪt ðə kəmˈpliːtɪd ˌredʒɪˈstreɪʃn fɔːm/",
+        "structure": "Where + modal + subject + verb + noun phrase",
+        "meaning": "Tôi nên nộp đơn đăng ký đã hoàn tất ở đâu?",
+        "examples": [
+            "Where should she send the signed agreement?",
+            "Where should they turn in their assignment sheets?"
+        ]
+    },
+    {
+        "sentence": "When will the next software update be available?",
+        "ipa": "/wen wɪl ðə nekst ˈsɒftweər ʌpˈdeɪt biː əˈveɪləbl/",
+        "structure": "When + will + noun phrase + be + adjective",
+        "meaning": "Khi nào bản cập nhật phần mềm tiếp theo sẽ có sẵn?",
+        "examples": [
+            "When will the revised schedule be ready?",
+            "When will the updated version be accessible?"
+        ]
+    },
+    {
+        "sentence": "Why do you think reading books improves concentration?",
+        "ipa": "/waɪ duː juː θɪŋk ˈriːdɪŋ bʊks ɪmˈpruːvz ˌkɒnsnˈtreɪʃn/",
+        "structure": "Why + do + subject + think + clause",
+        "meaning": "Tại sao bạn nghĩ việc đọc sách cải thiện khả năng tập trung?",
+        "examples": [
+            "Why do you think meditation reduces daily stress?",
+            "Why do you think physical exercise boosts mood?"
+        ]
+    },
+    {
+        "sentence": "Who is going to supervise the construction work?",
+        "ipa": "/huː ɪz ˈɡəʊɪŋ tuː ˈsuːpəvaɪz ðə kənˈstrʌkʃn wɜːk/",
+        "structure": "Who + be + going to + verb + object",
+        "meaning": "Ai sẽ giám sát công trình xây dựng?",
+        "examples": [
+            "Who is going to audit the financial records?",
+            "Who is going to inspect the new equipment?"
+        ]
+    },
+    {
+        "sentence": "Which strategy did you use to solve the problem?",
+        "ipa": "/wɪtʃ ˈstrætədʒi dɪd juː juːz tuː sɒlv ðə ˈprɒbləm/",
+        "structure": "Which + noun + did + subject + verb + to-infinitive",
+        "meaning": "Bạn đã sử dụng chiến lược nào để giải quyết vấn đề?",
+        "examples": [
+            "Which technique did she apply to fix the error?",
+            "Which approach did they adopt for negotiation?"
+        ]
+    },
+    {
+        "sentence": "How long have you been studying English on this app?",
+        "ipa": "/haʊ lɒŋ hæv juː biːn ˈstʌdɪɪŋ ˈɪŋɡlɪʃ ɒn ðɪs æp/",
+        "structure": "How long + have + subject + been + verb-ing + prepositional phrase",
+        "meaning": "Bạn đã học tiếng Anh trên ứng dụng này bao lâu rồi?",
+        "examples": [
+            "How long has she been practicing pronunciation online?",
+            "How long have they been using this learning platform?"
+        ]
+    },
+    {
+        "sentence": "What is the primary benefit of daily English practice?",
+        "ipa": "/wɒt ɪz ðə ˈpraɪməri ˈbenɪfɪt əv ˈdeɪli ˈɪŋɡlɪʃ ˈpræktɪs/",
+        "structure": "What + be + noun phrase + prepositional phrase",
+        "meaning": "Lợi ích chính của việc luyện tập tiếng Anh hàng ngày là gì?",
+        "examples": [
+            "What is the main goal of this language training?",
+            "What is the key advantage of learning spaced repetition?"
+        ]
+    }
+]

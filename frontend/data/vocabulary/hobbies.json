@@ -1,0 +1,2469 @@
+[
+    {
+        "word": "sport",
+        "ipa": "/spɔːt/",
+        "meaning": "thể thao",
+        "examples": [
+            "Doing sports helps you stay fit.",
+            "Football is his favorite sport."
+        ]
+    },
+    {
+        "word": "football",
+        "ipa": "/ˈfʊtbɔːl/",
+        "meaning": "môn bóng đá",
+        "examples": [
+            "We play football every Sunday afternoon.",
+            "He loves watching football on television."
+        ]
+    },
+    {
+        "word": "soccer",
+        "ipa": "/ˈsɒkər/",
+        "meaning": "môn bóng đá (kiểu Mỹ)",
+        "examples": [
+            "Soccer is very popular among teenagers.",
+            "She joined the university soccer team."
+        ]
+    },
+    {
+        "word": "basketball",
+        "ipa": "/ˈbɑːskɪtbɔːl/",
+        "meaning": "môn bóng rổ",
+        "examples": [
+            "He shoots hoops on the basketball court daily.",
+            "Basketball requires great teamwork."
+        ]
+    },
+    {
+        "word": "badminton",
+        "ipa": "/ˈbædmɪntən/",
+        "meaning": "môn cầu lông",
+        "examples": [
+            "They play badminton in the park every morning.",
+            "I bought a new pair of badminton rackets."
+        ]
+    },
+    {
+        "word": "tennis",
+        "ipa": "/ˈtenɪs/",
+        "meaning": "môn quần vợt, tennis",
+        "examples": [
+            "She has been playing tennis since childhood.",
+            "We reserved a tennis court for two hours."
+        ]
+    },
+    {
+        "word": "table tennis",
+        "ipa": "/ˈteɪbl ˈtenɪs/",
+        "meaning": "môn bóng bàn",
+        "examples": [
+            "Table tennis requires quick reflexes.",
+            "We have a table tennis board in our basement."
+        ]
+    },
+    {
+        "word": "volleyball",
+        "ipa": "/ˈvɒlibɔːl/",
+        "meaning": "môn bóng chuyền",
+        "examples": [
+            "We played beach volleyball during vacation.",
+            "She spikes the volleyball powerfully."
+        ]
+    },
+    {
+        "word": "swimming",
+        "ipa": "/ˈswɪmɪŋ/",
+        "meaning": "môn bơi lội",
+        "examples": [
+            "Swimming is a full-body exercise.",
+            "I go swimming twice a week at the pool."
+        ]
+    },
+    {
+        "word": "running",
+        "ipa": "/ˈrʌnɪŋ/",
+        "meaning": "chạy bộ",
+        "examples": [
+            "Running every morning keeps me energetic.",
+            "She entered a 10k running race."
+        ]
+    },
+    {
+        "word": "jogging",
+        "ipa": "/ˈdʒɒɡɪŋ/",
+        "meaning": "chạy bộ thư giãn",
+        "examples": [
+            "He goes jogging around the lake.",
+            "Jogging helps reduce daily stress."
+        ]
+    },
+    {
+        "word": "cycling",
+        "ipa": "/ˈsaɪklɪŋ/",
+        "meaning": "đi xe đạp",
+        "examples": [
+            "Cycling is an eco-friendly hobby.",
+            "They enjoy cycling through countryside trails."
+        ]
+    },
+    {
+        "word": "skating",
+        "ipa": "/ˈskeɪtɪŋ/",
+        "meaning": "trượt băng / trượt ván",
+        "examples": [
+            "She goes ice skating during winter.",
+            "He learned street skating last summer."
+        ]
+    },
+    {
+        "word": "skateboard",
+        "ipa": "/ˈskeɪtbɔːd/",
+        "meaning": "trượt ván / ván trượt",
+        "examples": [
+            "Teenagers love to skateboard at the park.",
+            "He got a new skateboard for his birthday."
+        ]
+    },
+    {
+        "word": "skiing",
+        "ipa": "/ˈskiːɪŋ/",
+        "meaning": "trượt tuyết",
+        "examples": [
+            "We go skiing in the mountains every January.",
+            "Skiing requires good balance."
+        ]
+    },
+    {
+        "word": "hiking",
+        "ipa": "/ˈhaɪkɪŋ/",
+        "meaning": "đi tản bộ đường dài, leo núi",
+        "examples": [
+            "Hiking in nature refreshes my mind.",
+            "They went hiking on the forest trail."
+        ]
+    },
+    {
+        "word": "camping",
+        "ipa": "/ˈkæmpɪŋ/",
+        "meaning": "cắm trại",
+        "examples": [
+            "We pitched our tent while camping by the river.",
+            "Camping under the stars is amazing."
+        ]
+    },
+    {
+        "word": "fishing",
+        "ipa": "/ˈfɪʃɪŋ/",
+        "meaning": "câu cá",
+        "examples": [
+            "My grandfather loves going fishing on weekends.",
+            "Fishing requires patience and silence."
+        ]
+    },
+    {
+        "word": "gardening",
+        "ipa": "/ˈɡɑːdnɪŋ/",
+        "meaning": "làm vườn",
+        "examples": [
+            "Gardening is a relaxing outdoor hobby.",
+            "She grows fresh flowers through gardening."
+        ]
+    },
+    {
+        "word": "photography",
+        "ipa": "/fəˈtɒɡrəfi/",
+        "meaning": "nhiếp ảnh, chụp ảnh",
+        "examples": [
+            "He took up landscape photography recently.",
+            "Photography helps capture precious memories."
+        ]
+    },
+    {
+        "word": "take photos",
+        "ipa": "/teɪk ˈfəʊtəʊz/",
+        "meaning": "chụp ảnh",
+        "examples": [
+            "I love to take photos when I travel.",
+            "She takes photos of birds in the wild."
+        ]
+    },
+    {
+        "word": "drawing",
+        "ipa": "/ˈdrɔːɪŋ/",
+        "meaning": "vẽ tranh (bằng bút chì/bút mực)",
+        "examples": [
+            "He spends hours drawing anime characters.",
+            "Drawing helps develop creativity."
+        ]
+    },
+    {
+        "word": "painting",
+        "ipa": "/ˈpeɪntɪŋ/",
+        "meaning": "vẽ tranh (dùng màu)",
+        "examples": [
+            "Oil painting is her ultimate passion.",
+            "He made a beautiful landscape painting."
+        ]
+    },
+    {
+        "word": "sketching",
+        "ipa": "/ˈsketʃɪŋ/",
+        "meaning": "vẽ phác thảo",
+        "examples": [
+            "She carries a notebook for quick sketching.",
+            "Sketching is the first step in art design."
+        ]
+    },
+    {
+        "word": "crafting",
+        "ipa": "/ˈkrɑːftɪŋ/",
+        "meaning": "làm đồ thủ công",
+        "examples": [
+            "Paper crafting is a popular activity for kids.",
+            "She sells her handmade crafting items online."
+        ]
+    },
+    {
+        "word": "knitting",
+        "ipa": "/ˈnɪtɪŋ/",
+        "meaning": "đan len",
+        "examples": [
+            "My grandmother is knitting a warm sweater.",
+            "Knitting keeps your hands busy and mind calm."
+        ]
+    },
+    {
+        "word": "sewing",
+        "ipa": "/ˈsəʊɪŋ/",
+        "meaning": "may vá",
+        "examples": [
+            "She uses a sewing machine to design clothes.",
+            "Sewing your own bags is very rewarding."
+        ]
+    },
+    {
+        "word": "pottery",
+        "ipa": "/ˈpɒtəri/",
+        "meaning": "làm đồ gốm",
+        "examples": [
+            "Making pottery on a wheel takes practice.",
+            "They attended a weekend pottery workshop."
+        ]
+    },
+    {
+        "word": "reading",
+        "ipa": "/ˈriːdɪŋ/",
+        "meaning": "việc đọc sách",
+        "examples": [
+            "Reading expands your knowledge and vocabulary.",
+            "Her favorite hobby is reading sci-fi novels."
+        ]
+    },
+    {
+        "word": "novel",
+        "ipa": "/ˈnɒvl/",
+        "meaning": "tiểu thuyết",
+        "examples": [
+            "He wrote a bestselling detective novel.",
+            "I read a mystery novel before bed."
+        ]
+    },
+    {
+        "word": "comic book",
+        "ipa": "/ˈkɒmɪk bʊk/",
+        "meaning": "truyện tranh",
+        "examples": [
+            "Kids enjoy reading colorful comic books.",
+            "He collects superhero comic books."
+        ]
+    },
+    {
+        "word": "manga",
+        "ipa": "/ˈmæŋɡə/",
+        "meaning": "truyện tranh Nhật Bản",
+        "examples": [
+            "She orders new manga volumes online.",
+            "Manga is popular with readers worldwide."
+        ]
+    },
+    {
+        "word": "poetry",
+        "ipa": "/ˈpəʊətri/",
+        "meaning": "thơ ca",
+        "examples": [
+            "Writing poetry allows you to express emotions.",
+            "She loves reciting romantic poetry."
+        ]
+    },
+    {
+        "word": "writing",
+        "ipa": "/ˈraɪtɪŋ/",
+        "meaning": "việc viết lách",
+        "examples": [
+            "Writing a daily journal improves self-reflection.",
+            "He enjoys creative fiction writing."
+        ]
+    },
+    {
+        "word": "journaling",
+        "ipa": "/ˈdʒɜːnəlɪŋ/",
+        "meaning": "viết nhật ký",
+        "examples": [
+            "Journaling every night clears my head.",
+            "She uses bullet journaling to stay organized."
+        ]
+    },
+    {
+        "word": "blogging",
+        "ipa": "/ˈblɒɡɪŋ/",
+        "meaning": "viết blog",
+        "examples": [
+            "Travel blogging lets you share adventures.",
+            "He started blogging about food recipes."
+        ]
+    },
+    {
+        "word": "music",
+        "ipa": "/ˈmjuːzɪk/",
+        "meaning": "âm nhạc",
+        "examples": [
+            "Music brings joy to everyday life.",
+            "I listen to soft music while studying."
+        ]
+    },
+    {
+        "word": "listen to music",
+        "ipa": "/ˈlɪsn tuː ˈmjuːzɪk/",
+        "meaning": "nghe nhạc",
+        "examples": [
+            "I wear headphones to listen to music.",
+            "She listens to music while commuting."
+        ]
+    },
+    {
+        "word": "singing",
+        "ipa": "/ˈsɪŋɪŋ/",
+        "meaning": "ca hát",
+        "examples": [
+            "Singing in the shower is fun.",
+            "She joined the choir to practice singing."
+        ]
+    },
+    {
+        "word": "karaoke",
+        "ipa": "/ˌkæriˈəʊki/",
+        "meaning": "hát karaoke",
+        "examples": [
+            "We went to a karaoke room with friends.",
+            "Singing karaoke is a great stress reliever."
+        ]
+    },
+    {
+        "word": "instrument",
+        "ipa": "/ˈɪnstrəmənt/",
+        "meaning": "nhạc cụ",
+        "examples": [
+            "Learning a musical instrument builds focus.",
+            "Which instrument can you play?"
+        ]
+    },
+    {
+        "word": "guitar",
+        "ipa": "/ɡɪˈtɑːr/",
+        "meaning": "đàn ghi-ta",
+        "examples": [
+            "He plays acoustic guitar at campfires.",
+            "I am practicing new chords on my guitar."
+        ]
+    },
+    {
+        "word": "piano",
+        "ipa": "/piˈænəʊ/",
+        "meaning": "đàn pi-a-nô",
+        "examples": [
+            "She takes piano lessons twice a week.",
+            "Playing the piano requires two-handed coordination."
+        ]
+    },
+    {
+        "word": "violin",
+        "ipa": "/ˌvaɪəˈlɪn/",
+        "meaning": "đàn vi-ô-lông",
+        "examples": [
+            "The violin produces a beautiful, high sound.",
+            "He plays violin in the school orchestra."
+        ]
+    },
+    {
+        "word": "drums",
+        "ipa": "/drʌmz/",
+        "meaning": "bộ trống",
+        "examples": [
+            "Playing drums keeps the song rhythm steady.",
+            "He practices drums in a soundproof room."
+        ]
+    },
+    {
+        "word": "flute",
+        "ipa": "/fluːt/",
+        "meaning": "sáo",
+        "examples": [
+            "She plays gentle melodies on her flute.",
+            "The wooden flute produces soft sounds."
+        ]
+    },
+    {
+        "word": "ukulele",
+        "ipa": "/ˌjuːkəˈleɪli/",
+        "meaning": "đàn u-ku-le-le",
+        "examples": [
+            "The ukulele is small and easy to learn.",
+            "He sang hawaiian songs while playing ukulele."
+        ]
+    },
+    {
+        "word": "dancing",
+        "ipa": "/ˈdɑːnsɪŋ/",
+        "meaning": "nhảy múa, khiêu vũ",
+        "examples": [
+            "Dancing is a joyful way to stay fit.",
+            "She takes modern hip-hop dancing classes."
+        ]
+    },
+    {
+        "word": "ballet",
+        "ipa": "/ˈbæleɪ/",
+        "meaning": "múa ba-lê",
+        "examples": [
+            "Ballet dancers practice graceful movements.",
+            "She has done ballet since she was five."
+        ]
+    },
+    {
+        "word": "hip-hop",
+        "ipa": "/ˈhɪp hɒp/",
+        "meaning": "nhảy/nhạc hip-hop",
+        "examples": [
+            "Street dancers love hip-hop music.",
+            "He entered a local hip-hop dance contest."
+        ]
+    },
+    {
+        "word": "gaming",
+        "ipa": "/ˈɡeɪmɪŋ/",
+        "meaning": "chơi game",
+        "examples": [
+            "Online gaming connects friends worldwide.",
+            "He invested in a high-end gaming PC."
+        ]
+    },
+    {
+        "word": "video game",
+        "ipa": "/ˈvɪdiəʊ ɡeɪm/",
+        "meaning": "trò chơi điện tử",
+        "examples": [
+            "Playing video games can improve problem-solving.",
+            "They released a new open-world video game."
+        ]
+    },
+    {
+        "word": "board game",
+        "ipa": "/ˈbɔːd ɡeɪm/",
+        "meaning": "trò chơi cờ/bàn cờ (Monopoly, Settlers...)",
+        "examples": [
+            "Playing board games is great for family night.",
+            "We spent three hours on a strategy board game."
+        ]
+    },
+    {
+        "word": "chess",
+        "ipa": "/tʃes/",
+        "meaning": "cờ vua",
+        "examples": [
+            "Chess develops strategic planning skills.",
+            "He played chess against a computer program."
+        ]
+    },
+    {
+        "word": "puzzle",
+        "ipa": "/ˈpʌzl/",
+        "meaning": "trò chơi xếp hình / câu đố",
+        "examples": [
+            "Completing a 1000-piece puzzle takes patience.",
+            "Sudoku is a famous number puzzle."
+        ]
+    },
+    {
+        "word": "jigsaw puzzle",
+        "ipa": "/ˈdʒɪɡsɔː ˈpʌzl/",
+        "meaning": "trò chơi ghập hình, mảnh ghép",
+        "examples": [
+            "They framed the finished jigsaw puzzle.",
+            "We love doing jigsaw puzzles together."
+        ]
+    },
+    {
+        "word": "card game",
+        "ipa": "/kɑːd ɡeɪm/",
+        "meaning": "trò chơi đánh bài",
+        "examples": [
+            "Uno is a fun and simple card game.",
+            "They played card games around the table."
+        ]
+    },
+    {
+        "word": "baking",
+        "ipa": "/ˈbeɪkɪŋ/",
+        "meaning": "làm bánh",
+        "examples": [
+            "Baking cookies makes the house smell wonderful.",
+            "She took up baking during the holiday."
+        ]
+    },
+    {
+        "word": "cooking",
+        "ipa": "/ˈkʊkɪŋ/",
+        "meaning": "nấu ăn",
+        "examples": [
+            "Cooking fresh meals at home is healthy.",
+            "He tried cooking Italian recipes this week."
+        ]
+    },
+    {
+        "word": "collecting",
+        "ipa": "/kəˈlektɪŋ/",
+        "meaning": "sưu tầm",
+        "examples": [
+            "Stamp collecting is a classic hobby.",
+            "He spends money collecting vintage coins."
+        ]
+    },
+    {
+        "word": "stamp",
+        "ipa": "/stæmp/",
+        "meaning": "tem thư",
+        "examples": [
+            "He organized rare stamps in an album.",
+            "She received a vintage foreign stamp."
+        ]
+    },
+    {
+        "word": "coin",
+        "ipa": "/kɔɪn/",
+        "meaning": "đồng xu",
+        "examples": [
+            "He has a coin collection from fifty countries.",
+            "Old silver coins can be valuable."
+        ]
+    },
+    {
+        "word": "figure",
+        "ipa": "/ˈfɪɡər/",
+        "meaning": "mô hình nhân vật",
+        "examples": [
+            "He displays action figures on his shelf.",
+            "Collecting anime figures is an expensive hobby."
+        ]
+    },
+    {
+        "word": "origami",
+        "ipa": "/ˌɒrɪˈɡɑːmi/",
+        "meaning": "nghệ thuật gấp giấy Nhật Bản",
+        "examples": [
+            "Origami turns plain paper into delicate shapes.",
+            "She folded a paper crane using origami."
+        ]
+    },
+    {
+        "word": "calligraphy",
+        "ipa": "/kəˈlɪɡrəfi/",
+        "meaning": "nghệ thuật thư pháp",
+        "examples": [
+            "Traditional calligraphy requires steady brush strokes.",
+            "She practices writing Chinese calligraphy."
+        ]
+    },
+    {
+        "word": "sculpture",
+        "ipa": "/ˈskʌlptʃər/",
+        "meaning": "điêu khắc / tác phẩm điêu khắc",
+        "examples": [
+            "Clay sculpture is fun to shape by hand.",
+            "He admires marble sculptures in museums."
+        ]
+    },
+    {
+        "word": "birdwatching",
+        "ipa": "/ˈbɜːdwɒtʃɪŋ/",
+        "meaning": "việc ngắm chim dã ngoại",
+        "examples": [
+            "Carry binoculars when going birdwatching.",
+            "Birdwatching requires peace and quiet."
+        ]
+    },
+    {
+        "word": "stargazing",
+        "ipa": "/ˈstɑːɡeɪzɪŋ/",
+        "meaning": "ngắm sao",
+        "examples": [
+            "Stargazing away from city lights is breathtaking.",
+            "Use a telescope for better stargazing."
+        ]
+    },
+    {
+        "word": "astronomy",
+        "ipa": "/əˈstrɒnəmi/",
+        "meaning": "thiên văn học",
+        "examples": [
+            "Amateur astronomy involves studying constellations.",
+            "He reads books on space and astronomy."
+        ]
+    },
+    {
+        "word": "travelling",
+        "ipa": "/ˈtrævlɪŋ/",
+        "meaning": "du lịch",
+        "examples": [
+            "Travelling opens your mind to new cultures.",
+            "Her primary hobby is travelling to foreign countries."
+        ]
+    },
+    {
+        "word": "backpacking",
+        "ipa": "/ˈbækpækɪŋ/",
+        "meaning": "du lịch ba lô",
+        "examples": [
+            "Backpacking is budget-friendly for young people.",
+            "They went backpacking across Southeast Asia."
+        ]
+    },
+    {
+        "word": "sightseeing",
+        "ipa": "/ˈsaɪtsiːɪŋ/",
+        "meaning": "tham quan ngắm cảnh",
+        "examples": [
+            "We did a lot of sightseeing in Paris.",
+            "Hop-on buses are convenient for sightseeing."
+        ]
+    },
+    {
+        "word": "shopping",
+        "ipa": "/ˈʃɒpɪŋ/",
+        "meaning": "đi mua sắm",
+        "examples": [
+            "Window shopping is a pleasant weekend activity.",
+            "She went shopping for new clothes."
+        ]
+    },
+    {
+        "word": "bowling",
+        "ipa": "/ˈbəʊlɪŋ/",
+        "meaning": "chơi trượt bóng gỗ, bowling",
+        "examples": [
+            "We scored two strikes while bowling.",
+            "Bowling centers are fun places for parties."
+        ]
+    },
+    {
+        "word": "golf",
+        "ipa": "/ɡɒlf/",
+        "meaning": "môn đánh golf",
+        "examples": [
+            "Playing golf requires focus and precision.",
+            "He spends Saturday mornings on the golf course."
+        ]
+    },
+    {
+        "word": "archery",
+        "ipa": "/ˈɑːtʃəri/",
+        "meaning": "môn bắn cung",
+        "examples": [
+            "Archery builds upper body strength and focus.",
+            "She aimed her arrow carefully in archery class."
+        ]
+    },
+    {
+        "word": "martial arts",
+        "ipa": "/ˌmɑːʃl ˈɑːts/",
+        "meaning": "võ thuật",
+        "examples": [
+            "Practicing martial arts teaches self-defense.",
+            "He earned a black belt in martial arts."
+        ]
+    },
+    {
+        "word": "karate",
+        "ipa": "/kəˈrɑːti/",
+        "meaning": "môn võ karate",
+        "examples": [
+            "She joined a local karate club.",
+            "Karate involves punches, kicks, and blocks."
+        ]
+    },
+    {
+        "word": "taekwondo",
+        "ipa": "/ˌtaɪkwɒnˈdəʊ/",
+        "meaning": "môn võ taekwondo",
+        "examples": [
+            "Taekwondo emphasizes high, fast kicking techniques.",
+            "He practices taekwondo three times a week."
+        ]
+    },
+    {
+        "word": "judo",
+        "ipa": "/ˈdʒuːdəʊ/",
+        "meaning": "môn võ judo",
+        "examples": [
+            "Judo focuses on throws and takedowns.",
+            "She wore a white uniform for judo."
+        ]
+    },
+    {
+        "word": "boxing",
+        "ipa": "/ˈbɒksɪŋ/",
+        "meaning": "môn quyền anh, boxing",
+        "examples": [
+            "Boxing is an intense cardio workout.",
+            "He trains at the boxing gym daily."
+        ]
+    },
+    {
+        "word": "yoga",
+        "ipa": "/ˈjəʊɡə/",
+        "meaning": "tập yoga",
+        "examples": [
+            "Yoga improves body flexibility and breathing.",
+            "I start my day with thirty minutes of yoga."
+        ]
+    },
+    {
+        "word": "pilates",
+        "ipa": "/pɪˈlɑːtiːz/",
+        "meaning": "bộ môn pilates",
+        "examples": [
+            "Pilates strengthens your core muscles.",
+            "She attends pilates mat classes twice weekly."
+        ]
+    },
+    {
+        "word": "aerobics",
+        "ipa": "/eəˈrəʊbɪks/",
+        "meaning": "thể dục nhịp điệu",
+        "examples": [
+            "Upbeat music makes aerobics fun.",
+            "Aerobics workouts boost cardiovascular endurance."
+        ]
+    },
+    {
+        "word": "gymnastics",
+        "ipa": "/dʒɪmˈnæstɪks/",
+        "meaning": "thể dục dụng cụ",
+        "examples": [
+            "Gymnastics requires flexibility, strength, and balance.",
+            "She has done gymnastics since age four."
+        ]
+    },
+    {
+        "word": "marathon",
+        "ipa": "/ˈmærəθən/",
+        "meaning": "chạy ma-ra-tông",
+        "examples": [
+            "Running a marathon takes months of preparation.",
+            "He completed his first full marathon."
+        ]
+    },
+    {
+        "word": "scuba diving",
+        "ipa": "/ˈskuːbə ˈdaɪvɪŋ/",
+        "meaning": "lặn có bình khí",
+        "examples": [
+            "Scuba diving lets you explore coral reefs.",
+            "They went scuba diving in tropical waters."
+        ]
+    },
+    {
+        "word": "snorkeling",
+        "ipa": "/ˈsnɔːkəlɪŋ/",
+        "meaning": "lặn ống thở",
+        "examples": [
+            "Snorkeling is easy and fun for families.",
+            "We saw sea turtles while snorkeling."
+        ]
+    },
+    {
+        "word": "surfing",
+        "ipa": "/ˈsɜːfɪŋ/",
+        "meaning": "lướt sóng",
+        "examples": [
+            "Surfing big waves requires skill and courage.",
+            "He catches waves early morning when surfing."
+        ]
+    },
+    {
+        "word": "windsurfing",
+        "ipa": "/ˈwɪndsɜːfɪŋ/",
+        "meaning": "lướt ván buồm",
+        "examples": [
+            "Strong coastal breezes are ideal for windsurfing.",
+            "She loves windsurfing during summer."
+        ]
+    },
+    {
+        "word": "kayaking",
+        "ipa": "/ˈkaɪækɪŋ/",
+        "meaning": "chèo thuyền kayak",
+        "examples": [
+            "Kayaking down gentle rivers is peaceful.",
+            "We rented kayaks to explore the bay."
+        ]
+    },
+    {
+        "word": "canoeing",
+        "ipa": "/kəˈnuːɪŋ/",
+        "meaning": "chèo thuyền xuồng, canoe",
+        "examples": [
+            "Canoeing across calm lakes is enjoyable.",
+            "They took a canoeing trip on the weekend."
+        ]
+    },
+    {
+        "word": "rowing",
+        "ipa": "/ˈrəʊɪŋ/",
+        "meaning": "chèo thuyền thể thao",
+        "examples": [
+            "Rowing builds strong back and arm muscles.",
+            "The rowing team practices on the river at dawn."
+        ]
+    },
+    {
+        "word": "sailing",
+        "ipa": "/ˈseɪlɪŋ/",
+        "meaning": "đi thuyền buồm",
+        "examples": [
+            "Sailing requires knowledge of wind direction.",
+            "They spent the afternoon sailing in the bay."
+        ]
+    },
+    {
+        "word": "rock climbing",
+        "ipa": "/rɒk ˈklaɪmɪŋ/",
+        "meaning": "leo núi đá",
+        "examples": [
+            "Indoor rock climbing is safe for beginners.",
+            "Rock climbing tests mental and physical strength."
+        ]
+    },
+    {
+        "word": "bouldering",
+        "ipa": "/ˈbəʊldərɪŋ/",
+        "meaning": "leo núi đá thấp (không dùng dây)",
+        "examples": [
+            "Bouldering relies on problem-solving climbing moves.",
+            "We practice bouldering at the local climbing gym."
+        ]
+    },
+    {
+        "word": "mountaineering",
+        "ipa": "/ˌmaʊntənˈɪərɪŋ/",
+        "meaning": "leo núi chuyên nghiệp",
+        "examples": [
+            "Mountaineering involves snow, ice, and high altitudes.",
+            "He dreams of mountaineering in the Himalayas."
+        ]
+    },
+    {
+        "word": "bungee jumping",
+        "ipa": "/ˈbʌndʒi ˈdʒʌmpɪŋ/",
+        "meaning": "nhảy bungee",
+        "examples": [
+            "Bungee jumping gives an extreme adrenaline rush.",
+            "She tried bungee jumping off a high bridge."
+        ]
+    },
+    {
+        "word": "skydiving",
+        "ipa": "/ˈskaɪdaɪvɪŋ/",
+        "meaning": "nhảy dù",
+        "examples": [
+            "Skydiving offers thrilling views of the Earth.",
+            "He did a tandem skydiving jump on his 20th birthday."
+        ]
+    },
+    {
+        "word": "paragliding",
+        "ipa": "/ˈpærəɡlaɪdɪŋ/",
+        "meaning": "dù lượn",
+        "examples": [
+            "Paragliding over coastal cliffs is magical.",
+            "They launched their paragliding equipment from the mountain top."
+        ]
+    },
+    {
+        "word": "instrumentalist",
+        "ipa": "/ˈɪnstrəˈmentəlɪst/",
+        "meaning": "nhạc công",
+        "examples": [
+            "He is a talented multi-instrumentalist.",
+            "The instrumentalist performed a solo on stage."
+        ]
+    },
+    {
+        "word": "vocalist",
+        "ipa": "/ˈvəʊkəlɪst/",
+        "meaning": "ca sĩ hát chính",
+        "examples": [
+            "The lead vocalist has a powerful voice.",
+            "She trained as a classical jazz vocalist."
+        ]
+    },
+    {
+        "word": "choir",
+        "ipa": "/ˈkwaɪər/",
+        "meaning": "dàn hợp xướng",
+        "examples": [
+            "The church choir sings beautifully.",
+            "He joined the university choir last semester."
+        ]
+    },
+    {
+        "word": "band",
+        "ipa": "/bænd/",
+        "meaning": "ban nhạc",
+        "examples": [
+            "They formed an indie rock band.",
+            "The band practices in a garage every evening."
+        ]
+    },
+    {
+        "word": "orchestra",
+        "ipa": "/ˈɔːkɪstrə/",
+        "meaning": "dàn nhạc giao hưởng",
+        "examples": [
+            "The symphony orchestra performed Beethoven.",
+            "He plays French horn in the city orchestra."
+        ]
+    },
+    {
+        "word": "concert",
+        "ipa": "/ˈkɒnsət/",
+        "meaning": "buổi hòa nhạc, liveshow",
+        "examples": [
+            "We bought tickets to a live music concert.",
+            "The stadium concert was sold out."
+        ]
+    },
+    {
+        "word": "gig",
+        "ipa": "/ɡɪɡ/",
+        "meaning": "buổi diễn (thân mật/nhỏ)",
+        "examples": [
+            "The band played a small gig at a local pub.",
+            "They booked three gigs for next weekend."
+        ]
+    },
+    {
+        "word": "playlist",
+        "ipa": "/ˈpleɪlɪst/",
+        "meaning": "danh sách phát nhạc",
+        "examples": [
+            "I made an upbeat playlist for working out.",
+            "Share your favorite relaxing playlist with me."
+        ]
+    },
+    {
+        "word": "genre",
+        "ipa": "/ˈʒɑːnrə/",
+        "meaning": "thể loại (nhạc, sách, phim)",
+        "examples": [
+            "What is your favorite genre of music?",
+            "Sci-fi is a popular movie genre."
+        ]
+    },
+    {
+        "word": "pop",
+        "ipa": "/pɒp/",
+        "meaning": "nhạc pop",
+        "examples": [
+            "Catchy melodies define pop music.",
+            "She enjoys listening to modern pop."
+        ]
+    },
+    {
+        "word": "rock",
+        "ipa": "/rɒk/",
+        "meaning": "nhạc rock",
+        "examples": [
+            "Electric guitars drive the power of rock music.",
+            "He loves classic 80s rock."
+        ]
+    },
+    {
+        "word": "jazz",
+        "ipa": "/dʒæz/",
+        "meaning": "nhạc jazz",
+        "examples": [
+            "Improvisation is essential in jazz music.",
+            "We relaxed to smooth jazz at night."
+        ]
+    },
+    {
+        "word": "classical",
+        "ipa": "/ˈklæsɪkl/",
+        "meaning": "nhạc cổ điển",
+        "examples": [
+            "Listening to classical music helps me focus.",
+            "Mozart composed incredible classical pieces."
+        ]
+    },
+    {
+        "word": "hip hop",
+        "ipa": "/ˈhɪp hɒp/",
+        "meaning": "thể loại nhạc hip hop",
+        "examples": [
+            "Rhythmic rhymes characterize hip hop music.",
+            "Hip hop culture spread worldwide."
+        ]
+    },
+    {
+        "word": "country music",
+        "ipa": "/ˈkʌntri ˈmjuːzɪk/",
+        "meaning": "nhạc đồng quê",
+        "examples": [
+            "Country music tells stories of simple life.",
+            "Acoustic guitars sound great in country music."
+        ]
+    },
+    {
+        "word": "electronic music",
+        "ipa": "/ɪˌlekˈtrɒnɪk ˈmjuːzɪk/",
+        "meaning": "nhạc điện tử (EDM)",
+        "examples": [
+            "DJs play upbeat electronic music at festivals.",
+            "Electronic music features synthetic beats."
+        ]
+    },
+    {
+        "word": "rhythm",
+        "ipa": "/ˈrɪðəm/",
+        "meaning": "nhịp điệu",
+        "examples": [
+            "Clap your hands to the rhythm of the song.",
+            "The drum beat creates a strong rhythm."
+        ]
+    },
+    {
+        "word": "beat",
+        "ipa": "/biːt/",
+        "meaning": "phách, nhịp đập",
+        "examples": [
+            "Dancers follow the steady beat of the music.",
+            "This track has an energetic beat."
+        ]
+    },
+    {
+        "word": "melody",
+        "ipa": "/ˈmelədi/",
+        "meaning": "giai điệu",
+        "examples": [
+            "The piano played a sweet, memorable melody.",
+            "She sang a gentle lullaby melody."
+        ]
+    },
+    {
+        "word": "lyrics",
+        "ipa": "/ˈlɪrɪks/",
+        "meaning": "lời bài hát",
+        "examples": [
+            "I memorized all the lyrics to this song.",
+            "The lyrics carry a deep emotional meaning."
+        ]
+    },
+    {
+        "word": "tune",
+        "ipa": "/tjuːn/",
+        "meaning": "giai điệu, điệu nhạc",
+        "examples": [
+            "He whistled a cheerful tune on his walk.",
+            "I can't get that catchy tune out of my head."
+        ]
+    },
+    {
+        "word": "audiobook",
+        "ipa": "/ˈɔːdiəʊbʊk/",
+        "meaning": "sách nói",
+        "examples": [
+            "I listen to audiobooks during long drives.",
+            "Audiobooks are great while doing household chores."
+        ]
+    },
+    {
+        "word": "ebook",
+        "ipa": "/ˈiːbʊk/",
+        "meaning": "sách điện tử",
+        "examples": [
+            "Ebooks are convenient to carry on an e-reader.",
+            "She downloaded three ebooks for the vacation."
+        ]
+    },
+    {
+        "word": "library",
+        "ipa": "/ˈlaɪbrəri/",
+        "meaning": "thư viện",
+        "examples": [
+            "I borrow books from the public library.",
+            "The library is a quiet place to read."
+        ]
+    },
+    {
+        "word": "bookstore",
+        "ipa": "/ˈbʊkstɔːr/",
+        "meaning": "tiệm sách",
+        "examples": [
+            "I spend hours browsing in local bookstores.",
+            "She bought new releases at the bookstore."
+        ]
+    },
+    {
+        "word": "bookmark",
+        "ipa": "/ˈbʊkmɑːk/",
+        "meaning": "thẻ đánh dấu trang sách",
+        "examples": [
+            "Use a bookmark to save your reading spot.",
+            "She made a handmade ribbon bookmark."
+        ]
+    },
+    {
+        "word": "bestseller",
+        "ipa": "/ˌbestˈselər/",
+        "meaning": "sách bán chạy nhất",
+        "examples": [
+            "Her new fantasy novel became an instant bestseller.",
+            "Check the bestseller list for reading recommendations."
+        ]
+    },
+    {
+        "word": "author",
+        "ipa": "/ˈɔːθər/",
+        "meaning": "tác giả",
+        "examples": [
+            "Who is your favorite fiction author?",
+            "The author signed copies of her new book."
+        ]
+    },
+    {
+        "word": "chapter",
+        "ipa": "/ˈtʃæptər/",
+        "meaning": "chương sách",
+        "examples": [
+            "I'll read one more chapter before sleeping.",
+            "The final chapter answered all my questions."
+        ]
+    },
+    {
+        "word": "plot",
+        "ipa": "/plɒt/",
+        "meaning": "cốt truyện",
+        "examples": [
+            "The movie had an unexpected plot twist.",
+            "A good novel needs an engaging plot."
+        ]
+    },
+    {
+        "word": "character",
+        "ipa": "/ˈkærəktər/",
+        "meaning": "nhân vật",
+        "examples": [
+            "The main character displays great courage.",
+            "I love stories with relatable characters."
+        ]
+    },
+    {
+        "word": "biography",
+        "ipa": "/baɪˈɒɡrəfi/",
+        "meaning": "tiểu sử, tiểu thuyết cuộc đời",
+        "examples": [
+            "He read a biography of Albert Einstein.",
+            "Biographies inspire us with real-life stories."
+        ]
+    },
+    {
+        "word": "autobiography",
+        "ipa": "/ˌɔːtəbaɪˈɒɡrəfi/",
+        "meaning": "tự truyện",
+        "examples": [
+            "She wrote an autobiography about her career.",
+            "His autobiography revealed personal hardships."
+        ]
+    },
+    {
+        "word": "fiction",
+        "ipa": "/ˈfɪkʃn/",
+        "meaning": "truyện viễn tưởng, hư cấu",
+        "examples": [
+            "Science fiction explores futuristic ideas.",
+            "I prefer reading fiction over history books."
+        ]
+    },
+    {
+        "word": "non-fiction",
+        "ipa": "/ˌnɒn ˈfɪkʃn/",
+        "meaning": "sách phi hư cấu, thực tế",
+        "examples": [
+            "Non-fiction books cover real events and facts.",
+            "She reads non-fiction about psychology."
+        ]
+    },
+    {
+        "word": "fantasy",
+        "ipa": "/ˈfæntəsi/",
+        "meaning": "thể loại kỳ ảo, phép thuật",
+        "examples": [
+            "Fantasy books feature dragons and magic.",
+            "The Lord of the Rings is a famous fantasy story."
+        ]
+    },
+    {
+        "word": "mystery",
+        "ipa": "/ˈmɪstri/",
+        "meaning": "thể loại trinh thám, bí ẩn",
+        "examples": [
+            "I enjoy solving the clues in mystery novels.",
+            "The mystery story kept me guessing till the end."
+        ]
+    },
+    {
+        "word": "thriller",
+        "ipa": "/ˈθrɪlər/",
+        "meaning": "thể loại giật gân, li kỳ",
+        "examples": [
+            "A good thriller keeps you on the edge of your seat.",
+            "We watched a suspenseful psychological thriller."
+        ]
+    },
+    {
+        "word": "console",
+        "ipa": "/ˈkɒnsəʊl/",
+        "meaning": "máy chơi game (PlayStation, Xbox...)",
+        "examples": [
+            "They bought a new gaming console.",
+            "The console connects to the living room TV."
+        ]
+    },
+    {
+        "word": "controller",
+        "ipa": "/kənˈtrəʊlər/",
+        "meaning": "tay cầm điều khiển game",
+        "examples": [
+            "Hold the wireless controller firmly with both hands.",
+            "Charge your game controller before playing."
+        ]
+    },
+    {
+        "word": "headset",
+        "ipa": "/ˈhedset/",
+        "meaning": "tai nghe kèm mic (để chơi game)",
+        "examples": [
+            "He wears a gaming headset to chat with teammates.",
+            "A good headset delivers clear positional audio."
+        ]
+    },
+    {
+        "word": "multiplayer",
+        "ipa": "/ˈmʌltiˌpleɪər/",
+        "meaning": "chơi nhiều người",
+        "examples": [
+            "Multiplayer games are fun to play with friends.",
+            "They joined an online multiplayer battle."
+        ]
+    },
+    {
+        "word": "single-player",
+        "ipa": "/ˈsɪŋɡl ˌpleɪər/",
+        "meaning": "chơi đơn",
+        "examples": [
+            "I prefer single-player games with rich stories.",
+            "This single-player campaign takes 20 hours."
+        ]
+    },
+    {
+        "word": "gamer",
+        "ipa": "/ˈɡeɪmər/",
+        "meaning": "người chơi game",
+        "examples": [
+            "Pro gamers train many hours every day.",
+            "She is a passionate casual gamer."
+        ]
+    },
+    {
+        "word": "esports",
+        "ipa": "/ˈiːspɔːts/",
+        "meaning": "thể thao điện tử",
+        "examples": [
+            "Esports tournaments draw millions of viewers online.",
+            "He follows professional esports competitions."
+        ]
+    },
+    {
+        "word": "streamer",
+        "ipa": "/ˈstriːmər/",
+        "meaning": "người phát sóng trực tiếp (streamer)",
+        "examples": [
+            "The streamer plays popular games live on Twitch.",
+            "She interacts with her chat while live streaming."
+        ]
+    },
+    {
+        "word": "gallery",
+        "ipa": "/ˈɡæləri/",
+        "meaning": "phòng trưng bày nghệ thuật",
+        "examples": [
+            "We visited a modern art gallery in the city.",
+            "The gallery displays paintings by local artists."
+        ]
+    },
+    {
+        "word": "exhibition",
+        "ipa": "/ˌeksɪˈbɪʃn/",
+        "meaning": "triển lãm",
+        "examples": [
+            "There is a photo exhibition at the museum.",
+            "The exhibition showcases sculptures and paintings."
+        ]
+    },
+    {
+        "word": "museum",
+        "ipa": "/mjuːˈziːəm/",
+        "meaning": "bảo tàng",
+        "examples": [
+            "The history museum has artifacts from ancient times.",
+            "Kids love interactive science museums."
+        ]
+    },
+    {
+        "word": "canvas",
+        "ipa": "/ˈkænvəs/",
+        "meaning": "vải vẽ tranh canvas",
+        "examples": [
+            "She stretched a white canvas onto the frame.",
+            "Acrylic paint works great on canvas."
+        ]
+    },
+    {
+        "word": "easel",
+        "ipa": "/ˈiːzl/",
+        "meaning": "giá vẽ tranh",
+        "examples": [
+            "Place your canvas securely on the wooden easel.",
+            "He set up his easel in the park to paint."
+        ]
+    },
+    {
+        "word": "paintbrush",
+        "ipa": "/ˈpeɪntbrʌʃ/",
+        "meaning": "cọ vẽ",
+        "examples": [
+            "Dip the paintbrush into clean water.",
+            "Use a fine paintbrush for detailed lines."
+        ]
+    },
+    {
+        "word": "palette",
+        "ipa": "/ˈpælət/",
+        "meaning": "bảng pha màu",
+        "examples": [
+            "Mix red and yellow on your palette to make orange.",
+            "Clean your paint palette after use."
+        ]
+    },
+    {
+        "word": "sketchbook",
+        "ipa": "/ˈsketʃbʊk/",
+        "meaning": "sổ tay phác thảo",
+        "examples": [
+            "She carries a sketchbook everywhere she goes.",
+            "Fill your sketchbook with daily ideas."
+        ]
+    },
+    {
+        "word": "clay",
+        "ipa": "/kleɪ/",
+        "meaning": "đất sét",
+        "examples": [
+            "Mold the soft clay into small animals.",
+            "Polymer clay hardens after baking."
+        ]
+    },
+    {
+        "word": "portrait",
+        "ipa": "/ˈpɔːtreɪt/",
+        "meaning": "tranh/ảnh chân dung",
+        "examples": [
+            "The artist painted a realistic portrait of her.",
+            "Portrait photography focuses on human faces."
+        ]
+    },
+    {
+        "word": "landscape",
+        "ipa": "/ˈlændskeɪp/",
+        "meaning": "tranh/cảnh thiên nhiên",
+        "examples": [
+            "He enjoys painting mountain landscapes.",
+            "The museum displays stunning landscape paintings."
+        ]
+    },
+    {
+        "word": "masterpiece",
+        "ipa": "/ˈmɑːstəpiːs/",
+        "meaning": "kiệt tác nghệ thuật",
+        "examples": [
+            "The Mona Lisa is Leonardo da Vinci's masterpiece.",
+            "This painting is considered a true masterpiece."
+        ]
+    },
+    {
+        "word": "excursion",
+        "ipa": "/ɪkˈskɜːʃn/",
+        "meaning": "chuyến tham quan dã ngoại",
+        "examples": [
+            "We took a day excursion to the countryside.",
+            "School excursions offer practical learning."
+        ]
+    },
+    {
+        "word": "picnic",
+        "ipa": "/ˈpɪknɪk/",
+        "meaning": "buổi dã ngoại, ăn ngoài trời",
+        "examples": [
+            "Let's pack sandwiches for a park picnic.",
+            "We had a lovely family picnic under the trees."
+        ]
+    },
+    {
+        "word": "gardener",
+        "ipa": "/ˈɡɑːdnər/",
+        "meaning": "người làm vườn",
+        "examples": [
+            "The gardener waters the plants every morning.",
+            "A passionate gardener grows organic vegetables."
+        ]
+    },
+    {
+        "word": "seed",
+        "ipa": "/siːd/",
+        "meaning": "hạt giống",
+        "examples": [
+            "Plant tomato seeds in rich moist soil.",
+            "Seeds sprout after a few days."
+        ]
+    },
+    {
+        "word": "flower",
+        "ipa": "/ˈflaʊər/",
+        "meaning": "bông hoa",
+        "examples": [
+            "Roses are fragrant colorful flowers.",
+            "Flowers bloom beautifully during spring."
+        ]
+    },
+    {
+        "word": "plant",
+        "ipa": "/plɑːnt/",
+        "meaning": "cây trồng / trồng cây",
+        "examples": [
+            "Water indoor plants regularly.",
+            "They planted a new apple tree in the yard."
+        ]
+    },
+    {
+        "word": "soil",
+        "ipa": "/sɔɪl/",
+        "meaning": "đất trồng",
+        "examples": [
+            "Rich organic soil helps plants grow strong.",
+            "Keep the potting soil damp."
+        ]
+    },
+    {
+        "word": "binoculars",
+        "ipa": "/bɪˈnɒkjələz/",
+        "meaning": "ống nhòm",
+        "examples": [
+            "Look through binoculars to see distant birds clearly.",
+            "He bought high-power binoculars for stargazing."
+        ]
+    },
+    {
+        "word": "telescope",
+        "ipa": "/ˈtelɪskəʊp/",
+        "meaning": "kính thiên văn",
+        "examples": [
+            "A telescope allows you to observe the moon craters.",
+            "He set up his telescope in the backyard."
+        ]
+    },
+    {
+        "word": "tent",
+        "ipa": "/tent/",
+        "meaning": "lều cắm trại",
+        "examples": [
+            "Set up the tent on flat dry ground.",
+            "A four-person waterproof tent is great for camping."
+        ]
+    },
+    {
+        "word": "sleeping bag",
+        "ipa": "/ˈsliːpɪŋ bæɡ/",
+        "meaning": "túi ngủ",
+        "examples": [
+            "Keep warm inside your sleeping bag at night.",
+            "Roll up your sleeping bag when breaking camp."
+        ]
+    },
+    {
+        "word": "campfire",
+        "ipa": "/ˈkæmpfaɪər/",
+        "meaning": "lửa trại",
+        "examples": [
+            "We sat around the campfire singing songs.",
+            "Extinguish the campfire completely before sleeping."
+        ]
+    },
+    {
+        "word": "compass",
+        "ipa": "/ˈkʌmpəs/",
+        "meaning": "la bàn",
+        "examples": [
+            "A compass helps you navigate in dense forests.",
+            "The magnetic needle of a compass points north."
+        ]
+    },
+    {
+        "word": "trail",
+        "ipa": "/treɪl/",
+        "meaning": "đường trail, đường mòn",
+        "examples": [
+            "Follow the marked hiking trail carefully.",
+            "The trail leads to a scenic waterfall."
+        ]
+    },
+    {
+        "word": "route",
+        "ipa": "/ruːt/",
+        "meaning": "tuyến đường, lộ trình",
+        "examples": [
+            "Plan your cycling route in advance.",
+            "Which route is safest for mountain hiking?"
+        ]
+    },
+    {
+        "word": "adventure",
+        "ipa": "/ədˈventʃər/",
+        "meaning": "chuyến phiêu lưu",
+        "examples": [
+            "Backpacking across Asia was a thrilling adventure.",
+            "He loves outdoor activities filled with adventure."
+        ]
+    },
+    {
+        "word": "passion",
+        "ipa": "/ˈpæʃn/",
+        "meaning": "niềm đam mê",
+        "examples": [
+            "Music has been her lifelong passion.",
+            "Follow your passion and enjoy your hobbies."
+        ]
+    },
+    {
+        "word": "pastime",
+        "ipa": "/ˈpɑːstaɪm/",
+        "meaning": "trò tiêu khiển, thú vui",
+        "examples": [
+            "Gardening is a popular pastime for seniors.",
+            "Reading remains a favorite pastime worldwide."
+        ]
+    },
+    {
+        "word": "leisure",
+        "ipa": "/ˈleʒər/",
+        "meaning": "thời gian rảnh rỗi, thư nhàn",
+        "examples": [
+            "Spend your leisure time on activities you enjoy.",
+            "I read books in my leisure hours."
+        ]
+    },
+    {
+        "word": "relaxation",
+        "ipa": "/ˌriːlækˈseɪʃn/",
+        "meaning": "sự thư giãn",
+        "examples": [
+            "Listening to music brings deep relaxation.",
+            "Vacations are essential for mental relaxation."
+        ]
+    },
+    {
+        "word": "recreation",
+        "ipa": "/ˌrekriˈeɪʃn/",
+        "meaning": "hoạt động giải trí",
+        "examples": [
+            "The city built new parks for community recreation.",
+            "Sports offer healthy physical recreation."
+        ]
+    },
+    {
+        "word": "entertainment",
+        "ipa": "/ˌentəˈteɪnmənt/",
+        "meaning": "sự giải trí",
+        "examples": [
+            "Movies and games provide popular entertainment.",
+            "The resort offers various forms of entertainment."
+        ]
+    },
+    {
+        "word": "amusement",
+        "ipa": "/əˈmjuːzmənt/",
+        "meaning": "sự vui chơi, giải trí",
+        "examples": [
+            "Kids rode rollercoasters at the amusement park.",
+            "The magician performed tricks for our amusement."
+        ]
+    },
+    {
+        "word": "unwind",
+        "ipa": "/ˌʌnˈwaɪnd/",
+        "meaning": "thư giãn, xả hơi",
+        "examples": [
+            "Listening to music helps me unwind after work.",
+            "A warm bath is a great way to unwind."
+        ]
+    },
+    {
+        "word": "relax",
+        "ipa": "/rɪˈlæks/",
+        "meaning": "thư giãn",
+        "examples": [
+            "Relax on the beach with a good book.",
+            "Deep breathing helps your muscles relax."
+        ]
+    },
+    {
+        "word": "recharge",
+        "ipa": "/ˌriːˈtʃɑːdʒ/",
+        "meaning": "nạp lại năng lượng",
+        "examples": [
+            "Weekend trips allow you to recharge your energy.",
+            "Take a short break to recharge your focus."
+        ]
+    },
+    {
+        "word": "creative",
+        "ipa": "/kriːˈeɪtɪv/",
+        "meaning": "sáng tạo",
+        "examples": [
+            "Painting is a creative way to express thoughts.",
+            "She has a very creative imagination."
+        ]
+    },
+    {
+        "word": "creativity",
+        "ipa": "/ˌkriːeɪˈtɪvəti/",
+        "meaning": "khả năng sáng tạo",
+        "examples": [
+            "Art activities boost childhood creativity.",
+            "Writing stories requires great creativity."
+        ]
+    },
+    {
+        "word": "enthusiast",
+        "ipa": "/ɪnˈθjuːziæst/",
+        "meaning": "người đam mê",
+        "examples": [
+            "He is a dedicated fitness enthusiast.",
+            "As a photography enthusiast, she buys new lenses."
+        ]
+    },
+    {
+        "word": "amateur",
+        "ipa": "/ˈæmətər/",
+        "meaning": "người làm vì sở thích, không chuyên",
+        "examples": [
+            "The contest is open to amateur photographers.",
+            "He is an amateur guitarist who plays for fun."
+        ]
+    },
+    {
+        "word": "professional",
+        "ipa": "/prəˈfeʃənl/",
+        "meaning": "chuyên nghiệp",
+        "examples": [
+            "She became a professional ballet dancer.",
+            "He seeks advice from a professional coach."
+        ]
+    },
+    {
+        "word": "fan",
+        "ipa": "/fæn/",
+        "meaning": "người hâm mộ, fan",
+        "examples": [
+            "He is a huge fan of rock music.",
+            "Thousands of fans cheered at the football match."
+        ]
+    },
+    {
+        "word": "fanatic",
+        "ipa": "/fəˈnætɪk/",
+        "meaning": "người cuồng nhiệt",
+        "examples": [
+            "She is a complete fitness fanatic who never misses gym.",
+            "My brother is a movie fanatic."
+        ]
+    },
+    {
+        "word": "collector",
+        "ipa": "/kəˈlektər/",
+        "meaning": "nhà sưu tầm",
+        "examples": [
+            "An art collector bought the rare painting.",
+            "He is an avid comic book collector."
+        ]
+    },
+    {
+        "word": "collection",
+        "ipa": "/kəˈlekʃn/",
+        "meaning": "bộ sưu tập",
+        "examples": [
+            "She showed us her stamp collection.",
+            "The museum houses a world-class art collection."
+        ]
+    },
+    {
+        "word": "socialize",
+        "ipa": "/ˈsəʊʃəlaɪz/",
+        "meaning": "giao lưu kết bạn",
+        "examples": [
+            "Joining sports clubs helps you socialize.",
+            "He likes to socialize with friends on weekends."
+        ]
+    },
+    {
+        "word": "compete",
+        "ipa": "/kəmˈpiːt/",
+        "meaning": "cạnh tranh, thi đấu",
+        "examples": [
+            "Athletes compete for gold medals.",
+            "She competes in local swimming tournaments."
+        ]
+    },
+    {
+        "word": "competition",
+        "ipa": "/ˌkɒmpəˈtɪʃn/",
+        "meaning": "cuộc thi, sự cạnh tranh",
+        "examples": [
+            "He entered a national chess competition.",
+            "Healthy competition drives improvement."
+        ]
+    },
+    {
+        "word": "tournament",
+        "ipa": "/ˈtʊənəmənt/",
+        "meaning": "giải đấu",
+        "examples": [
+            "Our team won the tennis tournament.",
+            "The golf tournament lasted four days."
+        ]
+    },
+    {
+        "word": "champion",
+        "ipa": "/ˈtʃæmpiən/",
+        "meaning": "quán quân, nhà vô địch",
+        "examples": [
+            "She became the world karate champion.",
+            "The champion celebrated victory with his team."
+        ]
+    },
+    {
+        "word": "championship",
+        "ipa": "/ˈtʃæmpiənʃɪp/",
+        "meaning": "chức vô địch / giải vô địch",
+        "examples": [
+            "They won the regional football championship.",
+            "The championship final is broadcast live tonight."
+        ]
+    },
+    {
+        "word": "trophy",
+        "ipa": "/ˈtrəʊfi/",
+        "meaning": "cúp vô địch, kỷ niệm chương",
+        "examples": [
+            "The captain raised the golden trophy.",
+            "He displays his sports trophies in the living room."
+        ]
+    },
+    {
+        "word": "medal",
+        "ipa": "/ˈmedl/",
+        "meaning": "huy chương",
+        "examples": [
+            "She earned a silver medal in running.",
+            "Olympic gold medals represent top athletic success."
+        ]
+    },
+    {
+        "word": "victory",
+        "ipa": "/ˈvɪktəri/",
+        "meaning": "chiến thắng",
+        "examples": [
+            "The team celebrated a hard-fought victory.",
+            "Winning the match was an incredible victory."
+        ]
+    },
+    {
+        "word": "defeat",
+        "ipa": "/dɪˈfiːt/",
+        "meaning": "thất bại / đánh bại",
+        "examples": [
+            "Learn from defeat and come back stronger.",
+            "They defeated the rival team in the finals."
+        ]
+    },
+    {
+        "word": "score",
+        "ipa": "/skɔːr/",
+        "meaning": "điểm số / ghi điểm",
+        "examples": [
+            "What is the current score of the basketball game?",
+            "He scored two goals during the match."
+        ]
+    },
+    {
+        "word": "goal",
+        "ipa": "/ɡəʊl/",
+        "meaning": "bàn thắng / khung thành",
+        "examples": [
+            "He kicked the ball straight into the goal.",
+            "Scoring a goal brought huge cheers from fans."
+        ]
+    },
+    {
+        "word": "point",
+        "ipa": "/pɔɪnt/",
+        "meaning": "điểm số",
+        "examples": [
+            "They scored ten points in the first quarter.",
+            "Who won the last point in tennis?"
+        ]
+    },
+    {
+        "word": "referee",
+        "ipa": "/ˌrefəˈriː/",
+        "meaning": "trọng tài",
+        "examples": [
+            "The referee blew his whistle to stop play.",
+            "A referee enforces fairness in sports games."
+        ]
+    },
+    {
+        "word": "umpire",
+        "ipa": "/ˈʌmpaɪər/",
+        "meaning": "trọng tài (tennis, bóng chày)",
+        "examples": [
+            "The chair umpire called the ball out.",
+            "Players must respect the umpire's decisions."
+        ]
+    },
+    {
+        "word": "coach",
+        "ipa": "/kəʊtʃ/",
+        "meaning": "huấn luyện viên",
+        "examples": [
+            "The basketball coach guided the team strategy.",
+            "She works with a personal swimming coach."
+        ]
+    },
+    {
+        "word": "teammate",
+        "ipa": "/ˈtiːmmeɪt/",
+        "meaning": "đồng đội",
+        "examples": [
+            "Pass the ball to your open teammate.",
+            "Good communication between teammates brings victory."
+        ]
+    },
+    {
+        "word": "opponent",
+        "ipa": "/əˈpəʊnənt/",
+        "meaning": "đối thủ",
+        "examples": [
+            "Respect your opponent during competition.",
+            "He studied his opponent's playing style."
+        ]
+    },
+    {
+        "word": "rival",
+        "ipa": "/ˈraɪvl/",
+        "meaning": "đối thủ cạnh tranh trực tiếp",
+        "examples": [
+            "The two schools are fierce football rivals.",
+            "Defeating their main rival was thrilling."
+        ]
+    },
+    {
+        "word": "stadium",
+        "ipa": "/ˈsteɪdiəm/",
+        "meaning": "sân vận động",
+        "examples": [
+            "The stadium was packed with excited fans.",
+            "They built a modern stadium for the games."
+        ]
+    },
+    {
+        "word": "gymnasium",
+        "ipa": "/dʒɪmˈneɪziəm/",
+        "meaning": "nhà thi đấu thể thao",
+        "examples": [
+            "Students play basketball inside the school gymnasium.",
+            "The gymnasium offers indoor court spaces."
+        ]
+    },
+    {
+        "word": "court",
+        "ipa": "/kɔːt/",
+        "meaning": "sân đấu (tennis, bóng rổ, cầu lông)",
+        "examples": [
+            "Sweep the clay court before playing tennis.",
+            "They reserved a badminton court for an hour."
+        ]
+    },
+    {
+        "word": "pitch",
+        "ipa": "/pɪtʃ/",
+        "meaning": "sân bóng (bóng đá, rugby)",
+        "examples": [
+            "Rain turned the football pitch into mud.",
+            "Players ran onto the green grass pitch."
+        ]
+    },
+    {
+        "word": "track",
+        "ipa": "/træk/",
+        "meaning": "đường chạy điền kinh",
+        "examples": [
+            "Athletes ran eight laps around the track.",
+            "A rubber running track absorbs foot impact."
+        ]
+    },
+    {
+        "word": "racket",
+        "ipa": "/ˈrækɪt/",
+        "meaning": "cây vợt",
+        "examples": [
+            "String your tennis racket with proper tension.",
+            "Hold the racket handle firmly."
+        ]
+    },
+    {
+        "word": "bat",
+        "ipa": "/bæt/",
+        "meaning": "gậy đấu (bóng chày, bóng bàn)",
+        "examples": [
+            "He swung the wooden baseball bat.",
+            "Use a table tennis bat with good grip rubber."
+        ]
+    },
+    {
+        "word": "club",
+        "ipa": "/klʌb/",
+        "meaning": "gậy đánh golf / câu lạc bộ",
+        "examples": [
+            "Choose the right golf club for long distance.",
+            "I joined a local photography club."
+        ]
+    },
+    {
+        "word": "ball",
+        "ipa": "/bɔːl/",
+        "meaning": "quả bóng",
+        "examples": [
+            "Kick the ball towards the net.",
+            "Inflate the leather ball before playing."
+        ]
+    },
+    {
+        "word": "shuttlecock",
+        "ipa": "/ˈʃʌtlkɒk/",
+        "meaning": "quả cầu lông",
+        "examples": [
+            "Hit the feather shuttlecock over the high net.",
+            "Feather shuttlecocks fly faster than plastic ones."
+        ]
+    },
+    {
+        "word": "net",
+        "ipa": "/net/",
+        "meaning": "lưới thi đấu",
+        "examples": [
+            "The ball hit the net and fell back.",
+            "Adjust the height of the volleyball net."
+        ]
+    },
+    {
+        "word": "whistle",
+        "ipa": "/ˈwɪsl/",
+        "meaning": "cái còi",
+        "examples": [
+            "The referee blew his whistle to end the game.",
+            "A loud whistle signaled a foul."
+        ]
+    },
+    {
+        "word": "helmets",
+        "word": "helmet",
+        "ipa": "/ˈhelmɪt/",
+        "meaning": "mũ bảo hiểm thể thao",
+        "examples": [
+            "Always wear a helmet while cycling.",
+            "Skateboarders wear helmets to prevent head injuries."
+        ]
+    },
+    {
+        "word": "sneakers",
+        "ipa": "/ˈsniːkəz/",
+        "meaning": "giày thể thao",
+        "examples": [
+            "Wear comfortable sneakers for long runs.",
+            "She bought new running sneakers today."
+        ]
+    },
+    {
+        "word": "jersey",
+        "ipa": "/ˈdʒɜːzi/",
+        "meaning": "áo đấu thể thao",
+        "examples": [
+            "He bought a official football team jersey.",
+            "Players wear numbered jerseys on the field."
+        ]
+    },
+    {
+        "word": "uniform",
+        "ipa": "/ˈjuːnɪfɔːm/",
+        "meaning": "đồng phục thi đấu",
+        "examples": [
+            "Martial arts athletes wear a white uniform.",
+            "Our team wears matching blue uniforms."
+        ]
+    },
+    {
+        "word": "take up",
+        "ipa": "/teɪk ʌp/",
+        "meaning": "bắt đầu một sở thích mới",
+        "examples": [
+            "I decided to take up yoga this year.",
+            "She took up painting to relax after work."
+        ]
+    },
+    {
+        "word": "give up",
+        "ipa": "/ɡɪv ʌp/",
+        "meaning": "từ bỏ một thói quen/sở thích",
+        "examples": [
+            "Don't give up on your musical dreams.",
+            "He gave up playing games late at night."
+        ]
+    },
+    {
+        "word": "participate in",
+        "ipa": "/pɑːˈtɪsɪpeɪt ɪn/",
+        "meaning": "tham gia vào",
+        "examples": [
+            "Many runners participate in the local marathon.",
+            "She loves to participate in group art projects."
+        ]
+    },
+    {
+        "word": "join in",
+        "ipa": "/dʒɔɪn ɪn/",
+        "meaning": "cùng tham gia",
+        "examples": [
+            "Feel free to join in our beach game.",
+            "They invited us to join in the dance."
+        ]
+    },
+    {
+        "word": "show off",
+        "ipa": "/ʃəʊ ɒf/",
+        "meaning": "khoe tài năng/kỹ năng",
+        "examples": [
+            "He likes to show off his skateboard tricks.",
+            "She didn't mean to show off her guitar skills."
+        ]
+    },
+    {
+        "word": "master",
+        "ipa": "/ˈmɑːstər/",
+        "meaning": "thành thạo, quái kiệt",
+        "examples": [
+            "It takes years to master the piano.",
+            "He mastered complex chess openings."
+        ]
+    },
+    {
+        "word": "skillful",
+        "ipa": "/ˈskɪlfl/",
+        "meaning": "khéo léo, lành nghề",
+        "examples": [
+            "He is a skillful potter who crafts delicate vases.",
+            "A skillful dribble allowed him to score."
+        ]
+    },
+    {
+        "word": "talented",
+        "ipa": "/ˈtæləntɪd/",
+        "meaning": "có tài năng",
+        "examples": [
+            "She is a talented young violinist.",
+            "Talented artists show unique creative styles."
+        ]
+    },
+    {
+        "word": "handicraft",
+        "ipa": "/ˈhændikrɑːft/",
+        "meaning": "sản phẩm thủ công mỹ nghệ",
+        "examples": [
+            "Tourists buy local handmade handicrafts.",
+            "She exhibits traditional wood handicrafts."
+        ]
+    },
+    {
+        "word": "diy",
+        "ipa": "/ˌdiː aɪ ˈwaɪ/",
+        "meaning": "tự tay làm (Do It Yourself)",
+        "examples": [
+            "DIY home decoration projects save money.",
+            "He loves doing DIY woodworking on weekends."
+        ]
+    },
+    {
+        "word": "woodworking",
+        "ipa": "/ˈwʊdwɜːkɪŋ/",
+        "meaning": "môn làm đồ gỗ",
+        "examples": [
+            "Woodworking requires sharp chisels and patience.",
+            "He built a coffee table through woodworking."
+        ]
+    },
+    {
+        "word": "gardening glove",
+        "ipa": "/ˈɡɑːdnɪŋ ɡlʌv/",
+        "meaning": "găng tay làm vườn",
+        "examples": [
+            "Wear heavy gardening gloves to trim roses.",
+            "Gardening gloves protect hands from thorns and dirt."
+        ]
+    },
+    {
+        "word": "watering can",
+        "ipa": "/ˈwɔːtərɪŋ kæn/",
+        "meaning": "bình tưới nước",
+        "examples": [
+            "Fill the watering can to water balcony plants.",
+            "A plastic watering can is lightweight to carry."
+        ]
+    },
+    {
+        "word": "flowerpot",
+        "ipa": "/ˈflaʊəpɒt/",
+        "meaning": "chậu hoa",
+        "examples": [
+            "Plant fresh herbs in small clay flowerpots.",
+            "She painted decorative patterns on the flowerpots."
+        ]
+    },
+    {
+        "word": "scenic",
+        "ipa": "/ˈsiːnɪk/",
+        "meaning": "có cảnh quan đẹp",
+        "examples": [
+            "They picked a scenic route for cycling.",
+            "Enjoy scenic views along the hiking trail."
+        ]
+    },
+    {
+        "word": "landscape photo",
+        "ipa": "/ˈlændskeɪp ˈfəʊtəʊ/",
+        "meaning": "bức ảnh phong cảnh",
+        "examples": [
+            "He took a dramatic landscape photo at sunset.",
+            "Golden hour lighting is best for landscape photos."
+        ]
+    },
+    {
+        "word": "snapshot",
+        "ipa": "/ˈsnæpʃɒt/",
+        "meaning": "bức ảnh chụp nhanh",
+        "examples": [
+            "She took a quick snapshot of her friends.",
+            "Casual snapshots make memorable family albums."
+        ]
+    },
+    {
+        "word": "lens",
+        "ipa": "/lenz/",
+        "meaning": "ống kính máy ảnh",
+        "examples": [
+            "A wide-angle lens is great for mountain photography.",
+            "Clean your camera lens with a microfiber cloth."
+        ]
+    },
+    {
+        "word": "tripod",
+        "ipa": "/ˈtraɪpɒd/",
+        "meaning": "chân máy ảnh (3 chân)",
+        "examples": [
+            "Mount your camera on a tripod for night shots.",
+            "A sturdy tripod prevents blurry long-exposure photos."
+        ]
+    },
+    {
+        "word": "outdoor activity",
+        "ipa": "/ˈaʊtdɔː ækˈtɪvəti/",
+        "meaning": "hoạt động ngoài trời",
+        "examples": [
+            "Camping is a favorite outdoor activity in summer.",
+            "Outdoor activities boost health and fresh air intake."
+        ]
+    },
+    {
+        "word": "indoor activity",
+        "ipa": "/ˈɪndɔː ækˈtɪvəti/",
+        "meaning": "hoạt động trong nhà",
+        "examples": [
+            "Board games are cozy indoor activities for rainy days.",
+            "Reading and baking are great indoor activities."
+        ]
+    },
+    {
+        "word": "leisure time",
+        "ipa": "/ˈleʒər taɪm/",
+        "meaning": "thời gian rảnh rỗi",
+        "examples": [
+            "What do you usually do in your leisure time?",
+            "Spend leisure time enjoying creative pursuits."
+        ]
+    },
+    {
+        "word": "free time",
+        "ipa": "/friː taɪm/",
+        "meaning": "thời gian rảnh",
+        "examples": [
+            "I like to play guitar in my free time.",
+            "She spends her free time reading fiction books."
+        ]
+    },
+    {
+        "word": "spare time",
+        "ipa": "/speər taɪm/",
+        "meaning": "thời gian rảnh rỗi thừa ra",
+        "examples": [
+            "He volunteers at an animal shelter in his spare time.",
+            "Do you have any spare time this weekend?"
+        ]
+    },
+    {
+        "word": "hobbyist",
+        "ipa": "/ˈhɒbiɪst/",
+        "meaning": "người làm vì sở thích",
+        "examples": [
+            "He is a dedicated model train hobbyist.",
+            "Online forums connect hobbyists around the world."
+        ]
+    },
+    {
+        "word": "enthusiasm",
+        "ipa": "/ɪnˈθjuːziæzm/",
+        "meaning": "sự nhiệt huyết, hào hứng",
+        "examples": [
+            "Her enthusiasm for dancing is inspiring.",
+            "He approaches every sport with great enthusiasm."
+        ]
+    },
+    {
+        "word": "fanatical",
+        "ipa": "/fəˈnætɪkl/",
+        "meaning": "cuồng nhiệt quá mức",
+        "examples": [
+            "He is fanatical about supporting his football club.",
+            "Fanatical collectors spend fortunes on rare items."
+        ]
+    },
+    {
+        "word": "favourite",
+        "ipa": "/ˈfeɪvərɪt/",
+        "meaning": "yêu thích nhất",
+        "examples": [
+            "Playing tennis is my absolute favourite pastime.",
+            "What is your favourite genre of music?"
+        ]
+    },
+    {
+        "word": "enjoyable",
+        "ipa": "/ɪnˈdʒɔɪəbl/",
+        "meaning": "thú vị, mang lại niềm vui",
+        "examples": [
+            "Hiking with friends is a very enjoyable experience.",
+            "Cooking can be an enjoyable creative outlet."
+        ]
+    },
+    {
+        "word": "fascinating",
+        "ipa": "/ˈfæsɪneɪtɪŋ/",
+        "meaning": "lôi cuốn, hấp dẫn",
+        "examples": [
+            "Astronomy is a fascinating field to explore.",
+            "She finds historical fiction books fascinating."
+        ]
+    },
+    {
+        "word": "thrilling",
+        "ipa": "/ˈθrɪlɪŋ/",
+        "meaning": "kịch tính, hồi hộp",
+        "examples": [
+            "Skydiving is a thrilling extreme sport.",
+            "Watching the final match was a thrilling experience."
+        ]
+    },
+    {
+        "word": "relaxing",
+        "ipa": "/rɪˈlæksɪŋ/",
+        "meaning": "mang tính thư giãn",
+        "examples": [
+            "Gardening is a quiet and relaxing hobby.",
+            "Listening to soft music feels deeply relaxing."
+        ]
+    },
+    {
+        "word": "rewarding",
+        "ipa": "/rɪˈwɔːdɪŋ/",
+        "meaning": "đáng giá, mang lại sự thỏa mãn",
+        "examples": [
+            "Learning a new language is challenging but rewarding.",
+            "Volunteering is a highly rewarding pastime."
+        ]
+    },
+    {
+        "word": "addictive",
+        "ipa": "/əˈdɪktɪv/",
+        "meaning": "gây nghiện (nghĩa tích cực hoặc tiêu cực)",
+        "examples": [
+            "Video games can be extremely addictive.",
+            "Chess is an addictive mental sport once you learn."
+        ]
+    },
+    {
+        "word": "de-stress",
+        "ipa": "/ˌdiː ˈstres/",
+        "meaning": "giảm căng thẳng",
+        "examples": [
+            "Exercise is a great way to de-stress after work.",
+            "She paints to de-stress on Friday evenings."
+        ]
+    },
+    {
+        "word": "kill time",
+        "ipa": "/kɪl taɪm/",
+        "meaning": "giết thời gian",
+        "examples": [
+            "I played games on my phone to kill time at the airport.",
+            "Reading magazines helps kill time while waiting."
+        ]
+    },
+    {
+        "word": "pass the time",
+        "ipa": "/pɑːs ðə taɪm/",
+        "meaning": "trải qua thời gian",
+        "examples": [
+            "Crossword puzzles are a good way to pass the time.",
+            "We listened to podcasts to pass the time on the train."
+        ]
+    },
+    {
+        "word": "keep fit",
+        "ipa": "/kiːp fɪt/",
+        "meaning": "giữ vóc dáng cân đối",
+        "examples": [
+            "She does aerobics three times a week to keep fit.",
+            "Healthy eating and sports help you keep fit."
+        ]
+    },
+    {
+        "word": "stay in shape",
+        "ipa": "/steɪ ɪn ʃeɪp/",
+        "meaning": "duy trì vóc dáng",
+        "examples": [
+            "Swimming is an effective sport to stay in shape.",
+            "He exercises regularly to stay in shape."
+        ]
+    },
+    {
+        "word": "broaden one's mind",
+        "ipa": "/ˈbrɔːdn wʌnz maɪnd/",
+        "meaning": "mở rộng tầm mắt/trí óc",
+        "examples": [
+            "Travelling to new cultures broadens your mind.",
+            "Reading history books broadens your mind significantly."
+        ]
+    },
+    {
+        "word": "express oneself",
+        "ipa": "/ɪkˈspres wʌnˈself/",
+        "meaning": "thể hiện bản thân",
+        "examples": [
+            "Dancing allows artists to express themselves freely.",
+            "Through painting, she expresses herself creative thoughts."
+        ]
+    },
+    {
+        "word": "have a talent for",
+        "ipa": "/hæv ə ˈtælənt fɔːr/",
+        "meaning": "có năng khiếu về",
+        "examples": [
+            "She has a natural talent for playing the piano.",
+            "He has a talent for drawing comic book characters."
+        ]
+    },
+    {
+        "word": "be keen on",
+        "ipa": "/biː kiːn ɒn/",
+        "meaning": "say mê, thích thú",
+        "examples": [
+            "He is very keen on playing outdoor basketball.",
+            "She isn't particularly keen on watching television."
+        ]
+    },
+    {
+        "word": "be fond of",
+        "ipa": "/biː fɒnd əv/",
+        "meaning": "yêu thích",
+        "examples": [
+            "My grandmother is fond of gardening and flowers.",
+            "They are fond of going camping on holidays."
+        ]
+    },
+    {
+        "word": "be into",
+        "ipa": "/biː ˈɪntə/",
+        "meaning": "thích, say mê (tiếng lóng/thân mật)",
+        "examples": [
+            "He is really into playing video games right now.",
+            "She is into learning traditional pottery."
+        ]
+    },
+    {
+        "word": "be crazy about",
+        "ipa": "/biː ˈkreɪzi əˈbaʊt/",
+        "meaning": "cuồng, cực kỳ thích",
+        "examples": [
+            "Teenagers are crazy about attending music festivals.",
+            "He is crazy about collecting vintage action figures."
+        ]
+    }
+]

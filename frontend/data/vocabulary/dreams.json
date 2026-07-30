@@ -1,0 +1,2315 @@
+[
+    {
+        "word": "dream",
+        "ipa": "/driːm/",
+        "meaning": "ước mơ, giấc mơ",
+        "examples": [
+            "Follow your dream no matter what.",
+            "She has a dream of becoming a doctor."
+        ]
+    },
+    {
+        "word": "goal",
+        "ipa": "/ɡəʊl/",
+        "meaning": "mục tiêu",
+        "examples": [
+            "Set a clear goal for your career.",
+            "My main goal this year is to learn English."
+        ]
+    },
+    {
+        "word": "ambition",
+        "ipa": "/æmˈbɪʃn/",
+        "meaning": "hoài bão, khát vọng",
+        "examples": [
+            "Her ambition is to start her own business.",
+            "He is full of ambition and drive."
+        ]
+    },
+    {
+        "word": "target",
+        "ipa": "/ˈtɑːɡɪt/",
+        "meaning": "mục tiêu (cụ thể)",
+        "examples": [
+            "We reached our monthly sales target.",
+            "Set realistic targets for your daily study."
+        ]
+    },
+    {
+        "word": "aim",
+        "ipa": "/eɪm/",
+        "meaning": "mục đích, hướng tới",
+        "examples": [
+            "His aim is to buy a house before thirty.",
+            "We aim to improve our services every day."
+        ]
+    },
+    {
+        "word": "future",
+        "ipa": "/ˈfjuːtʃər/",
+        "meaning": "tương lai",
+        "examples": [
+            "Plan your future carefully.",
+            "She is excited about her future in design."
+        ]
+    },
+    {
+        "word": "success",
+        "ipa": "/səkˈses/",
+        "meaning": "sự thành công",
+        "examples": [
+            "Hard work is the key to success.",
+            "We celebrated the success of the project."
+        ]
+    },
+    {
+        "word": "succeed",
+        "ipa": "/səkˈsiːd/",
+        "meaning": "thành công",
+        "examples": [
+            "If you keep trying, you will succeed.",
+            "She succeeded in passing the difficult exam."
+        ]
+    },
+    {
+        "word": "achieve",
+        "ipa": "/əˈtʃiːv/",
+        "meaning": "đạt được",
+        "examples": [
+            "You can achieve anything if you work hard.",
+            "He achieved his dream of visiting Japan."
+        ]
+    },
+    {
+        "word": "achievement",
+        "ipa": "/əˈtʃiːvmənt/",
+        "meaning": "thành tựu",
+        "examples": [
+            "Graduating from university was a great achievement.",
+            "She received an award for her achievements."
+        ]
+    },
+    {
+        "word": "motivation",
+        "ipa": "/ˌməʊtɪˈveɪʃn/",
+        "meaning": "động lực",
+        "examples": [
+            "My family is my biggest motivation.",
+            "Lack of motivation can slow down your progress."
+        ]
+    },
+    {
+        "word": "motive",
+        "ipa": "/ˈməʊtɪv/",
+        "meaning": "động cơ, lý do",
+        "examples": [
+            "Her main motive was to help others.",
+            "What was his motive for moving abroad?"
+        ]
+    },
+    {
+        "word": "inspire",
+        "ipa": "/ɪnˈspaɪər/",
+        "meaning": "truyền cảm hứng",
+        "examples": [
+            "His speech inspired many young people.",
+            "Her dedication inspires me every day."
+        ]
+    },
+    {
+        "word": "inspiration",
+        "ipa": "/ˌɪnspəˈreɪʃn/",
+        "meaning": "nguồn cảm hứng",
+        "examples": [
+            "Nature is a great source of inspiration.",
+            "Where do you get your inspiration for painting?"
+        ]
+    },
+    {
+        "word": "passion",
+        "ipa": "/ˈpæʃn/",
+        "meaning": "đam mê",
+        "examples": [
+            "Music is her true passion.",
+            "He speaks about his job with great passion."
+        ]
+    },
+    {
+        "word": "passionate",
+        "ipa": "/ˈpæʃənət/",
+        "meaning": "đam mê, nhiệt huyết",
+        "examples": [
+            "She is passionate about teaching children.",
+            "He gave a passionate presentation today."
+        ]
+    },
+    {
+        "word": "desire",
+        "ipa": "/dɪˈzaɪər/",
+        "meaning": "khao khát, mong muốn",
+        "examples": [
+            "He has a strong desire to explore the world.",
+            "She expressed her desire to learn new skills."
+        ]
+    },
+    {
+        "word": "wish",
+        "ipa": "/wɪʃ/",
+        "meaning": "ước ước, điều ước",
+        "examples": [
+            "Make a wish before blowing out the candles.",
+            "My biggest wish is for my family to stay healthy."
+        ]
+    },
+    {
+        "word": "hope",
+        "ipa": "/həʊp/",
+        "meaning": "hy vọng",
+        "examples": [
+            "Never lose hope, even in tough times.",
+            "I hope to see you again soon."
+        ]
+    },
+    {
+        "word": "expectation",
+        "ipa": "/ˌekspekˈteɪʃn/",
+        "meaning": "sự kỳ vọng",
+        "examples": [
+            "Try to live up to your own expectations.",
+            "Her performance exceeded all expectations."
+        ]
+    },
+    {
+        "word": "opportunity",
+        "ipa": "/ˌɒpəˈtjuːnəti/",
+        "meaning": "cơ hội",
+        "examples": [
+            "Don't miss this great opportunity.",
+            "Studying abroad opened up many new opportunities."
+        ]
+    },
+    {
+        "word": "chance",
+        "ipa": "/tʃɑːns/",
+        "meaning": "cơ hội, dịp",
+        "examples": [
+            "Give yourself a chance to try something new.",
+            "This is your final chance to submit the form."
+        ]
+    },
+    {
+        "word": "possibility",
+        "ipa": "/ˌpɒsəˈbɪləti/",
+        "meaning": "khả năng, tiềm năng",
+        "examples": [
+            "There is a possibility of getting a promotion.",
+            "Explore every possibility before deciding."
+        ]
+    },
+    {
+        "word": "potential",
+        "ipa": "/pəˈtenʃl/",
+        "meaning": "tiềm năng",
+        "examples": [
+            "She has great potential as an artist.",
+            "Work hard to reach your full potential."
+        ]
+    },
+    {
+        "word": "effort",
+        "ipa": "/ˈefət/",
+        "meaning": "nỗ lực, cố gắng",
+        "examples": [
+            "Success requires time and effort.",
+            "He put a lot of effort into his project."
+        ]
+    },
+    {
+        "word": "attempt",
+        "ipa": "/əˈtempt/",
+        "meaning": "sự nỗ lực, thử sức",
+        "examples": [
+            "She passed the test on her second attempt.",
+            "He made an attempt to solve the puzzle."
+        ]
+    },
+    {
+        "word": "struggle",
+        "ipa": "/ˈstrʌɡl/",
+        "meaning": "đấu tranh, vất vả",
+        "examples": [
+            "Success often comes after a long struggle.",
+            "He struggled to overcome his financial problems."
+        ]
+    },
+    {
+        "word": "challenge",
+        "ipa": "/ˈtʃælɪndʒ/",
+        "meaning": "thách thức",
+        "examples": [
+            "Accept the challenge and do your best.",
+            "Learning a new language is an exciting challenge."
+        ]
+    },
+    {
+        "word": "obstacle",
+        "ipa": "/ˈɒbstəkl/",
+        "meaning": "chướng ngại vật, trở ngại",
+        "examples": [
+            "Fear is often the biggest obstacle to success.",
+            "They overcame every obstacle on their way."
+        ]
+    },
+    {
+        "word": "overcome",
+        "ipa": "/ˌəʊvəˈkʌm/",
+        "meaning": "vượt qua",
+        "examples": [
+            "She worked hard to overcome her shyness.",
+            "We must overcome these difficulties together."
+        ]
+    },
+    {
+        "word": "persistence",
+        "ipa": "/pəˈsɪstəns/",
+        "meaning": "sự kiên trì",
+        "examples": [
+            "His persistence finally paid off.",
+            "Persistence is necessary when learning a new skill."
+        ]
+    },
+    {
+        "word": "persevere",
+        "ipa": "/ˌpɜːsɪˈvɪər/",
+        "meaning": "kiên trì, bền bỉ",
+        "examples": [
+            "If you persevere, you will reach your goal.",
+            "She persevered despite many hardships."
+        ]
+    },
+    {
+        "word": "determination",
+        "ipa": "/dɪˌtɜːmɪˈneɪʃn/",
+        "meaning": "sự quyết tâm",
+        "examples": [
+            "With determination, you can achieve your dreams.",
+            "Her determination inspired the whole team."
+        ]
+    },
+    {
+        "word": "determined",
+        "ipa": "/dɪˈtɜːmɪnd/",
+        "meaning": "quyết tâm",
+        "examples": [
+            "He is determined to win the competition.",
+            "She was determined to finish the marathon."
+        ]
+    },
+    {
+        "word": "discipline",
+        "ipa": "/ˈdɪsəplɪn/",
+        "meaning": "kỷ luật",
+        "examples": [
+            "Self-discipline is key to reaching goals.",
+            "He lacks the discipline to study every day."
+        ]
+    },
+    {
+        "word": "focus",
+        "ipa": "/ˈfəʊkəs/",
+        "meaning": "tập trung",
+        "examples": [
+            "Focus on your personal growth.",
+            "She lost her focus due to noise."
+        ]
+    },
+    {
+        "word": "dedication",
+        "ipa": "/ˌdedɪˈkeɪʃn/",
+        "meaning": "sự tận tụy, cống hiến",
+        "examples": [
+            "His dedication to work was rewarded.",
+            "Achieving goals requires patience and dedication."
+        ]
+    },
+    {
+        "word": "commitment",
+        "ipa": "/kəˈmɪtmənt/",
+        "meaning": "cam kết, sự gắn bó",
+        "examples": [
+            "Reaching long-term goals demands strong commitment.",
+            "She showed total commitment to her team."
+        ]
+    },
+    {
+        "word": "patience",
+        "ipa": "/ˈpeɪʃns/",
+        "meaning": "sự kiên nhẫn",
+        "examples": [
+            "Great achievements take time and patience.",
+            "Be patient with yourself as you learn."
+        ]
+    },
+    {
+        "word": "courage",
+        "ipa": "/ˈkʌrɪdʒ/",
+        "meaning": "lòng dũng cảm",
+        "examples": [
+            "It takes courage to follow an unusual path.",
+            "She found the courage to speak up."
+        ]
+    },
+    {
+        "word": "bravery",
+        "ipa": "/ˈbreɪvəri/",
+        "meaning": "sự dũng cảm",
+        "examples": [
+            "His bravery was admired by everyone.",
+            "Overcoming fear shows real bravery."
+        ]
+    },
+    {
+        "word": "confidence",
+        "ipa": "/ˈkɒnfɪdəns/",
+        "meaning": "sự tự tin",
+        "examples": [
+            "Practice will boost your confidence.",
+            "She spoke with complete confidence."
+        ]
+    },
+    {
+        "word": "confident",
+        "ipa": "/ˈkɒnfɪdənt/",
+        "meaning": "tự tin",
+        "examples": [
+            "Be confident in your abilities.",
+            "He felt confident before the interview."
+        ]
+    },
+    {
+        "word": "belief",
+        "ipa": "/bɪˈliːf/",
+        "meaning": "niềm tin",
+        "examples": [
+            "Belief in yourself is the first step.",
+            "Her strong belief kept her moving forward."
+        ]
+    },
+    {
+        "word": "believe",
+        "ipa": "/bɪˈliːv/",
+        "meaning": "tin tưởng",
+        "examples": [
+            "Believe in your dreams and work for them.",
+            "I believe you can do this."
+        ]
+    },
+    {
+        "word": "trust",
+        "ipa": "/trʌst/",
+        "meaning": "tin tưởng, lòng tin",
+        "examples": [
+            "Trust the process and keep going.",
+            "Building trust takes a long time."
+        ]
+    },
+    {
+        "word": "faith",
+        "ipa": "/feɪθ/",
+        "meaning": "niềm tin, đức tin",
+        "examples": [
+            "Have faith in your future.",
+            "His faith never wavered during tough times."
+        ]
+    },
+    {
+        "word": "vision",
+        "ipa": "/ˈvɪʒn/",
+        "meaning": "tầm nhìn",
+        "examples": [
+            "A leader must have a clear vision.",
+            "Her vision turned into a successful company."
+        ]
+    },
+    {
+        "word": "visionary",
+        "ipa": "/ˈvɪʒənri/",
+        "meaning": "người có tầm nhìn xa trông rộng",
+        "examples": [
+            "Steve Jobs was considered a true visionary.",
+            "She is a visionary leader in technology."
+        ]
+    },
+    {
+        "word": "plan",
+        "ipa": "/plæn/",
+        "meaning": "kế hoạch",
+        "examples": [
+            "Make an action plan to reach your goal.",
+            "A goal without a plan is just a wish."
+        ]
+    },
+    {
+        "word": "strategy",
+        "ipa": "/ˈstrætədʒi/",
+        "meaning": "chiến lược",
+        "examples": [
+            "We need a good strategy to win.",
+            "His marketing strategy worked very well."
+        ]
+    },
+    {
+        "word": "milestone",
+        "ipa": "/ˈmaɪlstəʊn/",
+        "meaning": "cột mốc quan trọng",
+        "examples": [
+            "Buying a house is a major milestone.",
+            "Reaching 10,000 users was a big milestone."
+        ]
+    },
+    {
+        "word": "step",
+        "ipa": "/step/",
+        "meaning": "bước đi, giai đoạn",
+        "examples": [
+            "Take the first step towards your dream.",
+            "Every small step brings you closer to success."
+        ]
+    },
+    {
+        "word": "progress",
+        "ipa": "/ˈprəʊɡres/",
+        "meaning": "sự tiến bộ, tiến trình",
+        "examples": [
+            "Track your progress every week.",
+            "She is making great progress in English."
+        ]
+    },
+    {
+        "word": "improve",
+        "ipa": "/ɪmˈpruːv/",
+        "meaning": "cải thiện, nâng cao",
+        "examples": [
+            "Daily practice will help improve your skills.",
+            "He wants to improve his living standard."
+        ]
+    },
+    {
+        "word": "improvement",
+        "ipa": "/ɪmˈpruːvmənt/",
+        "meaning": "sự cải thiện",
+        "examples": [
+            "There is room for improvement in your report.",
+            "I noticed a big improvement in her pronunciation."
+        ]
+    },
+    {
+        "word": "growth",
+        "ipa": "/ɡrəʊθ/",
+        "meaning": "sự phát triển, tăng trưởng",
+        "examples": [
+            "Personal growth requires getting out of your comfort zone.",
+            "The company experienced fast growth last year."
+        ]
+    },
+    {
+        "word": "develop",
+        "ipa": "/dɪˈveləp/",
+        "meaning": "phát triển",
+        "examples": [
+            "Try to develop good daily habits.",
+            "She wants to develop a new mobile app."
+        ]
+    },
+    {
+        "word": "development",
+        "ipa": "/dɪˈveləpmənt/",
+        "meaning": "sự phát triển",
+        "examples": [
+            "Continuous development is essential in career.",
+            "The city is undergoing rapid development."
+        ]
+    },
+    {
+        "word": "advance",
+        "ipa": "/ədˈvɑːns/",
+        "meaning": "tiến bộ, thăng tiến",
+        "examples": [
+            "Hard work helps you advance in your career.",
+            "Technology continues to advance rapidly."
+        ]
+    },
+    {
+        "word": "advancement",
+        "ipa": "/ədˈvɑːnsmənt/",
+        "meaning": "sự thăng tiến, sự tiến bộ",
+        "examples": [
+            "She earned a promotion for career advancement.",
+            "Scientific advancements benefit society."
+        ]
+    },
+    {
+        "word": "breakthrough",
+        "ipa": "/ˈbreɪkθruː/",
+        "meaning": "bước đột phá",
+        "examples": [
+            "Scientists made a major medical breakthrough.",
+            "This project was a big breakthrough for his business."
+        ]
+    },
+    {
+        "word": "transform",
+        "ipa": "/trænsˈfɔːm/",
+        "meaning": "biến đổi, thay đổi diện mạo",
+        "examples": [
+            "Education can transform your life.",
+            "He completely transformed his habits."
+        ]
+    },
+    {
+        "word": "transformation",
+        "ipa": "/ˌtrænsfəˈmeɪʃn/",
+        "meaning": "sự biến đổi",
+        "examples": [
+            "Her physical transformation was amazing.",
+            "Digital transformation changes how we work."
+        ]
+    },
+    {
+        "word": "comfort zone",
+        "ipa": "/ˈkʌmfət zəʊn/",
+        "meaning": "vùng an toàn",
+        "examples": [
+            "Step out of your comfort zone to grow.",
+            "Living in a comfort zone limits your learning."
+        ]
+    },
+    {
+        "word": "risk",
+        "ipa": "/rɪsk/",
+        "meaning": "rủi ro, mạo hiểm",
+        "examples": [
+            "Achieving big dreams involves taking risks.",
+            "He took a risk and started his own business."
+        ]
+    },
+    {
+        "word": "fail",
+        "ipa": "/feɪl/",
+        "meaning": "thất bại",
+        "examples": [
+            "Don't be afraid to fail; learn from it.",
+            "He failed the test but tried again."
+        ]
+    },
+    {
+        "word": "failure",
+        "ipa": "/ˈfeɪljər/",
+        "meaning": "sự thất bại",
+        "examples": [
+            "Failure is a stepping stone to success.",
+            "She learned valuable lessons from her failure."
+        ]
+    },
+    {
+        "word": "mistake",
+        "ipa": "/mɪˈsteɪk/",
+        "meaning": "lỗi sai, sai lầm",
+        "examples": [
+            "Everyone makes mistakes when learning.",
+            "Correct your mistakes and move forward."
+        ]
+    },
+    {
+        "word": "learn from mistakes",
+        "ipa": "/lɜːn frəm mɪˈsteɪks/",
+        "meaning": "học hỏi từ sai lầm",
+        "examples": [
+            "Successful people learn from mistakes.",
+            "Instead of regretting, learn from mistakes."
+        ]
+    },
+    {
+        "word": "lesson",
+        "ipa": "/ˈlesn/",
+        "meaning": "bài học",
+        "examples": [
+            "Every hardship teaches us a valuable lesson.",
+            "He learned an important lesson about honesty."
+        ]
+    },
+    {
+        "word": "experience",
+        "ipa": "/ɪkˈspɪəriəns/",
+        "meaning": "kinh nghiệm, trải nghiệm",
+        "examples": [
+            "Experience is the best teacher.",
+            "She gained great experience from her internship."
+        ]
+    },
+    {
+        "word": "reward",
+        "ipa": "/rɪˈwɔːd/",
+        "meaning": "phần thưởng, phần đáp đền",
+        "examples": [
+            "Success is the reward for hard work.",
+            "She rewarded herself with a short vacation."
+        ]
+    },
+    {
+        "word": "fulfill",
+        "ipa": "/fʊlˈfɪl/",
+        "meaning": "hoàn thành, thực hiện được",
+        "examples": [
+            "He finally fulfilled his lifelong dream.",
+            "Hard work helps fulfill your ambitions."
+        ]
+    },
+    {
+        "word": "fulfillment",
+        "ipa": "/fʊlˈfɪlmənt/",
+        "meaning": "sự mãn nguyện, hoàn thành",
+        "examples": [
+            "Helping others brings deep personal fulfillment.",
+            "She found fulfillment in her creative work."
+        ]
+    },
+    {
+        "word": "destiny",
+        "ipa": "/ˈdestəni/",
+        "meaning": "vận mệnh, số phận",
+        "examples": [
+            "You are the master of your own destiny.",
+            "She believed it was her destiny to teach."
+        ]
+    },
+    {
+        "word": "fate",
+        "ipa": "/feɪt/",
+        "meaning": "số phận",
+        "examples": [
+            "Don't leave your future to fate.",
+            "They met by fate in a distant city."
+        ]
+    },
+    {
+        "word": "purpose",
+        "ipa": "/ˈpɜːpəs/",
+        "meaning": "mục đích sống",
+        "examples": [
+            "Find your purpose and pursue it enthusiastically.",
+            "Having a sense of purpose brings happiness."
+        ]
+    },
+    {
+        "word": "calling",
+        "ipa": "/ˈkɔːlɪŋ/",
+        "meaning": "sứ mệnh, thiên chức",
+        "examples": [
+            "Medicine felt like her true calling.",
+            "He discovered his calling at an early age."
+        ]
+    },
+    {
+        "word": "legacy",
+        "ipa": "/ˈleɡəsi/",
+        "meaning": "di sản, những gì để lại",
+        "examples": [
+            "He wanted to leave a positive legacy.",
+            "Her art remains a lasting legacy."
+        ]
+    },
+    {
+        "word": "role model",
+        "ipa": "/rəʊl ˈmɒdl/",
+        "meaning": "hình mẫu lý tưởng",
+        "examples": [
+            "Her mother is her biggest role model.",
+            "He wants to be a good role model for youth."
+        ]
+    },
+    {
+        "word": "mentor",
+        "ipa": "/ˈmentɔːr/",
+        "meaning": "người cố vấn",
+        "examples": [
+            "A good mentor guides you toward success.",
+            "He thanked his mentor for career advice."
+        ]
+    },
+    {
+        "word": "guidance",
+        "ipa": "/ˈɡaɪdns/",
+        "meaning": "sự hướng dẫn",
+        "examples": [
+            "Seek guidance from experienced experts.",
+            "Under her guidance, the project succeeded."
+        ]
+    },
+    {
+        "word": "support",
+        "ipa": "/səˈpɔːt/",
+        "meaning": "sự hỗ trợ, nguồn cổ vũ",
+        "examples": [
+            "Family support is crucial during hard times.",
+            "They supported my dream unconditionally."
+        ]
+    },
+    {
+        "word": "encourage",
+        "ipa": "/ɪnˈkʌrɪdʒ/",
+        "meaning": "khuyến khích, động viên",
+        "examples": [
+            "My parents encourage me to study abroad.",
+            "She encouraged him to apply for the job."
+        ]
+    },
+    {
+        "word": "encouragement",
+        "ipa": "/ɪnˈkʌrɪdʒmənt/",
+        "meaning": "lời động viên, sự khuyến khích",
+        "examples": [
+            "A words of encouragement can boost confidence.",
+            "Her encouragement gave him hope."
+        ]
+    },
+    {
+        "word": "empower",
+        "ipa": "/ɪmˈpaʊər/",
+        "meaning": "trao quyền, tiếp thêm sức mạnh",
+        "examples": [
+            "Education empowers people to change lives.",
+            "The program aims to empower women."
+        ]
+    },
+    {
+        "word": "dreamer",
+        "ipa": "/ˈdriːmər/",
+        "meaning": "kẻ mộng mơ",
+        "examples": [
+            "He is a dreamer with big plans.",
+            "Don't just be a dreamer; be a doer."
+        ]
+    },
+    {
+        "word": "doer",
+        "ipa": "/ˈduːər/",
+        "meaning": "người hành động",
+        "examples": [
+            "She is a real doer who gets things done.",
+            "To succeed, turn from a dreamer to a doer."
+        ]
+    },
+    {
+        "word": "vision board",
+        "ipa": "/ˈvɪʒn bɔːd/",
+        "meaning": "bảng mục tiêu/mơ ước",
+        "examples": [
+            "She created a vision board on her bedroom wall.",
+            "Looking at my vision board keeps me focused."
+        ]
+    },
+    {
+        "word": "mindset",
+        "ipa": "/ˈmaɪndset/",
+        "meaning": "tư duy, định kiến",
+        "examples": [
+            "A positive mindset helps overcome obstacles.",
+            "Develop a growth mindset for learning."
+        ]
+    },
+    {
+        "word": "attitude",
+        "ipa": "/ˈætɪtjuːd/",
+        "meaning": "thái độ",
+        "examples": [
+            "Your attitude determines your success.",
+            "He maintains a positive attitude towards work."
+        ]
+    },
+    {
+        "word": "optimism",
+        "ipa": "/ˈɒptɪmɪzəm/",
+        "meaning": "sự lạc quan",
+        "examples": [
+            "Her optimism keeps everyone motivated.",
+            "Face challenges with optimism and faith."
+        ]
+    },
+    {
+        "word": "optimistic",
+        "ipa": "/ˌɒptɪˈmɪstɪk/",
+        "meaning": "lạc quan",
+        "examples": [
+            "Remain optimistic about your future.",
+            "He is optimistic about starting his business."
+        ]
+    },
+    {
+        "word": "pessimism",
+        "ipa": "/ˈpesɪmɪzəm/",
+        "meaning": "sự bi quan",
+        "examples": [
+            "Pessimism will only hold you back.",
+            "Avoid surrounded by pessimism."
+        ]
+    },
+    {
+        "word": "pessimistic",
+        "ipa": "/ˌpesɪˈmɪstɪk/",
+        "meaning": "bi quan",
+        "examples": [
+            "Don't be pessimistic about the outcome.",
+            "A pessimistic view prevents taking action."
+        ]
+    },
+    {
+        "word": "persevering",
+        "ipa": "/ˌpɜːsɪˈvɪərɪŋ/",
+        "meaning": "kiên trì, kiên định",
+        "examples": [
+            "A persevering spirit leads to success.",
+            "She was persevering despite many rejections."
+        ]
+    },
+    {
+        "word": "ambitious",
+        "ipa": "/æmˈbɪʃəs/",
+        "meaning": "có nhiều hoài bão, vọng lớn",
+        "examples": [
+            "He has an ambitious goal to reach.",
+            "She is an ambitious young lawyer."
+        ]
+    },
+    {
+        "word": "relentless",
+        "ipa": "/rɪˈlentləs/",
+        "meaning": "không ngừng nghỉ, bền bỉ",
+        "examples": [
+            "Success comes from relentless practice.",
+            "His relentless effort finally brought victory."
+        ]
+    },
+    {
+        "word": "unstoppable",
+        "ipa": "/ʌnˈstɒpəbl/",
+        "meaning": "không thể cản bước",
+        "examples": [
+            "With high confidence, you become unstoppable.",
+            "Her passion made her feel unstoppable."
+        ]
+    },
+    {
+        "word": "reach for the stars",
+        "ipa": "/riːtʃ fɔːr ðə stɑːz/",
+        "meaning": "vươn tới những ước mơ lớn",
+        "examples": [
+            "Always reach for the stars in whatever you do.",
+            "My parents taught me to reach for the stars."
+        ]
+    },
+    {
+        "word": "make a reality",
+        "ipa": "/meɪk ə riˈæləti/",
+        "meaning": "biến thành hiện thực",
+        "examples": [
+            "He worked hard to make his dream a reality.",
+            "We need a good strategy to make this project a reality."
+        ]
+    },
+    {
+        "word": "chase dreams",
+        "ipa": "/tʃeɪs driːmz/",
+        "meaning": "theo đuổi ước mơ",
+        "examples": [
+            "Don't be afraid to chase your dreams.",
+            "She moved to New York to chase her dreams."
+        ]
+    },
+    {
+        "word": "life goal",
+        "ipa": "/laɪf ɡəʊl/",
+        "meaning": "mục tiêu cuộc đời",
+        "examples": [
+            "Traveling around the world is my main life goal.",
+            "She reached her primary life goal at a young age."
+        ]
+    },
+    {
+        "word": "long-term goal",
+        "ipa": "/lɒŋ tɜːm ɡəʊl/",
+        "meaning": "mục tiêu dài hạn",
+        "examples": [
+            "Buying a house is my long-term goal.",
+            "Set clear long-term goals for your career."
+        ]
+    },
+    {
+        "word": "short-term goal",
+        "ipa": "/ʃɔːt tɜːm ɡəʊl/",
+        "meaning": "mục tiêu ngắn hạn",
+        "examples": [
+            "Passing the upcoming exam is my short-term goal.",
+            "Divide your big plans into short-term goals."
+        ]
+    },
+    {
+        "word": "career dream",
+        "ipa": "/kəˈrɪər driːm/",
+        "meaning": "ước mơ nghề nghiệp",
+        "examples": [
+            "Becoming a pilot was his career dream.",
+            "She is working hard to fulfill her career dream."
+        ]
+    },
+    {
+        "word": "inner strength",
+        "ipa": "/ˈɪnər streŋθ/",
+        "meaning": "sức mạnh nội tại",
+        "examples": [
+            "Difficulties reveal your inner strength.",
+            "She relied on her inner strength to overcome grief."
+        ]
+    },
+    {
+        "word": "willpower",
+        "ipa": "/ˈwɪlpaʊər/",
+        "meaning": "ý chí, nghị lực",
+        "examples": [
+            "Strong willpower helps you resist temptations.",
+            "He succeeded through sheer willpower."
+        ]
+    },
+    {
+        "word": "self-belief",
+        "ipa": "/self bɪˈliːf/",
+        "meaning": "sự tin tưởng vào bản thân",
+        "examples": [
+            "Self-belief is essential for achieving success.",
+            "Without self-belief, it is hard to motivate yourself."
+        ]
+    },
+    {
+        "word": "passion project",
+        "ipa": "/ˈpæʃn ˈprɒdʒekt/",
+        "meaning": "dự án đam mê cá nhân",
+        "examples": [
+            "He spent his weekends working on a passion project.",
+            "This app started as a small passion project."
+        ]
+    },
+    {
+        "word": "self-improvement",
+        "ipa": "/self ɪmˈpruːvmənt/",
+        "meaning": "sự tự hoàn thiện bản thân",
+        "examples": [
+            "Reading daily aids in self-improvement.",
+            "She is dedicated to continuous self-improvement."
+        ]
+    },
+    {
+        "word": "personal growth",
+        "ipa": "/ˈpɜːsənl ɡrəʊθ/",
+        "meaning": "sự phát triển cá nhân",
+        "examples": [
+            "Traveling expands your mind and fosters personal growth.",
+            "Focus on your personal growth rather than comparing with others."
+        ]
+    },
+    {
+        "word": "strive",
+        "ipa": "/straɪv/",
+        "meaning": "striving, cố gắng hết sức",
+        "examples": [
+            "We should always strive for excellence.",
+            "He strives to make a positive impact every day."
+        ]
+    },
+    {
+        "word": "pursue",
+        "ipa": "/pəˈsjuː/",
+        "meaning": "mưu cầu, theo đuổi",
+        "examples": [
+            "She decided to pursue a degree in art.",
+            "Pursue what brings you genuine happiness."
+        ]
+    },
+    {
+        "word": "pursuit",
+        "ipa": "/pəˈsjuːt/",
+        "meaning": "sự theo đuổi",
+        "examples": [
+            "The pursuit of happiness is a lifelong journey.",
+            "He spent years in pursuit of his artistic goals."
+        ]
+    },
+    {
+        "word": "turn dreams into reality",
+        "ipa": "/tɜːn driːmz ˈɪntə riˈæləti/",
+        "meaning": "biến giấc mơ thành hiện thực",
+        "examples": [
+            "Action is necessary to turn dreams into reality.",
+            "She turned her dreams into reality through perseverance."
+        ]
+    },
+    {
+        "word": "never give up",
+        "ipa": "/ˈnevər ɡɪv ʌp/",
+        "meaning": "không bao giờ bỏ cuộc",
+        "examples": [
+            "Never give up on what you truly want.",
+            "He faced many failures but decided to never give up."
+        ]
+    },
+    {
+        "word": "keep going",
+        "ipa": "/kiːp ˈɡəʊɪŋ/",
+        "meaning": "tiếp tục tiến lên",
+        "examples": [
+            "When things get tough, just keep going.",
+            "Her encouragement made me want to keep going."
+        ]
+    },
+    {
+        "word": "push boundaries",
+        "ipa": "/pʊʃ ˈbaʊndriz/",
+        "meaning": "vượt qua mọi giới hạn",
+        "examples": [
+            "Creativity involves trying to push boundaries.",
+            "Great innovators always push boundaries."
+        ]
+    },
+    {
+        "word": "break limits",
+        "ipa": "/breɪk ˈlɪmɪts/",
+        "meaning": "phá vỡ giới hạn",
+        "examples": [
+            "Athletes train hard to break their limits.",
+            "Believe in yourself and break your personal limits."
+        ]
+    },
+    {
+        "word": "reach the top",
+        "ipa": "/riːtʃ ðə tɒp/",
+        "meaning": "vươn tới đỉnh cao",
+        "examples": [
+            "He worked tirelessly to reach the top of his industry.",
+            "Reaching the top requires consistent focus."
+        ]
+    },
+    {
+        "word": "make history",
+        "ipa": "/meɪk ˈhɪstri/",
+        "meaning": "làm nên lịch sử",
+        "examples": [
+            "Her discovery helped make history in science.",
+            "The team hoped to make history by winning the title."
+        ]
+    },
+    {
+        "word": "make a difference",
+        "ipa": "/meɪk ə ˈdɪfrəns/",
+        "meaning": "tạo ra sự khác biệt",
+        "examples": [
+            "Every small act of kindness can make a difference.",
+            "She wanted a job where she could make a difference."
+        ]
+    },
+    {
+        "word": "leave a mark",
+        "ipa": "/liːv ə mɑːk/",
+        "meaning": "để lại dấu ấn",
+        "examples": [
+            "He wanted to leave a mark on the world.",
+            "Her inspiring words left a lasting mark on her students."
+        ]
+    },
+    {
+        "word": "bright future",
+        "ipa": "/braɪt ˈfjuːtʃər/",
+        "meaning": "tương lai xán lạn",
+        "examples": [
+            "She has a bright future ahead of her.",
+            "Hard work now prepares you for a bright future."
+        ]
+    },
+    {
+        "word": "promising",
+        "ipa": "/ˈprɒmɪsɪŋ/",
+        "meaning": "đầy hứa hẹn, triển vọng",
+        "examples": [
+            "He shows a promising talent for music.",
+            "The young scientist has a promising career."
+        ]
+    },
+    {
+        "word": "prosperous",
+        "ipa": "/ˈprɒspərəs/",
+        "meaning": "thịnh vượng, phát đạt",
+        "examples": [
+            "We wish you a happy and prosperous future.",
+            "Their business grew into a prosperous venture."
+        ]
+    },
+    {
+        "word": "wealthy",
+        "ipa": "/ˈwelθi/",
+        "meaning": "giàu có (về cả tài chính/trải nghiệm)",
+        "examples": [
+            "Living a wealthy life in experience brings joy.",
+            "He became a wealthy entrepreneur after years of struggle."
+        ]
+    },
+    {
+        "word": "rich life",
+        "ipa": "/rɪtʃ laɪf/",
+        "meaning": "cuộc sống phong phú / giàu có",
+        "examples": [
+            "A rich life is measured by contentment, not money.",
+            "She leads a rich life surrounded by good friends."
+        ]
+    },
+    {
+        "word": "financial freedom",
+        "ipa": "/faɪˈnænʃl ˈfriːdəm/",
+        "meaning": "tự do tài chính",
+        "examples": [
+            "Investing wisely helps achieve financial freedom.",
+            "His goal is to gain financial freedom before forty."
+        ]
+    },
+    {
+        "word": "independence",
+        "ipa": "/ˌɪndɪˈpendəns/",
+        "meaning": "sự độc lập, tự chủ",
+        "examples": [
+            "Financial independence gives you more life options.",
+            "She values her independence very much."
+        ]
+    },
+    {
+        "word": "independent",
+        "ipa": "/ˌɪndɪˈpendənt/",
+        "meaning": "tự lập, độc lập",
+        "examples": [
+            "He wants to become an independent business owner.",
+            "Living alone taught her to be independent."
+        ]
+    },
+    {
+        "word": "self-reliant",
+        "ipa": "/self rɪˈlaɪənt/",
+        "meaning": "tự lực gánh sinh",
+        "examples": [
+            "Becoming self-reliant boosts your confidence.",
+            "They raised their children to be self-reliant."
+        ]
+    },
+    {
+        "word": "stand on own feet",
+        "ipa": "/stænd ɒn əʊn fiːt/",
+        "meaning": "tự đứng trên đôi chân mình",
+        "examples": [
+            "It is time for him to stand on his own feet.",
+            "She learned to stand on her own feet after college."
+        ]
+    },
+    {
+        "word": "pioneer",
+        "ipa": "/ˌpaɪəˈnɪər/",
+        "meaning": "người tiên phong",
+        "examples": [
+            "She was a pioneer in renewable energy research.",
+            "Pioneers often face criticism before recognition."
+        ]
+    },
+    {
+        "word": "innovate",
+        "ipa": "/ˈɪnəveɪt/",
+        "meaning": "đổi mới, sáng tạo",
+        "examples": [
+            "Companies must innovate to remain competitive.",
+            "He loves to innovate and create new products."
+        ]
+    },
+    {
+        "word": "innovation",
+        "ipa": "/ˌɪnəˈveɪʃn/",
+        "meaning": "sự đổi mới, sáng kiến",
+        "examples": [
+            "Technological innovation drives human progress.",
+            "The award was given for excellence in innovation."
+        ]
+    },
+    {
+        "word": "creative vision",
+        "ipa": "/kriˈeɪtɪv ˈvɪʒn/",
+        "meaning": "tầm nhìn sáng tạo",
+        "examples": [
+            "The director brought a unique creative vision to the film.",
+            "Her creative vision transformed the company branding."
+        ]
+    },
+    {
+        "word": "break the mold",
+        "ipa": "/breɪk ðə məʊld/",
+        "meaning": "phá cách, làm khác biệt",
+        "examples": [
+            "She decided to break the mold and follow her passion.",
+            "His unique style broke the mold in modern music."
+        ]
+    },
+    {
+        "word": "think big",
+        "ipa": "/θɪŋk bɪɡ/",
+        "meaning": "suy nghĩ lớn",
+        "examples": [
+            "Don't limit yourself; always think big.",
+            "Thinking big allowed them to launch a global product."
+        ]
+    },
+    {
+        "word": "dream big",
+        "ipa": "/driːm bɪɡ/",
+        "meaning": "mơ ước lớn",
+        "examples": [
+            "Dream big and work hard to achieve it.",
+            "Kids should be encouraged to dream big."
+        ]
+    },
+    {
+        "word": "set expectations",
+        "ipa": "/set ˌekspekˈteɪʃnz/",
+        "meaning": "đặt ra kỳ vọng",
+        "examples": [
+            "Set realistic expectations for your daily tasks.",
+            "High managers set high expectations for their team."
+        ]
+    },
+    {
+        "word": "overcome fear",
+        "ipa": "/ˌəʊvəˈkʌm fɪər/",
+        "meaning": "vượt qua nỗi sợ",
+        "examples": [
+            "To succeed, you must overcome fear of failure.",
+            "Public speaking helped her overcome fear."
+        ]
+    },
+    {
+        "word": "conquer",
+        "ipa": "/ˈkɒŋkər/",
+        "meaning": "chinh phục",
+        "examples": [
+            "He dreamed of conquering Mount Everest.",
+            "Conquer your doubts and take the leap."
+        ]
+    },
+    {
+        "word": "triumph",
+        "ipa": "/ˈtraɪʌmf/",
+        "meaning": "chiến thắng vang dội",
+        "examples": [
+            "Their success was a triumph of hard work.",
+            "She celebrated her personal triumph over adversity."
+        ]
+    },
+    {
+        "word": "victory",
+        "ipa": "/ˈvɪktəri/",
+        "meaning": "thắng lợi, chiến thắng",
+        "examples": [
+            "Winning the scholarship was a big victory for him.",
+            "They celebrated their victory late into the night."
+        ]
+    },
+    {
+        "word": "hero",
+        "ipa": "/ˈhɪərəʊ/",
+        "meaning": "người hùng, hình mẫu",
+        "examples": [
+            "Be the hero of your own story.",
+            "My father has always been my hero."
+        ]
+    },
+    {
+        "word": "legacy builder",
+        "ipa": "/ˈleɡəsi ˈbɪldər/",
+        "meaning": "người kiến tạo di sản",
+        "examples": [
+            "Great leaders act as legacy builders for the future.",
+            "He wants to be remembered as a legacy builder."
+        ]
+    },
+    {
+        "word": "game changer",
+        "ipa": "/ɡeɪm ˈtʃeɪndʒər/",
+        "meaning": "yếu tố/người thay đổi cuộc chơi",
+        "examples": [
+            "The new technology proved to be a real game changer.",
+            "Her joining the company was a game changer for sales."
+        ]
+    },
+    {
+        "word": "high achiever",
+        "ipa": "/haɪ əˈtʃiːvər/",
+        "meaning": "người đạt thành tích cao",
+        "examples": [
+            "She has always been a high achiever in school.",
+            "High achievers set clear goals for themselves."
+        ]
+    },
+    {
+        "word": "overachiever",
+        "ipa": "/ˌəʊvərəˈtʃiːvər/",
+        "meaning": "người vượt kỳ vọng/thành công xuất sắc",
+        "examples": [
+            "He is a natural overachiever who works late.",
+            "The student was an overachiever in every subject."
+        ]
+    },
+    {
+        "word": "self-made",
+        "ipa": "/self meɪd/",
+        "meaning": "tự tay làm nên sự nghiệp",
+        "examples": [
+            "He is a self-made millionaire who started from nothing.",
+            "She takes pride in being a self-made businesswoman."
+        ]
+    },
+    {
+        "word": "boundless potential",
+        "ipa": "/ˈbaʊndləs pəˈtenʃl/",
+        "meaning": "tiềm năng vô hạn",
+        "examples": [
+            "Youth possesses boundless potential for growth.",
+            "She recognized the boundless potential in her students."
+        ]
+    },
+    {
+        "word": "endless possibilities",
+        "ipa": "/ˈendləs ˌpɒsəˈbɪlətiz/",
+        "meaning": "những khả năng vô tận",
+        "examples": [
+            "The future holds endless possibilities for you.",
+            "Technology creates endless possibilities for learning."
+        ]
+    },
+    {
+        "word": "bright prospect",
+        "ipa": "/braɪt ˈprɒspekt/",
+        "meaning": "triển vọng tươi sáng",
+        "examples": [
+            "The job offer has a bright prospect for promotion.",
+            "Analysts predict a bright prospect for the industry."
+        ]
+    },
+    {
+        "word": "take the lead",
+        "ipa": "/teɪk ðə liːd/",
+        "meaning": "dẫn đầu, tiên phong",
+        "examples": [
+            "She took the lead on the new environmental project.",
+            "Don't wait for others; take the lead yourself."
+        ]
+    },
+    {
+        "word": "pave the way",
+        "ipa": "/peɪv ðə weɪ/",
+        "meaning": "mở đường, dọn đường",
+        "examples": [
+            "Her ground-breaking research paved the way for new cures.",
+            "Early successes pave the way for bigger achievements."
+        ]
+    },
+    {
+        "word": "stargazer",
+        "ipa": "/ˈstɑːɡeɪzər/",
+        "meaning": "kẻ ngắm sao, người hay mơ mộng",
+        "examples": [
+            "He was a quiet stargazer dreaming of space.",
+            "Do not just be a stargazer; take real action."
+        ]
+    },
+    {
+        "word": "aspire",
+        "ipa": "/əˈspaɪər/",
+        "meaning": "khao khát, hướng tới",
+        "examples": [
+            "She aspires to become a world-renowned author.",
+            "Many young people aspire to run their own companies."
+        ]
+    },
+    {
+        "word": "aspiration",
+        "ipa": "/ˌæspəˈreɪʃn/",
+        "meaning": "nguyện vọng, khát vọng",
+        "examples": [
+            "Her career aspirations are very high.",
+            "He expressed his aspirations for peace and success."
+        ]
+    },
+    {
+        "word": "calling in life",
+        "ipa": "/ˈkɔːlɪŋ ɪn laɪf/",
+        "meaning": "sứ mệnh cuộc đời",
+        "examples": [
+            "Helping the poor felt like his calling in life.",
+            "Finding your calling in life brings deep fulfillment."
+        ]
+    },
+    {
+        "word": "unwavering focus",
+        "ipa": "/ʌnˈweɪvərɪŋ ˈfəʊkəs/",
+        "meaning": "sự tập trung không lay chuyển",
+        "examples": [
+            "Her unwavering focus helped her complete the degree.",
+            "Achieving big dreams needs unwavering focus."
+        ]
+    },
+    {
+        "word": "drive",
+        "ipa": "/draɪv/",
+        "meaning": "động lực mạnh mẽ",
+        "examples": [
+            "She has the inner drive to succeed against all odds.",
+            "His strong drive pushed him to train every morning."
+        ]
+    },
+    {
+        "word": "driven",
+        "ipa": "/ˈdrɪvn/",
+        "meaning": "có động lực cao",
+        "examples": [
+            "He is a highly driven individual.",
+            "She is driven by a desire to help others."
+        ]
+    },
+    {
+        "word": "self-starter",
+        "ipa": "/self ˈstɑːtər/",
+        "meaning": "người chủ động công việc",
+        "examples": [
+            "Employers love to hire a self-starter.",
+            "Being a self-starter helps you achieve goals faster."
+        ]
+    },
+    {
+        "word": "go-getter",
+        "ipa": "/ˈɡəʊ ˈɡetər/",
+        "meaning": "người năng nổ, hăng hái",
+        "examples": [
+            "She is a real go-getter who never stops working.",
+            "A true go-getter creates their own opportunities."
+        ]
+    },
+    {
+        "word": "trailblazer",
+        "ipa": "/ˈtreɪlbleɪzər/",
+        "meaning": "người mở đường đột phá",
+        "examples": [
+            "She was a trailblazer for women in engineering.",
+            "Trailblazers inspire future generations to follow."
+        ]
+    },
+    {
+        "word": "mastery",
+        "ipa": "/ˈmɑːstəri/",
+        "meaning": "sự thành thạo, làm chủ",
+        "examples": [
+            "Achieving mastery in a skill takes years of practice.",
+            "His mastery of the piano impressed the audience."
+        ]
+    },
+    {
+        "word": "excel",
+        "ipa": "/ɪkˈsel/",
+        "meaning": "xuất sắc, trội hơn",
+        "examples": [
+            "She strives to excel in her studies.",
+            "He excels at solving complex coding problems."
+        ]
+    },
+    {
+        "word": "excellence",
+        "ipa": "/ˈeksələns/",
+        "meaning": "sự xuất sắc",
+        "examples": [
+            "Pursue excellence and success will follow.",
+            "The school is famous for academic excellence."
+        ]
+    },
+    {
+        "word": "stand out",
+        "ipa": "/stænd aʊt/",
+        "meaning": "nổi bật",
+        "examples": [
+            "Work hard to stand out from the crowd.",
+            "Her impressive portfolio made her stand out."
+        ]
+    },
+    {
+        "word": "shine",
+        "ipa": "/ʃaɪn/",
+        "meaning": "tỏa sáng",
+        "examples": [
+            "Give yourself the opportunity to shine.",
+            "She shone brightly in her role as team leader."
+        ]
+    },
+    {
+        "word": "soar high",
+        "ipa": "/sɔːr haɪ/",
+        "meaning": "bay cao",
+        "examples": [
+            "Spread your wings and soar high.",
+            "Her career continues to soar high every year."
+        ]
+    },
+    {
+        "word": "unbeatable",
+        "ipa": "/ʌnˈbiːtəbl/",
+        "meaning": "không thể đánh bại",
+        "examples": [
+            "Their teamwork made them an unbeatable group.",
+            "With strong determination, your spirit becomes unbeatable."
+        ]
+    },
+    {
+        "word": "fearless",
+        "ipa": "/ˈfɪələs/",
+        "meaning": "không sợ hãi",
+        "examples": [
+            "She is a fearless leader in times of crisis.",
+            "Be fearless in the pursuit of your goals."
+        ]
+    },
+    {
+        "word": "bold steps",
+        "ipa": "/bəʊld steps/",
+        "meaning": "những bước đi táo bạo",
+        "examples": [
+            "Taking bold steps leads to major breakthroughs.",
+            "She took bold steps to start her own brand."
+        ]
+    },
+    {
+        "word": "leap of faith",
+        "ipa": "/liːp əv feɪθ/",
+        "meaning": "bước nhảy vọt niềm tin",
+        "examples": [
+            "Quitting his job was a huge leap of faith.",
+            "Sometimes you just need to take a leap of faith."
+        ]
+    },
+    {
+        "word": "breakthrough moment",
+        "ipa": "/ˈbreɪkθruː ˈməʊmənt/",
+        "meaning": "khoảnh khắc đột phá",
+        "examples": [
+            "Winning the award was her breakthrough moment.",
+            "That discovery was a breakthrough moment for science."
+        ]
+    },
+    {
+        "word": "turning point",
+        "ipa": "/ˈtɜːnɪŋ pɔɪnt/",
+        "meaning": "bước ngoặt",
+        "examples": [
+            "Meeting my mentor was the turning point of my career.",
+            "This decision marked a major turning point in his life."
+        ]
+    },
+    {
+        "word": "game plan",
+        "ipa": "/ˈɡeɪm plæn/",
+        "meaning": "kế hoạch hành động",
+        "examples": [
+            "We need a clear game plan before starting.",
+            "His game plan for success involved continuous study."
+        ]
+    },
+    {
+        "word": "road map",
+        "ipa": "/ˈrəʊd mæp/",
+        "meaning": "lộ trình định hướng",
+        "examples": [
+            "Create a road map for your five-year goals.",
+            "The strategy provides a clear road map to success."
+        ]
+    },
+    {
+        "word": "action taker",
+        "ipa": "/ˈækʃn ˈteɪkər/",
+        "meaning": "người bắt tay vào hành động",
+        "examples": [
+            "Dreams require you to become an action taker.",
+            "She is an action taker who doesn't delay tasks."
+        ]
+    },
+    {
+        "word": "execute",
+        "ipa": "/ˈeksɪkjuːt/",
+        "meaning": "thực thi, tiến hành",
+        "examples": [
+            "It's good to have plans, but you must execute them.",
+            "They executed the strategy perfectly."
+        ]
+    },
+    {
+        "word": "execution",
+        "ipa": "/ˌeksɪˈkjuːʃn/",
+        "meaning": "sự thực thi",
+        "examples": [
+            "A good idea is nothing without proper execution.",
+            "Flawless execution led to the project's success."
+        ]
+    },
+    {
+        "word": "stay focused",
+        "ipa": "/steɪ ˈfəʊkəst/",
+        "meaning": "giữ sự tập trung",
+        "examples": [
+            "Stay focused on your targets despite distractions.",
+            "She stayed focused and completed the work early."
+        ]
+    },
+    {
+        "word": "stay humble",
+        "ipa": "/steɪ ˈhʌmbl/",
+        "meaning": "giữ sự khiêm tốn",
+        "examples": [
+            "Work hard in silence and stay humble.",
+            "Even after big achievements, he stays humble."
+        ]
+    },
+    {
+        "word": "humility",
+        "ipa": "/hjuːˈmɪləti/",
+        "meaning": "sự khiêm nhường",
+        "examples": [
+            "True greatness comes with humility.",
+            "She accepts praise with grace and humility."
+        ]
+    },
+    {
+        "word": "resilience",
+        "ipa": "/rɪˈzɪliəns/",
+        "meaning": "khả năng phục hồi, kiên cường",
+        "examples": [
+            "Overcoming hardships builds personal resilience.",
+            "Her emotional resilience carried her through tough years."
+        ]
+    },
+    {
+        "word": "resilient",
+        "ipa": "/rɪˈzɪliənt/",
+        "meaning": "kiên cường, mau phục hồi",
+        "examples": [
+            "Children are often very resilient to changes.",
+            "Stay resilient when facing sudden challenges."
+        ]
+    },
+    {
+        "word": "bounce back",
+        "ipa": "/baʊns bæk/",
+        "meaning": "vực dậy sau thất bại",
+        "examples": [
+            "He managed to bounce back after losing his business.",
+            "Resilient people always bounce back stronger."
+        ]
+    },
+    {
+        "word": "grit",
+        "ipa": "/ɡrɪt/",
+        "meaning": "sự bền gan, vững chí",
+        "examples": [
+            "Grit and passion are key predictors of success.",
+            "She showed incredible grit during the competition."
+        ]
+    },
+    {
+        "word": "endure",
+        "ipa": "/ɪnˈdjʊər/",
+        "meaning": "cam chịu, chịu đựng thử thách",
+        "examples": [
+            "To succeed, you must endure short-term pain.",
+            "They endured many hardships to reach their dream."
+        ]
+    },
+    {
+        "word": "endurance",
+        "ipa": "/ɪnˈdjʊərəns/",
+        "meaning": "sức chịu đựng, khả năng bền bỉ",
+        "examples": [
+            "Running a marathon tests your physical endurance.",
+            "Mental endurance helps in solving hard problems."
+        ]
+    },
+    {
+        "word": "fortitude",
+        "ipa": "/ˈfɔːtɪtjuːd/",
+        "meaning": "sự kiên cường, dũng cảm",
+        "examples": [
+            "She faced her illness with great fortitude.",
+            "Moral fortitude keeps you on the right track."
+        ]
+    },
+    {
+        "word": "self-mastery",
+        "ipa": "/self ˈmɑːstəri/",
+        "meaning": "sự làm chủ bản thân",
+        "examples": [
+            "Self-mastery leads to peace of mind.",
+            "Controlling your emotions is part of self-mastery."
+        ]
+    },
+    {
+        "word": "inner peace",
+        "ipa": "/ˈɪnər piːs/",
+        "meaning": "bình yên trong tâm hồn",
+        "examples": [
+            "Achieving inner peace is my ultimate goal.",
+            "Meditation helps her maintain inner peace."
+        ]
+    },
+    {
+        "word": "harmony",
+        "ipa": "/ˈhɑːməni/",
+        "meaning": "sự hài hòa",
+        "examples": [
+            "Try to live in harmony with your values.",
+            "Work-life balance creates harmony in daily living."
+        ]
+    },
+    {
+        "word": "well-being",
+        "ipa": "/wel ˈbiːɪŋ/",
+        "meaning": "sự khỏe mạnh, hạnh phúc toàn diện",
+        "examples": [
+            "Prioritize your mental and physical well-being.",
+            "Healthy habits improve your overall well-being."
+        ]
+    },
+    {
+        "word": "flourish",
+        "ipa": "/ˈflʌrɪʃ/",
+        "meaning": "phát triển rực rỡ",
+        "examples": [
+            "Her business began to flourish in the second year.",
+            "Plants flourish when given enough sunlight and care."
+        ]
+    },
+    {
+        "word": "thrive",
+        "ipa": "/θraɪv/",
+        "meaning": "phát triển mạnh mẽ, phát đạt",
+        "examples": [
+            "Some people thrive under high pressure.",
+            "The community continues to thrive with new investment."
+        ]
+    },
+    {
+        "word": "prosper",
+        "ipa": "/ˈprɒspər/",
+        "meaning": "phồn thịnh, thành công",
+        "examples": [
+            "May your new company prosper in the market.",
+            "Hardworking communities tend to prosper over time."
+        ]
+    },
+    {
+        "word": "high ambitions",
+        "ipa": "/haɪ æmˈbɪʃnz/",
+        "meaning": "những hoài bão lớn",
+        "examples": [
+            "He set high ambitions for his team this year.",
+            "Never apologize for having high ambitions."
+        ]
+    },
+    {
+        "word": "reach benchmarks",
+        "ipa": "/riːtʃ ˈbentʃmɑːks/",
+        "meaning": "đạt các mốc chuẩn",
+        "examples": [
+            "Our company managed to reach all safety benchmarks.",
+            "Track your study progress to reach key benchmarks."
+        ]
+    },
+    {
+        "word": "set standards",
+        "ipa": "/set ˈstændədz/",
+        "meaning": "đặt ra các tiêu chuẩn",
+        "examples": [
+            "Set high standards for your own work quality.",
+            "The leader set new standards for excellence."
+        ]
+    },
+    {
+        "word": "raise the bar",
+        "ipa": "/reɪz ðə bɑːr/",
+        "meaning": "nâng cao tiêu chuẩn",
+        "examples": [
+            "Her brilliant performance raised the bar for everyone.",
+            "We need to raise the bar to win the competition."
+        ]
+    },
+    {
+        "word": "surpass expectations",
+        "ipa": "/səˈpɑːs ˌekspekˈteɪʃnz/",
+        "meaning": "vượt ngoài kỳ vọng",
+        "examples": [
+            "The final product surpassed all user expectations.",
+            "Her exam results surpassed her parents' expectations."
+        ]
+    },
+    {
+        "word": "outperform",
+        "ipa": "/ˌaʊtpəˈfɔːm/",
+        "meaning": "làm tốt hơn, vượt trội",
+        "examples": [
+            "She consistently outperformed her colleagues.",
+            "The new strategy helped the firm outperform competitors."
+        ]
+    },
+    {
+        "word": "high expectation",
+        "ipa": "/haɪ ˌekspekˈteɪʃn/",
+        "meaning": "kỳ vọng cao",
+        "examples": [
+            "He holds a high expectation for his future career.",
+            "She managed to succeed despite high expectation."
+        ]
+    },
+    {
+        "word": "make progress",
+        "ipa": "/meɪk ˈprəʊɡres/",
+        "meaning": "tiến bộ, tạo tiến triển",
+        "examples": [
+            "You make progress every time you practice English.",
+            "He made significant progress in his healing."
+        ]
+    },
+    {
+        "word": "stay on track",
+        "ipa": "/steɪ ɒn træk/",
+        "meaning": "đi đúng hướng",
+        "examples": [
+            "Use a planner to stay on track with your goals.",
+            "She stayed on track despite many interruptions."
+        ]
+    },
+    {
+        "word": "keep moving forward",
+        "ipa": "/kiːp ˈmuːvɪŋ ˈfɔːwəd/",
+        "meaning": "tiếp tục tiến lên phía trước",
+        "examples": [
+            "No matter how slow you go, keep moving forward.",
+            "The secret of success is to keep moving forward."
+        ]
+    },
+    {
+        "word": "dream destination",
+        "ipa": "/driːm ˌdestɪˈneɪʃn/",
+        "meaning": "điểm đến mơ ước",
+        "examples": [
+            "Paris is a dream destination for many travelers.",
+            "They finally booked flights to their dream destination."
+        ]
+    },
+    {
+        "word": "dream job",
+        "ipa": "/driːm dʒɒb/",
+        "meaning": "công việc mơ ước",
+        "examples": [
+            "Landing a dream job takes preparation and skill.",
+            "She landed her dream job at a tech giant."
+        ]
+    },
+    {
+        "word": "dream home",
+        "ipa": "/driːm həʊm/",
+        "meaning": "ngôi nhà mơ ước",
+        "examples": [
+            "They designed their dream home near the ocean.",
+            "Saving money helped them buy their dream home."
+        ]
+    },
+    {
+        "word": "ideal life",
+        "ipa": "/aɪˈdɪəl laɪf/",
+        "meaning": "cuộc sống lý tưởng",
+        "examples": [
+            "Everyone has their own definition of an ideal life.",
+            "She is working hard to create her ideal life."
+        ]
+    },
+    {
+        "word": "life vision",
+        "ipa": "/laɪf ˈvɪʒn/",
+        "meaning": "tầm nhìn cuộc sống",
+        "examples": [
+            "Write down your life vision to stay inspired.",
+            "His life vision includes building a charity foundation."
+        ]
+    },
+    {
+        "word": "grand plan",
+        "ipa": "/ɡrænd plæn/",
+        "meaning": "kế hoạch đại tài / kế hoạch hoành tráng",
+        "examples": [
+            "She shared her grand plan to open a chain of cafes.",
+            "Executing a grand plan takes time and team effort."
+        ]
+    },
+    {
+        "word": "masterplan",
+        "ipa": "/ˈmɑːstəplæn/",
+        "meaning": "quy hoạch tổng thể / kế hoạch lớn",
+        "examples": [
+            "The city unveiled a masterplan for green energy.",
+            "He laid out his personal masterplan for retirement."
+        ]
+    },
+    {
+        "word": "self-actualization",
+        "ipa": "/self ˌæktʃuəlaɪˈzeɪʃn/",
+        "meaning": "sự hiện thực hóa tiềm năng bản thân",
+        "examples": [
+            "Reaching self-actualization is the highest human need.",
+            "Creative expression is key to self-actualization."
+        ]
+    },
+    {
+        "word": "self-realization",
+        "ipa": "/self ˌriːəlaɪˈzeɪʃn/",
+        "meaning": "sự tự nhận thức và thực hiện ước mơ",
+        "examples": [
+            "His journey led to profound self-realization.",
+            "Art provided her a path to self-realization."
+        ]
+    },
+    {
+        "word": "life satisfaction",
+        "ipa": "/laɪf ˌsætɪsˈfækʃn/",
+        "meaning": "sự hài lòng với cuộc sống",
+        "examples": [
+            "Good relationships contribute to high life satisfaction.",
+            "Pursuing passions increases overall life satisfaction."
+        ]
+    },
+    {
+        "word": "contentment",
+        "ipa": "/kənˈtentmənt/",
+        "meaning": "sự bằng lòng, an nhiên",
+        "examples": [
+            "True contentment comes from within, not material things.",
+            "He found contentment living a simple rural life."
+        ]
+    },
+    {
+        "word": "gratitude",
+        "ipa": "/ˈɡrætɪtjuːd/",
+        "meaning": "lòng biết ơn",
+        "examples": [
+            "Expressing daily gratitude brings joy to your life.",
+            "She felt deep gratitude for her family's support."
+        ]
+    },
+    {
+        "word": "appreciate",
+        "ipa": "/əˈpriːʃieɪt/",
+        "meaning": "trân trọng, trân quý",
+        "examples": [
+            "Appreciate small wins on your journey to success.",
+            "I deeply appreciate all the help you gave me."
+        ]
+    },
+    {
+        "word": "value",
+        "ipa": "/ˈvæljuː/",
+        "meaning": "coi trọng, giá trị",
+        "examples": [
+            "Value your time and spend it wisely.",
+            "He values honesty above everything else."
+        ]
+    },
+    {
+        "word": "cherish",
+        "ipa": "/ˈtʃerɪʃ/",
+        "meaning": "yêu thương, trân trọng khôn nguôi",
+        "examples": [
+            "Cherish every moment you spend working on your dreams.",
+            "She cherishes the memories of her graduation day."
+        ]
+    },
+    {
+        "word": "unforgettable",
+        "ipa": "/ˌʌnfəˈɡetəbl/",
+        "meaning": "không thể nào quên",
+        "examples": [
+            "Reaching the mountain peak was an unforgettable moment.",
+            "Her speech made an unforgettable impression."
+        ]
+    },
+    {
+        "word": "memorable",
+        "ipa": "/ˈmemərəbl/",
+        "meaning": "đáng nhớ",
+        "examples": [
+            "Winning the championship was a memorable event.",
+            "They had a memorable journey together."
+        ]
+    },
+    {
+        "word": "milestone achievement",
+        "ipa": "/ˈmaɪlstəʊn əˈtʃiːvmənt/",
+        "meaning": "thành tựu cột mốc",
+        "examples": [
+            "Publishing her first novel was a milestone achievement.",
+            "The launch of the rocket was a milestone achievement."
+        ]
+    },
+    {
+        "word": "crowning glory",
+        "ipa": "/ˈkraʊnɪŋ ˈɡlɔːri/",
+        "meaning": "vinh quang lớn nhất",
+        "examples": [
+            "The Nobel Prize was the crowning glory of his scientific career.",
+            "Winning the gold medal was her crowning glory."
+        ]
+    },
+    {
+        "word": "proud moment",
+        "ipa": "/praʊd ˈməʊmənt/",
+        "meaning": "khoảnh khắc tự hào",
+        "examples": [
+            "Graduating with honors was a proud moment for her.",
+            "Seeing his child walk was a proud moment."
+        ]
+    },
+    {
+        "word": "pride",
+        "ipa": "/praɪd/",
+        "meaning": "sự tự hào",
+        "examples": [
+            "She takes great pride in her hand-crafted work.",
+            "His parents looked at him with pride."
+        ]
+    },
+    {
+        "word": "honor",
+        "ipa": "/ˈɒnər/",
+        "meaning": "vinh dự, danh dự",
+        "examples": [
+            "It is an honor to receive this prestigious award.",
+            "He worked hard to bring honor to his family."
+        ]
+    },
+    {
+        "word": "recognition",
+        "ipa": "/ˌrekəɡˈnɪʃn/",
+        "meaning": "sự công nhận",
+        "examples": [
+            "Her dedication finally gained international recognition.",
+            "He received a plaque in recognition of his service."
+        ]
+    },
+    {
+        "word": "recognize",
+        "ipa": "/ˈrekəɡnaɪz/",
+        "meaning": "ghi nhận, công nhận",
+        "examples": [
+            "The company recognized her outstanding sales effort.",
+            "It is important to recognize small successes along the way."
+        ]
+    },
+    {
+        "word": "applaud",
+        "ipa": "/əˈplɔːd/",
+        "meaning": "tán thưởng, vỗ tay",
+        "examples": [
+            "The audience applauded his brilliant speech.",
+            "We applaud her bravery in sharing her story."
+        ]
+    },
+    {
+        "word": "applause",
+        "ipa": "/əˈplɔːz/",
+        "meaning": "tràng pháo tay tán thưởng",
+        "examples": [
+            "She walked onto the stage amid loud applause.",
+            "The performance earned a standing applause."
+        ]
+    },
+    {
+        "word": "praise",
+        "ipa": "/preɪz/",
+        "meaning": "lời khen ngợi, ca ngợi",
+        "examples": [
+            "The teacher praised him for his hard work.",
+            "She deserves high praise for finishing the project."
+        ]
+    },
+    {
+        "word": "praiseworthy",
+        "ipa": "/ˈpreɪzwɜːði/",
+        "meaning": "đáng khen ngợi",
+        "examples": [
+            "His charitable efforts are highly praiseworthy.",
+            "She showed praiseworthy dedication to her duties."
+        ]
+    },
+    {
+        "word": "role-model material",
+        "ipa": "/rəʊl ˈmɒdl məˈtɪəriəl/",
+        "meaning": "tấm gương sáng để noi theo",
+        "examples": [
+            "His discipline makes him true role-model material.",
+            "She has shown qualities that make her role-model material."
+        ]
+    },
+    {
+        "word": "beacon of hope",
+        "ipa": "/ˈbiːkən əv həʊp/",
+        "meaning": "ngọn hải đăng hy vọng",
+        "examples": [
+            "Her story serves as a beacon of hope for others.",
+            "Education can be a beacon of hope in poor areas."
+        ]
+    },
+    {
+        "word": "guiding light",
+        "ipa": "/ˈɡaɪdɪŋ laɪt/",
+        "meaning": "kim chỉ nam, ánh sáng dẫn đường",
+        "examples": [
+            "My grandmother was my guiding light throughout childhood.",
+            "Let your core values be your guiding light in life."
+        ]
+    },
+    {
+        "word": "torchbearer",
+        "ipa": "/ˈtɔːtʃbeərə/",
+        "meaning": "người giương ngọn đuốc, người tiên phong",
+        "examples": [
+            "He became a torchbearer for environmental protection.",
+            "Young leaders act as torchbearers of innovation."
+        ]
+    },
+    {
+        "word": "unshakeable faith",
+        "ipa": "/ʌnˈʃeɪkəbl feɪθ/",
+        "meaning": "niềm tin vững chắc không lay chuyển",
+        "examples": [
+            "She possessed unshakeable faith in her abilities.",
+            "An unshakeable faith helps overcome any hardship."
+        ]
+    },
+    {
+        "word": "pure dedication",
+        "ipa": "/pjʊər ˌdedɪˈkeɪʃn/",
+        "meaning": "sự cống hiến thuần túy",
+        "examples": [
+            "His success was built on pure dedication.",
+            "Pure dedication always yields rewarding results over time."
+        ]
+    },
+    {
+        "word": "tireless effort",
+        "ipa": "/ˈtaɪələs ˈefət/",
+        "meaning": "nỗ lực không biết mệt mỏi",
+        "examples": [
+            "Thanks to her tireless effort, the event was a success.",
+            "Tireless effort leads to great breakthroughs."
+        ]
+    },
+    {
+        "word": "boundless enthusiasm",
+        "ipa": "/ˈbaʊndləs ɪnˈθjuːziæzəm/",
+        "meaning": "nhiệt huyết vô bờ bến",
+        "examples": [
+            "He approached the new project with boundless enthusiasm.",
+            "Her boundless enthusiasm infected the whole team."
+        ]
+    },
+    {
+        "word": "infinite possibilities",
+        "ipa": "/ˈɪnfɪnət ˌpɒsəˈbɪlətiz/",
+        "meaning": "khả năng vô hạn",
+        "examples": [
+            "Life offers infinite possibilities if you remain open-minded.",
+            "The universe presents infinite possibilities to explore."
+        ]
+    },
+    {
+        "word": "future-ready",
+        "ipa": "/ˈfjuːtʃər ˈredi/",
+        "meaning": "sẵn sàng cho tương lai",
+        "examples": [
+            "Learning digital skills makes you future-ready.",
+            "Our school aims to build future-ready students."
+        ]
+    },
+    {
+        "word": "world-changer",
+        "ipa": "/wɜːld ˈtʃeɪndʒər/",
+        "meaning": "người thay đổi thế giới",
+        "examples": [
+            "Many young inventors dream of being a world-changer.",
+            "Small ideas can transform a person into a world-changer."
+        ]
+    },
+    {
+        "word": "destiny maker",
+        "ipa": "/ˈdestəni ˈmeɪkər/",
+        "meaning": "người tự quyết định số phận",
+        "examples": [
+            "Be a destiny maker instead of blaming circumstances.",
+            "Hardworking people are true destiny makers."
+        ]
+    },
+    {
+        "word": "reach realization",
+        "ipa": "/riːtʃ ˌriːəlaɪˈzeɪʃn/",
+        "meaning": "đạt tới sự ngộ ra/hiện thực hóa",
+        "examples": [
+            "He reached the realization that happiness is a choice.",
+            "After years of work, she reached full realization of her plans."
+        ]
+    },
+    {
+        "word": "fulfill potential",
+        "ipa": "/fʊlˈfɪl pəˈtenʃl/",
+        "meaning": "khai phá hết tiềm năng",
+        "examples": [
+            "Good coaching helps athletes fulfill their potential.",
+            "I am working hard to fulfill my true potential."
+        ]
+    },
+    {
+        "word": "unleash potential",
+        "ipa": "/ʌnˈliːʃ pəˈtenʃl/",
+        "meaning": "bộc lộ/bùng nổ tiềm năng",
+        "examples": [
+            "Continuous training unleashes your hidden potential.",
+            "This program helps students unleash their creative potential."
+        ]
+    },
+    {
+        "word": "unlock talent",
+        "ipa": "/ʌnˈlɒk ˈtælənt/",
+        "meaning": "khai mở tài năng",
+        "examples": [
+            "Practice will help unlock your talent for music.",
+            "The workshop designed exercises to unlock hidden talent."
+        ]
+    },
+    {
+        "word": "soar to greatness",
+        "ipa": "/sɔːr tuː ˈɡreɪtnəs/",
+        "meaning": "bay tới sự vĩ đại",
+        "examples": [
+            "Believe in your strength and soar to greatness.",
+            "Her perseverance allowed her to soar to greatness."
+        ]
+    }
+]

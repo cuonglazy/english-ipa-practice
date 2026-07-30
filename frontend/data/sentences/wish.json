@@ -1,0 +1,2002 @@
+[
+    {
+        "sentence": "I wish I were taller.",
+        "ipa": "/aɪ wɪʃ aɪ wɜːr ˈtɔːlər/",
+        "structure": "I wish + subject + past simple (were)",
+        "meaning": "Tôi ước tôi cao hơn.",
+        "examples": [
+            "I wish I were a bit taller so I could play basketball.",
+            "He wishes he were taller than his older brother."
+        ]
+    },
+    {
+        "sentence": "I wish I had more free time.",
+        "ipa": "/aɪ wɪʃ aɪ hæd mɔːr friː taɪm/",
+        "structure": "I wish + subject + past simple",
+        "meaning": "Tôi ước tôi có nhiều thời gian rảnh hơn.",
+        "examples": [
+            "I wish I had more free time to travel with my family.",
+            "She wishes she had more time for her hobbies."
+        ]
+    },
+    {
+        "sentence": "I wish I lived near the sea.",
+        "ipa": "/aɪ wɪʃ aɪ lɪvd nɪər ðə siː/",
+        "structure": "I wish + subject + past simple",
+        "meaning": "Tôi ước tôi sống gần biển.",
+        "examples": [
+            "I wish I lived near the beach so I could swim every day.",
+            "They wish they lived in a quiet coastal town."
+        ]
+    },
+    {
+        "sentence": "I wish I knew the answer to this question.",
+        "ipa": "/aɪ wɪʃ aɪ njuː ði ˈɑːnsər tuː ðɪs ˈkwestʃən/",
+        "structure": "I wish + subject + past simple",
+        "meaning": "Tôi ước tôi biết câu trả lời cho câu hỏi này.",
+        "examples": [
+            "I wish I knew how to solve this puzzle.",
+            "She wishes she knew his secret."
+        ]
+    },
+    {
+        "sentence": "I wish I spoke English fluently.",
+        "ipa": "/aɪ wɪʃ aɪ spəʊk ˈɪŋɡlɪʃ ˈfluːəntli/",
+        "structure": "I wish + subject + past simple",
+        "meaning": "Tôi ước tôi nói tiếng Anh trôi chảy.",
+        "examples": [
+            "I wish I spoke English like a native speaker.",
+            "He wishes he spoke multiple languages."
+        ]
+    },
+    {
+        "sentence": "I wish I owned a bigger house.",
+        "ipa": "/aɪ wɪʃ aɪ əʊnd ə ˈbɪɡər haʊs/",
+        "structure": "I wish + subject + past simple",
+        "meaning": "Tôi ước tôi sở hữu một ngôi nhà lớn hơn.",
+        "examples": [
+            "I wish I owned a house with a garden.",
+            "We wish we owned a cottage in the countryside."
+        ]
+    },
+    {
+        "sentence": "I wish I didn't have to work today.",
+        "ipa": "/aɪ wɪʃ aɪ ˈdɪdnt hæv tuː wɜːk təˈdeɪ/",
+        "structure": "I wish + subject + past simple (negative)",
+        "meaning": "Tôi ước tôi không phải đi làm hôm nay.",
+        "examples": [
+            "I wish I didn't have to attend the long meeting.",
+            "She wishes she didn't have to work on weekends."
+        ]
+    },
+    {
+        "sentence": "I wish I were on vacation right now.",
+        "ipa": "/aɪ wɪʃ aɪ wɜːr ɒn vəˈkeɪʃn raɪt naʊ/",
+        "structure": "I wish + subject + past simple (were)",
+        "meaning": "Tôi ước tôi đang đi nghỉ mát ngay lúc này.",
+        "examples": [
+            "I wish I were relaxing on a tropical island.",
+            "He wishes he were on holiday with his friends."
+        ]
+    },
+    {
+        "sentence": "I wish I didn't live in a noisy city.",
+        "ipa": "/aɪ wɪʃ aɪ ˈdɪdnt lɪv ɪn ə ˈnɔɪzi ˈsɪti/",
+        "structure": "I wish + subject + past simple (negative)",
+        "meaning": "Tôi ước tôi không sống ở một thành phố ồn ào.",
+        "examples": [
+            "I wish I didn't live near a busy road.",
+            "They wish they didn't live in such a crowded area."
+        ]
+    },
+    {
+        "sentence": "I wish I had a better car.",
+        "ipa": "/aɪ wɪʃ aɪ hæd ə ˈbetər kɑːr/",
+        "structure": "I wish + subject + past simple",
+        "meaning": "Tôi ước tôi có một chiếc xe ô tô tốt hơn.",
+        "examples": [
+            "I wish I had a reliable car for long trips.",
+            "She wishes she had a modern electric car."
+        ]
+    },
+    {
+        "sentence": "I wish I could fly like a bird.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd flaɪ laɪk ə bɜːd/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể bay như một loài chim.",
+        "examples": [
+            "I wish I could fly anywhere whenever I wanted.",
+            "Children often wish they could fly in the sky."
+        ]
+    },
+    {
+        "sentence": "I wish I could speak French.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd spiːk frentʃ/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể nói tiếng Pháp.",
+        "examples": [
+            "I wish I could speak French when visiting Paris.",
+            "She wishes she could speak French fluently."
+        ]
+    },
+    {
+        "sentence": "I wish I could play the piano.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd pleɪ ðə piˈænəʊ/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể chơi đàn piano.",
+        "examples": [
+            "I wish I could play classical music on the piano.",
+            "He wishes he could play the guitar well."
+        ]
+    },
+    {
+        "sentence": "I wish I could come to your party tonight.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd kʌm tuː jɔːr ˈpɑːti təˈnaɪt/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể đến bữa tiệc của bạn tối nay.",
+        "examples": [
+            "I wish I could join you for dinner.",
+            "She wishes she could attend the wedding celebration."
+        ]
+    },
+    {
+        "sentence": "I wish I could travel around the world.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd ˈtrævl əˈraʊnd ðə wɜːld/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể đi du lịch vòng quanh thế giới.",
+        "examples": [
+            "I wish I could travel to exotic countries.",
+            "We wish we could travel without budget limits."
+        ]
+    },
+    {
+        "sentence": "I wish I could swim across this river.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd swɪm əˈkrɒs ðɪs ˈrɪvər/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể bơi qua con sông này.",
+        "examples": [
+            "I wish I could swim as fast as an athlete.",
+            "He wishes he could swim in deep waters."
+        ]
+    },
+    {
+        "sentence": "I wish I could help you with your homework.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd help juː wɪð jɔːr ˈhəʊmwɜːk/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể giúp bạn làm bài tập về nhà.",
+        "examples": [
+            "I wish I could help you fix your computer.",
+            "She wishes she could help her mother in the kitchen."
+        ]
+    },
+    {
+        "sentence": "I wish I could remember where I put my keys.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd rɪˈmembər wer aɪ pʊt maɪ kiːz/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể nhớ ra tôi đã để chìa khóa ở đâu.",
+        "examples": [
+            "I wish I could remember his phone number.",
+            "He wishes he could remember people's names easily."
+        ]
+    },
+    {
+        "sentence": "I wish I could afford that luxury watch.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd əˈfɔːd ðæt ˈlʌkʃəri wɒtʃ/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có đủ tiền để mua chiếc đồng hồ sang trọng đó.",
+        "examples": [
+            "I wish I could afford a new apartment.",
+            "They wish they could afford a holiday in Hawaii."
+        ]
+    },
+    {
+        "sentence": "I wish I could sleep early tonight.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd sliːp ˈɜːli təˈnaɪt/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể đi ngủ sớm tối nay.",
+        "examples": [
+            "I wish I could sleep soundly for eight hours.",
+            "She wishes she could sleep late on weekdays."
+        ]
+    },
+    {
+        "sentence": "I wish it would stop raining.",
+        "ipa": "/aɪ wɪʃ ɪt wʊd stɒp ˈreɪnɪŋ/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước trời dừng mưa.",
+        "examples": [
+            "I wish the rain would stop so we could go out.",
+            "She wishes the storm would pass quickly."
+        ]
+    },
+    {
+        "sentence": "I wish you would stop making so much noise.",
+        "ipa": "/aɪ wɪʃ juː wʊd stɒp ˈmeɪkɪŋ səʊ mʌtʃ nɔɪz/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước bạn ngừng làm ồn như vậy.",
+        "examples": [
+            "I wish my neighbors would stop shouting late at night.",
+            "He wishes the dog would stop barking."
+        ]
+    },
+    {
+        "sentence": "I wish he would answer my phone call.",
+        "ipa": "/aɪ wɪʃ hiː wʊd ˈɑːnsər maɪ fəʊn kɔːl/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước anh ấy sẽ nghe cuộc điện thoại của tôi.",
+        "examples": [
+            "I wish she would reply to my email soon.",
+            "They wish the manager would call them back."
+        ]
+    },
+    {
+        "sentence": "I wish you would listen to my advice.",
+        "ipa": "/aɪ wɪʃ juː wʊd ˈlɪsn tuː maɪ ədˈvaɪs/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước bạn lắng nghe lời khuyên của tôi.",
+        "examples": [
+            "I wish he would listen to his parents.",
+            "She wishes her brother would pay attention."
+        ]
+    },
+    {
+        "sentence": "I wish the sun would shine tomorrow.",
+        "ipa": "/aɪ wɪʃ ðə sʌn wʊd ʃaɪn təˈmɒrəʊ/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước ngày mai trời sẽ hửng nắng.",
+        "examples": [
+            "I wish the weather would improve for our trip.",
+            "We wish the clouds would clear away."
+        ]
+    },
+    {
+        "sentence": "I wish you wouldn't interrupt me when I'm speaking.",
+        "ipa": "/aɪ wɪʃ juː ˈwʊdnt ˌɪntəˈrʌpt miː wen aɪm ˈspiːkɪŋ/",
+        "structure": "I wish + subject + wouldn't + verb",
+        "meaning": "Tôi ước bạn không ngắt lời khi tôi đang nói.",
+        "examples": [
+            "I wish he wouldn't interrupt during presentations.",
+            "She wishes her colleagues wouldn't argue."
+        ]
+    },
+    {
+        "sentence": "I wish the train would arrive on time.",
+        "ipa": "/aɪ wɪʃ ðə treɪn wʊd əˈraɪv ɒn taɪm/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước chuyến tàu sẽ đến đúng giờ.",
+        "examples": [
+            "I wish the morning bus would come faster.",
+            "They wish the flight wouldn't be delayed."
+        ]
+    },
+    {
+        "sentence": "I wish you would turn down the volume.",
+        "ipa": "/aɪ wɪʃ juː wʊd tɜːn daʊn ðə ˈvɒljuːm/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước bạn giảm âm lượng xuống.",
+        "examples": [
+            "I wish he would turn off the television.",
+            "She wishes they would lower the music level."
+        ]
+    },
+    {
+        "sentence": "I wish people wouldn't throw trash on the street.",
+        "ipa": "/aɪ wɪʃ ˈpiːpl ˈwʊdnt θrəʊ træʃ ɒn ðə striːt/",
+        "structure": "I wish + subject + wouldn't + verb",
+        "meaning": "Tôi ước mọi người không vứt rác ra đường.",
+        "examples": [
+            "I wish drivers wouldn't honk unnecessarily.",
+            "We wish people wouldn't smoke in public areas."
+        ]
+    },
+    {
+        "sentence": "I wish you would help me clean the room.",
+        "ipa": "/aɪ wɪʃ juː wʊd help miː kliːn ðə ruːm/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước bạn sẽ giúp tôi dọn dẹp phòng.",
+        "examples": [
+            "I wish he would clean up his mess.",
+            "She wishes her flatmate would wash the dishes."
+        ]
+    },
+    {
+        "sentence": "I wish I had studied harder for the final exam.",
+        "ipa": "/aɪ wɪʃ aɪ hæd ˈstʌdid ˈhɑːdər fɔːr ðə ˈfaɪnl ɪɡˈzæm/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã học chăm chỉ hơn cho kỳ thi học kỳ.",
+        "examples": [
+            "I wish I had prepared better for the test.",
+            "She wishes she had reviewed the material thoroughly."
+        ]
+    },
+    {
+        "sentence": "I wish I had accepted that job offer.",
+        "ipa": "/aɪ wɪʃ aɪ hæd əkˈseptɪd ðæt dʒɒb ˈɒfər/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã nhận lời mời làm việc đó.",
+        "examples": [
+            "I wish I had taken the manager position.",
+            "He wishes he had applied for that company."
+        ]
+    },
+    {
+        "sentence": "I wish I had set an alarm last night.",
+        "ipa": "/aɪ wɪʃ aɪ hæd set æn əˈlɑːm lɑːst naɪt/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã đặt báo thức vào tối qua.",
+        "examples": [
+            "I wish I had set two alarms before sleeping.",
+            "She wishes she had checked her clock."
+        ]
+    },
+    {
+        "sentence": "I wish I had brought an umbrella with me.",
+        "ipa": "/aɪ wɪʃ aɪ hæd brɔːt æn ʌmˈbrelə wɪð miː/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã mang theo một chiếc ô.",
+        "examples": [
+            "I wish I had worn a waterproof coat.",
+            "They wish they had brought raincoat for the hike."
+        ]
+    },
+    {
+        "sentence": "I wish I had saved more money last year.",
+        "ipa": "/aɪ wɪʃ aɪ hæd seɪvd mɔːr ˈmʌni lɑːst jɪər/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã tiết kiệm được nhiều tiền hơn vào năm ngoái.",
+        "examples": [
+            "I wish I had spent less on unnecessary things.",
+            "He wishes he had invested his savings earlier."
+        ]
+    },
+    {
+        "sentence": "I wish I hadn't eaten so much fast food.",
+        "ipa": "/aɪ wɪʃ aɪ ˈhædnt ˈiːtn səʊ mʌtʃ fɑːst fuːd/",
+        "structure": "I wish + subject + past perfect (negative)",
+        "meaning": "Tôi ước gì tôi đã không ăn quá nhiều đồ ăn nhanh.",
+        "examples": [
+            "I wish I hadn't drunk so much coffee late at night.",
+            "She wishes she hadn't skipped breakfast."
+        ]
+    },
+    {
+        "sentence": "I wish I had told her the truth earlier.",
+        "ipa": "/aɪ wɪʃ aɪ hæd təʊld hɜːr ðə truːθ ˈɜːliər/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã nói sự thật với cô ấy sớm hơn.",
+        "examples": [
+            "I wish I had explained the situation clearly.",
+            "He wishes he had shared his feelings honestly."
+        ]
+    },
+    {
+        "sentence": "I wish I had locked the front door.",
+        "ipa": "/aɪ wɪʃ aɪ hæd lɒkt ðə frʌnt dɔːr/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã khóa cửa trước.",
+        "examples": [
+            "I wish I had turned off the gas stove.",
+            "She wishes she had checked the windows."
+        ]
+    },
+    {
+        "sentence": "I wish I hadn't bought that expensive smartphone.",
+        "ipa": "/aɪ wɪʃ aɪ ˈhædnt bɔːt ðæt ɪkˈspensɪv ˈsmɑːtfəʊn/",
+        "structure": "I wish + subject + past perfect (negative)",
+        "meaning": "Tôi ước gì tôi đã không mua chiếc điện thoại thông minh đắt tiền đó.",
+        "examples": [
+            "I wish I hadn't wasted money on that device.",
+            "They wish they hadn't chosen that pricey hotel."
+        ]
+    },
+    {
+        "sentence": "I wish I had visited my grandparents more often.",
+        "ipa": "/aɪ wɪʃ aɪ hæd ˈvɪzɪtɪd maɪ ˈɡrænpeərənts mɔːr ˈɒfn/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã thăm ông bà của mình thường xuyên hơn.",
+        "examples": [
+            "I wish I had spent more time with my family.",
+            "She wishes she had called her parents yesterday."
+        ]
+    },
+    {
+        "sentence": "I wish I knew how to drive a car.",
+        "ipa": "/aɪ wɪʃ aɪ njuː haʊ tuː draɪv ə kɑːr/",
+        "structure": "I wish + subject + past simple",
+        "meaning": "Tôi ước tôi biết cách lái xe ô tô.",
+        "examples": [
+            "I wish I knew how to ride a motorcycle.",
+            "He wishes he knew how to repair engines."
+        ]
+    },
+    {
+        "sentence": "I wish I were good at mathematics.",
+        "ipa": "/aɪ wɪʃ aɪ wɜːr ɡʊd æt ˌmæθəˈmætɪks/",
+        "structure": "I wish + subject + past simple (were)",
+        "meaning": "Tôi ước tôi giỏi môn toán.",
+        "examples": [
+            "I wish I were good at public speaking.",
+            "She wishes she were better at drawing."
+        ]
+    },
+    {
+        "sentence": "I wish I lived in a warm country.",
+        "ipa": "/aɪ wɪʃ aɪ lɪvd ɪn ə wɔːm ˈkʌntri/",
+        "structure": "I wish + subject + past simple",
+        "meaning": "Tôi ước tôi sống ở một quốc gia ấm áp.",
+        "examples": [
+            "I wish I lived somewhere with sunshine all year.",
+            "They wish they lived near the mountains."
+        ]
+    },
+    {
+        "sentence": "I wish I didn't have so much homework tonight.",
+        "ipa": "/aɪ wɪʃ aɪ ˈdɪdnt hæv səʊ mʌtʃ ˈhəʊmwɜːk təˈnaɪt/",
+        "structure": "I wish + subject + past simple (negative)",
+        "meaning": "Tôi ước tôi không có quá nhiều bài tập về nhà tối nay.",
+        "examples": [
+            "I wish I didn't have to study for three tests tomorrow.",
+            "She wishes she didn't have so many office tasks."
+        ]
+    },
+    {
+        "sentence": "I wish I had a dog as a pet.",
+        "ipa": "/aɪ wɪʃ aɪ hæd ə dɒɡ æz ə pet/",
+        "structure": "I wish + subject + past simple",
+        "meaning": "Tôi ước tôi có một chú chó làm thú cưng.",
+        "examples": [
+            "I wish I had a cat to keep me company.",
+            "He wishes he had a pet rabbit."
+        ]
+    },
+    {
+        "sentence": "I wish I could cook delicious Italian dishes.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd kʊk dɪˈlɪʃəs ɪˈtæliən dɪʃɪz/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể nấu những món ăn Ý thơm ngon.",
+        "examples": [
+            "I wish I could bake fresh bread at home.",
+            "She wishes she could make sushi from scratch."
+        ]
+    },
+    {
+        "sentence": "I wish I could speak Spanish with my friends.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd spiːk ˈspænɪʃ wɪð maɪ frendz/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể nói tiếng Tây Ban Nha với các bạn của tôi.",
+        "examples": [
+            "I wish I could understand Spanish songs.",
+            "He wishes he could read Spanish literature."
+        ]
+    },
+    {
+        "sentence": "I wish I could find my lost wallet.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd faɪnd maɪ lɒst ˈwɒlɪt/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể tìm thấy chiếc ví bị mất của mình.",
+        "examples": [
+            "I wish I could find my missing passport.",
+            "She wishes she could locate her house keys."
+        ]
+    },
+    {
+        "sentence": "I wish I could stay here a little longer.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd steɪ hɪər ə ˈlɪtl ˈlɒŋɡər/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể ở lại đây lâu hơn một chút.",
+        "examples": [
+            "I wish I could extend my stay in this city.",
+            "We wish we could spend more time together."
+        ]
+    },
+    {
+        "sentence": "I wish I could sing like a professional artist.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd sɪŋ laɪk ə prəˈfeʃənl ˈɑːtɪst/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể hát như một nghệ sĩ chuyên nghiệp.",
+        "examples": [
+            "I wish I could hit high notes effortlessly.",
+            "She wishes she could perform on stage."
+        ]
+    },
+    {
+        "sentence": "I wish the traffic would move faster.",
+        "ipa": "/aɪ wɪʃ ðə ˈtræfɪk wʊd muːv ˈfɑːstər/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước giao thông di chuyển nhanh hơn.",
+        "examples": [
+            "I wish the vehicles would clear the road.",
+            "They wish the traffic jam would end."
+        ]
+    },
+    {
+        "sentence": "I wish my computer wouldn't crash so often.",
+        "ipa": "/aɪ wɪʃ maɪ kəmˈpjuːtər ˈwʊdnt kræʃ səʊ ˈɒfn/",
+        "structure": "I wish + subject + wouldn't + verb",
+        "meaning": "Tôi ước máy tính của tôi không bị đơ thường xuyên như vậy.",
+        "examples": [
+            "I wish my phone battery wouldn't drain quickly.",
+            "She wishes her laptop wouldn't freeze."
+        ]
+    },
+    {
+        "sentence": "I wish he would stop talking about politics.",
+        "ipa": "/aɪ wɪʃ hiː wʊd stɒp ˈtɔːkɪŋ əˈbaʊt ˈpɒlətɪks/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước anh ấy ngừng nói về chính trị.",
+        "examples": [
+            "I wish they would stop arguing over minor details.",
+            "She wishes he would change the topic."
+        ]
+    },
+    {
+        "sentence": "I wish you would give me a second chance.",
+        "ipa": "/aɪ wɪʃ juː wʊd ɡɪv miː ə ˈsekənd tʃɑːns/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước bạn sẽ cho tôi một cơ hội thứ hai.",
+        "examples": [
+            "I wish the manager would consider my application.",
+            "He wishes she would forgive his mistake."
+        ]
+    },
+    {
+        "sentence": "I wish the wind wouldn't blow so hard.",
+        "ipa": "/aɪ wɪʃ ðə wɪnd ˈwʊdnt bləʊ səʊ hɑːd/",
+        "structure": "I wish + subject + wouldn't + verb",
+        "meaning": "Tôi ước gió không thổi mạnh như vậy.",
+        "examples": [
+            "I wish the cold air wouldn't enter the room.",
+            "We wish the storm winds would die down."
+        ]
+    },
+    {
+        "sentence": "I wish I had taken your advice.",
+        "ipa": "/aɪ wɪʃ aɪ hæd ˈteɪkən jɔːr ədˈvaɪs/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã nghe theo lời khuyên của bạn.",
+        "examples": [
+            "I wish I had listened to the doctor's guidance.",
+            "She wishes she had followed her teacher's suggestion."
+        ]
+    },
+    {
+        "sentence": "I wish I had visited Japan during cherry blossom season.",
+        "ipa": "/aɪ wɪʃ aɪ hæd ˈvɪzɪtɪd dʒəˈpæn ˈdjʊərɪŋ ˈtʃeri ˈblɒsəm ˈsiːzn/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã đến thăm Nhật Bản vào mùa hoa anh đào.",
+        "examples": [
+            "I wish I had seen the spring flowers in Kyoto.",
+            "They wish they had booked a trip in April."
+        ]
+    },
+    {
+        "sentence": "I wish I hadn't lost my favorite coat.",
+        "ipa": "/aɪ wɪʃ aɪ ˈhædnt lɒst maɪ ˈfeɪvərɪt kəʊt/",
+        "structure": "I wish + subject + past perfect (negative)",
+        "meaning": "Tôi ước gì tôi đã không làm mất chiếc áo khoác yêu thích của mình.",
+        "examples": [
+            "I wish I hadn't left my umbrella on the bus.",
+            "She wishes she hadn't forgotten her handbag."
+        ]
+    },
+    {
+        "sentence": "I wish I had checked the weather forecast.",
+        "ipa": "/aɪ wɪʃ aɪ hæd tʃekt ðə ˈweðər ˈfɔːkɑːst/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã kiểm tra dự báo thời tiết.",
+        "examples": [
+            "I wish I had checked the flight status online.",
+            "He wishes he had read the road conditions report."
+        ]
+    },
+    {
+        "sentence": "I wish I had applied for that scholarship.",
+        "ipa": "/aɪ wɪʃ aɪ hæd əˈplaɪd fɔːr ðæt ˈskɒləʃɪp/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã nộp đơn xin học bổng đó.",
+        "examples": [
+            "I wish I had submitted my application on time.",
+            "She wishes she had tried for the research grant."
+        ]
+    },
+    {
+        "sentence": "I wish I were more confident in public speaking.",
+        "ipa": "/aɪ wɪʃ aɪ wɜːr mɔːr ˈkɒnfɪdənt ɪn ˈpʌblɪk ˈspiːkɪŋ/",
+        "structure": "I wish + subject + past simple (were)",
+        "meaning": "Tôi ước tôi tự tin hơn khi nói chuyện trước đám đông.",
+        "examples": [
+            "I wish I were more assertive during debates.",
+            "He wishes he were less nervous on stage."
+        ]
+    },
+    {
+        "sentence": "I wish I had a garden full of flowers.",
+        "ipa": "/aɪ wɪʃ aɪ hæd ə ˈɡɑːdn fʊl əv ˈflaʊəz/",
+        "structure": "I wish + subject + past simple",
+        "meaning": "Tôi ước tôi có một khu vườn đầy hoa.",
+        "examples": [
+            "I wish I had a backyard to grow vegetables.",
+            "She wishes she had a greenhouse for rare plants."
+        ]
+    },
+    {
+        "sentence": "I wish I didn't get sick so easily.",
+        "ipa": "/aɪ wɪʃ aɪ ˈdɪdnt ɡet sɪk səʊ ˈiːzəli/",
+        "structure": "I wish + subject + past simple (negative)",
+        "meaning": "Tôi ước tôi không bị ốm dễ dàng như vậy.",
+        "examples": [
+            "I wish I didn't suffer from allergies in spring.",
+            "He wishes he didn't catch colds every winter."
+        ]
+    },
+    {
+        "sentence": "I wish I knew how to paint landscapes.",
+        "ipa": "/aɪ wɪʃ aɪ njuː haʊ tuː peɪnt ˈlændskeɪps/",
+        "structure": "I wish + subject + past simple",
+        "meaning": "Tôi ước tôi biết cách vẽ tranh phong cảnh.",
+        "examples": [
+            "I wish I knew how to paint portraits.",
+            "She wishes she knew oil painting techniques."
+        ]
+    },
+    {
+        "sentence": "I wish I were fluent in several foreign languages.",
+        "ipa": "/aɪ wɪʃ aɪ wɜːr ˈfluːənt ɪn ˈsevrəl ˈfɒrən ˈlæŋɡwɪdʒɪz/",
+        "structure": "I wish + subject + past simple (were)",
+        "meaning": "Tôi ước tôi nói trôi chảy nhiều ngoại ngữ.",
+        "examples": [
+            "I wish I were multilingual.",
+            "They wish they were able to speak local dialects."
+        ]
+    },
+    {
+        "sentence": "I wish I could run as fast as a professional athlete.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd rʌn æz fɑːst æz ə prəˈfeʃənl ˈæθliːt/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể chạy nhanh như một vận động viên chuyên nghiệp.",
+        "examples": [
+            "I wish I could run a full marathon effortlessly.",
+            "He wishes he could sprint like a champion."
+        ]
+    },
+    {
+        "sentence": "I wish I could visit the Great Wall of China.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd ˈvɪzɪt ðə ɡreɪt wɔːl əv ˈtʃaɪnə/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể đến thăm Vạn Lý Trường Thành của Trung Quốc.",
+        "examples": [
+            "I wish I could explore historical monuments.",
+            "She wishes she could see the pyramids in Egypt."
+        ]
+    },
+    {
+        "sentence": "I wish I could solve this computer problem.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd sɒlv ðɪs kəmˈpjuːtər ˈprɒbləm/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể giải quyết được sự cố máy tính này.",
+        "examples": [
+            "I wish I could fix my phone screen myself.",
+            "They wish they could debug the software system."
+        ]
+    },
+    {
+        "sentence": "I wish I could spend more time with my family.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd spend mɔːr taɪm wɪð maɪ ˈfæməli/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể dành nhiều thời gian hơn cho gia đình.",
+        "examples": [
+            "I wish I could eat dinner with my parents every day.",
+            "He wishes he could play with his kids more often."
+        ]
+    },
+    {
+        "sentence": "I wish I could play chess like a master.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd pleɪ tʃes laɪk ə ˈmɑːstər/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể chơi cờ vua như một kiện tướng.",
+        "examples": [
+            "I wish I could win chess tournaments.",
+            "She wishes she could calculate grandmaster moves."
+        ]
+    },
+    {
+        "sentence": "I wish you would turn off the lights when leaving.",
+        "ipa": "/aɪ wɪʃ juː wʊd tɜːn ɒf ðə laɪts wen ˈliːvɪŋ/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước bạn sẽ tắt đèn khi rời đi.",
+        "examples": [
+            "I wish he would lock the door when he leaves.",
+            "She wishes they would close the windows after work."
+        ]
+    },
+    {
+        "sentence": "I wish the noise outside would stop.",
+        "ipa": "/aɪ wɪʃ ðə nɔɪz ˌaʊtˈsaɪd wʊd stɒp/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước tiếng ồn bên ngoài dừng lại.",
+        "examples": [
+            "I wish the construction sound would end.",
+            "We wish the loud party next door would quiet down."
+        ]
+    },
+    {
+        "sentence": "I wish you would share your thoughts with me.",
+        "ipa": "/aɪ wɪʃ juː wʊd ʃeər jɔːr θɔːts wɪð miː/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước bạn sẽ chia sẻ suy nghĩ của bạn với tôi.",
+        "examples": [
+            "I wish he would express his feelings openly.",
+            "She wishes her team would share feedback."
+        ]
+    },
+    {
+        "sentence": "I wish my boss would give me a promotion.",
+        "ipa": "/aɪ wɪʃ maɪ bɒs wʊd ɡɪv miː ə prəˈməʊʃn/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước sếp của tôi sẽ thăng chức cho tôi.",
+        "examples": [
+            "I wish the manager would raise my salary.",
+            "He wishes his supervisor would approve his leave."
+        ]
+    },
+    {
+        "sentence": "I wish it wouldn't snow so heavily today.",
+        "ipa": "/aɪ wɪʃ ɪt ˈwʊdnt snəʊ səʊ ˈhevɪli təˈdeɪ/",
+        "structure": "I wish + subject + wouldn't + verb",
+        "meaning": "Tôi ước hôm nay trời không mưa tuyết quá dày.",
+        "examples": [
+            "I wish the blizzard would calm down.",
+            "They wish the icy wind wouldn't blow."
+        ]
+    },
+    {
+        "sentence": "I wish I had booked the flight earlier.",
+        "ipa": "/aɪ wɪʃ aɪ hæd bʊkt ðə flaɪt ˈɜːliər/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã đặt chuyến bay sớm hơn.",
+        "examples": [
+            "I wish I had reserved a hotel room in advance.",
+            "She wishes she had bought train tickets last week."
+        ]
+    },
+    {
+        "sentence": "I wish I had taken more photos on my vacation.",
+        "ipa": "/aɪ wɪʃ aɪ hæd ˈteɪkən mɔːr ˈfəʊtəʊz ɒn maɪ vəˈkeɪʃn/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã chụp nhiều ảnh hơn trong kỳ nghỉ của mình.",
+        "examples": [
+            "I wish I had recorded a video of the sunrise.",
+            "He wishes he had captured the beautiful scenery."
+        ]
+    },
+    {
+        "sentence": "I wish I hadn't argued with my best friend.",
+        "ipa": "/aɪ wɪʃ aɪ ˈhædnt ˈɑːɡjuːd wɪð maɪ best frend/",
+        "structure": "I wish + subject + past perfect (negative)",
+        "meaning": "Tôi ước gì tôi đã không tranh cãi với người bạn thân nhất của mình.",
+        "examples": [
+            "I wish I hadn't lost my temper during the meeting.",
+            "She wishes she hadn't said harsh words."
+        ]
+    },
+    {
+        "sentence": "I wish I had learned to play an instrument when I was young.",
+        "ipa": "/aɪ wɪʃ aɪ hæd lɜːnt tuː pleɪ æn ˈɪnstrəmənt wen aɪ wɒz jʌŋ/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã học chơi một nhạc cụ khi còn trẻ.",
+        "examples": [
+            "I wish I had taken music lessons in childhood.",
+            "He wishes he had practiced guitar as a kid."
+        ]
+    },
+    {
+        "sentence": "I wish I had known about the traffic delay.",
+        "ipa": "/aɪ wɪʃ aɪ hæd nəʊn əˈbaʊt ðə ˈtræfɪk dɪˈleɪ/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã biết về sự cố tắc đường.",
+        "examples": [
+            "I wish I had taken an alternative route.",
+            "They wish they had left home thirty minutes earlier."
+        ]
+    },
+    {
+        "sentence": "I wish I had a private swimming pool in my backyard.",
+        "ipa": "/aɪ wɪʃ aɪ hæd ə ˈpraɪvət ˈswɪmɪŋ puːl ɪn maɪ ˌbækˈjɑːd/",
+        "structure": "I wish + subject + past simple",
+        "meaning": "Tôi ước tôi có một hồ bơi riêng ở sân sau.",
+        "examples": [
+            "I wish I had a tennis court at home.",
+            "She wishes she had a sauna in her bathroom."
+        ]
+    },
+    {
+        "sentence": "I wish I were immune to stress.",
+        "ipa": "/aɪ wɪʃ aɪ wɜːr ɪˈmjuːn tuː stres/",
+        "structure": "I wish + subject + past simple (were)",
+        "meaning": "Tôi ước tôi không bị ảnh hưởng bởi căng thẳng.",
+        "examples": [
+            "I wish I were calm under pressure.",
+            "He wishes he were free from anxiety."
+        ]
+    },
+    {
+        "sentence": "I wish I lived closer to my workplace.",
+        "ipa": "/aɪ wɪʃ aɪ lɪvd ˈkləʊsər tuː maɪ ˈwɜːkpleɪs/",
+        "structure": "I wish + subject + past simple",
+        "meaning": "Tôi ước tôi sống gần nơi làm việc hơn.",
+        "examples": [
+            "I wish I didn't have a two-hour commute.",
+            "She wishes her office were within walking distance."
+        ]
+    },
+    {
+        "sentence": "I wish I knew how to fix electronic devices.",
+        "ipa": "/aɪ wɪʃ aɪ njuː haʊ tuː fɪks ˌɪlekˈtrɒnɪk dɪˈvaɪsɪz/",
+        "structure": "I wish + subject + past simple",
+        "meaning": "Tôi ước tôi biết cách sửa chữa các thiết bị điện tử.",
+        "examples": [
+            "I wish I knew how to repair household appliances.",
+            "He wishes he understood computer wiring."
+        ]
+    },
+    {
+        "sentence": "I wish I didn't have to wake up so early tomorrow.",
+        "ipa": "/aɪ wɪʃ aɪ ˈdɪdnt hæv tuː weɪk ʌp səʊ ˈɜːli təˈmɒrəʊ/",
+        "structure": "I wish + subject + past simple (negative)",
+        "meaning": "Tôi ước tôi không phải thức dậy quá sớm vào ngày mai.",
+        "examples": [
+            "I wish I could sleep in on Monday morning.",
+            "She wishes her alarm wouldn't ring at 5 AM."
+        ]
+    },
+    {
+        "sentence": "I wish I could drive a sports car on a racetrack.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd draɪv ə spɔːts kɑːr ɒn ə ˈreɪstræk/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể lái một chiếc xe thể thao trên đường đua.",
+        "examples": [
+            "I wish I could experience racing at high speed.",
+            "He wishes he could ride a fast motorcycle."
+        ]
+    },
+    {
+        "sentence": "I wish I could speak Japanese fluently.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd spiːk ˌdʒæpəˈniːz ˈfluːəntli/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể nói tiếng Nhật trôi chảy.",
+        "examples": [
+            "I wish I could watch anime without subtitles.",
+            "She wishes she could converse with Tokyo locals."
+        ]
+    },
+    {
+        "sentence": "I wish I could understand complex financial systems.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd ˌʌndəˈstænd ˈkɒmpleks faɪˈnænʃl ˈsɪstəmz/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể hiểu được các hệ thống tài chính phức tạp.",
+        "examples": [
+            "I wish I could analyze stock market trends easily.",
+            "He wishes he could manage investments like an expert."
+        ]
+    },
+    {
+        "sentence": "I wish I could read people's minds.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd riːd ˈpiːplz maɪndz/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể đọc được suy nghĩ của mọi người.",
+        "examples": [
+            "I wish I knew what others were thinking.",
+            "Children often wish they possessed telepathic powers."
+        ]
+    },
+    {
+        "sentence": "I wish I could bake professional wedding cakes.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd beɪk prəˈfeʃənl ˈwedɪŋ keɪks/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể nướng những chiếc bánh cưới chuyên nghiệp.",
+        "examples": [
+            "I wish I could decorate pastry with precision.",
+            "She wishes she could open her own bakery."
+        ]
+    },
+    {
+        "sentence": "I wish you would pay attention to the instructions.",
+        "ipa": "/aɪ wɪʃ juː wʊd peɪ əˈtenʃn tuː ðɪ ɪnˈstrʌkʃnz/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước bạn sẽ chú ý đến các hướng dẫn.",
+        "examples": [
+            "I wish students would read the guide carefully.",
+            "The teacher wishes everyone would listen."
+        ]
+    },
+    {
+        "sentence": "I wish the wind would stop blowing so fiercely.",
+        "ipa": "/aɪ wɪʃ ðə wɪnd wʊd stɒp ˈbləʊɪŋ səʊ ˈfɪəsli/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước gió ngưng thổi dữ dội như vậy.",
+        "examples": [
+            "I wish the gale would calm down soon.",
+            "We wish the sea would become still."
+        ]
+    },
+    {
+        "sentence": "I wish my phone battery would last longer.",
+        "ipa": "/aɪ wɪʃ maɪ fəʊn ˈbætəri wʊd lɑːst ˈlɒŋɡər/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước pin điện thoại của tôi dùng được lâu hơn.",
+        "examples": [
+            "I wish my laptop battery wouldn't drain in two hours.",
+            "He wishes electronic devices would hold charge for days."
+        ]
+    },
+    {
+        "sentence": "I wish people would respect public property.",
+        "ipa": "/aɪ wɪʃ ˈpiːpl wʊd rɪˈspekt ˈpʌblɪk ˈprɒpəti/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước mọi người sẽ tôn trọng tài sản công cộng.",
+        "examples": [
+            "I wish visitors wouldn't damage park benches.",
+            "They wish citizens would keep the streets clean."
+        ]
+    },
+    {
+        "sentence": "I wish you would speak more quietly in the library.",
+        "ipa": "/aɪ wɪʃ juː wʊd spiːk mɔːr ˈkwaɪətli ɪn ðə ˈlaɪbrəri/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước bạn nói nhỏ nhẹ hơn trong thư viện.",
+        "examples": [
+            "I wish readers wouldn't make noise in quiet zones.",
+            "She wishes people would lower their voices."
+        ]
+    },
+    {
+        "sentence": "I wish I had saved all my receipts.",
+        "ipa": "/aɪ wɪʃ aɪ hæd seɪvd ɔːl maɪ rɪˈsiːts/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã lưu lại tất cả các hóa đơn của mình.",
+        "examples": [
+            "I wish I had kept the purchase tax documents.",
+            "He wishes he had filed his medical bills."
+        ]
+    },
+    {
+        "sentence": "I wish I had double-checked the flight details.",
+        "ipa": "/aɪ wɪʃ aɪ hæd ˌdʌbl ˈtʃekt ðə flaɪt ˈdiːteɪlz/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã kiểm tra kỹ lại thông tin chuyến bay.",
+        "examples": [
+            "I wish I had verified the terminal number.",
+            "She wishes she had confirmed her seat reservation."
+        ]
+    },
+    {
+        "sentence": "I wish I hadn't lost my temper during the argument.",
+        "ipa": "/aɪ wɪʃ aɪ ˈhædnt lɒst maɪ ˈtempər ˈdjʊərɪŋ ði ˈɑːɡjumənt/",
+        "structure": "I wish + subject + past perfect (negative)",
+        "meaning": "Tôi ước gì tôi đã không mất bình tĩnh trong cuộc tranh cãi.",
+        "examples": [
+            "I wish I had stayed calm under provocation.",
+            "He wishes he hadn't reacted impulsively."
+        ]
+    },
+    {
+        "sentence": "I wish I had chosen a different career path.",
+        "ipa": "/aɪ wɪʃ aɪ hæd ˈtʃəʊzn ə ˈdɪfrənt kəˈrɪər pɑːθ/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã chọn một hướng đi sự nghiệp khác.",
+        "examples": [
+            "I wish I had studied computer science instead.",
+            "She wishes she had pursued her passion for art."
+        ]
+    },
+    {
+        "sentence": "I wish I had backed up my computer hard drive.",
+        "ipa": "/aɪ wɪʃ aɪ hæd bækt ʌp maɪ kəmˈpjuːtər hɑːd draɪv/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã sao lưu ổ cứng máy tính của mình.",
+        "examples": [
+            "I wish I had stored my data on cloud storage.",
+            "They wish they had saved their work before the crash."
+        ]
+    },
+    {
+        "sentence": "I wish I had more self-discipline.",
+        "ipa": "/aɪ wɪʃ aɪ hæd mɔːr self ˈdɪsəplɪn/",
+        "structure": "I wish + subject + past simple",
+        "meaning": "Tôi ước tôi có nhiều tính kỷ luật bản thân hơn.",
+        "examples": [
+            "I wish I had the willpower to stick to my diet.",
+            "She wishes she had better time management skills."
+        ]
+    },
+    {
+        "sentence": "I wish I were living in a country with warmer winters.",
+        "ipa": "/aɪ wɪʃ aɪ wɜːr ˈlɪvɪŋ ɪn ə ˈkʌntri wɪð ˈwɔːmər ˈwɪntəz/",
+        "structure": "I wish + subject + past continuous (were + verb-ing)",
+        "meaning": "Tôi ước tôi đang sống ở một quốc gia có mùa đông ấm áp hơn.",
+        "examples": [
+            "I wish I were sitting on a sunny beach right now.",
+            "He wishes he were staying in a tropical resort."
+        ]
+    },
+    {
+        "sentence": "I wish I knew how to code mobile applications.",
+        "ipa": "/aɪ wɪʃ aɪ njuː haʊ tuː kəʊd ˈməʊbaɪl ˌæplɪˈkeɪʃnz/",
+        "structure": "I wish + subject + past simple",
+        "meaning": "Tôi ước tôi biết cách lập trình các ứng dụng di động.",
+        "examples": [
+            "I wish I knew Python programming language.",
+            "She wishes she understood web development."
+        ]
+    },
+    {
+        "sentence": "I wish I didn't spend so much time on social media.",
+        "ipa": "/aɪ wɪʃ aɪ ˈdɪdnt spend səʊ mʌtʃ taɪm ɒn ˈsəʊʃl ˈmiːdiə/",
+        "structure": "I wish + subject + past simple (negative)",
+        "meaning": "Tôi ước tôi không tốn quá nhiều thời gian trên mạng xã hội.",
+        "examples": [
+            "I wish I didn't waste hours scrolling on my phone.",
+            "He wishes he spent more time reading books."
+        ]
+    },
+    {
+        "sentence": "I wish I possessed a photographic memory.",
+        "ipa": "/aɪ wɪʃ aɪ pəˈzest ə ˌfəʊtəˈɡræfɪk ˈmeməri/",
+        "structure": "I wish + subject + past simple",
+        "meaning": "Tôi ước tôi sở hữu một trí nhớ siêu thực.",
+        "examples": [
+            "I wish I could recall details instantly.",
+            "She wishes she never forgot names or dates."
+        ]
+    },
+    {
+        "sentence": "I wish I could travel back in time to ancient Rome.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd ˈtrævl bæk ɪn taɪm tuː ˈeɪnʃənt rəʊm/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể du hành ngược thời gian về thời La Mã cổ đại.",
+        "examples": [
+            "I wish I could witness historical events firsthand.",
+            "He wishes he could visit ancient Egypt."
+        ]
+    },
+    {
+        "sentence": "I wish I could speak Chinese fluently.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd spiːk ˌtʃaɪˈniːz ˈfluːəntli/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể nói tiếng Trung Quốc trôi chảy.",
+        "examples": [
+            "I wish I could write Chinese characters correctly.",
+            "She wishes she could understand Mandarin dialects."
+        ]
+    },
+    {
+        "sentence": "I wish I could afford to buy a yacht.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd əˈfɔːd tuː baɪ ə jɒt/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có đủ khả năng tài chính để mua một chiếc du thuyền.",
+        "examples": [
+            "I wish I could buy a private island.",
+            "They wish they could afford luxury travel."
+        ]
+    },
+    {
+        "sentence": "I wish I could play professional basketball.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd pleɪ prəˈfeʃənl ˈbɑːskɪtbɔːl/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể thi đấu bóng rổ chuyên nghiệp.",
+        "examples": [
+            "I wish I could compete in the national league.",
+            "He wishes he could dunk like an NBA player."
+        ]
+    },
+    {
+        "sentence": "I wish I could build my own computer.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd bɪld maɪ əʊn kəmˈpjuːtər/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể tự lắp ráp máy tính cho riêng mình.",
+        "examples": [
+            "I wish I could assemble hardware components easily.",
+            "She wishes she knew how to build gaming rigs."
+        ]
+    },
+    {
+        "sentence": "I wish my landlord would lower the monthly rent.",
+        "ipa": "/aɪ wɪʃ maɪ ˈlændlɔːd wʊd ˈləʊər ðə ˈmʌnθli rent/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước chủ nhà của tôi sẽ giảm tiền thuê nhà hàng tháng.",
+        "examples": [
+            "I wish housing costs would stop rising.",
+            "We wish property prices would become reasonable."
+        ]
+    },
+    {
+        "sentence": "I wish you would drive more carefully on the highway.",
+        "ipa": "/aɪ wɪʃ juː wʊd draɪv mɔːr ˈkeəfli ɒn ðə ˈhaɪweɪ/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước bạn lái xe cẩn thận hơn trên đường cao tốc.",
+        "examples": [
+            "I wish motorists would obey speed limits.",
+            "She wishes drivers wouldn't use phones while driving."
+        ]
+    },
+    {
+        "sentence": "I wish the government would invest more in education.",
+        "ipa": "/aɪ wɪʃ ðə ˈɡʌvnmənt wʊd ɪnˈvest mɔːr ɪn ˌedʒuˈkeɪʃn/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước chính phủ sẽ đầu tư nhiều hơn vào giáo dục.",
+        "examples": [
+            "I wish authorities would fund public schools better.",
+            "They wish leaders would improve healthcare infrastructure."
+        ]
+    },
+    {
+        "sentence": "I wish my dog would stop chewing my shoes.",
+        "ipa": "/aɪ wɪʃ maɪ dɒɡ wʊd stɒp ˈtʃuːɪŋ maɪ ʃuːz/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước chú chó của tôi ngừng gặm giày của tôi.",
+        "examples": [
+            "I wish the puppy would stop scratching furniture.",
+            "She wishes her cat wouldn't jump on counters."
+        ]
+    },
+    {
+        "sentence": "I wish you would give me clear directions.",
+        "ipa": "/aɪ wɪʃ juː wʊd ɡɪv miː klɪər dəˈrekʃnz/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước bạn đưa cho tôi những chỉ dẫn rõ ràng.",
+        "examples": [
+            "I wish the instructions would explain every step.",
+            "He wishes the map would update location data."
+        ]
+    },
+    {
+        "sentence": "I wish I had taken a language course earlier.",
+        "ipa": "/aɪ wɪʃ aɪ hæd ˈteɪkən ə ˈlæŋɡwɪdʒ kɔːs ˈɜːliər/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã tham gia một khóa học ngoại ngữ sớm hơn.",
+        "examples": [
+            "I wish I had started learning English in high school.",
+            "She wishes she had practiced speaking sooner."
+        ]
+    },
+    {
+        "sentence": "I wish I had checked the contract thoroughly before signing.",
+        "ipa": "/aɪ wɪʃ aɪ hæd tʃekt ðə ˈkɒntrækt ˈθʌrəli bɪˈfɔːr ˈsaɪnɪŋ/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã kiểm tra kỹ hợp đồng trước khi ký.",
+        "examples": [
+            "I wish I had consulted a legal expert.",
+            "He wishes he had noticed the hidden clause."
+        ]
+    },
+    {
+        "sentence": "I wish I hadn't missed the opportunity to study abroad.",
+        "ipa": "/aɪ wɪʃ aɪ ˈhædnt mɪst ði ˌɒpəˈtjuːnəti tuː ˈstʌdi əˈbrɔːd/",
+        "structure": "I wish + subject + past perfect (negative)",
+        "meaning": "Tôi ước gì tôi đã không bỏ lỡ cơ hội đi du học.",
+        "examples": [
+            "I wish I had taken the exchange program.",
+            "She wishes she hadn't turned down the offer."
+        ]
+    },
+    {
+        "sentence": "I wish I had saved all my project files on an external drive.",
+        "ipa": "/aɪ wɪʃ aɪ hæd seɪvd ɔːl maɪ ˈprɒdʒekt faɪlz ɒn æn ɪkˈstɜːnl draɪv/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã lưu tất cả các tệp dự án của mình vào ổ cứng ngoài.",
+        "examples": [
+            "I wish I had maintained duplicate copies.",
+            "They wish they had stored backups safely."
+        ]
+    },
+    {
+        "sentence": "I wish I had attended the live concert last weekend.",
+        "ipa": "/aɪ wɪʃ aɪ hæd əˈtendɪd ðə laɪv ˈkɒnsət lɑːst ˌwiːkˈend/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã tham dự buổi hòa nhạc trực tiếp vào cuối tuần trước.",
+        "examples": [
+            "I wish I had seen my favorite band live.",
+            "She wishes she had bought concert tickets in time."
+        ]
+    },
+    {
+        "sentence": "I wish I were more patient with young children.",
+        "ipa": "/aɪ wɪʃ aɪ wɜːr mɔːr ˈpeɪʃnt wɪð jʌŋ ˈtʃɪldrən/",
+        "structure": "I wish + subject + past simple (were)",
+        "meaning": "Tôi ước tôi kiên nhẫn hơn với trẻ nhỏ.",
+        "examples": [
+            "I wish I had more patience when teaching.",
+            "He wishes he were calmer with kids."
+        ]
+    },
+    {
+        "sentence": "I wish I possessed expert programming skills.",
+        "ipa": "/aɪ wɪʃ aɪ pəˈzest ˈekspɜːt ˈprəʊɡræmɪŋ skɪlz/",
+        "structure": "I wish + subject + past simple",
+        "meaning": "Tôi ước tôi sở hữu kỹ năng lập trình chuyên gia.",
+        "examples": [
+            "I wish I understood advanced software architecture.",
+            "She wishes she knew full-stack development."
+        ]
+    },
+    {
+        "sentence": "I wish I had a balcony with a view of the mountains.",
+        "ipa": "/aɪ wɪʃ aɪ hæd ə ˈbælkəni wɪð ə vjuː əv ðə ˈmaʊntɪnz/",
+        "structure": "I wish + subject + past simple",
+        "meaning": "Tôi ước tôi có một ban công nhìn ra cảnh núi non.",
+        "examples": [
+            "I wish my room overlooked a green valley.",
+            "They wish their apartment had scenic views."
+        ]
+    },
+    {
+        "sentence": "I wish I didn't suffer from motion sickness.",
+        "ipa": "/aɪ wɪʃ aɪ ˈdɪdnt ˈsʌfər frəm ˈməʊʃn ˈsɪknəs/",
+        "structure": "I wish + subject + past simple (negative)",
+        "meaning": "Tôi ước tôi không bị say xe.",
+        "examples": [
+            "I wish I didn't get dizzy on long bus rides.",
+            "She wishes she could travel by boat without seasickness."
+        ]
+    },
+    {
+        "sentence": "I wish I were able to speak Italian like a native.",
+        "ipa": "/aɪ wɪʃ aɪ wɜːr ˈeɪbl tuː spiːk ɪˈtæliən laɪk ə ˈneɪtɪv/",
+        "structure": "I wish + subject + past simple (were)",
+        "meaning": "Tôi ước tôi có thể nói tiếng Ý như người bản xứ.",
+        "examples": [
+            "I wish I could converse effortlessly in Rome.",
+            "He wishes his Italian pronunciation were perfect."
+        ]
+    },
+    {
+        "sentence": "I wish I could play the violin smoothly.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd pleɪ ðə ˌvaɪəˈlɪn ˈsmuːðli/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể kéo đàn violin một cách mượt mà.",
+        "examples": [
+            "I wish I could master string instruments.",
+            "She wishes she could perform violin solos."
+        ]
+    },
+    {
+        "sentence": "I wish I could visit the Amazon rainforest.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd ˈvɪzɪt ðə ˈæməzən ˈreɪnfɒrɪst/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể đến thăm khu rừng rậm Amazon.",
+        "examples": [
+            "I wish I could explore biodiversity in South America.",
+            "They wish they could see exotic wildlife."
+        ]
+    },
+    {
+        "sentence": "I wish I could learn scuba diving this summer.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd lɜːn ˈskuːbə ˈdaɪvɪŋ ðɪs ˈsʌmər/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể học lặn có bình khí vào mùa hè này.",
+        "examples": [
+            "I wish I could explore coral reefs underwater.",
+            "He wishes he could get a diving certification."
+        ]
+    },
+    {
+        "sentence": "I wish I could bake sourdough bread perfectly.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd beɪk ˈsaʊədəʊ bred ˈpɜːfɪktli/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể nướng bánh mì men tự nhiên một cách hoàn hảo.",
+        "examples": [
+            "I wish I knew how to ferment starter dough.",
+            "She wishes her homemade loaves were crispier."
+        ]
+    },
+    {
+        "sentence": "I wish I could speak five foreign languages.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd spiːk faɪv ˈfɒrən ˈlæŋɡwɪdʒɪz/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể nói được năm ngôn ngữ nước ngoài.",
+        "examples": [
+            "I wish I were a polyglot.",
+            "He wishes he could switch languages effortlessly."
+        ]
+    },
+    {
+        "sentence": "I wish my phone battery wouldn't drain so fast.",
+        "ipa": "/aɪ wɪʃ maɪ fəʊn ˈbætəri ˈwʊdnt dreɪn səʊ fɑːst/",
+        "structure": "I wish + subject + wouldn't + verb",
+        "meaning": "Tôi ước pin điện thoại của tôi không bị hết nhanh như vậy.",
+        "examples": [
+            "I wish my device battery life were longer.",
+            "She wishes she didn't need to carry a power bank."
+        ]
+    },
+    {
+        "sentence": "I wish you would keep your room clean.",
+        "ipa": "/aɪ wɪʃ juː wʊd kiːp jɔːr ruːm kliːn/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước bạn sẽ giữ cho phòng của bạn sạch sẽ.",
+        "examples": [
+            "I wish children would tidy their toys after playing.",
+            "Mother wishes her son would organize his desk."
+        ]
+    },
+    {
+        "sentence": "I wish the train service would improve.",
+        "ipa": "/aɪ wɪʃ ðə treɪn ˈsɜːvɪs wʊd ɪmˈpruːv/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước dịch vụ tàu hỏa sẽ cải thiện.",
+        "examples": [
+            "I wish public transit were more punctual.",
+            "Passengers wish railway companies would upgrade trains."
+        ]
+    },
+    {
+        "sentence": "I wish the noise level in the office would decrease.",
+        "ipa": "/aɪ wɪʃ ðə nɔɪz ˈlevl ɪn ðɪ ˈɒfɪs wʊd dɪˈkriːs/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước mức độ tiếng ồn trong văn phòng sẽ giảm xuống.",
+        "examples": [
+            "I wish work environments were quieter.",
+            "She wishes colleagues would speak softly."
+        ]
+    },
+    {
+        "sentence": "I wish you wouldn't smoke near non-smokers.",
+        "ipa": "/aɪ wɪʃ juː ˈwʊdnt sməʊk nɪər nɒn ˈsməʊkəz/",
+        "structure": "I wish + subject + wouldn't + verb",
+        "meaning": "Tôi ước bạn không hút thuốc gần những người không hút thuốc.",
+        "examples": [
+            "I wish people wouldn't smoke in enclosed spaces.",
+            "They wish public places were smoke-free."
+        ]
+    },
+    {
+        "sentence": "I wish I had double-checked my application before submitting.",
+        "ipa": "/aɪ wɪʃ aɪ hæd ˌdʌbl ˈtʃekt maɪ ˌæplɪˈkeɪʃn bɪˈfɔːr səbˈmɪtɪŋ/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã kiểm tra lại đơn đăng ký của mình trước khi nộp.",
+        "examples": [
+            "I wish I had caught typos in my CV.",
+            "She wishes she had reviewed her form."
+        ]
+    },
+    {
+        "sentence": "I wish I had renewed my passport last month.",
+        "ipa": "/aɪ wɪʃ aɪ hæd rɪˈnjuːd maɪ ˈpɑːspɔːt lɑːst mʌnθ/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã gia hạn hộ chiếu của mình vào tháng trước.",
+        "examples": [
+            "I wish I had updated my travel documents in time.",
+            "He wishes he hadn't let his visa expire."
+        ]
+    },
+    {
+        "sentence": "I wish I hadn't spent all my savings on luxury goods.",
+        "ipa": "/aɪ wɪʃ aɪ ˈhædnt spent ɔːl maɪ ˈseɪvɪŋz ɒn ˈlʌkʃəri ɡʊdz/",
+        "structure": "I wish + subject + past perfect (negative)",
+        "meaning": "Tôi ước gì tôi đã không dùng toàn bộ tiền tiết kiệm để mua đồ xa xỉ.",
+        "examples": [
+            "I wish I had invested money in assets instead.",
+            "They wish they hadn't wasted funds on expensive items."
+        ]
+    },
+    {
+        "sentence": "I wish I had taken a digital photography course.",
+        "ipa": "/aɪ wɪʃ aɪ hæd ˈteɪkən ə ˈdɪdʒɪtl fəˈtɒɡrəfi kɔːs/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã tham gia một khóa học chụp ảnh kỹ thuật số.",
+        "examples": [
+            "I wish I had learned camera settings properly.",
+            "She wishes she had mastered photo editing software."
+        ]
+    },
+    {
+        "sentence": "I wish I had kept in touch with my childhood friends.",
+        "ipa": "/aɪ wɪʃ aɪ hæd kept ɪn tʌtʃ wɪð maɪ ˈtʃaɪldhʊd frendz/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã giữ liên lạc với những người bạn thời thơ ấu của mình.",
+        "examples": [
+            "I wish I hadn't lost contact with old classmates.",
+            "He wishes he had messaged his former roommate."
+        ]
+    },
+    {
+        "sentence": "I wish I had a home studio for painting.",
+        "ipa": "/aɪ wɪʃ aɪ hæd ə həʊm ˈstjuːdiəʊ fɔːr ˈpeɪntɪŋ/",
+        "structure": "I wish + subject + past simple",
+        "meaning": "Tôi ước tôi có một xưởng vẽ tại nhà.",
+        "examples": [
+            "I wish I had a dedicated room for art.",
+            "She wishes she had a workshop for crafting."
+        ]
+    },
+    {
+        "sentence": "I wish I were immune to distractions while working.",
+        "ipa": "/aɪ wɪʃ aɪ wɜːr ɪˈmjuːn tuː dɪˈstrækʃnz waɪl ˈwɜːkɪŋ/",
+        "structure": "I wish + subject + past simple (were)",
+        "meaning": "Tôi ước tôi không bị xao nhãng trong khi làm việc.",
+        "examples": [
+            "I wish I could focus deeply for hours.",
+            "He wishes noise didn't disturb his concentration."
+        ]
+    },
+    {
+        "sentence": "I wish I lived in a city with reliable public transit.",
+        "ipa": "/aɪ wɪʃ aɪ lɪvd ɪn ə ˈsɪti wɪð rɪˈlaɪəbl ˈpʌblɪk ˈtrænsɪt/",
+        "structure": "I wish + subject + past simple",
+        "meaning": "Tôi ước tôi sống ở một thành phố có hệ thống giao thông công cộng đáng tin cậy.",
+        "examples": [
+            "I wish metro systems were available everywhere.",
+            "They wish bus schedules were accurate."
+        ]
+    },
+    {
+        "sentence": "I wish I knew how to play acoustic guitar.",
+        "ipa": "/aɪ wɪʃ aɪ njuː haʊ tuː pleɪ əˈkuːstɪk ɡɪˈtɑːr/",
+        "structure": "I wish + subject + past simple",
+        "meaning": "Tôi ước tôi biết cách chơi đàn guitar mộc.",
+        "examples": [
+            "I wish I could fingerpick songs on guitar.",
+            "She wishes she knew basic chords."
+        ]
+    },
+    {
+        "sentence": "I wish I didn't have to commute two hours every day.",
+        "ipa": "/aɪ wɪʃ aɪ ˈdɪdnt hæv tuː kəˈmjuːt tuː ˈaʊəz ˈevri deɪ/",
+        "structure": "I wish + subject + past simple (negative)",
+        "meaning": "Tôi ước tôi không phải di chuyển hai tiếng mỗi ngày để đi làm.",
+        "examples": [
+            "I wish my workplace were ten minutes away.",
+            "He wishes travel time to work were shorter."
+        ]
+    },
+    {
+        "sentence": "I wish I could speak German fluently.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd spiːk ˈdʒɜːmən ˈfluːəntli/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể nói tiếng Đức trôi chảy.",
+        "examples": [
+            "I wish I could work in Berlin without language barriers.",
+            "She wishes she understood complex German grammar."
+        ]
+    },
+    {
+        "sentence": "I wish I could visit Mount Everest base camp.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd ˈvɪzɪt maʊnt ˈevərɪst beɪs kæmp/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể đến thăm trạm dừng chân chân núi Everest.",
+        "examples": [
+            "I wish I could trek in the Himalayas.",
+            "He wishes he had the stamina for mountain climbing."
+        ]
+    },
+    {
+        "sentence": "I wish I could master advanced web development.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd ˈmɑːstər ədˈvɑːnst web dɪˈveləpmənt/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể thành thạo phát triển web nâng cao.",
+        "examples": [
+            "I wish I could build complex web applications.",
+            "They wish they could design modern user interfaces."
+        ]
+    },
+    {
+        "sentence": "I wish I could read classic novels in their original language.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd riːd ˈklæsɪk ˈnɒvlz ɪn ðeər əˈrɪdʒənl ˈlæŋɡwɪdʒ/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể đọc các cuốn tiểu thuyết kinh điển bằng ngôn ngữ gốc.",
+        "examples": [
+            "I wish I could read Russian literature in Russian.",
+            "She wishes she could read French poetry in French."
+        ]
+    },
+    {
+        "sentence": "I wish I could play professional tennis.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd pleɪ prəˈfeʃənl ˈtenɪs/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể thi đấu quần vợt chuyên nghiệp.",
+        "examples": [
+            "I wish I could serve as fast as professional players.",
+            "He wishes he could compete at Grand Slam tournaments."
+        ]
+    },
+    {
+        "sentence": "I wish you would turn down your loud music.",
+        "ipa": "/aɪ wɪʃ juː wʊd tɜːn daʊn jɔːr laʊd ˈmjuːzɪk/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước bạn sẽ vặn nhỏ nhạc của bạn lại.",
+        "examples": [
+            "I wish neighbors wouldn't play speakers late at night.",
+            "She wishes her roommate would use headphones."
+        ]
+    },
+    {
+        "sentence": "I wish my internet connection would stop disconnecting.",
+        "ipa": "/aɪ wɪʃ maɪ ˈɪntənet kəˈnekʃn wʊd stɒp ˌdɪskəˈnektɪŋ/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước kết nối internet của tôi ngưng bị ngắt kết nối liên tục.",
+        "examples": [
+            "I wish Wi-Fi speed would remain stable.",
+            "They wish network providers would fix the infrastructure."
+        ]
+    },
+    {
+        "sentence": "I wish the rainy season would end soon.",
+        "ipa": "/aɪ wɪʃ ðə ˈreɪni ˈsiːzn wʊd end suːn/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước mùa mưa sẽ sớm kết thúc.",
+        "examples": [
+            "I wish sunny days would return.",
+            "We wish the wet weather would give way to blue skies."
+        ]
+    },
+    {
+        "sentence": "I wish you would reply to my text messages.",
+        "ipa": "/aɪ wɪʃ juː wʊd rɪˈplaɪ tuː maɪ tekst ˈmesɪdʒɪz/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước bạn sẽ trả lời tin nhắn của tôi.",
+        "examples": [
+            "I wish he would answer my texts promptly.",
+            "She wishes her friends would text back sooner."
+        ]
+    },
+    {
+        "sentence": "I wish companies wouldn't send so much spam email.",
+        "ipa": "/aɪ wɪʃ ˈkʌmpəniz ˈwʊdnt send səʊ mʌtʃ spæm ˈiːmeɪl/",
+        "structure": "I wish + subject + wouldn't + verb",
+        "meaning": "Tôi ước các công ty không gửi quá nhiều email rác.",
+        "examples": [
+            "I wish my inbox wouldn't fill up with advertisements.",
+            "Users wish marketers wouldn't send promotional spam."
+        ]
+    },
+    {
+        "sentence": "I wish I had double-checked my hotel booking date.",
+        "ipa": "/aɪ wɪʃ aɪ hæd ˌdʌbl ˈtʃekt maɪ həʊˈtel ˈbʊkɪŋ deɪt/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã kiểm tra kỹ lại ngày đặt phòng khách sạn của mình.",
+        "examples": [
+            "I wish I had confirmed reservation details.",
+            "She wishes she hadn't gotten the check-in date wrong."
+        ]
+    },
+    {
+        "sentence": "I wish I had taken public speaking classes in college.",
+        "ipa": "/aɪ wɪʃ aɪ hæd ˈteɪkən ˈpʌblɪk ˈspiːkɪŋ ˈklɑːsɪz ɪn ˈkɒlɪdʒ/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã học các lớp phát biểu trước công chúng khi ở đại học.",
+        "examples": [
+            "I wish I had joined a debate club earlier.",
+            "He wishes he had overcome stage fright back then."
+        ]
+    },
+    {
+        "sentence": "I wish I hadn't lost my laptop during travel.",
+        "ipa": "/aɪ wɪʃ aɪ ˈhædnt lɒst maɪ ˈlæptɒp ˈdjʊərɪŋ ˈtrævl/",
+        "structure": "I wish + subject + past perfect (negative)",
+        "meaning": "Tôi ước gì tôi đã không làm mất máy tính xách tay trong chuyến đi.",
+        "examples": [
+            "I wish I had kept my baggage in sight.",
+            "She wishes she hadn't left her backpack at the terminal."
+        ]
+    },
+    {
+        "sentence": "I wish I had learned how to manage personal finances earlier.",
+        "ipa": "/aɪ wɪʃ aɪ hæd lɜːnt haʊ tuː ˈmænɪdʒ ˈpɜːsənl faɪˈnænsɪz ˈɜːliər/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã học cách quản lý tài chính cá nhân sớm hơn.",
+        "examples": [
+            "I wish I had started investing in my twenties.",
+            "He wishes he had understood budgeting concepts sooner."
+        ]
+    },
+    {
+        "sentence": "I wish I had visited my old school before it closed.",
+        "ipa": "/aɪ wɪʃ aɪ hæd ˈvɪzɪtɪd maɪ əʊld skuːl bɪˈfɔːr ɪt kləʊzd/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã đến thăm trường cũ trước khi nó đóng cửa.",
+        "examples": [
+            "I wish I had walked through campus one last time.",
+            "They wish they had taken photos of their old school."
+        ]
+    },
+    {
+        "sentence": "I wish I had a home library filled with rare books.",
+        "ipa": "/aɪ wɪʃ aɪ hæd ə həʊm ˈlaɪbrəri fɪld wɪð reər bʊks/",
+        "structure": "I wish + subject + past simple",
+        "meaning": "Tôi ước tôi có một thư viện tại nhà chứa đầy những cuốn sách quý hiếm.",
+        "examples": [
+            "I wish I had floor-to-ceiling bookshelves.",
+            "She wishes she owned first-edition novels."
+        ]
+    },
+    {
+        "sentence": "I wish I were capable of focusing for eight hours straight.",
+        "ipa": "/aɪ wɪʃ aɪ wɜːr ˈkeɪpəbl əv ˈfəʊkəsɪŋ fɔːr eɪt ˈaʊəz streɪt/",
+        "structure": "I wish + subject + past simple (were)",
+        "meaning": "Tôi ước tôi có khả năng tập trung liên tục trong tám tiếng.",
+        "examples": [
+            "I wish I had uninterrupted concentration.",
+            "He wishes fatigue didn't set in during study sessions."
+        ]
+    },
+    {
+        "sentence": "I wish I lived in a city surrounded by nature.",
+        "ipa": "/aɪ wɪʃ aɪ lɪvd ɪn ə ˈsɪti səˈraʊndɪd baɪ ˈneɪtʃər/",
+        "structure": "I wish + subject + past simple",
+        "meaning": "Tôi ước tôi sống ở một thành phố được bao quanh bởi thiên nhiên.",
+        "examples": [
+            "I wish there were green parks near my home.",
+            "They wish they lived near forests and lakes."
+        ]
+    },
+    {
+        "sentence": "I wish I knew how to compose classical music.",
+        "ipa": "/aɪ wɪʃ aɪ njuː haʊ tuː kəmˈpəʊz ˈklæsɪkl ˈmjuːzɪk/",
+        "structure": "I wish + subject + past simple",
+        "meaning": "Tôi ước tôi biết cách sáng tác nhạc cổ điển.",
+        "examples": [
+            "I wish I understood orchestral arrangements.",
+            "She wishes she could write symphonies."
+        ]
+    },
+    {
+        "sentence": "I wish I didn't get stressed before major exams.",
+        "ipa": "/aɪ wɪʃ aɪ ˈdɪdnt ɡet strest bɪˈfɔːr ˈmeɪdʒər ɪɡˈzæmz/",
+        "structure": "I wish + subject + past simple (negative)",
+        "meaning": "Tôi ước tôi không bị căng thẳng trước các kỳ thi lớn.",
+        "examples": [
+            "I wish exam anxiety didn't affect my performance.",
+            "He wishes he felt relaxed before tests."
+        ]
+    },
+    {
+        "sentence": "I wish I could speak Korean fluently.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd spiːk kəˈriːən ˈfluːəntli/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể nói tiếng Hàn trôi chảy.",
+        "examples": [
+            "I wish I could watch Korean dramas without subtitles.",
+            "She wishes she could converse with friends in Seoul."
+        ]
+    },
+    {
+        "sentence": "I wish I could explore deep underwater caves safely.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd ɪkˈsplɔːr diːp ˌʌndəˈwɔːtər keɪvz ˈseɪfli/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể khám phá các hang động sâu dưới nước một cách an toàn.",
+        "examples": [
+            "I wish I were a certified cave diver.",
+            "He wishes he could see underwater geological formations."
+        ]
+    },
+    {
+        "sentence": "I wish I could master professional graphic design.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd ˈmɑːstər prəˈfeʃənl ˈɡræfɪk dɪˈzaɪn/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể thành thạo thiết kế đồ họa chuyên nghiệp.",
+        "examples": [
+            "I wish I could create stunning digital illustrations.",
+            "She wishes she knew how to use design software perfectly."
+        ]
+    },
+    {
+        "sentence": "I wish I could run my own international business.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd rʌn maɪ əʊn ˌɪntəˈnæʃnəl ˈbɪznəs/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể điều hành doanh nghiệp quốc tế của riêng mình.",
+        "examples": [
+            "I wish I were a successful global entrepreneur.",
+            "They wish they could expand their brand worldwide."
+        ]
+    },
+    {
+        "sentence": "I wish I could play the cello in an orchestra.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd pleɪ ðə ˈtʃeləʊ ɪn æn ˈɔːkɪstrə/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể chơi đàn cello trong một dàn nhạc.",
+        "examples": [
+            "I wish I could perform classical pieces on the cello.",
+            "He wishes he were part of a philharmonic orchestra."
+        ]
+    },
+    {
+        "sentence": "I wish you would keep your promises.",
+        "ipa": "/aɪ wɪʃ juː wʊd kiːp jɔːr ˈprɒmɪsɪz/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước bạn sẽ giữ lời hứa của mình.",
+        "examples": [
+            "I wish people would follow through on their words.",
+            "She wishes he would honor his commitments."
+        ]
+    },
+    {
+        "sentence": "I wish the delivery service would arrive on time.",
+        "ipa": "/aɪ wɪʃ ðə dɪˈlɪvəri ˈsɜːvɪs wʊd əˈraɪv ɒn taɪm/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước dịch vụ giao hàng sẽ đến đúng giờ.",
+        "examples": [
+            "I wish couriers would notify customers before arrival.",
+            "We wish package shipping were more prompt."
+        ]
+    },
+    {
+        "sentence": "I wish the smog in the city would clear up.",
+        "ipa": "/aɪ wɪʃ ðə smɒɡ ɪn ðə ˈsɪti wʊd klɪər ʌp/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước làn khói bụi ở thành phố sẽ tan đi.",
+        "examples": [
+            "I wish air quality in urban areas would improve.",
+            "Residents wish pollution levels would drop."
+        ]
+    },
+    {
+        "sentence": "I wish you wouldn't spend all your allowance at once.",
+        "ipa": "/aɪ wɪʃ juː ˈwʊdnt spend ɔːl jɔːr əˈlaʊəns æt wʌns/",
+        "structure": "I wish + subject + wouldn't + verb",
+        "meaning": "Tôi ước bạn không tiêu hết tiền trợ cấp cùng một lúc.",
+        "examples": [
+            "I wish teenagers would manage pocket money wisely.",
+            "Parents wish their kids would save portion of allowance."
+        ]
+    },
+    {
+        "sentence": "I wish the company would offer flexible working hours.",
+        "ipa": "/aɪ wɪʃ ðə ˈkʌmpəni wʊd ˈɒfər ˈfleksəbl ˈwɜːkɪŋ ˈaʊəz/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước công ty sẽ cung cấp giờ làm việc linh hoạt.",
+        "examples": [
+            "I wish employers would allow remote work schedules.",
+            "Employees wish management would introduce flexitime."
+        ]
+    },
+    {
+        "sentence": "I wish I had double-checked the address on the envelope.",
+        "ipa": "/aɪ wɪʃ aɪ hæd ˌdʌbl ˈtʃekt ði əˈdres ɒn ðɪ ˈenvələʊp/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã kiểm tra kỹ lại địa chỉ trên phong bì.",
+        "examples": [
+            "I wish I had verified the zip code before mailing.",
+            "She wishes she hadn't sent the letter to the wrong destination."
+        ]
+    },
+    {
+        "sentence": "I wish I had taken photography lessons during high school.",
+        "ipa": "/aɪ wɪʃ aɪ hæd ˈteɪkən fəˈtɒɡrəfi ˈlesnz ˈdjʊərɪŋ haɪ skuːl/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã học các bài học chụp ảnh từ thời trung học.",
+        "examples": [
+            "I wish I had developed creative hobbies early.",
+            "He wishes he had learned visual arts in youth."
+        ]
+    },
+    {
+        "sentence": "I wish I hadn't forgotten to save my file before the system restart.",
+        "ipa": "/aɪ wɪʃ aɪ ˈhædnt fəˈɡɒtn tuː seɪv maɪ faɪl bɪˈfɔːr ðə ˈsɪstəm riːˈstɑːt/",
+        "structure": "I wish + subject + past perfect (negative)",
+        "meaning": "Tôi ước gì tôi đã không quên lưu tệp của mình trước khi hệ thống khởi động lại.",
+        "examples": [
+            "I wish I had saved my work continuously.",
+            "She wishes she hadn't lost her unsaved edits."
+        ]
+    },
+    {
+        "sentence": "I wish I had spent more time learning data science.",
+        "ipa": "/aɪ wɪʃ aɪ hæd spent mɔːr taɪm ˈlɜːnɪŋ ˈdeɪtə ˈsaɪəns/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã dành nhiều thời gian hơn để học khoa học dữ liệu.",
+        "examples": [
+            "I wish I had focused on technical skills during college.",
+            "He wishes he had learned data analytics concepts."
+        ]
+    },
+    {
+        "sentence": "I wish I had taken a gap year before starting university.",
+        "ipa": "/aɪ wɪʃ aɪ hæd ˈteɪkən ə ɡæp jɪər bɪˈfɔːr ˈstɑːtɪŋ ˌjuːnɪˈvɜːsəti/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã nghỉ một năm khoảng trống (gap year) trước khi bắt đầu học đại học.",
+        "examples": [
+            "I wish I had traveled and gained experience first.",
+            "They wish they had taken time to decide on their career path."
+        ]
+    },
+    {
+        "sentence": "I wish I had an endless supply of books.",
+        "ipa": "/aɪ wɪʃ aɪ hæd æn ˈendləs səˈplaɪ əv bʊks/",
+        "structure": "I wish + subject + past simple",
+        "meaning": "Tôi ước tôi có một nguồn cung cấp sách bất tận.",
+        "examples": [
+            "I wish I had unlimited access to digital libraries.",
+            "She wishes she could read every book ever published."
+        ]
+    },
+    {
+        "sentence": "I wish I were living near a quiet lake.",
+        "ipa": "/aɪ wɪʃ aɪ wɜːr ˈlɪvɪŋ nɪər ə ˈkwaɪət leɪk/",
+        "structure": "I wish + subject + past continuous (were + verb-ing)",
+        "meaning": "Tôi ước tôi đang sống gần một hồ nước yên tĩnh.",
+        "examples": [
+            "I wish I woke up to water views every morning.",
+            "They wish they owned a lakeside cabin."
+        ]
+    },
+    {
+        "sentence": "I wish I knew how to bake professional pastries.",
+        "ipa": "/aɪ wɪʃ aɪ njuː haʊ tuː beɪk prəˈfeʃənl ˈpeɪstriz/",
+        "structure": "I wish + subject + past simple",
+        "meaning": "Tôi ước tôi biết cách làm những món bánh ngọt chuyên nghiệp.",
+        "examples": [
+            "I wish I understood French pastry techniques.",
+            "She wishes she could craft delicate desserts."
+        ]
+    },
+    {
+        "sentence": "I wish I didn't get nervous before job interviews.",
+        "ipa": "/aɪ wɪʃ aɪ ˈdɪdnt ɡet ˈnɜːvəs bɪˈfɔːr dʒɒb ˈɪntəvjuːz/",
+        "structure": "I wish + subject + past simple (negative)",
+        "meaning": "Tôi ước tôi không bị hồi hộp trước các buổi phỏng vấn xin việc.",
+        "examples": [
+            "I wish I could answer interview questions calmly.",
+            "He wishes anxiety didn't affect his interview responses."
+        ]
+    },
+    {
+        "sentence": "I wish I possessed fluently spoken English skills.",
+        "ipa": "/aɪ wɪʃ aɪ pəˈzest ˈfluːəntli ˈspəʊkən ˈɪŋɡlɪʃ skɪlz/",
+        "structure": "I wish + subject + past simple",
+        "meaning": "Tôi ước tôi sở hữu kỹ năng nói tiếng Anh trôi chảy.",
+        "examples": [
+            "I wish I spoke without hesitation or errors.",
+            "She wishes her spoken English were natural."
+        ]
+    },
+    {
+        "sentence": "I wish I could master playing classical guitar.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd ˈmɑːstər ˈpleɪɪŋ ˈklæsɪkl ɡɪˈtɑːr/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể thành thạo việc chơi guitar cổ điển.",
+        "examples": [
+            "I wish I could play complex classical pieces.",
+            "He wishes he could read sheet music effortlessly."
+        ]
+    },
+    {
+        "sentence": "I wish I could travel through space to explore planets.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd ˈtrævl θruː speɪs tuː ɪkˈsplɔːr ˈplænɪts/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể du hành không gian để khám phá các hành tinh.",
+        "examples": [
+            "I wish I could experience zero gravity.",
+            "She wishes she could see the Earth from space."
+        ]
+    },
+    {
+        "sentence": "I wish I could speak Chinese as well as a native speaker.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd spiːk ˌtʃaɪˈniːz æz wel æz ə ˈneɪtɪv ˈspiːkər/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể nói tiếng Trung tốt như người bản xứ.",
+        "examples": [
+            "I wish my Mandarin pronunciation were native-level.",
+            "They wish they could converse fluently in Beijing."
+        ]
+    },
+    {
+        "sentence": "I wish I could build my own eco-friendly house.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd bɪld maɪ əʊn ˈiːkəʊ ˈfrendli haʊs/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể tự xây một ngôi nhà thân thiện với môi trường.",
+        "examples": [
+            "I wish I could design a home powered by solar energy.",
+            "He wishes he could build a sustainable living space."
+        ]
+    },
+    {
+        "sentence": "I wish I could master machine learning algorithms.",
+        "ipa": "/aɪ wɪʃ aɪ kʊd ˈmɑːstər məˈʃiːn ˈlɜːnɪŋ ˈælɡərɪðəmz/",
+        "structure": "I wish + subject + could + verb",
+        "meaning": "Tôi ước tôi có thể thành thạo các thuật toán máy học.",
+        "examples": [
+            "I wish I understood artificial intelligence modeling.",
+            "She wishes she could develop AI applications."
+        ]
+    },
+    {
+        "sentence": "I wish you would speak louder so everyone can hear.",
+        "ipa": "/aɪ wɪʃ juː wʊd spiːk ˈlaʊdər səʊ ˈevriwʌn kæn hɪər/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước bạn sẽ nói to hơn để mọi người đều có thể nghe thấy.",
+        "examples": [
+            "I wish the speaker would raise his voice.",
+            "The audience wishes the presenter would use a microphone."
+        ]
+    },
+    {
+        "sentence": "I wish the flight attendant would bring some water.",
+        "ipa": "/aɪ wɪʃ ðə flaɪt əˈtendənt wʊd brɪŋ sʌm ˈwɔːtər/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước tiếp viên hàng không sẽ mang ra một ít nước.",
+        "examples": [
+            "I wish cabin crew would serve beverages soon.",
+            "Passengers wish flight attendants would provide blankets."
+        ]
+    },
+    {
+        "sentence": "I wish the computer updates wouldn't take so long.",
+        "ipa": "/aɪ wɪʃ ðə kəmˈpjuːtər ʌpˈdeɪts ˈwʊdnt teɪk səʊ lɒŋ/",
+        "structure": "I wish + subject + wouldn't + verb",
+        "meaning": "Tôi ước việc cập nhật máy tính không tốn quá nhiều thời gian.",
+        "examples": [
+            "I wish system installation wouldn't delay my work.",
+            "Users wish software updates completed quickly."
+        ]
+    },
+    {
+        "sentence": "I wish people wouldn't talk during movie screenings.",
+        "ipa": "/aɪ wɪʃ ˈpiːpl ˈwʊdnt tɔːk ˈdjʊərɪŋ ˈmuːvi ˈskriːnɪŋz/",
+        "structure": "I wish + subject + wouldn't + verb",
+        "meaning": "Tôi ước mọi người không nói chuyện trong giờ chiếu phim.",
+        "examples": [
+            "I wish moviegoers would silence their mobile phones.",
+            "Cinema staff wish audiences would remain quiet."
+        ]
+    },
+    {
+        "sentence": "I wish you would give me constructive feedback.",
+        "ipa": "/aɪ wɪʃ juː wʊd ɡɪv miː kənˈstrʌktɪv ˈfiːdbæk/",
+        "structure": "I wish + subject + would + verb",
+        "meaning": "Tôi ước bạn sẽ đưa cho tôi những phản hồi mang tính xây dựng.",
+        "examples": [
+            "I wish managers would provide helpful suggestions.",
+            "She wishes her peers would evaluate her work fairly."
+        ]
+    },
+    {
+        "sentence": "I wish I had double-checked the flight departure gate.",
+        "ipa": "/aɪ wɪʃ aɪ hæd ˌdʌbl ˈtʃekt ðə flaɪt dɪˈpɑːtʃər ɡeɪt/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã kiểm tra kỹ lại cổng xuất phát của chuyến bay.",
+        "examples": [
+            "I wish I had verified the boarding gate on screen.",
+            "She wishes she hadn't run to the wrong gate."
+        ]
+    },
+    {
+        "sentence": "I wish I had completed my master's degree abroad.",
+        "ipa": "/aɪ wɪʃ aɪ hæd kəmˈpliːtɪd maɪ ˈmɑːstəz dɪˈɡriː əˈbrɔːd/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã hoàn thành bằng thạc sĩ của mình ở nước ngoài.",
+        "examples": [
+            "I wish I had pursued postgraduate studies overseas.",
+            "He wishes he had applied to European universities."
+        ]
+    },
+    {
+        "sentence": "I wish I hadn't lost my original graduation certificate.",
+        "ipa": "/aɪ wɪʃ aɪ ˈhædnt lɒst maɪ əˈrɪdʒənl ˌɡrædʒuˈeɪʃn səˈtɪfɪkət/",
+        "structure": "I wish + subject + past perfect (negative)",
+        "meaning": "Tôi ước gì tôi đã không làm mất bằng tốt nghiệp bản gốc của mình.",
+        "examples": [
+            "I wish I had kept my diploma in a safe place.",
+            "She wishes she hadn't misplaced her academic records."
+        ]
+    },
+    {
+        "sentence": "I wish I had started practicing English speaking every day.",
+        "ipa": "/aɪ wɪʃ aɪ hæd ˈstɑːtɪd ˈpræktɪsɪŋ ˈɪŋɡlɪʃ ˈspiːkɪŋ ˈevri deɪ/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã bắt đầu luyện nói tiếng Anh mỗi ngày từ sớm.",
+        "examples": [
+            "I wish I had built daily speaking habits years ago.",
+            "He wishes he had focused on oral practice sooner."
+        ]
+    },
+    {
+        "sentence": "I wish I had saved all my essential project files on cloud storage.",
+        "ipa": "/aɪ wɪʃ aɪ hæd seɪvd ɔːl maɪ ɪˈsenʃl ˈprɒdʒekt faɪlz ɒn klaʊd ˈstɔːrɪdʒ/",
+        "structure": "I wish + subject + past perfect",
+        "meaning": "Tôi ước gì tôi đã lưu tất cả các tệp dự án quan trọng của mình lên bộ nhớ đám mây.",
+        "examples": [
+            "I wish I had uploaded backups to the cloud.",
+            "They wish they had relied on online storage services."
+        ]
+    }
+]

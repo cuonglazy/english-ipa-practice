@@ -1,0 +1,2202 @@
+[
+    {
+        "sentence": "If you heat water to 100 degrees, it boils.",
+        "ipa": "/ɪf juː hiːt ˈwɔːtər tuː wʌn ˈhʌndrəd dɪˈɡriːz, ɪt bɔɪlz/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn đun nước đến 100 độ, nó sẽ sôi.",
+        "examples": [
+            "If you boil water, it turns into steam.",
+            "Water boils if it reaches 100 degrees Celsius."
+        ]
+    },
+    {
+        "sentence": "If you freeze water, it becomes ice.",
+        "ipa": "/ɪf juː friːz ˈwɔːtər, ɪt bɪˈkʌmz aɪs/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn làm đông nước, nó sẽ thành đá.",
+        "examples": [
+            "Water turns to ice if the temperature drops below zero.",
+            "If you put water in the freezer, it freezes."
+        ]
+    },
+    {
+        "sentence": "If it rains, the ground gets wet.",
+        "ipa": "/ɪf ɪt reɪnz, ðə ɡraʊnd ɡets wet/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu trời mưa, mặt đất sẽ bị ướt.",
+        "examples": [
+            "The grass gets wet when it rains.",
+            "If it rains, roads become slippery."
+        ]
+    },
+    {
+        "sentence": "If you mix red and yellow, you get orange.",
+        "ipa": "/ɪf juː mɪks red ænd ˈjeləʊ, juː ɡet ˈɒrɪndʒ/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn trộn màu đỏ và màu vàng, bạn sẽ được màu cam.",
+        "examples": [
+            "If you mix blue and yellow, you get green.",
+            "You get purple if you combine red and blue."
+        ]
+    },
+    {
+        "sentence": "If people don't eat, they get hungry.",
+        "ipa": "/ɪf ˈpiːpl dəʊnt iːt, ðeɪ ɡet ˈhʌŋɡri/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu con người không ăn, họ sẽ bị đói.",
+        "examples": [
+            "If you skip breakfast, you feel tired.",
+            "People get thirsty if they do not drink water."
+        ]
+    },
+    {
+        "sentence": "If you touch a fire, you get burned.",
+        "ipa": "/ɪf juː tʌtʃ ə ˈfaɪər, juː ɡet bɜːnd/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn chạm vào lửa, bạn sẽ bị bỏng.",
+        "examples": [
+            "Children get hurt if they play with fire.",
+            "If you touch hot iron, it burns your skin."
+        ]
+    },
+    {
+        "sentence": "If plants don't get water, they die.",
+        "ipa": "/ɪf plɑːnts dəʊnt ɡet ˈwɔːtər, ðeɪ daɪ/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu cây cối không có nước, chúng sẽ chết.",
+        "examples": [
+            "Flowers wither if you do not water them.",
+            "If crops do not receive sunlight, they cannot grow."
+        ]
+    },
+    {
+        "sentence": "If you drop glass, it breaks.",
+        "ipa": "/ɪf juː drɒp ɡlɑːs, ɪt breɪks/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn làm rơi thủy tinh, nó sẽ vỡ.",
+        "examples": [
+            "Glass shatters if it hits the hard floor.",
+            "If you handle glass carelessly, it breaks easily."
+        ]
+    },
+    {
+        "sentence": "If you press this button, the light turns on.",
+        "ipa": "/ɪf juː pres ðɪs ˈbʌtn, ðə laɪt tɜːnz ɒn/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn ấn nút này, đèn sẽ sáng.",
+        "examples": [
+            "The machine starts if you push the red switch.",
+            "If you flip the switch, the power turns off."
+        ]
+    },
+    {
+        "sentence": "If ice melts, it turns into water.",
+        "ipa": "/ɪf aɪs melts, ɪt tɜːnz ˈɪntə ˈwɔːtər/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu băng tan, nó chuyển thành nước.",
+        "examples": [
+            "Ice melts if you leave it in the sun.",
+            "Snow disappears when the temperature rises."
+        ]
+    },
+    {
+        "sentence": "If you study hard, you will pass the exam.",
+        "ipa": "/ɪf juː ˈstʌdi hɑːd, juː wɪl pɑːs ði ɪɡˈzæm/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu bạn học hành chăm chỉ, bạn sẽ đỗ kỳ thi.",
+        "examples": [
+            "If she studies every day, she will get good grades.",
+            "You will pass the test if you review your lessons."
+        ]
+    },
+    {
+        "sentence": "If it rains tomorrow, we will stay at home.",
+        "ipa": "/ɪf ɪt reɪnz təˈmɒrəʊ, wiː wɪl steɪ æt həʊm/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu ngày mai trời mưa, chúng tôi sẽ ở nhà.",
+        "examples": [
+            "We will cancel the picnic if it rains.",
+            "If it rains, I will take a taxi."
+        ]
+    },
+    {
+        "sentence": "If I have enough money, I will buy a new car.",
+        "ipa": "/ɪf aɪ hæv ɪˈnʌf ˈmʌni, aɪ wɪl baɪ ə njuː kɑːr/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu tôi có đủ tiền, tôi sẽ mua một chiếc ô tô mới.",
+        "examples": [
+            "If he saves enough money, he will travel to Japan.",
+            "She will buy that dress if it goes on sale."
+        ]
+    },
+    {
+        "sentence": "If you don't hurry, you will miss the train.",
+        "ipa": "/ɪf juː dəʊnt ˈhʌri, juː wɪl mɪs ðə treɪn/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu bạn không nhanh lên, bạn sẽ lỡ chuyến tàu.",
+        "examples": [
+            "You will miss the bus if you leave late.",
+            "If we do not hurry, we will be late for the movie."
+        ]
+    },
+    {
+        "sentence": "If she calls me, I will answer the phone.",
+        "ipa": "/ɪf ʃiː kɔːlz miː, aɪ wɪl ˈɑːnsər ðə fəʊn/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu cô ấy gọi cho tôi, tôi sẽ nghe máy.",
+        "examples": [
+            "I will call you back if I get free time.",
+            "If he phones tonight, tell him I am busy."
+        ]
+    },
+    {
+        "sentence": "If we leave now, we will arrive on time.",
+        "ipa": "/ɪf wiː liːv naʊ, wiː wɪl əˈraɪv ɒn taɪm/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu chúng ta xuất phát bây giờ, chúng ta sẽ đến đúng giờ.",
+        "examples": [
+            "We will catch the flight if we depart right away.",
+            "If they start early, they will reach the venue on time."
+        ]
+    },
+    {
+        "sentence": "If you eat too much fast food, you will gain weight.",
+        "ipa": "/ɪf juː iːt tuː mʌtʃ fɑːst fuːd, juː wɪl ɡeɪn weɪt/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu bạn ăn quá nhiều đồ ăn nhanh, bạn sẽ tăng cân.",
+        "examples": [
+            "You will feel unhealthy if you eat junk food daily.",
+            "If he cuts down on sugar, he will lose weight."
+        ]
+    },
+    {
+        "sentence": "If the weather is fine, we will go to the beach.",
+        "ipa": "/ɪf ðə ˈweðər ɪz faɪn, wiː wɪl ɡəʊ tuː ðə biːtʃ/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu thời tiết đẹp, chúng tôi sẽ đi biển.",
+        "examples": [
+            "We will have a barbecue if the weather stays sunny.",
+            "If it is nice outside, the kids will play in the park."
+        ]
+    },
+    {
+        "sentence": "If I see John, I will give him your message.",
+        "ipa": "/ɪf aɪ siː dʒɒn, aɪ wɪl ɡɪv hɪm jɔːr ˈmesɪdʒ/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu tôi gặp John, tôi sẽ nhắn lại với anh ấy lời của bạn.",
+        "examples": [
+            "I will tell her the news if I meet her today.",
+            "If you see the manager, please ask for help."
+        ]
+    },
+    {
+        "sentence": "If you practice English daily, you will speak fluently.",
+        "ipa": "/ɪf juː ˈpræktɪs ˈɪŋɡlɪʃ ˈdeɪli, juː wɪl spiːk ˈfluːəntli/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu bạn luyện tập tiếng Anh mỗi ngày, bạn sẽ nói trôi chảy.",
+        "examples": [
+            "You will improve quickly if you speak English every day.",
+            "If she practices hard, she will master the pronunciation."
+        ]
+    },
+    {
+        "sentence": "If I had a lot of money, I would buy a house near the beach.",
+        "ipa": "/ɪf aɪ hæd ə lɒt əv ˈmʌni, aɪ wʊd baɪ ə haʊs nɪər ðə biːtʃ/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu tôi có nhiều tiền, tôi sẽ mua một ngôi nhà gần biển.",
+        "examples": [
+            "If I won the lottery, I would buy an island.",
+            "She would travel the world if she had millions of dollars."
+        ]
+    },
+    {
+        "sentence": "If I were you, I would accept that job offer.",
+        "ipa": "/ɪf aɪ wɜːr juː, aɪ wʊd əkˈsept ðæt dʒɒb ˈɒfər/",
+        "structure": "If + past simple (were), would + verb",
+        "meaning": "Nếu tôi là bạn, tôi sẽ nhận lời mời làm việc đó.",
+        "examples": [
+            "If I were in your shoes, I would apologize to her.",
+            "I would consult a doctor if I were you."
+        ]
+    },
+    {
+        "sentence": "If he spoke Spanish, he would move to Spain.",
+        "ipa": "/ɪf hiː spəʊk ˈspænɪʃ, hiː wʊd muːv tuː speɪn/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu anh ấy biết nói tiếng Tây Ban Nha, anh ấy sẽ chuyển sang Tây Ban Nha sống.",
+        "examples": [
+            "If she knew French, she would work in Paris.",
+            "We would understand him better if he spoke clearly."
+        ]
+    },
+    {
+        "sentence": "If I had more free time, I would learn how to play the guitar.",
+        "ipa": "/ɪf aɪ hæd mɔːr friː taɪm, aɪ wʊd lɜːn haʊ tuː pleɪ ðə ɡɪˈtɑːr/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu tôi có nhiều thời gian rảnh hơn, tôi sẽ học chơi đàn guitar.",
+        "examples": [
+            "I would read more books if I had more leisure time.",
+            "If he weren't so busy, he would join our club."
+        ]
+    },
+    {
+        "sentence": "If they lived closer, we would visit them more often.",
+        "ipa": "/ɪf ðeɪ lɪvd ˈkləʊsər, wiː wʊd ˈvɪzɪt ðəm mɔːr ˈɒfn/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu họ sống gần hơn, chúng tôi sẽ đến thăm họ thường xuyên hơn.",
+        "examples": [
+            "We would see each other every week if we lived in the same city.",
+            "If my parents lived nearby, they would help with the kids."
+        ]
+    },
+    {
+        "sentence": "If I knew her phone number, I would call her right now.",
+        "ipa": "/ɪf aɪ njuː hɜːr fəʊn ˈnʌmbər, aɪ wʊd kɔːl hɜːr raɪt naʊ/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu tôi biết số điện thoại của cô ấy, tôi sẽ gọi cho cô ấy ngay bây giờ.",
+        "examples": [
+            "If I knew the answer, I would tell you.",
+            "She would send an email if she knew his address."
+        ]
+    },
+    {
+        "sentence": "If it were not raining, we would go for a walk in the park.",
+        "ipa": "/ɪf ɪt wɜːr nɒt ˈreɪnɪŋ, wiː wʊd ɡəʊ fɔːr ə wɔːk ɪn ðə pɑːk/",
+        "structure": "If + past simple (were not), would + verb",
+        "meaning": "Nếu trời không mưa, chúng tôi sẽ đi dạo trong công viên.",
+        "examples": [
+            "We would play football outside if it weren't raining.",
+            "If the weather were better, we would go hiking."
+        ]
+    },
+    {
+        "sentence": "If I had a car, I wouldn't have to take the bus every day.",
+        "ipa": "/ɪf aɪ hæd ə kɑːr, aɪ ˈwʊdnt hæv tuː teɪk ðə bʌs ˈevri deɪ/",
+        "structure": "If + past simple, wouldn't + verb",
+        "meaning": "Nếu tôi có ô tô, tôi sẽ không phải đi xe buýt mỗi ngày.",
+        "examples": [
+            "I wouldn't walk to work if I owned a bicycle.",
+            "If she had a vehicle, she wouldn't rely on taxis."
+        ]
+    },
+    {
+        "sentence": "If he exercised regularly, he would be much healthier.",
+        "ipa": "/ɪf hiː ˈeksəsaɪzd ˈreɡjələli, hiː wʊd biː mʌtʃ ˈhelθiər/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu anh ấy tập thể dục đều đặn, anh ấy sẽ khỏe mạnh hơn nhiều.",
+        "examples": [
+            "You would feel energetic if you exercised every morning.",
+            "If she ate better food, she would have more energy."
+        ]
+    },
+    {
+        "sentence": "If we owned a bigger apartment, we would host parties.",
+        "ipa": "/ɪf wiː əʊnd ə ˈbɪɡər əˈpɑːtmənt, wiː wʊd həʊst ˈpɑːtiz/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu chúng tôi sở hữu một căn hộ lớn hơn, chúng tôi sẽ tổ chức các bữa tiệc.",
+        "examples": [
+            "We would invite all our friends if we had a garden.",
+            "If they had a spare room, they would let you stay."
+        ]
+    },
+    {
+        "sentence": "If I had studied harder, I would have passed the exam.",
+        "ipa": "/ɪf aɪ hæd ˈstʌdid ˈhɑːdər, aɪ wʊd hæv pɑːst ði ɪɡˈzæm/",
+        "structure": "If + past perfect, would have + past participle",
+        "meaning": "Nếu tôi đã học chăm chỉ hơn, tôi đã đỗ kỳ thi đó rồi.",
+        "examples": [
+            "She would have achieved top marks if she had studied more.",
+            "If they had prepared well, they would have passed the test."
+        ]
+    },
+    {
+        "sentence": "If you had told me earlier, I would have helped you.",
+        "ipa": "/ɪf juː hæd təʊld miː ˈɜːliər, aɪ wʊd hæv helpt juː/",
+        "structure": "If + past perfect, would have + past participle",
+        "meaning": "Nếu bạn nói với tôi sớm hơn, tôi đã giúp bạn rồi.",
+        "examples": [
+            "I would have brought an umbrella if you had warned me about the rain.",
+            "If he had asked for assistance, we would have supported him."
+        ]
+    },
+    {
+        "sentence": "If we had left earlier, we would not have missed the flight.",
+        "ipa": "/ɪf wiː hæd left ˈɜːliər, wiː wʊd nɒt hæv mɪst ðə flaɪt/",
+        "structure": "If + past perfect, would not have + past participle",
+        "meaning": "Nếu chúng ta xuất phát sớm hơn, chúng ta đã không bị lỡ chuyến bay.",
+        "examples": [
+            "We would not have missed the train if we had caught the early bus.",
+            "If she had set her alarm, she wouldn't have overslept."
+        ]
+    },
+    {
+        "sentence": "If I had known it was your birthday, I would have bought a gift.",
+        "ipa": "/ɪf aɪ hæd nəʊn ɪt wɒz jɔːr ˈbɜːθdeɪ, aɪ wʊd hæv bɔːt ə ɡɪft/",
+        "structure": "If + past perfect, would have + past participle",
+        "meaning": "Nếu tôi biết hôm đó là sinh nhật bạn, tôi đã mua một món quà rồi.",
+        "examples": [
+            "I would have baked a cake if I had known you were coming.",
+            "If he had known about the event, he would have attended."
+        ]
+    },
+    {
+        "sentence": "If the driver had been more careful, the accident wouldn't have happened.",
+        "ipa": "/ɪf ðə ˈdraɪvər hæd biːn mɔːr ˈkeəfl, ði ˈæksɪdənt ˈwʊdnt hæv ˈhæpənd/",
+        "structure": "If + past perfect, wouldn't have + past participle",
+        "meaning": "Nếu người tài xế cẩn thận hơn, tai nạn đã không xảy ra.",
+        "examples": [
+            "The mistake wouldn't have occurred if you had checked the details.",
+            "If he hadn't driven so fast, he wouldn't have crashed."
+        ]
+    },
+    {
+        "sentence": "If I had saved enough money last year, I would have traveled to Europe.",
+        "ipa": "/ɪf aɪ hæd seɪvd ɪˈnʌf ˈmʌni lɑːst jɪər, aɪ wʊd hæv ˈtrævld tuː ˈjʊərəp/",
+        "structure": "If + past perfect, would have + past participle",
+        "meaning": "Nếu năm ngoái tôi tiết kiệm đủ tiền, tôi đã đi du lịch châu Âu rồi.",
+        "examples": [
+            "She would have bought that laptop if it had been cheaper.",
+            "If we had saved more, we would have booked a luxury hotel."
+        ]
+    },
+    {
+        "sentence": "If you had taken the doctor's advice, you would have recovered faster.",
+        "ipa": "/ɪf juː hæd ˈteɪkən ðə ˈdɒktəz ədˈvaɪs, juː wʊd hæv rɪˈkʌvərd ˈfɑːstər/",
+        "structure": "If + past perfect, would have + past participle",
+        "meaning": "Nếu bạn nghe theo lời khuyên của bác sĩ, bạn đã hồi phục nhanh hơn rồi.",
+        "examples": [
+            "He would have gotten better quickly if he had rested properly.",
+            "If I had taken the medicine, my headache would have gone away."
+        ]
+    },
+    {
+        "sentence": "If it hadn't rained yesterday, we would have gone to the beach.",
+        "ipa": "/ɪf ɪt ˈhædnt reɪnd ˈjestədeɪ, wiː wʊd hæv ɡɒn tuː ðə biːtʃ/",
+        "structure": "If + past perfect, would have + past participle",
+        "meaning": "Nếu hôm qua trời không mưa, chúng tôi đã đi biển rồi.",
+        "examples": [
+            "We would have played tennis if the weather had been nice.",
+            "If the sun had shone, we would have had a picnic."
+        ]
+    },
+    {
+        "sentence": "If she had accepted the job, she would have earned a high salary.",
+        "ipa": "/ɪf ʃiː hæd əkˈseptɪd ðə dʒɒb, ʃiː wʊd hæv ɜːnd ə haɪ ˈsæləri/",
+        "structure": "If + past perfect, would have + past participle",
+        "meaning": "Nếu cô ấy nhận công việc đó, cô ấy đã có mức lương cao rồi.",
+        "examples": [
+            "He would have earned a promotion if he had stayed at the firm.",
+            "If they had taken the deal, they would have made a huge profit."
+        ]
+    },
+    {
+        "sentence": "If we had seen the sign, we wouldn't have taken the wrong road.",
+        "ipa": "/ɪf wiː hæd siːn ðə saɪn, wiː ˈwʊdnt hæv ˈteɪkən ðə rɒŋ rəʊd/",
+        "structure": "If + past perfect, wouldn't have + past participle",
+        "meaning": "Nếu chúng tôi nhìn thấy biển báo, chúng tôi đã không đi sai đường.",
+        "examples": [
+            "I wouldn't have gotten lost if I had used the GPS.",
+            "If she had read the directions, she wouldn't have turned left."
+        ]
+    },
+    {
+        "sentence": "If you add sugar to tea, it becomes sweet.",
+        "ipa": "/ɪf juː æd ˈʃʊɡər tuː tiː, ɪt bɪˈkʌmz swiːt/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn thêm đường vào trà, nó sẽ trở nên ngọt.",
+        "examples": [
+            "If you put salt in soup, it tastes salty.",
+            "Coffee tastes bitter if you do not add milk."
+        ]
+    },
+    {
+        "sentence": "If you expose butter to heat, it melts.",
+        "ipa": "/ɪf juː ɪkˈspəʊz ˈbʌtər tuː hiːt, ɪt melts/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn để bơ tiếp xúc với nhiệt độ cao, nó sẽ tan chảy.",
+        "examples": [
+            "Chocolate melts if you leave it in the warm sun.",
+            "If you heat wax, it becomes liquid."
+        ]
+    },
+    {
+        "sentence": "If metal gets hot, it expands.",
+        "ipa": "/ɪf ˈmetl ɡets hɒt, ɪt ɪkˈspændz/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu kim loại nóng lên, nó sẽ giãn nở.",
+        "examples": [
+            "Air expands when it gets warm.",
+            "If materials freeze, they contract."
+        ]
+    },
+    {
+        "sentence": "If you don't sleep enough, you feel tired.",
+        "ipa": "/ɪf juː dəʊnt sliːp ɪˈnʌf, juː fiːl ˈtaɪəd/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn không ngủ đủ giấc, bạn sẽ cảm thấy mệt mỏi.",
+        "examples": [
+            "You get a headache if you stay up too late.",
+            "If people work without rest, they burn out."
+        ]
+    },
+    {
+        "sentence": "If you redial the number, the phone rings.",
+        "ipa": "/ɪf juː riːˈdaɪəl ðə ˈnʌmbər, ðə fəʊn rɪŋz/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn quay lại số đó, điện thoại sẽ reo.",
+        "examples": [
+            "The alarm goes off if someone breaks the glass.",
+            "If you press speed dial, it calls immediately."
+        ]
+    },
+    {
+        "sentence": "If the weather is nice this weekend, we will go camping.",
+        "ipa": "/ɪf ðə ˈweðər ɪz naɪs ðɪs ˈwiːkend, wiː wɪl ɡəʊ ˈkæmpɪŋ/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu cuối tuần này thời tiết tốt, chúng tôi sẽ đi cắm trại.",
+        "examples": [
+            "We will go fishing if the lake is calm.",
+            "If it stays warm, we will sleep in tents."
+        ]
+    },
+    {
+        "sentence": "If you finish your homework, you can play video games.",
+        "ipa": "/ɪf juː ˈfɪnɪʃ jɔːr ˈhəʊmwɜːk, juː kæn pleɪ ˈvɪdiəʊ ɡeɪmz/",
+        "structure": "If + present simple, modal verb + verb",
+        "meaning": "Nếu bạn làm xong bài tập về nhà, bạn có thể chơi trò chơi điện tử.",
+        "examples": [
+            "You may watch television if you clean your room.",
+            "If she completes her assignment, she can go out with friends."
+        ]
+    },
+    {
+        "sentence": "If you need help, just let me know.",
+        "ipa": "/ɪf juː niːd help, dʒʌst let miː nəʊ/",
+        "structure": "If + present simple, imperative clause",
+        "meaning": "Nếu bạn cần giúp đỡ, cứ nói cho tôi biết.",
+        "examples": [
+            "Call me immediately if you run into trouble.",
+            "If you have any questions, ask the instructor."
+        ]
+    },
+    {
+        "sentence": "If the store is open, I will buy some milk.",
+        "ipa": "/ɪf ðə stɔːr ɪz ˈəʊpən, aɪ wɪl baɪ sʌm mɪlk/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu cửa hàng mở cửa, tôi sẽ mua một ít sữa.",
+        "examples": [
+            "I will get fresh bread if the bakery is open.",
+            "If the supermarket is closed, we will go to the convenience store."
+        ]
+    },
+    {
+        "sentence": "If he works hard, he will get promoted.",
+        "ipa": "/ɪf hiː wɜːks hɑːd, hiː wɪl ɡet prəˈməʊtɪd/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu anh ấy làm việc chăm chỉ, anh ấy sẽ được thăng chức.",
+        "examples": [
+            "She will receive a bonus if she meets her sales target.",
+            "If they show dedication, the boss will reward them."
+        ]
+    },
+    {
+        "sentence": "If I knew how to swim, I would join you at the pool.",
+        "ipa": "/ɪf aɪ njuː haʊ tuː swɪm, aɪ wʊd dʒɔɪn juː æt ðə puːl/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu tôi biết bơi, tôi sẽ cùng bạn đến hồ bơi.",
+        "examples": [
+            "I would go surfing if I knew how to ride the waves.",
+            "If he could skate, he would go to the rink with us."
+        ]
+    },
+    {
+        "sentence": "If I had a magic wand, I would eliminate poverty.",
+        "ipa": "/ɪf aɪ hæd ə ˈmædʒɪk wɒnd, aɪ wʊd ɪˈlɪmɪneɪt ˈpɒvəti/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu tôi có cây gậy phép thuật, tôi sẽ xóa bỏ nghèo đói.",
+        "examples": [
+            "If she had superpowers, she would fly across the globe.",
+            "I would grant three wishes if I were a genie."
+        ]
+    },
+    {
+        "sentence": "If my car broke down, I would walk to work.",
+        "ipa": "/ɪf maɪ kɑːr brəʊk daʊn, aɪ wʊd wɔːk tuː wɜːk/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu xe của tôi bị hỏng, tôi sẽ đi bộ đến nơi làm việc.",
+        "examples": [
+            "I would call a mechanic if my engine stopped working.",
+            "If the elevator broke down, we would take the stairs."
+        ]
+    },
+    {
+        "sentence": "If we had wings, we could fly anywhere.",
+        "ipa": "/ɪf wiː hæd wɪŋz, wiː kʊd flaɪ ˈeniweər/",
+        "structure": "If + past simple, could + verb",
+        "meaning": "Nếu chúng ta có đôi cánh, chúng ta có thể bay đến bất cứ đâu.",
+        "examples": [
+            "We could travel instantly if teleportation existed.",
+            "If humans had gills, they could breathe underwater."
+        ]
+    },
+    {
+        "sentence": "If she spoke Japanese, she would work for a Tokyo firm.",
+        "ipa": "/ɪf ʃiː spəʊk ˌdʒæpəˈniːz, ʃiː wʊd wɜːk fɔːr ə ˈtəʊkiəʊ fɜːm/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu cô ấy nói được tiếng Nhật, cô ấy sẽ làm việc cho một công ty ở Tokyo.",
+        "examples": [
+            "He would move to Berlin if he spoke fluent German.",
+            "If I spoke Italian, I would study art in Florence."
+        ]
+    },
+    {
+        "sentence": "If I had checked the map, I wouldn't have taken a wrong turn.",
+        "ipa": "/ɪf aɪ hæd tʃekt ðə mæp, aɪ ˈwʊdnt hæv ˈteɪkən ə rɒŋ tɜːn/",
+        "structure": "If + past perfect, wouldn't have + past participle",
+        "meaning": "Nếu tôi xem bản đồ, tôi đã không rẽ sai đường.",
+        "examples": [
+            "We wouldn't have gotten lost if we had followed the GPS.",
+            "If he had checked the guide, he would have found the route."
+        ]
+    },
+    {
+        "sentence": "If they had set off early, they would have caught the sunrise.",
+        "ipa": "/ɪf ðeɪ hæd set ɒf ˈɜːli, ðeɪ wʊd hæv kɔːt ðə ˈsʌnraɪz/",
+        "structure": "If + past perfect, would have + past participle",
+        "meaning": "Nếu họ khởi hành sớm, họ đã đón được bình minh rồi.",
+        "examples": [
+            "We would have seen the dawn if we had woken up at 5 a.m.",
+            "If she had arrived early, she would have seen the opening show."
+        ]
+    },
+    {
+        "sentence": "If you had brought your camera, you could have taken photos.",
+        "ipa": "/ɪf juː hæd brɔːt jɔːr ˈkæmrə, juː kʊd hæv ˈteɪkən ˈfəʊtəʊz/",
+        "structure": "If + past perfect, could have + past participle",
+        "meaning": "Nếu bạn mang theo máy ảnh, bạn đã có thể chụp ảnh rồi.",
+        "examples": [
+            "I could have filmed the performance if I had recharged my phone.",
+            "If he had brought his equipment, he could have recorded the concert."
+        ]
+    },
+    {
+        "sentence": "If the hotel had had free room, we would have stayed there.",
+        "ipa": "/ɪf ðə həʊˈtel hæd hæd friː ruːm, wiː wʊd hæv steɪd ðeər/",
+        "structure": "If + past perfect, would have + past participle",
+        "meaning": "Nếu khách sạn còn phòng trống, chúng tôi đã ở lại đó rồi.",
+        "examples": [
+            "We would have booked a room if the prices had been lower.",
+            "If they had reserved earlier, they would have gotten a suite."
+        ]
+    },
+    {
+        "sentence": "If I had remembered her address, I would have sent a postcard.",
+        "ipa": "/ɪf aɪ hæd rɪˈmembərd hɜːr əˈdres, aɪ wʊd hæv sent ə ˈpəʊstkɑːd/",
+        "structure": "If + past perfect, would have + past participle",
+        "meaning": "Nếu tôi nhớ địa chỉ của cô ấy, tôi đã gửi một tấm bưu thiếp rồi.",
+        "examples": [
+            "She would have sent a letter if she had remembered his zip code.",
+            "If I had known your house location, I would have dropped by."
+        ]
+    },
+    {
+        "sentence": "If you place an order online, you receive a confirmation email.",
+        "ipa": "/ɪf juː pleɪs æn ˈɔːdər ˌɒnˈlaɪn, juː rɪˈsiːv ə ˌkɒnfəˈmeɪʃn ˈiːmeɪl/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn đặt hàng trực tuyến, bạn nhận được một email xác nhận.",
+        "examples": [
+            "You get a tracking code if you order express delivery.",
+            "If customers pay with credit card, the transaction processes instantly."
+        ]
+    },
+    {
+        "sentence": "If clouds gather in the sky, it often rains.",
+        "ipa": "/ɪf klaʊdz ˈɡæðər ɪn ðə skaɪ, ɪt ˈɒfn reɪnz/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu mây kéo đến trên bầu trời, trời thường hay mưa.",
+        "examples": [
+            "When dark clouds appear, storms usually follow.",
+            "If the sky turns gray, humidity increases."
+        ]
+    },
+    {
+        "sentence": "If you mix red and white, you get pink.",
+        "ipa": "/ɪf juː mɪks red ænd waɪt, juː ɡet pɪŋk/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn pha màu đỏ với màu trắng, bạn được màu hồng.",
+        "examples": [
+            "If you combine yellow and black, you get dark yellow.",
+            "Adding white to any primary color lightens its shade."
+        ]
+    },
+    {
+        "sentence": "If you boil milk for too long, it overflows.",
+        "ipa": "/ɪf juː bɔɪl mɪlk fɔːr tuː lɒŋ, ɪt ˌəʊvəˈfləʊz/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn đun sữa quá lâu, nó sẽ trào ra.",
+        "examples": [
+            "Water boils over if the pot is covered tightly.",
+            "If soup overheats, it spills out."
+        ]
+    },
+    {
+        "sentence": "If you don't water plants, their leaves turn yellow.",
+        "ipa": "/ɪf juː dəʊnt ˈwɔːtər plɑːnts, ðeər liːvz tɜːn ˈjeləʊ/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn không tưới cây, lá của chúng sẽ chuyển sang màu vàng.",
+        "examples": [
+            "Leaves turn brown if plants lack proper nutrition.",
+            "If soil becomes dry, plant growth slows down."
+        ]
+    },
+    {
+        "sentence": "If the flight is delayed, passengers will wait at the terminal.",
+        "ipa": "/ɪf ðə flaɪt ɪz dɪˈleɪd, ˈpæsɪndʒəz wɪl weɪt æt ðə ˈtɜːmɪnl/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu chuyến bay bị hoãn, hành khách sẽ chờ ở nhà ga.",
+        "examples": [
+            "Passengers will receive food vouchers if the delay exceeds three hours.",
+            "If the gate changes, the airline will notify everyone."
+        ]
+    },
+    {
+        "sentence": "If you study daily, your vocabulary will expand rapidly.",
+        "ipa": "/ɪf juː ˈstʌdi ˈdeɪli, jɔːr vəˈkæbjələri wɪl ɪkˈspænd ˈræpɪdli/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu bạn học hàng ngày, vốn từ vựng của bạn sẽ tăng lên nhanh chóng.",
+        "examples": [
+            "Your listening skills will improve if you listen to podcasts.",
+            "If you practice writing every day, you will avoid grammatical errors."
+        ]
+    },
+    {
+        "sentence": "If he eats too much sugar, he will suffer from toothache.",
+        "ipa": "/ɪf hiː iːts tuː mʌtʃ ˈʃʊɡər, hiː wɪl ˈsʌfər frəm ˈtuːθeɪk/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu anh ấy ăn quá nhiều đường, anh ấy sẽ bị đau răng.",
+        "examples": [
+            "Children will get cavities if they do not brush their teeth.",
+            "If you eat excessive sweets, you will damage your health."
+        ]
+    },
+    {
+        "sentence": "If we buy the tickets now, we will get a discount.",
+        "ipa": "/ɪf wiː baɪ ðə ˈtɪkɪts naʊ, wiː wɪl ɡet ə ˈdɪskaʊnt/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu chúng ta mua vé ngay bây giờ, chúng ta sẽ được giảm giá.",
+        "examples": [
+            "You will save money if you book advance tickets.",
+            "If they order early, they will receive promotional codes."
+        ]
+    },
+    {
+        "sentence": "If she doesn't hurry up, she will miss her morning bus.",
+        "ipa": "/ɪf ʃiː dʌznæt ˈhʌri ʌp, ʃiː wɪl mɪs hɜːr ˈmɔːnɪŋ bʌs/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu cô ấy không nhanh lên, cô ấy sẽ lỡ chuyến xe buýt buổi sáng.",
+        "examples": [
+            "We will miss our train if we don't grab our luggage now.",
+            "If he lingers any longer, he will be late for work."
+        ]
+    },
+    {
+        "sentence": "If I won the grand lottery, I would build a hospital.",
+        "ipa": "/ɪf aɪ wʌn ðə ɡrænd ˈlɒtəri, aɪ wʊd bɪld ə ˈhɒspɪtl/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu tôi trúng số độc đắc, tôi sẽ xây một bệnh viện.",
+        "examples": [
+            "I would donate half my fortune if I won the lottery.",
+            "If she won millions, she would open a charity foundation."
+        ]
+    },
+    {
+        "sentence": "If I knew how to repair cars, I would fix my own engine.",
+        "ipa": "/ɪf aɪ njuː haʊ tuː rɪˈpeər kɑːz, aɪ wʊd fɪks maɪ əʊn ˈendʒɪn/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu tôi biết sửa ô tô, tôi sẽ tự sửa động cơ của mình.",
+        "examples": [
+            "He would fix the roof himself if he had the right tools.",
+            "If we knew electrical work, we would repair the wiring."
+        ]
+    },
+    {
+        "sentence": "If you worked out every day, you would feel much stronger.",
+        "ipa": "/ɪf juː wɜːkt aʊt ˈevri deɪ, juː wʊd fiːl mʌtʃ ˈstrɒŋɡər/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu bạn tập thể dục mỗi ngày, bạn sẽ cảm thấy khỏe hơn nhiều.",
+        "examples": [
+            "You would build stamina if you ran every afternoon.",
+            "If he lifted weights, he would gain muscular strength."
+        ]
+    },
+    {
+        "sentence": "If we lived in London, we would visit museums often.",
+        "ipa": "/ɪf wiː lɪvd ɪn ˈlʌndən, wiː wʊd ˈvɪzɪt mjuːˈziːəmz ˈɒfn/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu chúng tôi sống ở Luân Đôn, chúng tôi sẽ thường xuyên tham quan các bảo tàng.",
+        "examples": [
+            "We would watch theatrical plays if we lived near Broadway.",
+            "If she lived in New York, she would frequent art galleries."
+        ]
+    },
+    {
+        "sentence": "If I were the manager, I would change the work policy.",
+        "ipa": "/ɪf aɪ wɜːr ðə ˈmænɪdʒər, aɪ wʊd tʃeɪndʒ ðə wɜːk ˈpɒləsi/",
+        "structure": "If + past simple (were), would + verb",
+        "meaning": "Nếu tôi là người quản lý, tôi sẽ thay đổi chính sách làm việc.",
+        "examples": [
+            "I would allow remote work if I ran this company.",
+            "If he were president, he would lower taxes."
+        ]
+    },
+    {
+        "sentence": "If I had locked the door, the thief wouldn't have broken in.",
+        "ipa": "/ɪf aɪ hæd lɒkt ðə dɔːr, ðə θiːf ˈwʊdnt hæv ˈbrəʊkən ɪn/",
+        "structure": "If + past perfect, wouldn't have + past participle",
+        "meaning": "Nếu tôi khóa cửa, tên trộm đã không đột nhập vào được.",
+        "examples": [
+            "The burglary wouldn't have occurred if you had installed an alarm.",
+            "If she had secured the window, the cat wouldn't have escaped."
+        ]
+    },
+    {
+        "sentence": "If we had brought a map, we wouldn't have got lost in the forest.",
+        "ipa": "/ɪf wiː hæd brɔːt ə mæp, wiː ˈwʊdnt hæv ɡɒt lɒst ɪn ðə ˈfɒrɪst/",
+        "structure": "If + past perfect, wouldn't have + past participle",
+        "meaning": "Nếu chúng tôi mang theo bản đồ, chúng tôi đã không bị lạc trong rừng.",
+        "examples": [
+            "We wouldn't have wandered off track if we had used a compass.",
+            "If they had hired a local guide, they wouldn't have lost their way."
+        ]
+    },
+    {
+        "sentence": "If she had taken her medicine, her fever would have reduced.",
+        "ipa": "/ɪf ʃiː hæd ˈteɪkən hɜːr ˈmedsn, hɜːr ˈfiːvər wʊd hæv rɪˈdjuːst/",
+        "structure": "If + past perfect, would have + past participle",
+        "meaning": "Nếu cô ấy uống thuốc, cơn sốt của cô ấy đã giảm rồi.",
+        "examples": [
+            "His temperature would have dropped if he had taken the pill.",
+            "If you had rested in bed, your body would have recovered faster."
+        ]
+    },
+    {
+        "sentence": "If I had known the truth, I wouldn't have trusted him.",
+        "ipa": "/ɪf aɪ hæd nəʊn ðə truːθ, aɪ ˈwʊdnt hæv ˈtrʌstɪd hɪm/",
+        "structure": "If + past perfect, wouldn't have + past participle",
+        "meaning": "Nếu tôi biết sự thật, tôi đã không tin tưởng anh ta.",
+        "examples": [
+            "I wouldn't have signed the contract if I had noticed the clause.",
+            "If she had known his real intentions, she wouldn't have agreed."
+        ]
+    },
+    {
+        "sentence": "If they had trained harder, they would have won the championship.",
+        "ipa": "/ɪf ðeɪ hæd treɪnd ˈhɑːdər, ðeɪ wʊd hæv wʌn ðə ˈtʃæmpiənʃɪp/",
+        "structure": "If + past perfect, would have + past participle",
+        "meaning": "Nếu họ tập luyện chăm chỉ hơn, họ đã giành chức vô địch rồi.",
+        "examples": [
+            "The team would have claimed victory if they had avoided silly errors.",
+            "If he had practiced daily, he would have secured first place."
+        ]
+    },
+    {
+        "sentence": "If you mix oil and water, they do not combine.",
+        "ipa": "/ɪf juː mɪks ɔɪl ænd ˈwɔːtər, ðeɪ duː nɒt kəmˈbaɪn/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn trộn dầu và nước, chúng không hòa tan với nhau.",
+        "examples": [
+            "Oil floats on top if you pour it into water.",
+            "If you shake water and oil together, they separate quickly."
+        ]
+    },
+    {
+        "sentence": "If you drop an apple, gravity pulls it downward.",
+        "ipa": "/ɪf juː drɒp æn ˈæpl, ˈɡrævəti pʊlz ɪt ˈdaʊnwəd/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn thả một quả táo, trọng lực sẽ kéo nó xuống.",
+        "examples": [
+            "Objects fall to the ground if you release them.",
+            "If you throw a ball in the air, it falls back down."
+        ]
+    },
+    {
+        "sentence": "If the temperature drops below zero, water turns to ice.",
+        "ipa": "/ɪf ðə ˈtemprətʃər drɒps bɪˈləʊ ˈzɪərəʊ, ˈwɔːtər tɜːnz tuː aɪs/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu nhiệt độ xuống dưới 0 độ, nước chuyển thành đá.",
+        "examples": [
+            "Puddles freeze over if the temperature drops below zero.",
+            "If frost forms overnight, plants freeze."
+        ]
+    },
+    {
+        "sentence": "If you heat sugar, it caramelizes.",
+        "ipa": "/ɪf juː hiːt ˈʃʊɡər, ɪt ˈkærəməlaɪzɪz/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn đun nóng đường, nó sẽ biến thành caramel.",
+        "examples": [
+            "Sugar turns golden brown if you melt it slowly.",
+            "If you burn sugar, it tastes bitter."
+        ]
+    },
+    {
+        "sentence": "If dogs see a cat, they often bark.",
+        "ipa": "/ɪf dɒɡz siː ə kæt, ðeɪ ˈɒfn bɑːk/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu chó nhìn thấy mèo, chúng thường sủa.",
+        "examples": [
+            "Cats run away if a strange dog approaches.",
+            "If you ring the doorbell, my dog barks."
+        ]
+    },
+    {
+        "sentence": "If you complete this course, you will receive a certificate.",
+        "ipa": "/ɪf juː kəmˈpliːt ðɪs kɔːs, juː wɪl rɪˈsiːv ə səˈtɪfɪkət/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu bạn hoàn thành khóa học này, bạn sẽ nhận được chứng chỉ.",
+        "examples": [
+            "You will earn a diploma if you finish all modules.",
+            "If students pass the test, they receive accreditation."
+        ]
+    },
+    {
+        "sentence": "If it snows tonight, the roads will be icy tomorrow.",
+        "ipa": "/ɪf ɪt snəʊz təˈnaɪt, ðə rəʊdz wɪl biː ˈaɪsi təˈmɒrəʊ/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu tối nay trời mưa tuyết, đường xá sẽ bị đóng băng vào ngày mai.",
+        "examples": [
+            "Drivers will need winter tires if it snows heavily.",
+            "If freezing rain falls, streets will become dangerous."
+        ]
+    },
+    {
+        "sentence": "If you don't wear a coat, you will catch a cold.",
+        "ipa": "/ɪf juː dəʊnt weər ə kəʊt, juː wɪl kætʃ ə kəʊld/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu bạn không mặc áo khoác, bạn sẽ bị cảm lạnh.",
+        "examples": [
+            "You will shiver if you go outside without a sweater.",
+            "If children play in cold rain, they will catch a fever."
+        ]
+    },
+    {
+        "sentence": "If the alarm rings, everyone must evacuate the building.",
+        "ipa": "/ɪf ði əˈlɑːm rɪŋz, ˈevriwʌn mʌst ɪˈvækjueɪt ðə ˈbɪldɪŋ/",
+        "structure": "If + present simple, must + verb",
+        "meaning": "Nếu chuông báo động reo, mọi người phải sơ tán khỏi tòa nhà.",
+        "examples": [
+            "You must leave immediately if you hear the siren.",
+            "If smoke is detected, fire alarms trigger automatically."
+        ]
+    },
+    {
+        "sentence": "If we save power, we will reduce our electricity bill.",
+        "ipa": "/ɪf wiː seɪv ˈpaʊər, wiː wɪl rɪˈdjuːs aʊər ɪˌlekˈtrɪsəti bɪl/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu chúng ta tiết kiệm điện, chúng ta sẽ giảm được hóa đơn tiền điện.",
+        "examples": [
+            "You will cut costs if you turn off unused electronics.",
+            "If we use solar energy, utility bills will drop."
+        ]
+    },
+    {
+        "sentence": "If I had a boat, I would sail around the islands.",
+        "ipa": "/ɪf aɪ hæd ə bəʊt, aɪ wʊd seɪl əˈraʊnd ði ˈaɪləndz/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu tôi có một chiếc thuyền, tôi sẽ giăng buồm đi quanh các hòn đảo.",
+        "examples": [
+            "I would explore the coastline if I owned a yacht.",
+            "If we had a kayak, we would row down the river."
+        ]
+    },
+    {
+        "sentence": "If she lived in Paris, she would visit the Louvre museum.",
+        "ipa": "/ɪf ʃiː lɪvd ɪn ˈpærɪs, ʃiː wʊd ˈvɪzɪt ðə luːvr mjuːˈziːəm/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu cô ấy sống ở Paris, cô ấy sẽ đi thăm bảo tàng Louvre.",
+        "examples": [
+            "She would admire art every weekend if she lived in France.",
+            "If I lived in Rome, I would visit the Colosseum."
+        ]
+    },
+    {
+        "sentence": "If I spoke fluently, I would apply for an international position.",
+        "ipa": "/ɪf aɪ spəʊk ˈfluːəntli, aɪ wʊd əˈplaɪ fɔːr æn ˌɪntəˈnæʃnəl pəˈzɪʃn/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu tôi nói trôi chảy, tôi sẽ ứng tuyển vào một vị trí quốc tế.",
+        "examples": [
+            "He would get global job offers if he spoke advanced English.",
+            "If she spoke three languages, she would work as an interpreter."
+        ]
+    },
+    {
+        "sentence": "If I knew how to bake, I would make a chocolate cake.",
+        "ipa": "/ɪf aɪ njuː haʊ tuː beɪk, aɪ wʊd meɪk ə ˈtʃɒklət keɪk/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu tôi biết làm bánh, tôi sẽ làm một chiếc bánh sô-cô-la.",
+        "examples": [
+            "I would bake fresh bread daily if I knew the recipe.",
+            "If she knew pastry making, she would open a bakery."
+        ]
+    },
+    {
+        "sentence": "If we owned a private garden, we would grow organic vegetables.",
+        "ipa": "/ɪf wiː əʊnd ə ˈpraɪvət ˈɡɑːdn, wiː wʊd ɡrəʊ ɔːˈɡænɪk ˈvedʒtəblz/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu chúng tôi có sân vườn riêng, chúng tôi sẽ trồng rau hữu cơ.",
+        "examples": [
+            "We would plant fruit trees if we had a large yard.",
+            "If they had space, they would cultivate herbs."
+        ]
+    },
+    {
+        "sentence": "If I had double-checked the reservation, we wouldn't have had problems.",
+        "ipa": "/ɪf aɪ hæd ˌdʌbl ˈtʃekt ðə ˌrezəˈveɪʃn, wiː ˈwʊdnt hæv hæd ˈprɒbləmz/",
+        "structure": "If + past perfect, wouldn't have + past participle",
+        "meaning": "Nếu tôi kiểm tra lại việc đặt chỗ, chúng ta đã không gặp sự cố.",
+        "examples": [
+            "We wouldn't have lost our table if I had confirmed the booking.",
+            "If he had verified the flight date, he wouldn't have missed it."
+        ]
+    },
+    {
+        "sentence": "If you had brought an umbrella, you wouldn't have gotten soaked.",
+        "ipa": "/ɪf juː hæd brɔːt æn ʌmˈbrelə, juː ˈwʊdnt hæv ˈɡɒtn səʊkt/",
+        "structure": "If + past perfect, wouldn't have + past participle",
+        "meaning": "Nếu bạn mang theo ô, bạn đã không bị ướt sũng.",
+        "examples": [
+            "I wouldn't have gotten wet if I had worn my raincoat.",
+            "If she had carried a raincoat, her clothes wouldn't have been drenched."
+        ]
+    },
+    {
+        "sentence": "If he had set an alarm, he wouldn't have woken up late.",
+        "ipa": "/ɪf hiː hæd set æn əˈlɑːm, hiː ˈwʊdnt hæv ˈwəʊkən ʌp leɪt/",
+        "structure": "If + past perfect, wouldn't have + past participle",
+        "meaning": "Nếu anh ấy đặt báo thức, anh ấy đã không thức dậy muộn.",
+        "examples": [
+            "He wouldn't have missed his morning meeting if his alarm had rung.",
+            "If I had set two alarms, I wouldn't have slept through the exam."
+        ]
+    },
+    {
+        "sentence": "If they had offered a lower price, I would have bought the house.",
+        "ipa": "/ɪf ðeɪ hæd ˈɒfərd ə ˈləʊər praɪs, aɪ wʊd hæv bɔːt ðə haʊs/",
+        "structure": "If + past perfect, would have + past participle",
+        "meaning": "Nếu họ đưa ra mức giá thấp hơn, tôi đã mua ngôi nhà đó rồi.",
+        "examples": [
+            "She would have purchased the property if the deal had been reasonable.",
+            "If the seller had negotiated, we would have reached an agreement."
+        ]
+    },
+    {
+        "sentence": "If I had practiced speaking more, I would have passed the interview.",
+        "ipa": "/ɪf aɪ hæd ˈpræktɪst ˈspiːkɪŋ mɔːr, aɪ wʊd hæv pɑːst ði ˈɪntəvjuː/",
+        "structure": "If + past perfect, would have + past participle",
+        "meaning": "Nếu tôi luyện nói nhiều hơn, tôi đã vượt qua buổi phỏng vấn rồi.",
+        "examples": [
+            "He would have impressed the recruiter if he had prepared his answers.",
+            "If she had practiced her presentation, she would have succeeded."
+        ]
+    },
+    {
+        "sentence": "If you leave ice in the sun, it turns into water.",
+        "ipa": "/ɪf juː liːv aɪs ɪn ðə sʌn, ɪt tɜːnz ˈɪntə ˈwɔːtər/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn để đá ngoài trời nắng, nó sẽ chuyển thành nước.",
+        "examples": [
+            "Ice cubes melt fast if exposed to sunlight.",
+            "If you leave frozen food out, it thaws."
+        ]
+    },
+    {
+        "sentence": "If people exercise daily, their health improves.",
+        "ipa": "/ɪf ˈpiːpl ˈeksəsaɪz ˈdeɪli, ðeər helθ ɪmˈpruːvz/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu mọi người tập thể dục hàng ngày, sức khỏe của họ sẽ cải thiện.",
+        "examples": [
+            "Heart health improves when people maintain physical activity.",
+            "If you walk 10,000 steps every day, your stamina grows."
+        ]
+    },
+    {
+        "sentence": "If you press the spacebar, the video pauses.",
+        "ipa": "/ɪf juː pres ðə ˈspeɪsbɑːr, ðə ˈvɪdiəʊ ˈpɔːzɪz/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn nhấn phím cách, video sẽ tạm dừng.",
+        "examples": [
+            "The movie stops if you hit the pause button.",
+            "If you click the screen, playback resumes."
+        ]
+    },
+    {
+        "sentence": "If you turn off the light, the room becomes dark.",
+        "ipa": "/ɪf juː tɜːn ɒf ðə laɪt, ðə ruːm bɪˈkʌmz dɑːk/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn tắt đèn, phòng sẽ trở nên tối.",
+        "examples": [
+            "The hall goes pitch black if power fails.",
+            "If you close the curtains, less light enters."
+        ]
+    },
+    {
+        "sentence": "If you add fuel to fire, it burns brighter.",
+        "ipa": "/ɪf juː æd ˈfjuːəl tuː ˈfaɪər, ɪt bɜːnz ˈbraɪtər/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn thêm nhiên liệu vào lửa, nó sẽ cháy sáng hơn.",
+        "examples": [
+            "Flames grow bigger if wood is added.",
+            "If oxygen is cut off, fire dies out."
+        ]
+    },
+    {
+        "sentence": "If you study Spanish hard, you will learn it quickly.",
+        "ipa": "/ɪf juː ˈstʌdi ˈspænɪʃ hɑːd, juː wɪl lɜːn ɪt ˈkwɪkli/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu bạn học tiếng Tây Ban Nha chăm chỉ, bạn sẽ học nhanh thôi.",
+        "examples": [
+            "You will speak confidently if you converse with native speakers.",
+            "If she practices grammar daily, her writing will improve."
+        ]
+    },
+    {
+        "sentence": "If we leave at 7 AM, we will avoid traffic jams.",
+        "ipa": "/ɪf wiː liːv æt ˈsevən eɪ em, wiː wɪl əˈvɔɪd ˈtræfɪk dʒæmz/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu chúng ta xuất phát lúc 7 giờ sáng, chúng ta sẽ tránh được tắc đường.",
+        "examples": [
+            "You will beat the morning rush hour if you leave early.",
+            "If they commute by train, they will save time."
+        ]
+    },
+    {
+        "sentence": "If he calls me back, I will schedule the meeting.",
+        "ipa": "/ɪf hiː kɔːlz miː bæk, aɪ wɪl ˈʃedjuːl ðə ˈmiːtɪŋ/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu anh ấy gọi lại cho tôi, tôi sẽ lên lịch cuộc họp.",
+        "examples": [
+            "I will confirm the appointment if she responds.",
+            "If the client approves, we will finalize the contract."
+        ]
+    },
+    {
+        "sentence": "If you don't wear sunscreen, you will burn your skin.",
+        "ipa": "/ɪf juː dəʊnt weər ˈsʌnskriːn, juː wɪl bɜːn jɔːr skɪn/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu bạn không bôi kem chống nắng, da bạn sẽ bị cháy nắng.",
+        "examples": [
+            "Your skin will get sunburnt if you lie on the beach all day.",
+            "If children play outdoors without protection, their skin burns."
+        ]
+    },
+    {
+        "sentence": "If they win this game, they will advance to the final match.",
+        "ipa": "/ɪf ðeɪ wɪn ðɪs ɡeɪm, ðeɪ wɪl ədˈvɑːns tuː ðə ˈfaɪnl mætʃ/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu họ thắng trận đấu này, họ sẽ lọt vào trận chung kết.",
+        "examples": [
+            "The team will secure the trophy if they win tonight.",
+            "If our team loses, we will be eliminated from the tournament."
+        ]
+    },
+    {
+        "sentence": "If I had a telescope, I would observe stars every night.",
+        "ipa": "/ɪf aɪ hæd ə ˈtelɪskəʊp, aɪ wʊd əbˈzɜːv stɑːz ˈevri naɪt/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu tôi có kính thiên văn, tôi sẽ ngắm các vì sao mỗi đêm.",
+        "examples": [
+            "I would study astronomy if I possessed high-tech telescopes.",
+            "If we had clear skies, we would watch meteor showers."
+        ]
+    },
+    {
+        "sentence": "If I were rich, I would travel to every country in the world.",
+        "ipa": "/ɪf aɪ wɜːr rɪtʃ, aɪ wʊd ˈtrævl tuː ˈevri ˈkʌntri ɪn ðə wɜːld/",
+        "structure": "If + past simple (were), would + verb",
+        "meaning": "Nếu tôi giàu có, tôi sẽ đi du lịch mọi quốc gia trên thế giới.",
+        "examples": [
+            "I would buy a luxury yacht if I were wealthy.",
+            "If she were rich, she would fund scientific research."
+        ]
+    },
+    {
+        "sentence": "If he knew how to drive, he would rent a car for the trip.",
+        "ipa": "/ɪf hiː njuː haʊ tuː draɪv, hiː wʊd rent ə kɑːr fɔːr ðə trɪp/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu anh ấy biết lái xe, anh ấy sẽ thuê ô tô cho chuyến đi.",
+        "examples": [
+            "He would take a road trip if he had a driver's license.",
+            "If I could drive a motorcycle, I would ride through the mountains."
+        ]
+    },
+    {
+        "sentence": "If we had a bigger house, we would adopt two dogs.",
+        "ipa": "/ɪf wiː hæd ə ˈbɪɡər haʊs, wiː wʊd əˈdɒpt tuː dɒɡz/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu chúng tôi có nhà rộng hơn, chúng tôi sẽ nhận nuôi hai chú chó.",
+        "examples": [
+            "We would keep pets if our landlord allowed animals.",
+            "If they had a spacious lawn, they would adopt a rescue dog."
+        ]
+    },
+    {
+        "sentence": "If I didn't have to work tomorrow, I would stay up all night.",
+        "ipa": "/ɪf aɪ ˈdɪdnt hæv tuː wɜːk təˈmɒrəʊ, aɪ wʊd steɪ ʌp ɔːl naɪt/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu ngày mai tôi không phải đi làm, tôi sẽ thức suốt đêm.",
+        "examples": [
+            "I would watch movies till dawn if I had a day off tomorrow.",
+            "If he didn't have early classes, he would play games all night."
+        ]
+    },
+    {
+        "sentence": "If I had bought that ticket, I would have won a million dollars.",
+        "ipa": "/ɪf aɪ hæd bɔːt ðæt ˈtɪkɪt, aɪ wʊd hæv wʌn ə ˈmɪljən ˈdɒləz/",
+        "structure": "If + past perfect, would have + past participle",
+        "meaning": "Nếu tôi mua tấm vé đó, tôi đã thắng một triệu đô la rồi.",
+        "examples": [
+            "I would have won the jackpot if I had picked the right numbers.",
+            "If she had played the lottery, she would have hit the grand prize."
+        ]
+    },
+    {
+        "sentence": "If you had warned me, I would not have made that mistake.",
+        "ipa": "/ɪf juː hæd wɔːnd miː, aɪ wʊd nɒt hæv meɪd ðæt mɪsˈteɪk/",
+        "structure": "If + past perfect, would not have + past participle",
+        "meaning": "Nếu bạn cảnh báo tôi, tôi đã không mắc phải sai lầm đó.",
+        "examples": [
+            "I would not have made errors if you had given me instructions.",
+            "If he had cautioned us, we would have avoided the trap."
+        ]
+    },
+    {
+        "sentence": "If she had locked her bike, it would not have been stolen.",
+        "ipa": "/ɪf ʃiː hæd lɒkt hɜːr baɪk, ɪt wʊd nɒt hæv biːn ˈstəʊlən/",
+        "structure": "If + past perfect, would not have + past participle",
+        "meaning": "Nếu cô ấy khóa xe đạp, chiếc xe đã không bị trộm mất.",
+        "examples": [
+            "The car wouldn't have been stolen if he had parked in a secure garage.",
+            "If they had locked the gate, no intruder would have entered."
+        ]
+    },
+    {
+        "sentence": "If we had caught the earlier train, we would have arrived on time.",
+        "ipa": "/ɪf wiː hæd kɔːt ði ˈɜːliər treɪn, wiː wʊd hæv əˈraɪvd ɒn taɪm/",
+        "structure": "If + past perfect, would have + past participle",
+        "meaning": "Nếu chúng ta bắt chuyến tàu sớm hơn, chúng ta đã đến đúng giờ.",
+        "examples": [
+            "We would have made the opening speech if we had arrived earlier.",
+            "If she had caught the 8 AM bus, she would have been punctual."
+        ]
+    },
+    {
+        "sentence": "If I had studied medicine, I would have become a surgeon.",
+        "ipa": "/ɪf aɪ hæd ˈstʌdid ˈmedsn, aɪ wʊd hæv bɪˈkʌm ə ˈsɜːdʒən/",
+        "structure": "If + past perfect, would have + past participle",
+        "meaning": "Nếu tôi học ngành y, tôi đã trở thành một bác sĩ phẫu thuật rồi.",
+        "examples": [
+            "He would have become an engineer if he had studied technology.",
+            "If she had gone to law school, she would have become a lawyer."
+        ]
+    },
+    {
+        "sentence": "If you drop a stone into water, it sinks.",
+        "ipa": "/ɪf juː drɒp ə stəʊn ˈɪntə ˈwɔːtər, ɪt sɪŋks/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn thả một hòn đá vào nước, nó sẽ chìm.",
+        "examples": [
+            "Heavy metals sink if thrown into deep water.",
+            "If an object is dense, it sinks immediately."
+        ]
+    },
+    {
+        "sentence": "If wood is placed in water, it floats.",
+        "ipa": "/ɪf wʊd ɪz pleɪst ɪn ˈwɔːtər, ɪt fləʊts/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu thả gỗ vào nước, nó sẽ nổi.",
+        "examples": [
+            "Plastic bottles float on water because of low density.",
+            "If oil is poured on water, it stays on the surface."
+        ]
+    },
+    {
+        "sentence": "If you double six, you get twelve.",
+        "ipa": "/ɪf juː ˈdʌbl sɪks, juː ɡet twelv/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn nhân đôi số sáu, bạn được mười hai.",
+        "examples": [
+            "If you multiply five by four, you get twenty.",
+            "If you subtract three from ten, you get seven."
+        ]
+    },
+    {
+        "sentence": "If people eat too much salt, their blood pressure rises.",
+        "ipa": "/ɪf ˈpiːpl iːt tuː mʌtʃ sɔːlt, ðeər blʌd ˈpreʃər raɪzɪz/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu con người ăn quá nhiều muối, huyết áp của họ sẽ tăng.",
+        "examples": [
+            "Blood pressure increases if sodium intake is excessive.",
+            "If you eat high-sodium foods, you feel thirsty."
+        ]
+    },
+    {
+        "sentence": "If you flip a coin, it lands on heads or tails.",
+        "ipa": "/ɪf juː flɪp ə kɔɪn, ɪt lændz ɒn hedz ɔː teɪlz/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn tung một đồng xu, nó sẽ rơi vào mặt ngửa hoặc mặt sấp.",
+        "examples": [
+            "A coin lands on one side when tossed.",
+            "If you roll a die, you get a number between one and six."
+        ]
+    },
+    {
+        "sentence": "If you don't charge your phone, the battery dies.",
+        "ipa": "/ɪf juː dəʊnt tʃɑːdʒ jɔːr fəʊn, ðə ˈbætəri daɪz/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn không sạc điện thoại, pin sẽ cạn.",
+        "examples": [
+            "The device turns off if the battery reaches zero percent.",
+            "If you leave apps running, your phone drains quickly."
+        ]
+    },
+    {
+        "sentence": "If I pass my driver's test, my father will lend me his car.",
+        "ipa": "/ɪf aɪ pɑːs maɪ ˈdraɪvəz test, maɪ ˈfɑːðər wɪl lend miː hɪz kɑːr/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu tôi thi đỗ bằng lái, bố tôi sẽ cho tôi mượn ô tô của ông.",
+        "examples": [
+            "My parents will buy me a car if I pass my exams.",
+            "If she gets her license, she will drive to university."
+        ]
+    },
+    {
+        "sentence": "If we order food now, it will arrive in 30 minutes.",
+        "ipa": "/ɪf wiː ˈɔːdər fuːd naʊ, ɪt wɪl əˈraɪv ɪn ˈθɜːti ˈmɪnɪts/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu chúng ta đặt đồ ăn bây giờ, nó sẽ đến trong vòng 30 phút.",
+        "examples": [
+            "The pizza will arrive quickly if we order online.",
+            "If they dispatch the courier now, we will eat soon."
+        ]
+    },
+    {
+        "sentence": "If you speak slowly, everyone will understand you clearly.",
+        "ipa": "/ɪf juː spiːk ˈsləʊli, ˈevriwʌn wɪl ˌʌndəˈstænd juː ˈklɪəli/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu bạn nói chậm rãi, mọi người sẽ hiểu bạn rõ ràng.",
+        "examples": [
+            "Listeners will follow your speech if you speak distinctly.",
+            "If she enunciates properly, audience members will comprehend."
+        ]
+    },
+    {
+        "sentence": "If the sun shines, we will dry our clothes outside.",
+        "ipa": "/ɪf ðə sʌn ʃaɪnz, wiː wɪl draɪ aʊər kləʊðz ˌaʊtˈsaɪd/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu trời nắng, chúng tôi sẽ phơi quần áo ngoài trời.",
+        "examples": [
+            "Laundry dries quickly if the weather is hot.",
+            "If sunlight is strong, clothes will dry in two hours."
+        ]
+    },
+    {
+        "sentence": "If I knew his address, I would send him an invitation.",
+        "ipa": "/ɪf aɪ njuː hɪz əˈdres, aɪ wʊd send hɪm æn ˌɪnvɪˈteɪʃn/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu tôi biết địa chỉ của anh ấy, tôi sẽ gửi cho anh ấy một lời mời.",
+        "examples": [
+            "I would post a letter if I had his mailing address.",
+            "If she knew where he lived, she would visit him."
+        ]
+    },
+    {
+        "sentence": "If I spoke French, I would work in Paris as a tour guide.",
+        "ipa": "/ɪf aɪ spəʊk frentʃ, aɪ wʊd wɜːk ɪn ˈpærɪs æz ə tʊər ɡaɪd/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu tôi nói được tiếng Pháp, tôi sẽ làm hướng dẫn viên du lịch ở Paris.",
+        "examples": [
+            "He would guide tourists if he knew multiple languages.",
+            "If I were fluent in French, I would apply for a job in Lyon."
+        ]
+    },
+    {
+        "sentence": "If we had a computer, we could complete the project faster.",
+        "ipa": "/ɪf wiː hæd ə kəmˈpjuːtər, wiː kʊd kəmˈpliːt ðə ˈprɒdʒekt ˈfɑːstər/",
+        "structure": "If + past simple, could + verb",
+        "meaning": "Nếu chúng tôi có máy tính, chúng tôi đã có thể hoàn thành dự án nhanh hơn.",
+        "examples": [
+            "We could finish the report today if we had internet access.",
+            "If she owned a laptop, she would work from home."
+        ]
+    },
+    {
+        "sentence": "If I lived near the mountains, I would go skiing every winter.",
+        "ipa": "/ɪf aɪ lɪvd nɪər ðə ˈmaʊntɪnz, aɪ wʊd ɡəʊ ˈskiːɪŋ ˈevri ˈwɪntər/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu tôi sống gần núi, tôi sẽ đi trượt tuyết vào mỗi mùa đông.",
+        "examples": [
+            "I would go snowboarding every week if I lived in the Alps.",
+            "If they lived near a ski resort, they would practice daily."
+        ]
+    },
+    {
+        "sentence": "If she were older, she could get a driver's license.",
+        "ipa": "/ɪf ʃiː wɜːr ˈəʊldər, ʃiː kʊd ɡet ə ˈdraɪvəz ˈlaɪsns/",
+        "structure": "If + past simple (were), could + verb",
+        "meaning": "Nếu cô ấy lớn tuổi hơn, cô ấy đã có thể lấy bằng lái xe.",
+        "examples": [
+            "He could enter the venue if he were eighteen.",
+            "If teenagers were older, they could vote in elections."
+        ]
+    },
+    {
+        "sentence": "If I had practiced the piano, I would have played at the concert.",
+        "ipa": "/ɪf aɪ hæd ˈpræktɪst ðə piˈænəʊ, aɪ wʊd hæv pleɪd æt ðə ˈkɒnsət/",
+        "structure": "If + past perfect, would have + past participle",
+        "meaning": "Nếu tôi luyện tập đàn piano, tôi đã biểu diễn ở buổi hòa nhạc rồi.",
+        "examples": [
+            "She would have performed a solo if she had rehearsed.",
+            "If he had mastered the piece, he would have played on stage."
+        ]
+    },
+    {
+        "sentence": "If you had watered the flowers, they wouldn't have died.",
+        "ipa": "/ɪf juː hæd ˈwɔːtərd ðə ˈflaʊəz, ðeɪ ˈwʊdnt hæv daɪd/",
+        "structure": "If + past perfect, wouldn't have + past participle",
+        "meaning": "Nếu bạn tưới hoa, chúng đã không bị chết rồi.",
+        "examples": [
+            "The plants wouldn't have withered if you had given them water.",
+            "If she had taken care of the garden, the flowers would have bloomed."
+        ]
+    },
+    {
+        "sentence": "If we had brought a coat, we wouldn't have felt cold.",
+        "ipa": "/ɪf wiː hæd brɔːt ə kəʊt, wiː ˈwʊdnt hæv felt kəʊld/",
+        "structure": "If + past perfect, wouldn't have + past participle",
+        "meaning": "Nếu chúng ta mang theo áo khoác, chúng ta đã không cảm thấy lạnh.",
+        "examples": [
+            "I wouldn't have shivered if I had packed a jacket.",
+            "If they had worn scarves, they wouldn't have caught a chill."
+        ]
+    },
+    {
+        "sentence": "If he had checked the schedule, he wouldn't have missed the meeting.",
+        "ipa": "/ɪf hiː hæd tʃekt ðə ˈʃedjuːl, hiː ˈwʊdnt hæv mɪst ðə ˈmiːtɪŋ/",
+        "structure": "If + past perfect, wouldn't have + past participle",
+        "meaning": "Nếu anh ấy kiểm tra lịch trình, anh ấy đã không lỡ cuộc họp.",
+        "examples": [
+            "He wouldn't have arrived late if he had read his calendar.",
+            "If she had noted the appointment time, she would have come on time."
+        ]
+    },
+    {
+        "sentence": "If they had built a bridge, travel time would have been reduced.",
+        "ipa": "/ɪf ðeɪ hæd bɪlt ə brɪdʒ, ˈtrævl taɪm wʊd hæv biːn rɪˈdjuːst/",
+        "structure": "If + past perfect, would have + past participle",
+        "meaning": "Nếu họ xây một cây cầu, thời gian di chuyển đã được rút ngắn.",
+        "examples": [
+            "Commute time would have decreased if the tunnel had opened earlier.",
+            "If authorities had upgraded the road, transit would have been faster."
+        ]
+    },
+    {
+        "sentence": "If you push a swing, it moves forward.",
+        "ipa": "/ɪf juː pʊʃ ə swɪŋ, ɪt muːvz ˈfɔːwəd/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn đẩy một chiếc xích đu, nó sẽ di chuyển về phía trước.",
+        "examples": [
+            "A pendulum swings back and forth if you give it a push.",
+            "If you release a stretched rubber band, it snaps back."
+        ]
+    },
+    {
+        "sentence": "If you mix blue and yellow, you get green.",
+        "ipa": "/ɪf juː mɪks bluː ænd ˈjeləʊ, juː ɡet ɡriːn/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn trộn màu xanh dương và màu vàng, bạn sẽ có màu xanh lá cây.",
+        "examples": [
+            "If you combine yellow and red, you obtain orange.",
+            "Mixing primary pigments creates secondary shades."
+        ]
+    },
+    {
+        "sentence": "If a person works late every day, fatigue accumulates.",
+        "ipa": "/ɪf ə ˈpɜːsn wɜːks leɪt ˈevri deɪ, fəˈtiːɡ əˈkjuːmjəleɪts/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu một người làm việc muộn mỗi ngày, sự mệt mỏi sẽ tích tụ.",
+        "examples": [
+            "Exhaustion sets in if rest is neglected.",
+            "If you work without breaks, productivity drops."
+        ]
+    },
+    {
+        "sentence": "If you leave chocolate in a hot car, it melts.",
+        "ipa": "/ɪf juː liːv ˈtʃɒklət ɪn ə hɒt kɑːr, ɪt melts/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn để sô-cô-la trong một chiếc ô tô nóng, nó sẽ tan chảy.",
+        "examples": [
+            "Candy turns soft if kept in high temperatures.",
+            "If ice cream stays out of the freezer, it turns liquid."
+        ]
+    },
+    {
+        "sentence": "If water drops below 0 degrees Celsius, it freezes.",
+        "ipa": "/ɪf ˈwɔːtər drɒps bɪˈləʊ ˈzɪərəʊ dɪˈɡriːz ˈselsius, ɪt friːzɪz/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu nước giảm xuống dưới 0 độ C, nó sẽ đóng băng.",
+        "examples": [
+            "Water solidifies if cooled down to freezing point.",
+            "If moisture cools down drastically, frost forms."
+        ]
+    },
+    {
+        "sentence": "If you practice piano every day, your skills will improve.",
+        "ipa": "/ɪf juː ˈpræktɪs piˈænəʊ ˈevri deɪ, jɔːr skɪlz wɪl ɪmˈpruːv/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu bạn luyện tập piano mỗi ngày, kỹ năng của bạn sẽ tiến bộ.",
+        "examples": [
+            "You will play songs effortlessly if you practice consistently.",
+            "If she studies technique, her rhythm will become precise."
+        ]
+    },
+    {
+        "sentence": "If he finishes his assignment early, he will join us for dinner.",
+        "ipa": "/ɪf hiː ˈfɪnɪʃɪz hɪz əˈsaɪnmənt ˈɜːli, hiː wɪl dʒɔɪn ʌs fɔːr ˈdɪnər/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu anh ấy hoàn thành bài tập sớm, anh ấy sẽ tham gia ăn tối cùng chúng ta.",
+        "examples": [
+            "He will meet us at the restaurant if his meeting ends on time.",
+            "If she completes her duties, she will come along."
+        ]
+    },
+    {
+        "sentence": "If we leave early, we will avoid the heavy evening rush.",
+        "ipa": "/ɪf wiː liːv ˈɜːli, wiː wɪl əˈvɔɪd ðə ˈhevi ˈiːvnɪŋ rʌʃ/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu chúng ta rời đi sớm, chúng ta sẽ tránh được giờ cao điểm buổi tối.",
+        "examples": [
+            "We will reach home early if we depart before 5 PM.",
+            "If you avoid peak hours, commuting is much faster."
+        ]
+    },
+    {
+        "sentence": "If the price drops, many customers will buy this product.",
+        "ipa": "/ɪf ðə praɪs drɒps, ˈmeni ˈkʌstəməz wɪl baɪ ðɪs ˈprɒdʌkt/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu giá giảm, nhiều khách hàng sẽ mua sản phẩm này.",
+        "examples": [
+            "Sales will increase if the store offers discounts.",
+            "If the item goes on clearance, buyers will purchase it quickly."
+        ]
+    },
+    {
+        "sentence": "If she doesn't set an alarm, she will oversleep tomorrow.",
+        "ipa": "/ɪf ʃiː dʌznæt set æn əˈlɑːm, ʃiː wɪl ˌəʊvəˈsliːp təˈmɒrəʊ/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu cô ấy không đặt báo thức, cô ấy sẽ ngủ quên vào ngày mai.",
+        "examples": [
+            "You will miss your morning appointment if you don't wake up early.",
+            "If he forgets to set his timer, he will be late."
+        ]
+    },
+    {
+        "sentence": "If I had a motorcycle, I would ride to work every morning.",
+        "ipa": "/ɪf aɪ hæd ə ˈməʊtəˌsaɪkl, aɪ wʊd raɪd tuː wɜːk ˈevri ˈmɔːnɪŋ/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu tôi có xe máy, tôi sẽ lái xe đi làm mỗi buổi sáng.",
+        "examples": [
+            "I would beat traffic congestion if I rode a motorbike.",
+            "If he owned a scooter, he would commute effortlessly."
+        ]
+    },
+    {
+        "sentence": "If she knew your phone number, she would call you back.",
+        "ipa": "/ɪf ʃiː njuː jɔːr fəʊn ˈnʌmbər, ʃiː wʊd kɔːl juː bæk/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu cô ấy biết số điện thoại của bạn, cô ấy sẽ gọi lại cho bạn.",
+        "examples": [
+            "She would contact you immediately if she had your contact details.",
+            "If I had her digit, I would send a text message."
+        ]
+    },
+    {
+        "sentence": "If we owned a farm, we would raise horses and cows.",
+        "ipa": "/ɪf wiː əʊnd ə fɑːm, wiː wʊd reɪz ˈhɔːsɪz ænd kaʊz/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu chúng tôi sở hữu một trang trại, chúng tôi sẽ nuôi ngựa và bò.",
+        "examples": [
+            "We would grow fresh fruits if we lived on a farm.",
+            "If they had countryside land, they would build a barn."
+        ]
+    },
+    {
+        "sentence": "If I were in your place, I would take a short vacation.",
+        "ipa": "/ɪf aɪ wɜːr ɪn jɔːr pleɪs, aɪ wʊd teɪk ə ʃɔːt vəˈkeɪʃn/",
+        "structure": "If + past simple (were), would + verb",
+        "meaning": "Nếu tôi ở vị trí của bạn, tôi sẽ đi nghỉ một chuyến ngắn ngày.",
+        "examples": [
+            "I would rest for a few days if I were as stressed as you.",
+            "If he were in your situation, he would consult an expert."
+        ]
+    },
+    {
+        "sentence": "If I knew how to code, I would create my own mobile app.",
+        "ipa": "/ɪf aɪ njuː haʊ tuː kəʊd, aɪ wʊd kriːˈeɪt maɪ əʊn ˈməʊbaɪl æp/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu tôi biết lập trình, tôi sẽ tự tạo ứng dụng di động cho riêng mình.",
+        "examples": [
+            "I would build a website if I understood programming.",
+            "If she knew software engineering, she would work for tech firms."
+        ]
+    },
+    {
+        "sentence": "If I had saved the file, I wouldn't have lost my data.",
+        "ipa": "/ɪf aɪ hæd seɪvd ðə faɪl, aɪ ˈwʊdnt hæv lɒst maɪ ˈdeɪtə/",
+        "structure": "If + past perfect, wouldn't have + past participle",
+        "meaning": "Nếu tôi đã lưu tệp, tôi đã không bị mất dữ liệu của mình.",
+        "examples": [
+            "I wouldn't have lost my work if the computer hadn't crashed.",
+            "If she had backed up her documents, her files would be safe."
+        ]
+    },
+    {
+        "sentence": "If you had double-checked the address, you wouldn't have gotten lost.",
+        "ipa": "/ɪf juː hæd ˌdʌbl ˈtʃekt ði əˈdres, juː ˈwʊdnt hæv ˈɡɒtn lɒst/",
+        "structure": "If + past perfect, wouldn't have + past participle",
+        "meaning": "Nếu bạn kiểm tra lại địa chỉ, bạn đã không bị lạc.",
+        "examples": [
+            "You wouldn't have taken the wrong turn if you had used GPS navigation.",
+            "If he had verified the street name, he would have found the venue."
+        ]
+    },
+    {
+        "sentence": "If they had arrived earlier, they would have met the chief guest.",
+        "ipa": "/ɪf ðeɪ hæd əˈraɪvd ˈɜːliər, ðeɪ wʊd hæv met ðə tʃiːf ɡest/",
+        "structure": "If + past perfect, would have + past participle",
+        "meaning": "Nếu họ đến sớm hơn, họ đã gặp được vị khách mời danh dự rồi.",
+        "examples": [
+            "We would have greeted the speaker if we hadn't come late.",
+            "If she had been punctual, she would have secured a front-row seat."
+        ]
+    },
+    {
+        "sentence": "If I had bought insurance, the repair cost would have been covered.",
+        "ipa": "/ɪf aɪ hæd bɔːt ɪnˈʃʊərəns, ðə rɪˈpeər kɒst wʊd hæv biːn ˈkʌvərd/",
+        "structure": "If + past perfect, would have + past participle",
+        "meaning": "Nếu tôi đã mua bảo hiểm, chi phí sửa chữa đã được chi trả rồi.",
+        "examples": [
+            "The damage would have been covered if you had insured your car.",
+            "If he had purchased travel insurance, his lost baggage would be compensated."
+        ]
+    },
+    {
+        "sentence": "If she had taken the train, she would have avoided the traffic delay.",
+        "ipa": "/ɪf ʃiː hæd ˈteɪkən ðə treɪn, ʃiː wʊd hæv əˈvɔɪdɪd ðə ˈtræfɪk dɪˈleɪ/",
+        "structure": "If + past perfect, would have + past participle",
+        "meaning": "Nếu cô ấy đi tàu hỏa, cô ấy đã tránh được việc bị kẹt xe rồi.",
+        "examples": [
+            "She would have reached the venue sooner if she had taken the subway.",
+            "If we had chosen the railway, we wouldn't have been stuck on the highway."
+        ]
+    },
+    {
+        "sentence": "If you mix acid and base, a reaction occurs.",
+        "ipa": "/ɪf juː mɪks ˈæsɪd ænd beɪs, ə riˈækʃn əˈkɜːz/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn trộn axit và bazơ, một phản ứng hóa học sẽ xảy ra.",
+        "examples": [
+            "Neutralization occurs if acids and bases react.",
+            "If you combine vinegar and baking soda, gas bubbles release."
+        ]
+    },
+    {
+        "sentence": "If you plug in the appliance, the indicator lights up.",
+        "ipa": "/ɪf juː plʌɡ ɪn ði əˈplaɪəns, ði ˈɪndɪkeɪtər laɪts ʌp/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn cắm điện thiết bị, đèn chỉ báo sẽ sáng lên.",
+        "examples": [
+            "The LED turns green if power is connected.",
+            "If you switch on the device, current flows."
+        ]
+    },
+    {
+        "sentence": "If you step on the gas pedal, the car accelerates.",
+        "ipa": "/ɪf juː step ɒn ðə ɡæs ˈpedl, ðə kɑːr əkˈseləreɪts/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn nhấn bàn đạp ga, ô tô sẽ tăng tốc.",
+        "examples": [
+            "Vehicle speed increases if you press the accelerator.",
+            "If you push the brake pedal, the vehicle stops."
+        ]
+    },
+    {
+        "sentence": "If you boil water, steam rises.",
+        "ipa": "/ɪf juː bɔɪl ˈwɔːtər, stiːm raɪzɪz/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn đun sôi nước, hơi nước sẽ bốc lên.",
+        "examples": [
+            "Vapor rises when water reaches high heat.",
+            "If you cover a boiling pot, condensation forms on the lid."
+        ]
+    },
+    {
+        "sentence": "If you leave fruit exposed, flies gather around it.",
+        "ipa": "/ɪf juː liːv fruːt ɪkˈspəʊzd, flaɪz ˈɡæðər əˈraʊnd ɪt/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn để trái cây hở ra, ruồi sẽ kéo đến xung quanh.",
+        "examples": [
+            "Insects appear if sweet food is left uncovered.",
+            "If you leave food scraps open, pests accumulate."
+        ]
+    },
+    {
+        "sentence": "If you study consistently, you will master English in a year.",
+        "ipa": "/ɪf juː ˈstʌdi kənˈsɪstəntli, juː wɪl ˈmɑːstər ˈɪŋɡlɪʃ ɪn ə jɪər/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu bạn học tập kiên trì, bạn sẽ thành thạo tiếng Anh trong một năm.",
+        "examples": [
+            "Your language skill will flourish if you practice every day.",
+            "If she devotes an hour daily, her fluency will grow fast."
+        ]
+    },
+    {
+        "sentence": "If the weather remains bad, the flight will be canceled.",
+        "ipa": "/ɪf ðə ˈweðər rɪˈmeɪnz bæd, ðə flaɪt wɪl biː ˈkænsəld/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu thời tiết tiếp tục xấu, chuyến bay sẽ bị hủy.",
+        "examples": [
+            "Airlines will cancel flights if heavy fog persists.",
+            "If storm conditions worsen, airport operations will halt."
+        ]
+    },
+    {
+        "sentence": "If you eat healthy meals, you will have more vitality.",
+        "ipa": "/ɪf juː iːt ˈhelθi miːlz, juː wɪl hæv mɔːr vaɪˈtæləti/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu bạn ăn các bữa ăn lành mạnh, bạn sẽ có nhiều sức sống hơn.",
+        "examples": [
+            "You will feel energetic if you eat vegetables and fruits.",
+            "If he cuts down junk food, his physical health will improve."
+        ]
+    },
+    {
+        "sentence": "If you save money now, you will buy a house sooner.",
+        "ipa": "/ɪf juː seɪv ˈmʌni naʊ, juː wɪl baɪ ə haʊs ˈsuːnər/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu bạn tiết kiệm tiền ngay bây giờ, bạn sẽ mua được nhà sớm hơn.",
+        "examples": [
+            "Saving monthly income will allow you to afford property.",
+            "If she manages her budget well, she will purchase an apartment."
+        ]
+    },
+    {
+        "sentence": "If we call early, we will reserve a table by the window.",
+        "ipa": "/ɪf wiː kɔːl ˈɜːli, wiː wɪl rɪˈzɜːv ə ˈteɪbl baɪ ðə ˈwɪndəʊ/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu chúng ta gọi điện sớm, chúng ta sẽ đặt được bàn cạnh cửa sổ.",
+        "examples": [
+            "You will secure prime seating if you book in advance.",
+            "If they phone ahead, they will get a private dining room."
+        ]
+    },
+    {
+        "sentence": "If I spoke fluently, I would move to Canada next month.",
+        "ipa": "/ɪf aɪ spəʊk ˈfluːəntli, aɪ wʊd muːv tuː ˈkænədə nekst mʌnθ/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu tôi nói trôi chảy, tôi sẽ chuyển sang Canada vào tháng tới.",
+        "examples": [
+            "I would migrate overseas if I had no family ties.",
+            "If she spoke flawless English, she would relocate abroad."
+        ]
+    },
+    {
+        "sentence": "If I owned a boat, I would travel down the Amazon river.",
+        "ipa": "/ɪf aɪ əʊnd ə bəʊt, aɪ wʊd ˈtrævl daʊn ðə ˈæməzən ˈrɪvər/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu tôi có một con thuyền, tôi sẽ du ngoạn dọc sông Amazon.",
+        "examples": [
+            "I would sail across oceans if I had a sturdy vessel.",
+            "If we owned a ship, we would explore coastal waters."
+        ]
+    },
+    {
+        "sentence": "If I were a pilot, I would fly commercial airplanes globally.",
+        "ipa": "/ɪf aɪ wɜːr ə ˈpaɪlət, aɪ wʊd flaɪ kəˈmɜːʃl ˈeəpleɪnz ˈɡləʊbəli/",
+        "structure": "If + past simple (were), would + verb",
+        "meaning": "Nếu tôi là phi công, tôi sẽ lái máy bay thương mại khắp thế giới.",
+        "examples": [
+            "I would travel continuously if I worked as an aviator.",
+            "If he were an airline pilot, he would visit major foreign cities."
+        ]
+    },
+    {
+        "sentence": "If we lived near the coast, we would go surfing every weekend.",
+        "ipa": "/ɪf wiː lɪvd nɪər ðə kəʊst, wiː wʊd ɡəʊ ˈsɜːfɪŋ ˈevri ˈwiːkend/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu chúng tôi sống gần bờ biển, chúng tôi sẽ đi lướt sóng mỗi cuối tuần.",
+        "examples": [
+            "We would swim in the ocean daily if we lived by the sea.",
+            "If they resided on an island, they would enjoy beach activities."
+        ]
+    },
+    {
+        "sentence": "If I knew how to paint, I would decorate my living room wall.",
+        "ipa": "/ɪf aɪ njuː haʊ tuː peɪnt, aɪ wʊd ˈdekəreɪt maɪ ˈlɪvɪŋ ruːm wɔːl/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu tôi biết vẽ, tôi sẽ trang trí bức tường phòng khách của mình.",
+        "examples": [
+            "I would paint portraits if I possessed artistic talent.",
+            "If she knew oil painting, she would create landscapes."
+        ]
+    },
+    {
+        "sentence": "If I had checked the contract, I would have spotted the hidden fee.",
+        "ipa": "/ɪf aɪ hæd tʃekt ðə ˈkɒntrækt, aɪ wʊd hæv spɒtɪd ðə ˈhɪdn fiː/",
+        "structure": "If + past perfect, would have + past participle",
+        "meaning": "Nếu tôi kiểm tra hợp đồng, tôi đã phát hiện ra khoản phí ẩn đó rồi.",
+        "examples": [
+            "You would have noticed the error if you had read the agreement closely.",
+            "If she had reviewed the fine print, she would have questioned the charge."
+        ]
+    },
+    {
+        "sentence": "If they had trained harder, they would not have lost the match.",
+        "ipa": "/ɪf ðeɪ hæd treɪnd ˈhɑːdər, ðeɪ wʊd nɒt hæv lɒst ðə mætʃ/",
+        "structure": "If + past perfect, would not have + past participle",
+        "meaning": "Nếu họ luyện tập chăm chỉ hơn, họ đã không để thua trận đấu.",
+        "examples": [
+            "The team would not have suffered defeat if they had practiced strategy.",
+            "If he had conditioned properly, he wouldn't have tired out in the second half."
+        ]
+    },
+    {
+        "sentence": "If you had brought your passport, you could have boarded the flight.",
+        "ipa": "/ɪf juː hæd brɔːt jɔːr ˈpɑːspɔːt, juː kʊd hæv ˈbɔːdɪd ðə flaɪt/",
+        "structure": "If + past perfect, could have + past participle",
+        "meaning": "Nếu bạn mang theo hộ chiếu, bạn đã có thể lên máy bay rồi.",
+        "examples": [
+            "I could have passed security if I had remembered my identity card.",
+            "If she had shown valid identification, she could have entered the country."
+        ]
+    },
+    {
+        "sentence": "If we had reserved a table, we wouldn't have waited outside.",
+        "ipa": "/ɪf wiː hæd rɪˈzɜːvd ə ˈteɪbl, wiː ˈwʊdnt hæv ˈweɪtɪd ˌaʊtˈsaɪd/",
+        "structure": "If + past perfect, wouldn't have + past participle",
+        "meaning": "Nếu chúng ta đặt bàn trước, chúng ta đã không phải chờ bên ngoài.",
+        "examples": [
+            "We wouldn't have stood in line if we had booked seats in advance.",
+            "If they had phoned ahead, they would have walked straight to their table."
+        ]
+    },
+    {
+        "sentence": "If I had known you were in town, I would have invited you over.",
+        "ipa": "/ɪf aɪ hæd nəʊn juː wɜːr ɪn taʊn, aɪ wʊd hæv ɪnˈvaɪtɪd juː ˈəʊvər/",
+        "structure": "If + past perfect, would have + past participle",
+        "meaning": "Nếu tôi biết bạn đang ở trong thành phố, tôi đã mời bạn qua chơi rồi.",
+        "examples": [
+            "I would have met you for lunch if I had known you were visiting.",
+            "If she had informed us of her arrival, we would have picked her up."
+        ]
+    },
+    {
+        "sentence": "If you boil salt water, the water evaporates and salt remains.",
+        "ipa": "/ɪf juː bɔɪl sɔːlt ˈwɔːtər, ðə ˈwɔːtər ɪˈvæpəreɪts ænd sɔːlt rɪˈmeɪnz/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn đun sôi nước muối, nước sẽ bốc hơi và muối còn lại.",
+        "examples": [
+            "Water turns to vapor when boiled, leaving minerals behind.",
+            "If saline solution heats up completely, dry salt crystals form."
+        ]
+    },
+    {
+        "sentence": "If you press the brake pedal, the vehicle stops.",
+        "ipa": "/ɪf juː pres ðə breɪk ˈpedl, ðə ˈviːəkl stɒps/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn đạp phanh, xe sẽ dừng lại.",
+        "examples": [
+            "Brakes slow down wheels when applied firmly.",
+            "If you pull the handbrake, the car remains stationary."
+        ]
+    },
+    {
+        "sentence": "If you mix blue and red, you get purple.",
+        "ipa": "/ɪf juː mɪks bluː ænd red, juː ɡet ˈpɜːpl/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn trộn màu xanh dương và màu đỏ, bạn được màu tím.",
+        "examples": [
+            "Combining red and blue creates purple paint.",
+            "If you dilute purple with white, you obtain lavender."
+        ]
+    },
+    {
+        "sentence": "If sunlight shines through rain drops, a rainbow appears.",
+        "ipa": "/ɪf ˈsʌnlaɪt ʃaɪnz θruː reɪn drɒps, ə ˈreɪnbəʊ əˈpɪəz/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu ánh nắng chiếu qua các giọt mưa, cầu vồng sẽ xuất hiện.",
+        "examples": [
+            "Rainbows form when light refracts through airborne water droplets.",
+            "If light strikes a glass prism, a spectrum of colors emerges."
+        ]
+    },
+    {
+        "sentence": "If you cut an onion, your eyes water.",
+        "ipa": "/ɪf juː kʌt æn ˈʌnjən, jɔːr aɪz ˈwɔːtər/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn thái hành tây, mắt bạn sẽ bị chảy nước.",
+        "examples": [
+            "Onion gases irritate eyes upon slicing.",
+            "If you chill onions before cutting, tear formation reduces."
+        ]
+    },
+    {
+        "sentence": "If you send the email now, they will receive it immediately.",
+        "ipa": "/ɪf juː send ði ˈiːmeɪl naʊ, ðeɪ wɪl rɪˈsiːv ɪt ɪˈmiːdiətli/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu bạn gửi email bây giờ, họ sẽ nhận được nó ngay lập tức.",
+        "examples": [
+            "The message will land in their inbox instantly.",
+            "If you click send, the document will transfer right away."
+        ]
+    },
+    {
+        "sentence": "If he gets the promotion, he will move to head office.",
+        "ipa": "/ɪf hiː ɡets ðə prəˈməʊʃn, hiː wɪl muːv tuː hed ˈɒfɪs/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu anh ấy được thăng chức, anh ấy sẽ chuyển đến văn phòng trụ sở chính.",
+        "examples": [
+            "He will relocate to corporate headquarters if he advances.",
+            "If she becomes regional manager, she will transfer to London."
+        ]
+    },
+    {
+        "sentence": "If you don't take an umbrella, you will get wet in the rain.",
+        "ipa": "/ɪf juː dəʊnt teɪk æn ʌmˈbrelə, juː wɪl ɡet wet ɪn ðə reɪn/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu bạn không mang theo ô, bạn sẽ bị ướt dưới mưa.",
+        "examples": [
+            "You will get drenched if you walk in downpours without rain gear.",
+            "If they don't cover themselves, their clothes will soak."
+        ]
+    },
+    {
+        "sentence": "If we leave early tomorrow, we will arrive before noon.",
+        "ipa": "/ɪf wiː liːv ˈɜːli təˈmɒrəʊ, wiː wɪl əˈraɪv bɪˈfɔːr nuːn/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu ngày mai chúng ta xuất phát sớm, chúng ta sẽ đến nơi trước giữa trưa.",
+        "examples": [
+            "We will reach our destination by lunchtime if we depart early.",
+            "If they hit the highway at dawn, they will arrive early afternoon."
+        ]
+    },
+    {
+        "sentence": "If the battery dies, the device will shut down automatically.",
+        "ipa": "/ɪf ðə ˈbætəri daɪz, ðə dɪˈvaɪs wɪl ʃʌt daʊn ˌɔːtəˈmætɪkli/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu pin hết, thiết bị sẽ tự động tắt nguồn.",
+        "examples": [
+            "Your phone will turn off when power drops to zero.",
+            "If charging stops, laptops hibernate automatically."
+        ]
+    },
+    {
+        "sentence": "If I had a helicopter, I would fly to work every day.",
+        "ipa": "/ɪf aɪ hæd ə ˈhelɪkɒptər, aɪ wʊd flaɪ tuː wɜːk ˈevri deɪ/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu tôi có trực thăng, tôi sẽ bay đi làm mỗi ngày.",
+        "examples": [
+            "I would bypass ground traffic if I owned a helicopter.",
+            "If he had private aircraft, he would commute by air."
+        ]
+    },
+    {
+        "sentence": "If she studied German, she would work in Berlin.",
+        "ipa": "/ɪf ʃiː ˈstʌdid ˈdʒɜːmən, ʃiː wʊd wɜːk ɪn bɜːˈlɪn/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu cô ấy học tiếng Đức, cô ấy sẽ làm việc ở Berlin.",
+        "examples": [
+            "She would seek employment in Germany if she knew the language.",
+            "If I spoke German, I would apply to Munich universities."
+        ]
+    },
+    {
+        "sentence": "If we lived in Hawaii, we would go surfing daily.",
+        "ipa": "/ɪf wiː lɪvd ɪn həˈwaɪiː, wiː wʊd ɡəʊ ˈsɜːfɪŋ ˈdeɪli/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu chúng tôi sống ở Hawaii, chúng tôi sẽ đi lướt sóng mỗi ngày.",
+        "examples": [
+            "We would enjoy tropical weather if we moved to Hawaii.",
+            "If they resided in the tropics, they would spend days on the beach."
+        ]
+    },
+    {
+        "sentence": "If I were a chef, I would open a fine dining restaurant.",
+        "ipa": "/ɪf aɪ wɜːr ə ʃef, aɪ wʊd ˈəʊpən ə faɪn ˈdaɪnɪŋ ˈrestrɒnt/",
+        "structure": "If + past simple (were), would + verb",
+        "meaning": "Nếu tôi là một đầu bếp, tôi sẽ mở một nhà hàng sang trọng.",
+        "examples": [
+            "I would cook gourmet meals daily if I were a professional chef.",
+            "If he were a top culinary artist, he would manage a 5-star kitchen."
+        ]
+    },
+    {
+        "sentence": "If I knew how to play chess, I would challenge you to a game.",
+        "ipa": "/ɪf aɪ njuː haʊ tuː pleɪ tʃes, aɪ wʊd ˈtʃælɪndʒ juː tuː ə ɡeɪm/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu tôi biết chơi cờ vua, tôi sẽ thách đấu với bạn một ván.",
+        "examples": [
+            "I would join chess tournaments if I understood strategic grandmaster moves.",
+            "If she knew board game rules, she would enter the competition."
+        ]
+    },
+    {
+        "sentence": "If I had taken the bus, I would have arrived earlier.",
+        "ipa": "/ɪf aɪ hæd ˈteɪkən ðə bʌs, aɪ wʊd hæv əˈraɪvd ˈɜːliər/",
+        "structure": "If + past perfect, would have + past participle",
+        "meaning": "Nếu tôi đi xe buýt, tôi đã đến sớm hơn rồi.",
+        "examples": [
+            "I would have reached the venue sooner if I had chosen public transport.",
+            "If she had taken express transit, she wouldn't have delayed."
+        ]
+    },
+    {
+        "sentence": "If they had checked the radar, they would have foreseen the storm.",
+        "ipa": "/ɪf ðeɪ hæd tʃekt ðə ˈreɪdɑːr, ðeɪ wʊd hæv fɔːˈsiːn ðə stɔːm/",
+        "structure": "If + past perfect, would have + past participle",
+        "meaning": "Nếu họ kiểm tra radar, họ đã dự đoán được cơn bão rồi.",
+        "examples": [
+            "Meteorologists would have issued warnings if they had monitored radar.",
+            "If the captain had checked weather maps, he would have rerouted the ship."
+        ]
+    },
+    {
+        "sentence": "If you had watered the plant, it would not have withered.",
+        "ipa": "/ɪf juː hæd ˈwɔːtərd ðə plɑːnt, ɪt wʊd nɒt hæv ˈwɪðəd/",
+        "structure": "If + past perfect, would not have + past participle",
+        "meaning": "Nếu bạn tưới cây, nó đã không bị héo.",
+        "examples": [
+            "The stems wouldn't have dried up if you had provided moisture.",
+            "If she had tended the garden, green shoots wouldn't have withered."
+        ]
+    },
+    {
+        "sentence": "If we had brought a torch, we could have navigated in the dark.",
+        "ipa": "/ɪf wiː hæd brɔːt ə tɔːtʃ, wiː kʊd hæv ˈnævɪɡeɪtɪd ɪn ðə dɑːk/",
+        "structure": "If + past perfect, could have + past participle",
+        "meaning": "Nếu chúng ta mang theo đèn pin, chúng ta đã có thể đi lại trong bóng tối.",
+        "examples": [
+            "We could have seen the path if we had carried flashlights.",
+            "If he had brought illumination, he could have found his key in the dark."
+        ]
+    },
+    {
+        "sentence": "If she had known you were coming, she would have prepared lunch.",
+        "ipa": "/ɪf ʃiː hæd nəʊn juː wɜːr ˈkʌmɪŋ, ʃiː wʊd hæv prɪˈpeəd lʌntʃ/",
+        "structure": "If + past perfect, would have + past participle",
+        "meaning": "Nếu cô ấy biết bạn đang đến, cô ấy đã chuẩn bị bữa trưa rồi.",
+        "examples": [
+            "She would have cooked a feast if she had expected guests.",
+            "If I had known about your arrival, I would have set the table."
+        ]
+    },
+    {
+        "sentence": "If you put salt into ice, the melting temperature drops.",
+        "ipa": "/ɪf juː pʊt sɔːlt ˈɪntə aɪs, ðə ˈmeltɪŋ ˈtemprətʃər drɒps/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn cho muối vào đá, nhiệt độ tan chảy sẽ giảm xuống.",
+        "examples": [
+            "Salt lowers the freezing point of water.",
+            "If road crews apply salt, ice melts below zero degrees."
+        ]
+    },
+    {
+        "sentence": "If you press Ctrl+C, you copy the selected text.",
+        "ipa": "/ɪf juː pres kənˈtrəʊl siː, juː ˈkɒpi ðə sɪˈlektɪd tekst/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn nhấn Ctrl+C, bạn sẽ sao chép đoạn văn bản đã chọn.",
+        "examples": [
+            "Pressing Ctrl+V pastes copied content onto the clipboard.",
+            "If you hit Ctrl+Z, your last action undoes automatically."
+        ]
+    },
+    {
+        "sentence": "If a magnet approaches iron, it attracts the metal.",
+        "ipa": "/ɪf ə ˈmæɡnət əˈprəʊtʃɪz ˈaɪən, ɪt əˈtrækts ðə ˈmetl/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu một nam châm lại gần sắt, nó sẽ hút kim loại đó.",
+        "examples": [
+            "Magnetic forces draw iron filings together.",
+            "If opposite magnetic poles meet, they attract each other."
+        ]
+    },
+    {
+        "sentence": "If wood burns, it produces ash and smoke.",
+        "ipa": "/ɪf wʊd bɜːnz, ɪt prəˈdjuːsɪz æʃ ænd sməʊk/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu gỗ cháy, nó sẽ tạo ra tro và khói.",
+        "examples": [
+            "Combustion creates carbon residue and gas emissions.",
+            "If fires burn completely, white ash remains."
+        ]
+    },
+    {
+        "sentence": "If you drop rubber balls, they bounce.",
+        "ipa": "/ɪf juː drɒp ˈrʌbər bɔːlz, ðeɪ baʊns/",
+        "structure": "If + present simple, present simple",
+        "meaning": "Nếu bạn thả các quả bóng cao su, chúng sẽ nảy lên.",
+        "examples": [
+            "Elastic objects rebound upon hitting hard surfaces.",
+            "If you throw a tennis ball against a wall, it bounces back."
+        ]
+    },
+    {
+        "sentence": "If you study hard for this test, you will get an A.",
+        "ipa": "/ɪf juː ˈstʌdi hɑːd fɔːr ðɪs test, juː wɪl ɡet æn eɪ/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu bạn học chăm chỉ cho bài kiểm tra này, bạn sẽ đạt điểm A.",
+        "examples": [
+            "You will achieve top scores if you revise all chapters.",
+            "If she masters the material, she will earn maximum marks."
+        ]
+    },
+    {
+        "sentence": "If we buy the tickets online, we will skip the ticket queue.",
+        "ipa": "/ɪf wiː baɪ ðə ˈtɪkɪts ˌɒnˈlaɪn, wiː wɪl skɪp ðə ˈtɪkɪts kjuː/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu chúng ta mua vé trực tuyến, chúng ta sẽ bỏ qua việc xếp hàng mua vé.",
+        "examples": [
+            "Online booking allows travelers to bypass long lines.",
+            "If you purchase e-tickets, you walk straight to entrance gates."
+        ]
+    },
+    {
+        "sentence": "If the rain stops soon, we will play tennis outside.",
+        "ipa": "/ɪf ðə reɪn stɒps suːn, wiː wɪl pleɪ ˈtenɪs ˌaʊtˈsaɪd/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu trời tạnh mưa sớm, chúng tôi sẽ chơi quần vợt ngoài trời.",
+        "examples": [
+            "We will head to the courts if clouds clear up.",
+            "If wet weather halts, matches will resume immediately."
+        ]
+    },
+    {
+        "sentence": "If you follow the doctor's prescription, you will recover quickly.",
+        "ipa": "/ɪf juː ˈfɒləʊ ðə ˈdɒktəz prɪˈskrɪpʃn, juː wɪl rɪˈkʌvər ˈkwɪkli/",
+        "structure": "If + present simple, will + verb",
+        "meaning": "Nếu bạn tuân theo đơn thuốc của bác sĩ, bạn sẽ nhanh chóng hồi phục.",
+        "examples": [
+            "Taking prescribed medication daily restores your vitality.",
+            "If patients rest adequately, recovery speeds up."
+        ]
+    },
+    {
+        "sentence": "If they miss the flight, they will have to rebook for tomorrow.",
+        "ipa": "/ɪf ðeɪ mɪs ðə flaɪt, ðeɪ wɪl hæv tuː riːˈbʊk fɔːr təˈmɒrəʊ/",
+        "structure": "If + present simple, will have to + verb",
+        "meaning": "Nếu họ lỡ chuyến bay, họ sẽ phải đặt lại vé cho ngày mai.",
+        "examples": [
+            "Late passengers must purchase tickets for the next departure.",
+            "If you miss check-in times, airlines reschedule your seats."
+        ]
+    },
+    {
+        "sentence": "If I had a private jet, I would travel to tropical islands.",
+        "ipa": "/ɪf aɪ hæd ə ˈpraɪvət dʒet, aɪ wʊd ˈtrævl tuː ˈtrɒpɪkl ˈaɪləndz/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu tôi có chuyên cơ riêng, tôi sẽ du lịch tới các hòn đảo nhiệt đới.",
+        "examples": [
+            "I would fly whenever I pleased if I owned an airplane.",
+            "If he possessed a private jet, he would visit remote places."
+        ]
+    },
+    {
+        "sentence": "If I spoke fluently, I would move to Australia immediately.",
+        "ipa": "/ɪf aɪ spəʊk ˈfluːəntli, aɪ wʊd muːv tuː ɒˈstreɪliə ɪˈmiːdiətli/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu tôi nói trôi chảy, tôi sẽ chuyển đến Úc ngay lập tức.",
+        "examples": [
+            "I would apply for Australian residency if I had language fluency.",
+            "If she spoke advanced English, she would migrate to Sydney."
+        ]
+    },
+    {
+        "sentence": "If we owned a beach resort, we would host sunset parties daily.",
+        "ipa": "/ɪf wiː əʊnd ə biːtʃ rɪˈzɔːt, wiː wʊd həʊst ˈsʌnset ˈpɑːtiz ˈdeɪli/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu chúng tôi sở hữu khu nghỉ dưỡng bên bờ biển, chúng tôi sẽ tổ chức tiệc hoàng hôn mỗi ngày.",
+        "examples": [
+            "We would entertain guests on the shore if we ran a hotel.",
+            "If they owned oceanfront property, they would organize outdoor events."
+        ]
+    },
+    {
+        "sentence": "If I were the president, I would invest heavily in green energy.",
+        "ipa": "/ɪf aɪ wɜːr ðə ˈprezɪdənt, aɪ wʊd ɪnˈvest ˈhevɪli ɪn ɡriːn ˈenədʒi/",
+        "structure": "If + past simple (were), would + verb",
+        "meaning": "Nếu tôi là tổng thống, tôi sẽ đầu tư mạnh mẽ vào năng lượng sạch.",
+        "examples": [
+            "I would fund renewable power initiatives if I held political power.",
+            "If she were head of state, she would enact strict environmental laws."
+        ]
+    },
+    {
+        "sentence": "If I knew how to code apps, I would create an English learning game.",
+        "ipa": "/ɪf aɪ njuː haʊ tuː kəʊd æps, aɪ wʊd kriːˈeɪt æn ˈɪŋɡlɪʃ ˈlɜːnɪŋ ɡeɪm/",
+        "structure": "If + past simple, would + verb",
+        "meaning": "Nếu tôi biết lập trình ứng dụng, tôi sẽ tạo một trò chơi học tiếng Anh.",
+        "examples": [
+            "I would build educational software if I mastered programming.",
+            "If he knew mobile development, he would design learning apps."
+        ]
+    },
+    {
+        "sentence": "If I had saved my presentation, I wouldn't have lost my work.",
+        "ipa": "/ɪf aɪ hæd seɪvd maɪ ˌpreznˈteɪʃn, aɪ ˈwʊdnt hæv lɒst maɪ wɜːk/",
+        "structure": "If + past perfect, wouldn't have + past participle",
+        "meaning": "Nếu tôi lưu bài thuyết trình của mình, tôi đã không bị mất công sức làm việc.",
+        "examples": [
+            "I wouldn't have lost my slides if I had clicked save regularly.",
+            "If she had created a backup, her file wouldn't have vanished."
+        ]
+    },
+    {
+        "sentence": "If you had warned us, we would not have entered the dangerous area.",
+        "ipa": "/ɪf juː hæd wɔːnd ʌs, wiː wʊd nɒt hæv ˈentəd ðə ˈdeɪndʒərəs ˈeəriə/",
+        "structure": "If + past perfect, would not have + past participle",
+        "meaning": "Nếu bạn cảnh báo chúng tôi, chúng tôi đã không đi vào khu vực nguy hiểm đó.",
+        "examples": [
+            "We wouldn't have stepped into risk if warning signs had been placed.",
+            "If authorities had alerted tourists, no one would have ventured into the zone."
+        ]
+    },
+    {
+        "sentence": "If she had remembered her keys, she wouldn't have locked herself out.",
+        "ipa": "/ɪf ʃiː hæd rɪˈmembərd hɜːr kiːz, ʃiː ˈwʊdnt hæv lɒkt hɜːˈself aʊt/",
+        "structure": "If + past perfect, wouldn't have + past participle",
+        "meaning": "Nếu cô ấy nhớ chìa khóa của mình, cô ấy đã không tự nhốt mình ở ngoài.",
+        "examples": [
+            "She wouldn't have been stranded outside if she had taken her keychain.",
+            "If I had checked my purse, I wouldn't have left my keys inside."
+        ]
+    },
+    {
+        "sentence": "If we had reserved our tickets, we would have gotten front seats.",
+        "ipa": "/ɪf wiː hæd rɪˈzɜːvd aʊər ˈtɪkɪts, wiː wʊd hæv ˈɡɒtn frʌnt siːts/",
+        "structure": "If + past perfect, would have + past participle",
+        "meaning": "Nếu chúng ta đặt vé trước, chúng ta đã lấy được chỗ ngồi phía trước rồi.",
+        "examples": [
+            "We would have secured good positions if we had bought early tickets.",
+            "If they had booked early, they would have sat in row one."
+        ]
+    },
+    {
+        "sentence": "If he had taken proper rest, his illness wouldn't have worsened.",
+        "ipa": "/ɪf hiː hæd ˈteɪkən ˈprɒpər rest, hɪz ˈɪlnəs ˈwʊdnt hæv ˈwɜːsnd/",
+        "structure": "If + past perfect, wouldn't have + past participle",
+        "meaning": "Nếu anh ấy nghỉ ngơi hợp lý, bệnh của anh ấy đã không trở nên tồi tệ hơn.",
+        "examples": [
+            "His condition wouldn't have deteriorated if he had stayed in bed.",
+            "If she had taken time off, her fatigue wouldn't have turned severe."
+        ]
+    }
+]

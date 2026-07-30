@@ -1,0 +1,2703 @@
+[
+    {
+        "word": "wake up",
+        "ipa": "/weɪk ʌp/",
+        "meaning": "thức dậy",
+        "examples": [
+            "I wake up at 6 a.m. every morning.",
+            "She wakes up early to prepare breakfast."
+        ]
+    },
+    {
+        "word": "get up",
+        "ipa": "/ɡet ʌp/",
+        "meaning": "ra khỏi giường",
+        "examples": [
+            "He gets up ten minutes after his alarm rings.",
+            "They get up late on weekends."
+        ]
+    },
+    {
+        "word": "turn off",
+        "ipa": "/tɜːn ɒf/",
+        "meaning": "tắt",
+        "examples": [
+            "Please turn off the alarm.",
+            "He turned off the light before going to sleep."
+        ]
+    },
+    {
+        "word": "brush teeth",
+        "ipa": "/brʌʃ tiːθ/",
+        "meaning": "đánh răng",
+        "examples": [
+            "You should brush your teeth twice a day.",
+            "He is brushing his teeth in the bathroom."
+        ]
+    },
+    {
+        "word": "wash face",
+        "ipa": "/wɒʃ feɪs/",
+        "meaning": "rửa mặt",
+        "examples": [
+            "I wash my face with cold water to wake up.",
+            "She washes her face every morning."
+        ]
+    },
+    {
+        "word": "take a shower",
+        "ipa": "/teɪk ə ˈʃaʊər/",
+        "meaning": "tắm vòi hoa sen",
+        "examples": [
+            "I take a shower before going to work.",
+            "He takes a warm shower every evening."
+        ]
+    },
+    {
+        "word": "take a bath",
+        "ipa": "/teɪk ə bɑːθ/",
+        "meaning": "tắm bồn",
+        "examples": [
+            "She likes to take a bath to relax.",
+            "The child took a bath before bedtime."
+        ]
+    },
+    {
+        "word": "comb hair",
+        "ipa": "/kəʊm heər/",
+        "meaning": "chải tóc",
+        "examples": [
+            "She combs her hair in front of the mirror.",
+            "He quickly combed his hair before leaving."
+        ]
+    },
+    {
+        "word": "shave",
+        "ipa": "/ʃeɪv/",
+        "meaning": "cạo râu",
+        "examples": [
+            "My father shaves every morning.",
+            "He shaved his beard yesterday."
+        ]
+    },
+    {
+        "word": "get dressed",
+        "ipa": "/ɡet drest/",
+        "meaning": "mặc quần áo",
+        "examples": [
+            "Get dressed quickly or we will be late.",
+            "She gets dressed after taking a shower."
+        ]
+    },
+    {
+        "word": "make the bed",
+        "ipa": "/meɪk ðə bed/",
+        "meaning": "dọn dẹp giường ngủ",
+        "examples": [
+            "I always make my bed right after getting up.",
+            "She forgot to make the bed this morning."
+        ]
+    },
+    {
+        "word": "cook breakfast",
+        "ipa": "/kʊk ˈbrekfəst/",
+        "meaning": "nấu bữa sáng",
+        "examples": [
+            "My mom cooks breakfast for the whole family.",
+            "I am cooking breakfast in the kitchen."
+        ]
+    },
+    {
+        "word": "have breakfast",
+        "ipa": "/hæv ˈbrekfəst/",
+        "meaning": "ăn sáng",
+        "examples": [
+            "We usually have breakfast at 7 a.m.",
+            "He had breakfast in a hurry today."
+        ]
+    },
+    {
+        "word": "drink coffee",
+        "ipa": "/drɪŋk ˈkɒfi/",
+        "meaning": "uống cà phê",
+        "examples": [
+            "She drinks coffee to stay awake.",
+            "I prefer to drink coffee without sugar."
+        ]
+    },
+    {
+        "word": "drink tea",
+        "ipa": "/drɪŋk tiː/",
+        "meaning": "uống trà",
+        "examples": [
+            "My grandmother drinks tea every afternoon.",
+            "Would you like to drink tea with me?"
+        ]
+    },
+    {
+        "word": "read the news",
+        "ipa": "/riːd ðə njuːz/",
+        "meaning": "đọc tin tức",
+        "examples": [
+            "He reads the news on his phone during breakfast.",
+            "I read the news every morning."
+        ]
+    },
+    {
+        "word": "pack bag",
+        "ipa": "/pæk bæɡ/",
+        "meaning": "chuẩn bị/đóng gói ba lô, túi xách",
+        "examples": [
+            "She packs her bag for school the night before.",
+            "I am packing my bag for work."
+        ]
+    },
+    {
+        "word": "leave home",
+        "ipa": "/liːv həʊm/",
+        "meaning": "rời khỏi nhà",
+        "examples": [
+            "I leave home at 7:30 a.m. to go to work.",
+            "He leaves home early to avoid traffic."
+        ]
+    },
+    {
+        "word": "lock the door",
+        "ipa": "/lɒk ðə dɔːr/",
+        "meaning": "khóa cửa",
+        "examples": [
+            "Don't forget to lock the door before leaving.",
+            "She locked the door securely."
+        ]
+    },
+    {
+        "word": "catch the bus",
+        "ipa": "/kætʃ ðə bʌs/",
+        "meaning": "bắt xe buýt",
+        "examples": [
+            "I have to run to catch the bus.",
+            "She catches the bus to work every day."
+        ]
+    },
+    {
+        "word": "drive to work",
+        "ipa": "/draɪv tuː wɜːk/",
+        "meaning": "lái xe đi làm",
+        "examples": [
+            "He drives to work when it rains.",
+            "I drive to work every weekday."
+        ]
+    },
+    {
+        "word": "walk to school",
+        "ipa": "/wɔːk tuː skuːl/",
+        "meaning": "đi bộ đến trường",
+        "examples": [
+            "The children walk to school together.",
+            "I used to walk to school when I was young."
+        ]
+    },
+    {
+        "word": "ride a bicycle",
+        "ipa": "/raɪd ə ˈbaɪsɪkl/",
+        "meaning": "đi xe đạp",
+        "examples": [
+            "He rides a bicycle to the market.",
+            "She likes riding a bicycle in the afternoon."
+        ]
+    },
+    {
+        "word": "traffic jam",
+        "ipa": "/ˈtræfɪk dʒæm/",
+        "meaning": "ùn tắc giao thông",
+        "examples": [
+            "I was stuck in a traffic jam for an hour.",
+            "There is a huge traffic jam on the main road."
+        ]
+    },
+    {
+        "word": "arrive at work",
+        "ipa": "/əˈraɪv æt wɜːk/",
+        "meaning": "đến nơi làm việc",
+        "examples": [
+            "I usually arrive at work at 8 a.m.",
+            "She arrived at work on time today."
+        ]
+    },
+    {
+        "word": "check email",
+        "ipa": "/tʃek ˈiːmeɪl/",
+        "meaning": "kiểm tra email",
+        "examples": [
+            "First thing I do is check my email.",
+            "He checks his email frequently."
+        ]
+    },
+    {
+        "word": "attend a meeting",
+        "ipa": "/əˈtend ə ˈmiːtɪŋ/",
+        "meaning": "tham dự cuộc họp",
+        "examples": [
+            "I have to attend a meeting at 10 a.m.",
+            "She attended an important meeting yesterday."
+        ]
+    },
+    {
+        "word": "take a break",
+        "ipa": "/teɪk ə breɪk/",
+        "meaning": "nghỉ giải lao",
+        "examples": [
+            "Let's take a break for ten minutes.",
+            "He works continuously without taking a break."
+        ]
+    },
+    {
+        "word": "have lunch",
+        "ipa": "/hæv lʌntʃ/",
+        "meaning": "ăn trưa",
+        "examples": [
+            "We usually have lunch at the company canteen.",
+            "She had lunch with her colleague."
+        ]
+    },
+    {
+        "word": "do housework",
+        "ipa": "/duː ˈhaʊswɜːk/",
+        "meaning": "làm việc nhà",
+        "examples": [
+            "I do housework on Saturday mornings.",
+            "Everyone in the family helps do housework."
+        ]
+    },
+    {
+        "word": "sweep the floor",
+        "ipa": "/swiːp ðə flɔːr/",
+        "meaning": "quét nhà",
+        "examples": [
+            "She sweeps the floor twice a day.",
+            "I need to sweep the floor after cooking."
+        ]
+    },
+    {
+        "word": "mop the floor",
+        "ipa": "/mɒp ðə flɔːr/",
+        "meaning": "lau nhà",
+        "examples": [
+            "He mopped the floor to clean up the spilled juice.",
+            "Please mop the floor after sweeping."
+        ]
+    },
+    {
+        "word": "vacuum",
+        "ipa": "/ˈvækjʊəm/",
+        "meaning": "hút bụi",
+        "examples": [
+            "I vacuum the living room rug every weekend.",
+            "She is vacuuming the stairs."
+        ]
+    },
+    {
+        "word": "wash dishes",
+        "ipa": "/wɒʃ dɪʃɪz/",
+        "meaning": "rửa bát đĩa",
+        "examples": [
+            "It is my turn to wash dishes tonight.",
+            "He washes dishes while listening to music."
+        ]
+    },
+    {
+        "word": "do laundry",
+        "ipa": "/duː ˈlɔːndri/",
+        "meaning": "giặt quần áo",
+        "examples": [
+            "I do laundry every Sunday.",
+            "She is doing laundry right now."
+        ]
+    },
+    {
+        "word": "fold clothes",
+        "ipa": "/fəʊld kləʊðz/",
+        "meaning": "gấp quần áo",
+        "examples": [
+            "Can you help me fold clothes?",
+            "She folded the dried clothes carefully."
+        ]
+    },
+    {
+        "word": "iron clothes",
+        "ipa": "/ˈaɪən kləʊðz/",
+        "meaning": "là/ủi quần áo",
+        "examples": [
+            "I need to iron my shirt for tomorrow.",
+            "He irons his clothes every evening."
+        ]
+    },
+    {
+        "word": "take out the trash",
+        "ipa": "/teɪk aʊt ðə træʃ/",
+        "meaning": "đi đổ rác",
+        "examples": [
+            "Don't forget to take out the trash.",
+            "He takes out the trash before going to bed."
+        ]
+    },
+    {
+        "word": "water the plants",
+        "ipa": "/ˈwɔːtər ðə plɑːnts/",
+        "meaning": "tưới cây",
+        "examples": [
+            "My grandmother waters the plants every morning.",
+            "I need to water the plants in the garden."
+        ]
+    },
+    {
+        "word": "feed the pet",
+        "ipa": "/fiːd ðə pet/",
+        "meaning": "cho thú cưng ăn",
+        "examples": [
+            "Did you feed the cat this morning?",
+            "She feeds her dog twice a day."
+        ]
+    },
+    {
+        "word": "walk the dog",
+        "ipa": "/wɔːk ðə dɒɡ/",
+        "meaning": "dắt chó đi dạo",
+        "examples": [
+            "I walk the dog in the park every evening.",
+            "He takes a walk with his dog after dinner."
+        ]
+    },
+    {
+        "word": "go grocery shopping",
+        "ipa": "/ɡəʊ ˈɡrəʊsəri ˈʃɒpɪŋ/",
+        "meaning": "đi mua thực phẩm",
+        "examples": [
+            "We go grocery shopping every weekend.",
+            "She is going grocery shopping after work."
+        ]
+    },
+    {
+        "word": "cook dinner",
+        "ipa": "/kʊk ˈdɪnər/",
+        "meaning": "nấu bữa tối",
+        "examples": [
+            "My mom is cooking dinner in the kitchen.",
+            "I usually cook dinner for my family."
+        ]
+    },
+    {
+        "word": "set the table",
+        "ipa": "/set ðə ˈteɪbl/",
+        "meaning": "dọn bàn ăn",
+        "examples": [
+            "Please set the table for dinner.",
+            "She set the table with plates and spoons."
+        ]
+    },
+    {
+        "word": "have dinner",
+        "ipa": "/hæv ˈdɪnər/",
+        "meaning": "ăn tối",
+        "examples": [
+            "We have dinner together at 7 p.m.",
+            "They had dinner at a nice restaurant."
+        ]
+    },
+    {
+        "word": "clear the table",
+        "ipa": "/klɪər ðə ˈteɪbl/",
+        "meaning": "dọn dẹp bàn ăn sau khi ăn",
+        "examples": [
+            "Help me clear the table after eating.",
+            "He cleared the table and brought dishes to the sink."
+        ]
+    },
+    {
+        "word": "watch TV",
+        "ipa": "/wɒtʃ ˌtiː ˈviː/",
+        "meaning": "xem ti vi",
+        "examples": [
+            "We usually watch TV in the evening.",
+            "He watches TV to relax after a long day."
+        ]
+    },
+    {
+        "word": "surf the internet",
+        "ipa": "/sɜːf ðə ˈɪntənet/",
+        "meaning": "lướt mạng",
+        "examples": [
+            "I like to surf the internet before going to sleep.",
+            "She spent two hours surfing the internet."
+        ]
+    },
+    {
+        "word": "listen to music",
+        "ipa": "/ˈlɪsn tuː ˈmjuːzɪk/",
+        "meaning": "nghe nhạc",
+        "examples": [
+            "Listening to music helps me reduce stress.",
+            "She listens to music while studying."
+        ]
+    },
+    {
+        "word": "read a book",
+        "ipa": "/riːd ə bʊk/",
+        "meaning": "đọc sách",
+        "examples": [
+            "I try to read a book every month.",
+            "He is reading a book in the living room."
+        ]
+    },
+    {
+        "word": "talk on the phone",
+        "ipa": "/tɔːk ɒn ðə fəʊn/",
+        "meaning": "nói chuyện điện thoại",
+        "examples": [
+            "She spent an hour talking on the phone with her friend.",
+            "I am talking on the phone with my mom."
+        ]
+    },
+    {
+        "word": "charge phone",
+        "ipa": "/tʃɑːdʒ fəʊn/",
+        "meaning": "sạc điện thoại",
+        "examples": [
+            "I need to charge my phone before leaving.",
+            "My phone is low on battery, I must charge it."
+        ]
+    },
+    {
+        "word": "set an alarm",
+        "ipa": "/set æn əˈlɑːm/",
+        "meaning": "đặt báo thức",
+        "examples": [
+            "Don't forget to set an alarm for tomorrow morning.",
+            "I set an alarm for 6 o'clock."
+        ]
+    },
+    {
+        "word": "go to bed",
+        "ipa": "/ɡəʊ tuː bed/",
+        "meaning": "đi ngủ",
+        "examples": [
+            "Children should go to bed early.",
+            "I usually go to bed around 10:30 p.m."
+        ]
+    },
+    {
+        "word": "fall asleep",
+        "ipa": "/fɔːl əˈsliːp/",
+        "meaning": "chìm vào giấc ngủ",
+        "examples": [
+            "He was so tired that he fell asleep quickly.",
+            "I often fall asleep while watching TV."
+        ]
+    },
+    {
+        "word": "wake up late",
+        "ipa": "/weɪk ʌp leɪt/",
+        "meaning": "thức dậy muộn",
+        "examples": [
+            "I often wake up late on Sunday mornings.",
+            "He woke up late because his alarm didn't ring."
+        ]
+    },
+    {
+        "word": "take a nap",
+        "ipa": "/teɪk ə næp/",
+        "meaning": "chợp mắt/ngủ trưa",
+        "examples": [
+            "A short nap in the afternoon gives me more energy.",
+            "He usually takes a 20-minute nap after lunch."
+        ]
+    },
+    {
+        "word": "oversleep",
+        "ipa": "/ˌəʊvəˈsliːp/",
+        "meaning": "ngủ quên",
+        "examples": [
+            "Sorry I am late, I overslept this morning.",
+            "If you go to bed late, you will oversleep."
+        ]
+    },
+    {
+        "word": "stay up late",
+        "ipa": "/steɪ ʌp leɪt/",
+        "meaning": "thức khuya",
+        "examples": [
+            "Staying up late is bad for your health.",
+            "He stayed up late to finish his project."
+        ]
+    },
+    {
+        "word": "alarm clock",
+        "ipa": "/əˈlɑːm klɒk/",
+        "meaning": "đồng hồ báo thức",
+        "examples": [
+            "My alarm clock rings at 5:30 a.m.",
+            "The alarm clock woke everyone up."
+        ]
+    },
+    {
+        "word": "daily routine",
+        "ipa": "/ˈdeɪli ruːˈtiːn/",
+        "meaning": "thói quen hàng ngày",
+        "examples": [
+            "Exercise is an important part of my daily routine.",
+            "She has a strict daily routine."
+        ]
+    },
+    {
+        "word": "schedule",
+        "ipa": "/ˈʃedjuːl/",
+        "meaning": "lịch trình",
+        "examples": [
+            "I have a busy schedule today.",
+            "Let's check the schedule for next week."
+        ]
+    },
+    {
+        "word": "habit",
+        "ipa": "/ˈhæbɪt/",
+        "meaning": "thói quen",
+        "examples": [
+            "Reading books is a good habit.",
+            "He has a habit of biting his nails."
+        ]
+    },
+    {
+        "word": "timetable",
+        "ipa": "/ˈtaɪmteɪbl/",
+        "meaning": "thời khóa biểu",
+        "examples": [
+            "The school timetable changes every semester.",
+            "Check the bus timetable before going out."
+        ]
+    },
+    {
+        "word": "free time",
+        "ipa": "/friː taɪm/",
+        "meaning": "thời gian rảnh",
+        "examples": [
+            "What do you like to do in your free time?",
+            "I don't have much free time these days."
+        ]
+    },
+    {
+        "word": "spare time",
+        "ipa": "/speər taɪm/",
+        "meaning": "thời gian nhàn rỗi",
+        "examples": [
+            "He plays guitar in his spare time.",
+            "She enjoys gardening in her spare time."
+        ]
+    },
+    {
+        "word": "weekend",
+        "ipa": "/ˌwiːkˈend/",
+        "meaning": "cuối tuần",
+        "examples": [
+            "Have a nice weekend!",
+            "We are going camping this weekend."
+        ]
+    },
+    {
+        "word": "weekday",
+        "ipa": "/ˈwiːkdeɪ/",
+        "meaning": "ngày trong tuần (từ thứ 2 đến thứ 6)",
+        "examples": [
+            "Traffic is heavy on weekdays.",
+            "I work from Monday to Friday on weekdays."
+        ]
+    },
+    {
+        "word": "morning",
+        "ipa": "/ˈmɔːnɪŋ/",
+        "meaning": "buổi sáng",
+        "examples": [
+            "Good morning, everyone!",
+            "I feel most energetic in the morning."
+        ]
+    },
+    {
+        "word": "afternoon",
+        "ipa": "/ˌɑːftəˈnuːn/",
+        "meaning": "buổi chiều",
+        "examples": [
+            "The meeting will start in the afternoon.",
+            "It was hot this afternoon."
+        ]
+    },
+    {
+        "word": "evening",
+        "ipa": "/ˈiːvnɪŋ/",
+        "meaning": "buổi tối",
+        "examples": [
+            "We like to walk in the evening.",
+            "He spent the evening watching movies."
+        ]
+    },
+    {
+        "word": "night",
+        "ipa": "/naɪt/",
+        "meaning": "ban đêm",
+        "examples": [
+            "The stars are bright at night.",
+            "Good night and sweet dreams!"
+        ]
+    },
+    {
+        "word": "midnight",
+        "ipa": "/ˈmɪdnaɪt/",
+        "meaning": "nửa đêm",
+        "examples": [
+            "The party finished around midnight.",
+            "He was still working at midnight."
+        ]
+    },
+    {
+        "word": "noon",
+        "ipa": "/nuːn/",
+        "meaning": "buổi trưa (12h trưa)",
+        "examples": [
+            "Let's meet at noon for lunch.",
+            "The sun is strongest at noon."
+        ]
+    },
+    {
+        "word": "living room",
+        "ipa": "/ˈlɪvɪŋ ruːm/",
+        "meaning": "phòng khách",
+        "examples": [
+            "The family is watching television in the living room.",
+            "Our living room is big and bright."
+        ]
+    },
+    {
+        "word": "bedroom",
+        "ipa": "/ˈbedruːm/",
+        "meaning": "phòng ngủ",
+        "examples": [
+            "My bedroom is on the second floor.",
+            "She painted her bedroom light blue."
+        ]
+    },
+    {
+        "word": "kitchen",
+        "ipa": "/ˈkɪtʃɪn/",
+        "meaning": "phòng bếp",
+        "examples": [
+            "The kitchen is full of delicious food smells.",
+            "He is cleaning the kitchen table."
+        ]
+    },
+    {
+        "word": "bathroom",
+        "ipa": "/ˈbɑːθruːm/",
+        "meaning": "phòng tắm / nhà vệ sinh",
+        "examples": [
+            "Where is the bathroom, please?",
+            "She is cleaning the bathroom mirror."
+        ]
+    },
+    {
+        "word": "balcony",
+        "ipa": "/ˈbælkəni/",
+        "meaning": "ban công",
+        "examples": [
+            "I love sitting on the balcony to drink coffee.",
+            "There are many flowers on her balcony."
+        ]
+    },
+    {
+        "word": "garden",
+        "ipa": "/ˈɡɑːdn/",
+        "meaning": "vườn",
+        "examples": [
+            "My grandfather loves working in the garden.",
+            "They have a small flower garden in front of the house."
+        ]
+    },
+    {
+        "word": "garage",
+        "ipa": "/ˈɡærɑːʒ/",
+        "meaning": "nhà để xe",
+        "examples": [
+            "He parked the car in the garage.",
+            "We keep old tools in the garage."
+        ]
+    },
+    {
+        "word": "door",
+        "ipa": "/dɔːr/",
+        "meaning": "cửa ra vào",
+        "examples": [
+            "Please close the door when you enter.",
+            "Someone is knocking at the door."
+        ]
+    },
+    {
+        "word": "window",
+        "ipa": "/ˈwɪndəʊ/",
+        "meaning": "cửa sổ",
+        "examples": [
+            "Open the window to let fresh air in.",
+            "I looked out the window and saw a bird."
+        ]
+    },
+    {
+        "word": "key",
+        "ipa": "/kiː/",
+        "meaning": "chìa khóa",
+        "examples": [
+            "I lost my house key this morning.",
+            "Here is the key to your room."
+        ]
+    },
+    {
+        "word": "trash can",
+        "ipa": "/træʃ kæn/",
+        "meaning": "thùng rác",
+        "examples": [
+            "Throw the empty bottle into the trash can.",
+            "The trash can is full."
+        ]
+    },
+    {
+        "word": "refrigerator",
+        "ipa": "/rɪˈfrɪdʒəreɪtər/",
+        "meaning": "tủ lạnh",
+        "examples": [
+            "Put the milk back in the refrigerator.",
+            "There is fresh fruit in the refrigerator."
+        ]
+    },
+    {
+        "word": "microwave",
+        "ipa": "/ˈmaɪkrəweɪv/",
+        "meaning": "lò vi sóng",
+        "examples": [
+            "Heat up the food in the microwave for two minutes.",
+            "She uses the microwave to warm milk."
+        ]
+    },
+    {
+        "word": "washing machine",
+        "ipa": "/ˈwɒʃɪŋ məˈʃiːn/",
+        "meaning": "máy giặt",
+        "examples": [
+            "Put your dirty clothes into the washing machine.",
+            "The washing machine is making a strange noise."
+        ]
+    },
+    {
+        "word": "air conditioner",
+        "ipa": "/eər kənˈdɪʃənər/",
+        "meaning": "máy điều hòa",
+        "examples": [
+            "Turn on the air conditioner, it's very hot.",
+            "The air conditioner is broken."
+        ]
+    },
+    {
+        "word": "fan",
+        "ipa": "/fæn/",
+        "meaning": "quạt",
+        "examples": [
+            "The ceiling fan is spinning slowly.",
+            "Please turn off the fan when you leave."
+        ]
+    },
+    {
+        "word": "lamp",
+        "ipa": "/læmp/",
+        "meaning": "đèn bàn",
+        "examples": [
+            "I turned on the desk lamp to read.",
+            "She bought a beautiful new lamp."
+        ]
+    },
+    {
+        "word": "mirror",
+        "ipa": "/ˈmɪrər/",
+        "meaning": "gương",
+        "examples": [
+            "He looked at himself in the mirror.",
+            "The bathroom mirror needs cleaning."
+        ]
+    },
+    {
+        "word": "towel",
+        "ipa": "/ˈtaʊəl/",
+        "meaning": "khăn tắm",
+        "examples": [
+            "Here is a clean towel for you.",
+            "Dry your hands with this towel."
+        ]
+    },
+    {
+        "word": "soap",
+        "ipa": "/səʊp/",
+        "meaning": "xà phòng",
+        "examples": [
+            "Wash your hands with soap and water.",
+            "This soap smells like lavender."
+        ]
+    },
+    {
+        "word": "shampoo",
+        "ipa": "/ʃæmˈpuː/",
+        "meaning": "dầu gội",
+        "examples": [
+            "I bought a bottle of herbal shampoo.",
+            "She ran out of shampoo."
+        ]
+    },
+    {
+        "word": "toothpaste",
+        "ipa": "/ˈtuːθpeɪst/",
+        "meaning": "kem đánh răng",
+        "examples": [
+            "Squeeze a small amount of toothpaste onto the brush.",
+            "We need to buy more toothpaste."
+        ]
+    },
+    {
+        "word": "toothbrush",
+        "ipa": "/ˈtuːθbrʌʃ/",
+        "meaning": "bàn chải đánh răng",
+        "examples": [
+            "You should change your toothbrush every three months.",
+            "He dropped his toothbrush on the floor."
+        ]
+    },
+    {
+        "word": "umbrella",
+        "ipa": "/ʌmˈbrelə/",
+        "meaning": "ô, dù",
+        "examples": [
+            "Take an umbrella with you in case it rains.",
+            "She opened her umbrella when it started raining."
+        ]
+    },
+    {
+        "word": "wallet",
+        "ipa": "/ˈwɒlɪt/",
+        "meaning": "ví tiền (nam)",
+        "examples": [
+            "I forgot my wallet at home.",
+            "He keeps his ID card in his wallet."
+        ]
+    },
+    {
+        "word": "purse",
+        "ipa": "/pɜːs/",
+        "meaning": "ví/túi xách (nữ)",
+        "examples": [
+            "She carries her lipstick in her purse.",
+            "Her purse matches her shoes."
+        ]
+    },
+    {
+        "word": "backpack",
+        "ipa": "/ˈbækpæk/",
+        "meaning": "ba lô",
+        "examples": [
+            "He puts his books into his backpack.",
+            "My backpack is very heavy today."
+        ]
+    },
+    {
+        "word": "slippers",
+        "ipa": "/ˈslɪpərz/",
+        "meaning": "dép đi trong nhà",
+        "examples": [
+            "Please wear slippers inside the house.",
+            "She bought a comfortable pair of slippers."
+        ]
+    },
+    {
+        "word": "pajamas",
+        "ipa": "/pəˈdʒɑːməz/",
+        "meaning": "bộ đồ ngủ",
+        "examples": [
+            "I change into my pajamas before going to bed.",
+            "These silk pajamas feel very soft."
+        ]
+    },
+    {
+        "word": "blanket",
+        "ipa": "/ˈblæŋkɪt/",
+        "meaning": "chăn, mền",
+        "examples": [
+            "Pull up the blanket if you feel cold.",
+            "She wrapped herself in a warm blanket."
+        ]
+    },
+    {
+        "word": "pillow",
+        "ipa": "/ˈpɪləʊ/",
+        "meaning": "gối",
+        "examples": [
+            "I like sleeping with two soft pillows.",
+            "He rested his head on the pillow."
+        ]
+    },
+    {
+        "word": "curtain",
+        "ipa": "/ˈkɜːtn/",
+        "meaning": "rèm cửa",
+        "examples": [
+            "Close the curtain to block the sunlight.",
+            "She opened the curtains in the morning."
+        ]
+    },
+    {
+        "word": "carpet",
+        "ipa": "/ˈkɑːpɪt/",
+        "meaning": "thảm trải sàn",
+        "examples": [
+            "The dog is lying on the carpet.",
+            "We bought a new red carpet for the living room."
+        ]
+    },
+    {
+        "word": "wardrobe",
+        "ipa": "/ˈwɔːdrəʊb/",
+        "meaning": "tủ quần áo",
+        "examples": [
+            "Hang your coat in the wardrobe.",
+            "Her wardrobe is full of colorful dresses."
+        ]
+    },
+    {
+        "word": "shelf",
+        "ipa": "/ʃelf/",
+        "meaning": "kệ, giá sách",
+        "examples": [
+            "He put the books back on the shelf.",
+            "There is a small plant on the wall shelf."
+        ]
+    },
+    {
+        "word": "drawer",
+        "ipa": "/drɔːr/",
+        "meaning": "ngăn kéo",
+        "examples": [
+            "I keep my socks in the top drawer.",
+            "Open the drawer to find your pen."
+        ]
+    },
+    {
+        "word": "comb",
+        "ipa": "/kəʊm/",
+        "meaning": "cái lược",
+        "examples": [
+            "She looks for her comb in the drawer.",
+            "I need a comb to neat my hair."
+        ]
+    },
+    {
+        "word": "scissors",
+        "ipa": "/ˈsɪzəz/",
+        "meaning": "cái kéo",
+        "examples": [
+            "Be careful when using these sharp scissors.",
+            "Where did you put the kitchen scissors?"
+        ]
+    },
+    {
+        "word": "tissue",
+        "ipa": "/ˈtɪʃuː/",
+        "meaning": "khăn giấy",
+        "examples": [
+            "Pass me a tissue, please.",
+            "I always keep a box of tissues on my desk."
+        ]
+    },
+    {
+        "word": "combining",
+        "ipa": "/kəmˈbaɪnɪŋ/",
+        "meaning": "sự kết hợp",
+        "examples": [
+            "Combining work and rest is necessary for health.",
+            "She likes combining different flavors in her cooking."
+        ]
+    },
+    {
+        "word": "iron",
+        "ipa": "/ˈaɪən/",
+        "meaning": "bàn là, bàn ủi",
+        "examples": [
+            "Don't touch the iron while it is hot.",
+            "The electric iron is on the table."
+        ]
+    },
+    {
+        "word": "sink",
+        "ipa": "/sɪŋk/",
+        "meaning": "bồn rửa mặt / bồn rửa bát",
+        "examples": [
+            "Put the dirty plates in the kitchen sink.",
+            "Water is running from the bathroom sink."
+        ]
+    },
+    {
+        "word": "faucet",
+        "ipa": "/ˈfɔːsɪt/",
+        "meaning": "vòi nước",
+        "examples": [
+            "Turn off the faucet after washing your hands.",
+            "The bathroom faucet is leaking."
+        ]
+    },
+    {
+        "word": "plug",
+        "ipa": "/plʌɡ/",
+        "meaning": "phích cắm / ổ cắm điện",
+        "examples": [
+            "Insert the plug into the wall socket.",
+            "He pulled out the plug after charging."
+        ]
+    },
+    {
+        "word": "socket",
+        "ipa": "/ˈsɒkɪt/",
+        "meaning": "ổ cắm điện",
+        "examples": [
+            "Don't touch the electrical socket with wet hands.",
+            "There is a socket next to the bed."
+        ]
+    },
+    {
+        "word": "light switch",
+        "ipa": "/laɪt swɪtʃ/",
+        "meaning": "công tắc đèn",
+        "examples": [
+            "The light switch is near the entrance door.",
+            "He flipped the light switch to turn on the room light."
+        ]
+    },
+    {
+        "word": "doorbell",
+        "ipa": "/ˈdɔːbel/",
+        "meaning": "chuông cửa",
+        "examples": [
+            "Someone is ringing the doorbell.",
+            "Press the doorbell to let them know you are here."
+        ]
+    },
+    {
+        "word": "mail",
+        "ipa": "/meɪl/",
+        "meaning": "thư từ / bưu phẩm",
+        "examples": [
+            "Did you check the mail today?",
+            "The postman delivered the mail this morning."
+        ]
+    },
+    {
+        "word": "mailbox",
+        "ipa": "/ˈmeɪlbɒks/",
+        "meaning": "hòm thư",
+        "examples": [
+            "There is a letter in the mailbox.",
+            "He opened the mailbox to check for news."
+        ]
+    },
+    {
+        "word": "neighbor",
+        "ipa": "/ˈneɪbər/",
+        "meaning": "hàng xóm",
+        "examples": [
+            "Our next-door neighbor is very friendly.",
+            "I greeted my neighbor this morning."
+        ]
+    },
+    {
+        "word": "neighborhood",
+        "ipa": "/ˈneɪbəhʊd/",
+        "meaning": "Khu dân cư / xóm giềng",
+        "examples": [
+            "This is a quiet and safe neighborhood.",
+            "They moved to a new neighborhood last month."
+        ]
+    },
+    {
+        "word": "apartment",
+        "ipa": "/əˈpɑːtmənt/",
+        "meaning": "căn hộ",
+        "examples": [
+            "She lives in a small apartment downtown.",
+            "Their apartment has a great view of the city."
+        ]
+    },
+    {
+        "word": "elevator",
+        "ipa": "/ˈelɪveɪtər/",
+        "meaning": "thang máy",
+        "examples": [
+            "Take the elevator to the fifth floor.",
+            "The elevator is out of order today."
+        ]
+    },
+    {
+        "word": "stairs",
+        "ipa": "/steəz/",
+        "meaning": "cầu thang bộ",
+        "examples": [
+            "He walked up the stairs to his room.",
+            "Walking up the stairs is good exercise."
+        ]
+    },
+    {
+        "word": "hallway",
+        "ipa": "/ˈhɔːlweɪ/",
+        "meaning": "hành lang",
+        "examples": [
+            "The hallway is dark without light.",
+            "Children are playing in the hallway."
+        ]
+    },
+    {
+        "word": "roof",
+        "ipa": "/ruːf/",
+        "meaning": "mái nhà",
+        "examples": [
+            "Rain was falling on the roof.",
+            "They repaired the leaking roof yesterday."
+        ]
+    },
+    {
+        "word": "basement",
+        "ipa": "/ˈbeɪsmənt/",
+        "meaning": "tầng hầm",
+        "examples": [
+            "We store old furniture in the basement.",
+            "The laundry room is in the basement."
+        ]
+    },
+    {
+        "word": "attic",
+        "ipa": "/ˈætɪk/",
+        "meaning": "gác xếp / tầng áp mái",
+        "examples": [
+            "There are boxes of old clothes in the attic.",
+            "He found an old trunk in the attic."
+        ]
+    },
+    {
+        "word": "backyard",
+        "ipa": "/ˌbækˈjɑːd/",
+        "meaning": "sân sau",
+        "examples": [
+            "The kids are playing soccer in the backyard.",
+            "We had a barbecue in the backyard."
+        ]
+    },
+    {
+        "word": "fence",
+        "ipa": "/fens/",
+        "meaning": "hàng rào",
+        "examples": [
+            "Our dog jumped over the wooden fence.",
+            "They painted the fence white."
+        ]
+    },
+    {
+        "word": "gate",
+        "ipa": "/ɡeɪt/",
+        "meaning": "cổng",
+        "examples": [
+            "Please close the front gate.",
+            "He stood at the gate waiting for her."
+        ]
+    },
+    {
+        "word": "driveway",
+        "ipa": "/ˈdraɪvweɪ/",
+        "meaning": "đường dẫn vào nhà (để xe)",
+        "examples": [
+            "There is a car parked on the driveway.",
+            "He swept the fallen leaves off the driveway."
+        ]
+    },
+    {
+        "word": "porch",
+        "ipa": "/pɔːtʃ/",
+        "meaning": "hiên nhà",
+        "examples": [
+            "My grandmother sits on the porch every afternoon.",
+            "They left their dirty shoes on the porch."
+        ]
+    },
+    {
+        "word": "broom",
+        "ipa": "/bruːm/",
+        "meaning": "cái chổi",
+        "examples": [
+            "Use the broom to sweep the floor.",
+            "She bought a new broom for the kitchen."
+        ]
+    },
+    {
+        "word": "dustpan",
+        "ipa": "/ˈdʌstpæn/",
+        "meaning": "cái hót rác",
+        "examples": [
+            "Collect the dust with a dustpan.",
+            "Where is the dustpan and broom?"
+        ]
+    },
+    {
+        "word": "bucket",
+        "ipa": "/ˈbʌkɪt/",
+        "meaning": "cái xô",
+        "examples": [
+            "Fill the bucket with soapy water.",
+            "He carried a bucket of water to the garden."
+        ]
+    },
+    {
+        "word": "sponge",
+        "ipa": "/spʌndʒ/",
+        "meaning": "miếng bọt biển rửa bát",
+        "examples": [
+            "Wipe the kitchen counter with a damp sponge.",
+            "She needs a new sponge for washing dishes."
+        ]
+    },
+    {
+        "word": "detergent",
+        "ipa": "/dɪˈtɜːdʒənt/",
+        "meaning": "bột giặt / nước giặt",
+        "examples": [
+            "Add laundry detergent before starting the machine.",
+            "This detergent smells very fresh."
+        ]
+    },
+    {
+        "word": "clothespin",
+        "ipa": "/ˈkləʊðzpɪn/",
+        "meaning": "kẹp quần áo",
+        "examples": [
+            "Use clothes pins to secure the clothes on the line.",
+            "She dropped a clothespin on the ground."
+        ]
+    },
+    {
+        "word": "hanger",
+        "ipa": "/ˈhæŋər/",
+        "meaning": "móc treo quần áo",
+        "examples": [
+            "Put your shirt on a clothes hanger.",
+            "I need more wooden hangers for my coats."
+        ]
+    },
+    {
+        "word": "stain",
+        "ipa": "/steɪn/",
+        "meaning": "vết bẩn / vết ố",
+        "examples": [
+            "There is a coffee stain on his shirt.",
+            "This soap can remove tough stains."
+        ]
+    },
+    {
+        "word": "clean up",
+        "ipa": "/kliːn ʌp/",
+        "meaning": "dọn dẹp sạch sẽ",
+        "examples": [
+            "Please clean up your room before guests arrive.",
+            "They cleaned up the kitchen after dinner."
+        ]
+    },
+    {
+        "word": "tidy up",
+        "ipa": "/ˈtaɪdi ʌp/",
+        "meaning": "sắp xếp gọn gàng",
+        "examples": [
+            "I will tidy up my desk after work.",
+            "She tidied up the toys in the living room."
+        ]
+    },
+    {
+        "word": "throw away",
+        "ipa": "/θrəʊ əˈweɪ/",
+        "meaning": "vứt đi",
+        "examples": [
+            "Don't throw away food leftovers.",
+            "She threw away the old newspapers."
+        ]
+    },
+    {
+        "word": "put away",
+        "ipa": "/pʊt əˈweɪ/",
+        "meaning": "cất đồ vào đúng vị trí",
+        "examples": [
+            "Put away your shoes when you enter.",
+            "She put away the groceries into the cupboard."
+        ]
+    },
+    {
+        "word": "hang up",
+        "ipa": "/hæŋ ʌp/",
+        "meaning": "treo lên",
+        "examples": [
+            "Hang up your jacket on the hook.",
+            "She hung up the laundry to dry."
+        ]
+    },
+    {
+        "word": "turn on",
+        "ipa": "/tɜːn ɒn/",
+        "meaning": "bật (thiết bị)",
+        "examples": [
+            "Turn on the TV to watch the news.",
+            "He turned on the light because it was dark."
+        ]
+    },
+    {
+        "word": "turn down",
+        "ipa": "/tɜːn daʊn/",
+        "meaning": "vặn nhỏ (âm lượng/nhiệt độ)",
+        "examples": [
+            "Please turn down the music, it's too loud.",
+            "She turned down the air conditioner setting."
+        ]
+    },
+    {
+        "word": "turn up",
+        "ipa": "/tɜːn ʌp/",
+        "meaning": "vặn to (âm lượng/nhiệt độ)",
+        "examples": [
+            "Can you turn up the radio? I love this song.",
+            "He turned up the heat because it was cold."
+        ]
+    },
+    {
+        "word": "plug in",
+        "ipa": "/plʌɡ ɪn/",
+        "meaning": "cắm điện",
+        "examples": [
+            "Plug in the kettle to boil water.",
+            "I forgot to plug in my phone last night."
+        ]
+    },
+    {
+        "word": "unplug",
+        "ipa": "/ˌʌnˈplʌɡ/",
+        "meaning": "rút phích cắm",
+        "examples": [
+            "Unplug the toaster after using it.",
+            "She unplugged the TV before going on vacation."
+        ]
+    },
+    {
+        "word": "boil water",
+        "ipa": "/bɔɪl ˈwɔːtər/",
+        "meaning": "đun sôi nước",
+        "examples": [
+            "I boil water to make tea in the morning.",
+            "Wait for the water to boil before adding noodles."
+        ]
+    },
+    {
+        "word": "prepare meals",
+        "ipa": "/prɪˈpeər miːlz/",
+        "meaning": "chuẩn bị bữa ăn",
+        "examples": [
+            "She spends an hour preparing meals every day.",
+            "They like preparing meals together on weekends."
+        ]
+    },
+    {
+        "word": "leftovers",
+        "ipa": "/ˈleftəʊvəz/",
+        "meaning": "thức ăn thừa",
+        "examples": [
+            "We ate leftovers from dinner for lunch.",
+            "Put the leftovers into a plastic container."
+        ]
+    },
+    {
+        "word": "snack",
+        "ipa": "/snæk/",
+        "meaning": "món ăn vặt / bữa phụ",
+        "examples": [
+            "I usually have a light snack at 4 p.m.",
+            "She bought some snacks for the movie night."
+        ]
+    },
+    {
+        "word": "eat out",
+        "ipa": "/iːt aʊt/",
+        "meaning": "ăn ngoài (nhà hàng)",
+        "examples": [
+            "We prefer to eat out on Friday nights.",
+            "Eating out too often can be expensive."
+        ]
+    },
+    {
+        "word": "order food",
+        "ipa": "/ˈɔːdər fuːd/",
+        "meaning": "đặt đồ ăn về nhà",
+        "examples": [
+            "Let's order food delivery tonight.",
+            "She ordered food through a smartphone app."
+        ]
+    },
+    {
+        "word": "grocery list",
+        "ipa": "/ˈɡrəʊsəri lɪst/",
+        "meaning": "danh sách đi chợ",
+        "examples": [
+            "Make a grocery list before going to the supermarket.",
+            "I forgot to bring my grocery list."
+        ]
+    },
+    {
+        "word": "supermarket",
+        "ipa": "/ˈsuːpəmɑːkɪt/",
+        "meaning": "siêu thị",
+        "examples": [
+            "The supermarket is close to my house.",
+            "She is shopping for fresh vegetables at the supermarket."
+        ]
+    },
+    {
+        "word": "convenience store",
+        "ipa": "/kənˈviːniəns stɔːr/",
+        "meaning": "cửa hàng tiện lợi",
+        "examples": [
+            "I bought a bottle of water at the convenience store.",
+            "The convenience store is open 24 hours."
+        ]
+    },
+    {
+        "word": "receipt",
+        "ipa": "/rɪˈsiːt/",
+        "meaning": "hóa đơn thanh toán",
+        "examples": [
+            "Keep your receipt in case you want to return items.",
+            "The cashier handed me the receipt."
+        ]
+    },
+    {
+        "word": "cash",
+        "ipa": "/kæʃ/",
+        "meaning": "tiền mặt",
+        "examples": [
+            "Do you prefer to pay in cash or by card?",
+            "I don't have enough cash in my wallet."
+        ]
+    },
+    {
+        "word": "credit card",
+        "ipa": "/ˈkredɪt kɑːd/",
+        "meaning": "thẻ tín dụng",
+        "examples": [
+            "She paid for her groceries with a credit card.",
+            "Be careful not to overspend on your credit card."
+        ]
+    },
+    {
+        "word": "change",
+        "ipa": "/tʃeɪndʒ/",
+        "meaning": "tiền thối / tiền lẻ",
+        "examples": [
+            "Here is your change, sir.",
+            "Do you have any small change for the bus?"
+        ]
+    },
+    {
+        "word": "expensive",
+        "ipa": "/ɪkˈspensɪv/",
+        "meaning": "đắt đỏ",
+        "examples": [
+            "Eating out every day is expensive.",
+            "This coat is too expensive for me."
+        ]
+    },
+    {
+        "word": "cheap",
+        "ipa": "/tʃiːp/",
+        "meaning": "rẻ",
+        "examples": [
+            "Vegetables are cheap at the local market.",
+            "I found a cheap pair of shoes on sale."
+        ]
+    },
+    {
+        "word": "discount",
+        "ipa": "/ˈdɪskaʊnt/",
+        "meaning": "sự giảm giá",
+        "examples": [
+            "They are offering a 20% discount today.",
+            "I bought this dress at a discount."
+        ]
+    },
+    {
+        "word": "sale",
+        "ipa": "/seɪl/",
+        "meaning": "đợt giảm giá",
+        "examples": [
+            "This store is having a big clearance sale.",
+            "I bought these clothes on sale."
+        ]
+    },
+    {
+        "word": "budget",
+        "ipa": "/ˈbʌdʒɪt/",
+        "meaning": "ngân sách",
+        "examples": [
+            "I try to stick to my monthly budget.",
+            "We need to manage our family budget wisely."
+        ]
+    },
+    {
+        "word": "pay bills",
+        "ipa": "/peɪ bɪlz/",
+        "meaning": "thanh toán hóa đơn",
+        "examples": [
+            "I pay my electricity bill at the end of the month.",
+            "She pays all her bills online."
+        ]
+    },
+    {
+        "word": "electricity bill",
+        "ipa": "/ɪˌlekˈtrɪsəti bɪl/",
+        "meaning": "hóa đơn tiền điện",
+        "examples": [
+            "Our electricity bill was very high this summer.",
+            "He forgot to pay the electricity bill."
+        ]
+    },
+    {
+        "word": "water bill",
+        "ipa": "/ˈwɔːtər bɪl/",
+        "meaning": "hóa đơn tiền nước",
+        "examples": [
+            "The water bill comes once a month.",
+            "We need to reduce water usage to lower the bill."
+        ]
+    },
+    {
+        "word": "rent",
+        "ipa": "/rent/",
+        "meaning": "tiền thuê nhà / thuê",
+        "examples": [
+            "Rent is due on the first day of the month.",
+            "They rent a two-bedroom apartment near downtown."
+        ]
+    },
+    {
+        "word": "commute",
+        "ipa": "/kəˈmjuːt/",
+        "meaning": "việc đi lại hằng ngày (đi làm/đi học)",
+        "examples": [
+            "My daily commute takes about 45 minutes.",
+            "He commutes to work by train every day."
+        ]
+    },
+    {
+        "word": "rush hour",
+        "ipa": "/rʌʃ ˈaʊər/",
+        "meaning": "giờ cao điểm",
+        "examples": [
+            "Avoid driving during rush hour if possible.",
+            "The subway is extremely crowded during rush hour."
+        ]
+    },
+    {
+        "word": "bus stop",
+        "ipa": "/bʌs stɒp/",
+        "meaning": "trạm xe buýt",
+        "examples": [
+            "I am waiting for my friend at the bus stop.",
+            "There is a bus stop right in front of my home."
+        ]
+    },
+    {
+        "word": "train station",
+        "ipa": "/treɪn ˈsteɪʃn/",
+        "meaning": "ga tàu hỏa",
+        "examples": [
+            "He arrived at the train station ten minutes early.",
+            "The train station was packed with passengers."
+        ]
+    },
+    {
+        "word": "on foot",
+        "ipa": "/ɒn fʊt/",
+        "meaning": "đi bộ",
+        "examples": [
+            "I go to the market on foot.",
+            "It takes 10 minutes to reach the park on foot."
+        ]
+    },
+    {
+        "word": "on time",
+        "ipa": "/ɒn taɪm/",
+        "meaning": "đúng giờ",
+        "examples": [
+            "Please arrive on time for the meeting.",
+            "The train always departs on time."
+        ]
+    },
+    {
+        "word": "late",
+        "ipa": "/leɪt/",
+        "meaning": "trễ, muộn",
+        "examples": [
+            "Sorry I am late because of traffic.",
+            "Don't stay up late tonight."
+        ]
+    },
+    {
+        "word": "early",
+        "ipa": "/ˈɜːli/",
+        "meaning": "sớm",
+        "examples": [
+            "He likes to wake up early in the morning.",
+            "She arrived at the clinic early."
+        ]
+    },
+    {
+        "word": "busy",
+        "ipa": "/ˈbɪzi/",
+        "meaning": "bận rộn",
+        "examples": [
+            "I am very busy with work this week.",
+            "She had a busy day at the office."
+        ]
+    },
+    {
+        "word": "tired",
+        "ipa": "/ˈtaɪəd/",
+        "meaning": "mệt mỏi",
+        "examples": [
+            "I feel tired after a long day of work.",
+            "She was too tired to cook dinner."
+        ]
+    },
+    {
+        "word": "exhausted",
+        "ipa": "/ɪɡˈzɔːstɪd/",
+        "meaning": "kiệt sức",
+        "examples": [
+            "He was exhausted after running the marathon.",
+            "I felt completely exhausted by late evening."
+        ]
+    },
+    {
+        "word": "relaxed",
+        "ipa": "/rɪˈlækst/",
+        "meaning": "thư thái, thoải mái",
+        "examples": [
+            "I feel relaxed after listening to classical music.",
+            "They had a relaxed weekend at home."
+        ]
+    },
+    {
+        "word": "bored",
+        "ipa": "/bɔːd/",
+        "meaning": "chán nản",
+        "examples": [
+            "The kids got bored during the long drive.",
+            "I feel bored when I have nothing to do."
+        ]
+    },
+    {
+        "word": "stressed",
+        "ipa": "/strest/",
+        "meaning": "căng thẳng",
+        "examples": [
+            "She feels stressed about her coming exams.",
+            "Taking a walk helps when you are stressed."
+        ]
+    },
+    {
+        "word": "exercise",
+        "ipa": "/ˈeksəsaɪz/",
+        "meaning": "tập thể dục",
+        "examples": [
+            "Regular exercise is good for your heart.",
+            "He exercises every morning in the park."
+        ]
+    },
+    {
+        "word": "jogging",
+        "ipa": "/ˈdʒɒɡɪŋ/",
+        "meaning": "chạy bộ thể dục",
+        "examples": [
+            "She goes jogging every morning before work.",
+            "Jogging helps keep me fit."
+        ]
+    },
+    {
+        "word": "yoga",
+        "ipa": "/ˈjəʊɡə/",
+        "meaning": "môn yoga",
+        "examples": [
+            "She practices yoga to stay flexible and calm.",
+            "I joined a yoga class last month."
+        ]
+    },
+    {
+        "word": "stretching",
+        "ipa": "/ˈstretʃɪŋ/",
+        "meaning": "vươn người / giãn cơ",
+        "examples": [
+            "Do some light stretching after waking up.",
+            "Stretching before workout prevents injury."
+        ]
+    },
+    {
+        "word": "relaxation",
+        "ipa": "/ˌriːlækˈseɪʃn/",
+        "meaning": "sự thư giãn",
+        "examples": [
+            "Reading is my favorite form of relaxation.",
+            "You need some rest and relaxation."
+        ]
+    },
+    {
+        "word": "nap",
+        "ipa": "/næp/",
+        "meaning": "giấc ngủ ngắn",
+        "examples": [
+            "Taking a 15-minute nap refreshes my mind.",
+            "The baby is taking an afternoon nap."
+        ]
+    },
+    {
+        "word": "bedtime",
+        "ipa": "/ˈbedtaɪm/",
+        "meaning": "giờ đi ngủ",
+        "examples": [
+            "It is past your bedtime, go to sleep.",
+            "I read a story to my daughter at bedtime."
+        ]
+    },
+    {
+        "word": "night owl",
+        "ipa": "/naɪt aʊl/",
+        "meaning": "cú đêm (người hay thức khuya)",
+        "examples": [
+            "My brother is a night owl who works best late.",
+            "I am a night owl so I rarely wake up early."
+        ]
+    },
+    {
+        "word": "early bird",
+        "ipa": "/ˈɜːli bɜːd/",
+        "meaning": "người dậy sớm",
+        "examples": [
+            "She is an early bird who gets up at 5 a.m.",
+            "Early birds enjoy the quiet morning air."
+        ]
+    },
+
+    {
+        "word": "alarm",
+        "ipa": "/əˈlɑːm/",
+        "meaning": "chuông báo thức",
+        "examples": [
+            "I woke up before my alarm rang.",
+            "The alarm goes off every day at 6 a.m."
+        ]
+    },
+    {
+        "word": "snooze",
+        "ipa": "/snuːz/",
+        "meaning": "tạm dừng báo thức",
+        "examples": [
+            "He hit the snooze button three times.",
+            "I like to snooze for five more minutes."
+        ]
+    },
+    {
+        "word": "yawn",
+        "ipa": "/jɔːn/",
+        "meaning": "ngáp",
+        "examples": [
+            "She yawned because she was sleepy.",
+            "He tried to hide his yawn during the meeting."
+        ]
+    },
+    {
+        "word": "stretch",
+        "ipa": "/stretʃ/",
+        "meaning": "vươn vai",
+        "examples": [
+            "I stretch my arms right after waking up.",
+            "Stretching in the morning helps wake up your body."
+        ]
+    },
+    {
+        "word": "blanket fold",
+        "ipa": "/ˈblæŋkɪt fəʊld/",
+        "meaning": "gấp chăn",
+        "examples": [
+            "Remember to fold your blanket nicely.",
+            "She folds the blanket before leaving her room."
+        ]
+    },
+    {
+        "word": "slippers wear",
+        "ipa": "/ˈslɪpərz weər/",
+        "meaning": "mang dép đi trong nhà",
+        "examples": [
+            "Wear slippers so your feet stay clean.",
+            "She put on her warm slippers."
+        ]
+    },
+    {
+        "word": "face wash",
+        "ipa": "/feɪs wɒʃ/",
+        "meaning": "sữa rửa mặt",
+        "examples": [
+            "I use a gentle face wash every morning.",
+            "She bought a new bottle of face wash."
+        ]
+    },
+    {
+        "word": "towel dry",
+        "ipa": "/ˈtaʊəl draɪ/",
+        "meaning": "lau khô bằng khăn",
+        "examples": [
+            "Towel dry your face after washing it.",
+            "He towel dried his hair after taking a shower."
+        ]
+    },
+    {
+        "word": "hairdryer",
+        "ipa": "/ˈheədraɪər/",
+        "meaning": "máy sấy tóc",
+        "examples": [
+            "She uses a hairdryer to dry her wet hair.",
+            "The hairdryer is kept in the bathroom drawer."
+        ]
+    },
+    {
+        "word": "hairbrush",
+        "ipa": "/ˈheəbrʌʃ/",
+        "meaning": "bàn chải tóc",
+        "examples": [
+            "Use a hairbrush to untangle your hair.",
+            "She left her hairbrush on the table."
+        ]
+    },
+    {
+        "word": "lotion",
+        "ipa": "/ˈləʊʃn/",
+        "meaning": "kem dưỡng da",
+        "examples": [
+            "Apply body lotion after a shower.",
+            "This lotion makes your skin soft."
+        ]
+    },
+    {
+        "word": "sunscreen",
+        "ipa": "/ˈsʌnskriːn/",
+        "meaning": "kem chống nắng",
+        "examples": [
+            "Don't forget to put on sunscreen before going out.",
+            "She applies sunscreen every day."
+        ]
+    },
+    {
+        "word": "lip balm",
+        "ipa": "/lɪp bɑːm/",
+        "meaning": "son dưỡng môi",
+        "examples": [
+            "My lips are dry, I need some lip balm.",
+            "Keep a lip balm in your bag."
+        ]
+    },
+    {
+        "word": "perfume",
+        "ipa": "/ˈpɜːfjuːm/",
+        "meaning": "nước hoa",
+        "examples": [
+            "She sprayed some perfume before leaving.",
+            "This perfume smells like fresh flowers."
+        ]
+    },
+    {
+        "word": "deodorant",
+        "ipa": "/diːˈəʊdərənt/",
+        "meaning": "lăn / xịt khử mùi",
+        "examples": [
+            "He applies deodorant after showering.",
+            "Don't forget to use deodorant on hot days."
+        ]
+    },
+    {
+        "word": "outfit",
+        "ipa": "/ˈaʊtfɪt/",
+        "meaning": "trang phục",
+        "examples": [
+            "She picked a comfortable outfit for work.",
+            "That outfit looks very nice on you."
+        ]
+    },
+    {
+        "word": "ironing board",
+        "ipa": "/ˈaɪənɪŋ bɔːd/",
+        "meaning": "cầu là quần áo",
+        "examples": [
+            "Set up the ironing board near the power outlet.",
+            "The ironing board is stored behind the door."
+        ]
+    },
+    {
+        "word": "shoe rack",
+        "ipa": "/ʃuː ræk/",
+        "meaning": "kệ để giày",
+        "examples": [
+            "Put your shoes on the shoe rack.",
+            "We bought a new wooden shoe rack."
+        ]
+    },
+    {
+        "word": "shoelaces",
+        "ipa": "/ˈʃuːleɪsɪz/",
+        "meaning": "dây giày",
+        "examples": [
+            "Tie your shoelaces before running.",
+            "His shoelaces came untied while walking."
+        ]
+    },
+    {
+        "word": "jacket",
+        "ipa": "/ˈdʒækɪt/",
+        "meaning": "áo khoác nhẹ",
+        "examples": [
+            "Bring a jacket because it might get chilly.",
+            "He put on his leather jacket."
+        ]
+    },
+    {
+        "word": "coat",
+        "ipa": "/kəʊt/",
+        "meaning": "áo khoác ấm / áo măng tô",
+        "examples": [
+            "Wear a thick coat in winter.",
+            "She hung her coat on the wall hook."
+        ]
+    },
+    {
+        "word": "socks",
+        "ipa": "/sɒks/",
+        "meaning": "đôi tất / vớ",
+        "examples": [
+            "I wear cotton socks to keep my feet comfortable.",
+            "He is looking for a matching pair of socks."
+        ]
+    },
+    {
+        "word": "sneakers",
+        "ipa": "/ˈsniːkəz/",
+        "meaning": "giày thể thao",
+        "examples": [
+            "Sneakers are perfect for walking every day.",
+            "She washed her white sneakers yesterday."
+        ]
+    },
+    {
+        "word": "watch",
+        "ipa": "/wɒtʃ/",
+        "meaning": "đồng hồ đeo tay",
+        "examples": [
+            "He checked his watch to see the time.",
+            "I never go out without wearing my watch."
+        ]
+    },
+    {
+        "word": "glasses",
+        "ipa": "/ˈɡlɑːsɪz/",
+        "meaning": "kính mắt",
+        "examples": [
+            "I can't read the screen without my glasses.",
+            "She wiped her glasses with a cloth."
+        ]
+    },
+    {
+        "word": "sunglasses",
+        "ipa": "/ˈsʌnɡlɑːsɪz/",
+        "meaning": "kính mát",
+        "examples": [
+            "Wear sunglasses to protect your eyes from sunlight.",
+            "He forgot his sunglasses in the car."
+        ]
+    },
+    {
+        "word": "kettle",
+        "ipa": "/ˈketl/",
+        "meaning": "ấm đun nước",
+        "examples": [
+            "Fill the kettle with tap water.",
+            "The electric kettle boils water very quickly."
+        ]
+    },
+    {
+        "word": "mug",
+        "ipa": "/mʌɡ/",
+        "meaning": "cốc lớn có tay cầm",
+        "examples": [
+            "He poured coffee into his favorite mug.",
+            "She held a warm mug of milk."
+        ]
+    },
+    {
+        "word": "cup",
+        "ipa": "/kʌp/",
+        "meaning": "tách / cốc",
+        "examples": [
+            "Would you like a cup of green tea?",
+            "She placed the tea cup on the saucer."
+        ]
+    },
+    {
+        "word": "plate",
+        "ipa": "/pleɪt/",
+        "meaning": "đĩa",
+        "examples": [
+            "Put the fried eggs on the plate.",
+            "He washed his dinner plate."
+        ]
+    },
+    {
+        "word": "bowl",
+        "ipa": "/bəʊl/",
+        "meaning": "bát / tô",
+        "examples": [
+            "I ate a bowl of hot soup for breakfast.",
+            "Fill the bowl with fresh fruits."
+        ]
+    },
+    {
+        "word": "spoon",
+        "ipa": "/spuːn/",
+        "meaning": "thìa / muỗng",
+        "examples": [
+            "Use a spoon to eat your cereal.",
+            "She stirred her tea with a small spoon."
+        ]
+    },
+    {
+        "word": "fork",
+        "ipa": "/fɔːk/",
+        "meaning": "nĩa / dĩa",
+        "examples": [
+            "Eat your salad with a fork.",
+            "He dropped his fork on the floor."
+        ]
+    },
+    {
+        "word": "knife",
+        "ipa": "/naɪf/",
+        "meaning": "dao",
+        "examples": [
+            "Be careful when cutting bread with a knife.",
+            "Use a butter knife to spread jam."
+        ]
+    },
+    {
+        "word": "chopsticks",
+        "ipa": "/ˈtʃɒpstɪks/",
+        "meaning": "đôi đũa",
+        "examples": [
+            "He uses chopsticks to eat noodles.",
+            "Can you hold chopsticks properly?"
+        ]
+    },
+    {
+        "word": "napkin",
+        "ipa": "/ˈnæpkɪn/",
+        "meaning": "khăn ăn",
+        "examples": [
+            "Wipe your mouth with a napkin.",
+            "There are paper napkins on the dining table."
+        ]
+    },
+    {
+        "word": "pan",
+        "ipa": "/pæn/",
+        "meaning": "chảo",
+        "examples": [
+            "Heat some oil in the frying pan.",
+            "Clean the pan after cooking."
+        ]
+    },
+    {
+        "word": "pot",
+        "ipa": "/pɒt/",
+        "meaning": "nồi",
+        "examples": [
+            "The soup is boiling in the pot.",
+            "She covers the pot with a lid."
+        ]
+    },
+    {
+        "word": "cutting board",
+        "ipa": "/ˈkʌtɪŋ bɔːd/",
+        "meaning": "thớt",
+        "examples": [
+            "Chop vegetables on the cutting board.",
+            "Wash the cutting board after cutting meat."
+        ]
+    },
+    {
+        "word": "trash bag",
+        "ipa": "/træʃ bæɡ/",
+        "meaning": "túi đựng rác",
+        "examples": [
+            "Put a new trash bag into the bin.",
+            "Tie the trash bag before taking it out."
+        ]
+    },
+    {
+        "word": "dustbin",
+        "ipa": "/ˈdʌstbɪn/",
+        "meaning": "thùng rác",
+        "examples": [
+            "Throw the food wrapper into the dustbin.",
+            "Empty the dustbin every day."
+        ]
+    },
+    {
+        "word": "mop",
+        "ipa": "/mɒp/",
+        "meaning": "cây lau nhà",
+        "examples": [
+            "Wet the mop before wiping the floor.",
+            "Leave the mop outside to dry."
+        ]
+    },
+    {
+        "word": "rag",
+        "ipa": "/ræɡ/",
+        "meaning": "giẻ lau",
+        "examples": [
+            "Use a damp rag to clean the dusty shelf.",
+            "She wiped the oil spill with an old rag."
+        ]
+    },
+    {
+        "word": "air freshener",
+        "ipa": "/eər ˈfreʃnər/",
+        "meaning": "xịt phòng / sáp thơm",
+        "examples": [
+            "Spray some air freshener in the bathroom.",
+            "The air freshener leaves a lemon scent."
+        ]
+    },
+    {
+        "word": "doormat",
+        "ipa": "/ˈdɔːmæt/",
+        "meaning": "thảm chùi chân",
+        "examples": [
+            "Wipe your feet on the doormat before stepping inside.",
+            "We bought a welcome doormat."
+        ]
+    },
+    {
+        "word": "umbrella stand",
+        "ipa": "/ʌmˈbrelə stænd/",
+        "meaning": "giá để ô",
+        "examples": [
+            "Leave your wet umbrella in the umbrella stand.",
+            "The umbrella stand is next to the front door."
+        ]
+    },
+    {
+        "word": "coat rack",
+        "ipa": "/kəʊt ræk/",
+        "meaning": "móc / giá treo áo khoác",
+        "examples": [
+            "Hang your jacket on the coat rack.",
+            "There is a coat rack near the entrance."
+        ]
+    },
+    {
+        "word": "power bank",
+        "ipa": "/ˈpaʊər bæŋk/",
+        "meaning": "sạc dự phòng",
+        "examples": [
+            "Bring a power bank when going on long trips.",
+            "My power bank is fully charged."
+        ]
+    },
+    {
+        "word": "earphones",
+        "ipa": "/ˈɪəfəʊnz/",
+        "meaning": "tai nghe",
+        "examples": [
+            "I plug in my earphones to listen to music.",
+            "She lost one of her wireless earphones."
+        ]
+    },
+    {
+        "word": "charging cable",
+        "ipa": "/ˈtʃɑːdʒɪŋ ˈkeɪbl/",
+        "meaning": "dây sạc",
+        "examples": [
+            "Do you have a spare charging cable?",
+            "The charging cable is plugged into the wall."
+        ]
+    },
+    {
+        "word": "remind",
+        "ipa": "/rɪˈmaɪnd/",
+        "meaning": "nhắc nhở",
+        "examples": [
+            "Please remind me to turn off the lights.",
+            "My phone reminds me to drink water."
+        ]
+    },
+    {
+        "word": "forget",
+        "ipa": "/fəˈɡet/",
+        "meaning": "quên",
+        "examples": [
+            "Don't forget to lock the back door.",
+            "I forgot my umbrella at home today."
+        ]
+    },
+    {
+        "word": "remember",
+        "ipa": "/rɪˈmembər/",
+        "meaning": "nhớ",
+        "examples": [
+            "I remember to turn off the gas after cooking.",
+            "Did you remember your house keys?"
+        ]
+    },
+    {
+        "word": "overcook",
+        "ipa": "/ˌəʊvəˈkʊk/",
+        "meaning": "nấu quá chín / cháy",
+        "examples": [
+            "Be careful not to overcook the vegetables.",
+            "She accidentally overcooked the meat."
+        ]
+    },
+    {
+        "word": "undercook",
+        "ipa": "/ˌʌndəˈkʊk/",
+        "meaning": "nấu chưa chín / tái",
+        "examples": [
+            "Raw chicken is dangerous if you undercook it.",
+            "The potatoes were slightly undercooked."
+        ]
+    },
+    {
+        "word": "reheat",
+        "ipa": "/ˌriːˈhiːt/",
+        "meaning": "hâm nóng lại",
+        "examples": [
+            "Reheat the soup before serving.",
+            "I am reheating last night's dinner."
+        ]
+    },
+    {
+        "word": "spill",
+        "ipa": "/spɪl/",
+        "meaning": "làm tràn / làm đổ",
+        "examples": [
+            "Be careful not to spill coffee on your shirt.",
+            "He spilled water on the dining table."
+        ]
+    },
+    {
+        "word": "drop",
+        "ipa": "/drɒp/",
+        "meaning": "làm rơi",
+        "examples": [
+            "I accidentally dropped my phone on the floor.",
+            "She dropped her keys while running."
+        ]
+    },
+    {
+        "word": "break",
+        "ipa": "/breɪk/",
+        "meaning": "làm vỡ / gãy",
+        "examples": [
+            "Don't break the glass dish.",
+            "He broke his cup yesterday morning."
+        ]
+    },
+    {
+        "word": "fix",
+        "ipa": "/fɪks/",
+        "meaning": "sửa chữa",
+        "examples": [
+            "My dad fixed the broken light switch.",
+            "I need to fix the leaking faucet."
+        ]
+    },
+    {
+        "word": "repair",
+        "ipa": "/rɪˈpeər/",
+        "meaning": "sửa sang",
+        "examples": [
+            "We need to repair the roof before rainy season.",
+            "He is repairing his bicycle."
+        ]
+    },
+    {
+        "word": "replace",
+        "ipa": "/rɪˈpleɪs/",
+        "meaning": "thay thế",
+        "examples": [
+            "Replace the old light bulb with a new one.",
+            "I replaced my old toothbrush."
+        ]
+    },
+    {
+        "word": "light bulb",
+        "ipa": "/laɪt bʌlb/",
+        "meaning": "bóng đèn",
+        "examples": [
+            "The light bulb in the hallway burned out.",
+            "We bought energy-saving light bulbs."
+        ]
+    },
+    {
+        "word": "leak",
+        "ipa": "/liːk/",
+        "meaning": "rò rỉ",
+        "examples": [
+            "The kitchen pipe has a small leak.",
+            "Water is leaking onto the bathroom floor."
+        ]
+    },
+    {
+        "word": "clog",
+        "ipa": "/klɒɡ/",
+        "meaning": "bị tắc / nghen",
+        "examples": [
+            "The bathroom sink is clogged with hair.",
+            "Hair can easily clog the drain."
+        ]
+    },
+    {
+        "word": "drain",
+        "ipa": "/dreɪn/",
+        "meaning": "cống thoát nước",
+        "examples": [
+            "Clean the drain regularly to avoid bad smells.",
+            "Water is flowing down the drain."
+        ]
+    },
+    {
+        "word": "plumber",
+        "ipa": "/ˈplʌmər/",
+        "meaning": "thợ sửa ống nước",
+        "examples": [
+            "We need to call a plumber to fix the sink.",
+            "The plumber arrived in twenty minutes."
+        ]
+    },
+    {
+        "word": "electrician",
+        "ipa": "/ɪˌlekˈtrɪʃn/",
+        "meaning": "thợ điện",
+        "examples": [
+            "An electrician came to check our house wiring.",
+            "Call an electrician if the power goes out completely."
+        ]
+    },
+    {
+        "word": "power outage",
+        "ipa": "/ˈpaʊər ˈaʊtɪdʒ/",
+        "meaning": "mất điện",
+        "examples": [
+            "There was a power outage during the storm last night.",
+            "Light candles during a power outage."
+        ]
+    },
+    {
+        "word": "candle",
+        "ipa": "/ˈkændl/",
+        "meaning": "nến / cây đèn cầy",
+        "examples": [
+            "She lit a scented candle in her room.",
+            "We used candles when the power went off."
+        ]
+    },
+    {
+        "word": "matchbox",
+        "ipa": "/ˈmætʃbɒks/",
+        "meaning": "hộp quẹt diêm",
+        "examples": [
+            "Keep the matchbox away from children.",
+            "He took a match stick from the matchbox."
+        ]
+    },
+    {
+        "word": "flashlight",
+        "ipa": "/ˈflæʃlaɪt/",
+        "meaning": "đèn pin",
+        "examples": [
+            "Turn on your flashlight to see in the dark.",
+            "We always keep a flashlight in the drawer."
+        ]
+    },
+    {
+        "word": "battery",
+        "ipa": "/ˈbætəri/",
+        "meaning": "pin",
+        "examples": [
+            "The remote control needs new batteries.",
+            "My phone battery is low."
+        ]
+    },
+    {
+        "word": "remote control",
+        "ipa": "/rɪˈməʊt kənˈtrəʊl/",
+        "meaning": "điều khiển từ xa",
+        "examples": [
+            "Where is the TV remote control?",
+            "Use the remote control to change channels."
+        ]
+    },
+    {
+        "word": "calendar",
+        "ipa": "/ˈkælɪndər/",
+        "meaning": "lịch",
+        "examples": [
+            "Mark your doctor's appointment on the calendar.",
+            "I hung a new calendar on the wall."
+        ]
+    },
+    {
+        "word": "sticky note",
+        "ipa": "/ˈstɪki nəʊt/",
+        "meaning": "giấy ghi nhớ",
+        "examples": [
+            "Write your reminder on a sticky note.",
+            "She stuck a yellow sticky note on the fridge."
+        ]
+    },
+    {
+        "word": "pen",
+        "ipa": "/pen/",
+        "meaning": "bút mực",
+        "examples": [
+            "Can I borrow your pen for a moment?",
+            "Sign the paper with a blue pen."
+        ]
+    },
+    {
+        "word": "pencil",
+        "ipa": "/ˈpensl/",
+        "meaning": "bút chì",
+        "examples": [
+            "Draw the line using a pencil.",
+            "He sharpened his pencil before taking notes."
+        ]
+    },
+    {
+        "word": "notebook",
+        "ipa": "/ˈnəʊtbʊk/",
+        "meaning": "sổ tay",
+        "examples": [
+            "Write your daily tasks in your notebook.",
+            "She bought a beautiful spiral notebook."
+        ]
+    },
+    {
+        "word": "delivery",
+        "ipa": "/dɪˈlɪvəri/",
+        "meaning": "giao hàng",
+        "examples": [
+            "Your package is out for delivery today.",
+            "The food delivery arrived quickly."
+        ]
+    },
+    {
+        "word": "parcel",
+        "ipa": "/ˈpɑːsl/",
+        "meaning": "bưu kiện / bọc hàng",
+        "examples": [
+            "The delivery man brought a parcel for you.",
+            "She opened her parcel eagerly."
+        ]
+    },
+    {
+        "word": "unpack",
+        "ipa": "/ˌʌnˈpæk/",
+        "meaning": "mở hàng / dọn đồ khỏi vali",
+        "examples": [
+            "Unpack your bag after returning from vacation.",
+            "She unpacked her new shoes."
+        ]
+    },
+    {
+        "word": "shortcut",
+        "ipa": "/ˈʃɔːtkʌt/",
+        "meaning": "đường tắt",
+        "examples": [
+            "Take a shortcut through the park to save time.",
+            "He knows a shortcut to the market."
+        ]
+    },
+    {
+        "word": "pedestrian",
+        "ipa": "/pəˈdestriən/",
+        "meaning": "người đi bộ",
+        "examples": [
+            "Drivers must yield to pedestrians at the crossing.",
+            "The street was packed with pedestrians."
+        ]
+    },
+    {
+        "word": "crosswalk",
+        "ipa": "/ˈkrɒswɔːk/",
+        "meaning": "vạch sang đường",
+        "examples": [
+            "Always cross the street at the crosswalk.",
+            "Wait at the crosswalk until the light turns green."
+        ]
+    },
+    {
+        "word": "traffic light",
+        "ipa": "/ˈtræfɪk laɪt/",
+        "meaning": "đèn giao thông",
+        "examples": [
+            "Stop when the traffic light turns red.",
+            "The traffic light is broken at this intersection."
+        ]
+    },
+    {
+        "word": "sidewalk",
+        "ipa": "/ˈsaɪdwɔːk/",
+        "meaning": "vỉa hè",
+        "examples": [
+            "Walk on the sidewalk for your safety.",
+            "They parked motorbikes on the sidewalk."
+        ]
+    },
+    {
+        "word": "bus fare",
+        "ipa": "/bʌs feər/",
+        "meaning": "tiền vé xe buýt",
+        "examples": [
+            "Prepare exact cash for the bus fare.",
+            "How much is the bus fare to city center?"
+        ]
+    },
+    {
+        "word": "gas station",
+        "ipa": "/ˈɡæs steɪʃn/",
+        "meaning": "trạm xăng",
+        "examples": [
+            "We need to stop at the gas station to fill up.",
+            "There is a gas station near the corner."
+        ]
+    },
+    {
+        "word": "park the car",
+        "ipa": "/pɑːk ðə kɑːr/",
+        "meaning": "đỗ xe ô tô",
+        "examples": [
+            "It is difficult to park the car in this area.",
+            "He parked the car in the underground basement."
+        ]
+    },
+    {
+        "word": "parking spot",
+        "ipa": "/ˈpɑːkɪŋ spɒt/",
+        "meaning": "chỗ đỗ xe",
+        "examples": [
+            "I spent fifteen minutes looking for a parking spot.",
+            "Is this parking spot free?"
+        ]
+    },
+    {
+        "word": "greeting",
+        "ipa": "/ˈɡriːtɪŋ/",
+        "meaning": "lời chào hỏi",
+        "examples": [
+            "A smile is a friendly greeting.",
+            "They exchanged warm greetings at the door."
+        ]
+    },
+    {
+        "word": "wave hand",
+        "ipa": "/weɪv hænd/",
+        "meaning": "vẫy tay",
+        "examples": [
+            "Wave your hand to say goodbye.",
+            "She waved her hand at her friend across the street."
+        ]
+    },
+    {
+        "word": "nod",
+        "ipa": "/nɒd/",
+        "meaning": "gật đầu",
+        "examples": [
+            "Nod your head if you agree with me.",
+            "He gave a slight nod to say hello."
+        ]
+    },
+    {
+        "word": "shake hands",
+        "ipa": "/ʃeɪk hændz/",
+        "meaning": "bắt tay",
+        "examples": [
+            "They shake hands when meeting for the first time.",
+            "He shook hands with the host."
+        ]
+    },
+    {
+        "word": "hug",
+        "ipa": "/hʌɡ/",
+        "meaning": "ôm",
+        "examples": [
+            "Give your mom a tight hug.",
+            "They hugged each other before saying goodbye."
+        ]
+    },
+    {
+        "word": "chat",
+        "ipa": "/tʃæt/",
+        "meaning": "trò chuyện phím / tán gẫu",
+        "examples": [
+            "We often chat over a cup of coffee.",
+            "She was chatting online with her friend."
+        ]
+    },
+    {
+        "word": "gossip",
+        "ipa": "/ˈɡɒsɪp/",
+        "meaning": "chuyện phiếm / nói xấu",
+        "examples": [
+            "Don't waste time listening to gossip.",
+            "They were gossiping about their neighbors."
+        ]
+    },
+    {
+        "word": "relax at home",
+        "ipa": "/rɪˈlæks æt həʊm/",
+        "meaning": "thư giãn tại nhà",
+        "examples": [
+            "I prefer to relax at home on Sundays.",
+            "She is relaxing at home reading a magazine."
+        ]
+    },
+    {
+        "word": "go for a walk",
+        "ipa": "/ɡəʊ fɔːr ə wɔːk/",
+        "meaning": "đi dạo",
+        "examples": [
+            "Let's go for a walk after dinner.",
+            "He goes for a walk around the lake every evening."
+        ]
+    }
+]

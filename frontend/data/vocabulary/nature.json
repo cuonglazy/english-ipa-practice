@@ -1,0 +1,902 @@
+[
+    {
+        "word": "nature",
+        "ipa": "/ˈneɪtʃər/",
+        "meaning": "thiên nhiên, tự nhiên",
+        "examples": [
+            "I love spending time in nature on weekends.",
+            "We must protect nature for future generations."
+        ]
+    },
+    {
+        "word": "environment",
+        "ipa": "/ɪnˈvaɪrənmənt/",
+        "meaning": "môi trường",
+        "examples": [
+            "Plastic waste harms the natural environment.",
+            "We should take action to protect the environment."
+        ]
+    },
+    {
+        "word": "eco-friendly",
+        "ipa": "/ˈiːkəʊ ˈfrendli/",
+        "meaning": "thân thiện với môi trường",
+        "examples": [
+            "Using reusable bags is an eco-friendly choice.",
+            "They sell eco-friendly products made of bamboo."
+        ]
+    },
+    {
+        "word": "wildlife",
+        "ipa": "/ˈwaɪldlaɪf/",
+        "meaning": "động thực vật hoang dã",
+        "examples": [
+            "The national park is home to diverse wildlife.",
+            "Human expansion threatens local wildlife."
+        ]
+    },
+    {
+        "word": "habitat",
+        "ipa": "/ˈhæbɪtæt/",
+        "meaning": "môi trường sống (của sinh vật)",
+        "examples": [
+            "Deforestation destroys the natural habitat of animals.",
+            "Panda bears are losing their natural habitat."
+        ]
+    },
+    {
+        "word": "forest",
+        "ipa": "/ˈfɒrɪst/",
+        "meaning": "khu rừng",
+        "examples": [
+            "We went for a long walk in the deep forest.",
+            "The forest is full of ancient pine trees."
+        ]
+    },
+    {
+        "word": "jungle",
+        "ipa": "/ˈdʒʌŋɡl/",
+        "meaning": "rừng nhiệt đới rậm rạp",
+        "examples": [
+            "Exotic birds live in the tropical jungle.",
+            "They trekked through the dense jungle for days."
+        ]
+    },
+    {
+        "word": "rainforest",
+        "ipa": "/ˈreɪnfɒrɪst/",
+        "meaning": "rừng mưa nhiệt đới",
+        "examples": [
+            "The Amazon is the largest rainforest in the world.",
+            "Rainforests produce a large amount of oxygen."
+        ]
+    },
+    {
+        "word": "tree",
+        "ipa": "/triː/",
+        "meaning": "cây cối",
+        "examples": [
+            "They planted a new oak tree in the yard.",
+            "Birds built a nest on the tall tree."
+        ]
+    },
+    {
+        "word": "leaf",
+        "ipa": "/liːf/",
+        "meaning": "lá cây",
+        "examples": [
+            "Leaves turn yellow and fall during autumn.",
+            "The leaf floated gently on the water."
+        ]
+    },
+    {
+        "word": "branch",
+        "ipa": "/brɑːntʃ/",
+        "meaning": "cành cây",
+        "examples": [
+            "A bird sat singing on the tree branch.",
+            "Strong winds broke several dry branches."
+        ]
+    },
+    {
+        "word": "trunk",
+        "ipa": "/trʌŋk/",
+        "meaning": "thân cây",
+        "examples": [
+            "The trunk of this ancient tree is huge.",
+            "Lichens grow on the shady side of the tree trunk."
+        ]
+    },
+    {
+        "word": "root",
+        "ipa": "/ruːt/",
+        "meaning": "rễ cây",
+        "examples": [
+            "Roots absorb water and nutrients from the soil.",
+            "Deep roots keep the tree stable during storms."
+        ]
+    },
+    {
+        "word": "plant",
+        "ipa": "/plɑːnt/",
+        "meaning": "thực vật, cây trồng",
+        "examples": [
+            "Water your indoor plants twice a week.",
+            "Some plants bloom only during the night."
+        ]
+    },
+    {
+        "word": "flower",
+        "ipa": "/ˈflaʊər/",
+        "meaning": "bông hoa",
+        "examples": [
+            "Fresh flowers smell wonderful in the morning.",
+            "She picked colorful flowers from the garden."
+        ]
+    },
+    {
+        "word": "blossom",
+        "ipa": "/ˈblɒsəm/",
+        "meaning": "hoa (trên cây ăn quả/hoa anh đào)",
+        "examples": [
+            "Cherry blossoms cover the trees in spring.",
+            "The apple trees are in full blossom."
+        ]
+    },
+    {
+        "word": "bloom",
+        "ipa": "/bluːm/",
+        "meaning": "nở hoa",
+        "examples": [
+            "Roses bloom beautifully in early summer.",
+            "The garden is full of flowers in bloom."
+        ]
+    },
+    {
+        "word": "grass",
+        "ipa": "/ɡrɑːs/",
+        "meaning": "cỏ",
+        "examples": [
+            "Children love running barefoot on the soft grass.",
+            "The morning dew glistened on the green grass."
+        ]
+    },
+    {
+        "word": "moss",
+        "ipa": "/mɒs/",
+        "meaning": "rêu",
+        "examples": [
+            "Green moss covers the damp rocks near the river.",
+            "Moss grows best in shady and moist areas."
+        ]
+    },
+    {
+        "word": "soil",
+        "ipa": "/sɔɪl/",
+        "meaning": "đất trồng",
+        "examples": [
+            "Fertile soil is essential for growing vegetables.",
+            "Keep the soil moist but not soaking wet."
+        ]
+    },
+    {
+        "word": "mountain",
+        "ipa": "/ˈmaʊntən/",
+        "meaning": "ngọn núi",
+        "examples": [
+            "Snow covers the peak of the mountain.",
+            "They climbed the highest mountain in the country."
+        ]
+    },
+    {
+        "word": "hill",
+        "ipa": "/hɪl/",
+        "meaning": "đồi",
+        "examples": [
+            "We walked up the grassy hill to watch the sunset.",
+            "Their house sits on top of a small hill."
+        ]
+    },
+    {
+        "word": "valley",
+        "ipa": "/ˈvæli/",
+        "meaning": "thung lũng",
+        "examples": [
+            "A river flows through the peaceful green valley.",
+            "The fog settled over the valley in the morning."
+        ]
+    },
+    {
+        "word": "cave",
+        "ipa": "/keɪv/",
+        "meaning": "hang động",
+        "examples": [
+            "Bats hang from the ceiling of the dark cave.",
+            "They explored an underground cave system."
+        ]
+    },
+    {
+        "word": "rock",
+        "ipa": "/rɒk/",
+        "meaning": "hòn đá, đá",
+        "examples": [
+            "He sat on a large rock by the riverbank.",
+            "Be careful not to slip on wet rocks."
+        ]
+    },
+    {
+        "word": "stone",
+        "ipa": "/stəʊn/",
+        "meaning": "viên đá, sỏi",
+        "examples": [
+            "He skipped a flat stone across the lake surface.",
+            "They built a small wall out of stones."
+        ]
+    },
+    {
+        "word": "river",
+        "ipa": "/ˈrɪvər/",
+        "meaning": "dòng sông",
+        "examples": [
+            "The long river empties into the ocean.",
+            "We took a boat trip down the river."
+        ]
+    },
+    {
+        "word": "stream",
+        "ipa": "/striːm/",
+        "meaning": "con suối",
+        "examples": [
+            "Clear water trickles down the mountain stream.",
+            "Kids played in the shallow water stream."
+        ]
+    },
+    {
+        "word": "lake",
+        "ipa": "/leɪk/",
+        "meaning": "hồ nước",
+        "examples": [
+            "The water in the lake was completely still.",
+            "They rented a wooden cabin near the lake."
+        ]
+    },
+    {
+        "word": "waterfall",
+        "ipa": "/ˈwɔːtəfɔːl/",
+        "meaning": "thác nước",
+        "examples": [
+            "The waterfall cascades down from a high cliff.",
+            "We took amazing photos in front of the waterfall."
+        ]
+    },
+    {
+        "word": "ocean",
+        "ipa": "/ˈəʊʃn/",
+        "meaning": "đại dương",
+        "examples": [
+            "Whales migrate across vast oceans every year.",
+            "The pacific is the largest ocean on Earth."
+        ]
+    },
+    {
+        "word": "sea",
+        "ipa": "/siː/",
+        "meaning": "biển",
+        "examples": [
+            "The salty breeze blew from the open sea.",
+            "We went swimming in the warm sea."
+        ]
+    },
+    {
+        "word": "coast",
+        "ipa": "/kəʊst/",
+        "meaning": "bờ biển, vùng ven biển",
+        "examples": [
+            "We drove along the scenic rocky coast.",
+            "Lighthouses guide ships along the coast."
+        ]
+    },
+    {
+        "word": "beach",
+        "ipa": "/biːtʃ/",
+        "meaning": "bãi biển",
+        "examples": [
+            "We walked along the sandy beach at sunset.",
+            "Children built sandcastles on the beach."
+        ]
+    },
+    {
+        "word": "island",
+        "ipa": "/ˈaɪlənd/",
+        "meaning": "hòn đảo",
+        "examples": [
+            "They spent their vacation on a tropical island.",
+            "The island is accessible only by boat."
+        ]
+    },
+    {
+        "word": "wave",
+        "ipa": "/weɪv/",
+        "meaning": "sóng biển",
+        "examples": [
+            "Surfers love catching giant sea waves.",
+            "The sound of crashing waves is very relaxing."
+        ]
+    },
+    {
+        "word": "tide",
+        "ipa": "/taɪd/",
+        "meaning": "thủy triều",
+        "examples": [
+            "High tide washes sea shells onto the beach.",
+            "Check the tide chart before going tide pooling."
+        ]
+    },
+    {
+        "word": "cliff",
+        "ipa": "/klɪf/",
+        "meaning": "vách đá đứng",
+        "examples": [
+            "Seabirds nest along the steep coastal cliffs.",
+            "Stand back from the edge of the cliff."
+        ]
+    },
+    {
+        "word": "coral reef",
+        "ipa": "/ˈkɒrəl riːf/",
+        "meaning": "rạn san hô",
+        "examples": [
+            "Snorkeling lets you see colorful coral reefs.",
+            "Climate change is destroying delicate coral reefs."
+        ]
+    },
+    {
+        "word": "volcano",
+        "ipa": "/vɒlˈkeɪnəʊ/",
+        "meaning": "núi lửa",
+        "examples": [
+            "Hot lava spewed from the active volcano.",
+            "Ash from the volcano covered nearby towns."
+        ]
+    },
+    {
+        "word": "earthquake",
+        "ipa": "/ˈɜːθkweɪk/",
+        "meaning": "trận động đất",
+        "examples": [
+            "The sudden earthquake shook buildings across the city.",
+            "Scientists track seismic waves to predict earthquakes."
+        ]
+    },
+    {
+        "word": "desert",
+        "ipa": "/ˈdezət/",
+        "meaning": "hoang mạc, sa mạc",
+        "examples": [
+            "Camels can survive long periods in the dry desert.",
+            "Temperatures drop sharply in the desert at night."
+        ]
+    },
+    {
+        "word": "dune",
+        "ipa": "/djuːn/",
+        "meaning": "cồn cát",
+        "examples": [
+            "Wind shapes giant sand dunes in the desert.",
+            "We slid down the sand dunes on boards."
+        ]
+    },
+    {
+        "word": "weather",
+        "ipa": "/ˈweðər/",
+        "meaning": "thời tiết",
+        "examples": [
+            "Check the weather forecast before your trip.",
+            "The weather was sunny and warm yesterday."
+        ]
+    },
+    {
+        "word": "climate",
+        "ipa": "/ˈklaɪmət/",
+        "meaning": "khí hậu",
+        "examples": [
+            "Tropical regions have a hot and humid climate.",
+            "Climate change is affecting global weather patterns."
+        ]
+    },
+    {
+        "word": "sunshine",
+        "ipa": "/ˈsʌnʃaɪn/",
+        "meaning": "ánh nắng mặt trời",
+        "examples": [
+            "Enjoy the bright sunshine while taking a walk.",
+            "Plants need sunshine and water to grow."
+        ]
+    },
+    {
+        "word": "rain",
+        "ipa": "/reɪn/",
+        "meaning": "cơn mưa, mưa",
+        "examples": [
+            "Heavy rain poured down all afternoon.",
+            "Plants look vibrant and green after the rain."
+        ]
+    },
+    {
+        "word": "shower",
+        "ipa": "/ˈʃaʊər/",
+        "meaning": "trận mưa rào",
+        "examples": [
+            "A quick rain shower cooled down the air.",
+            "Take an umbrella in case of sudden showers."
+        ]
+    },
+    {
+        "word": "drizzle",
+        "ipa": "/ˈdrɪzl/",
+        "meaning": "mưa phùn",
+        "examples": [
+            "Light drizzle fell continuously throughout the morning.",
+            "It was drizzling so we wore light raincoats."
+        ]
+    },
+    {
+        "word": "storm",
+        "ipa": "/stɔːm/",
+        "meaning": "cơn bão",
+        "examples": [
+            "Strong storm winds knocked down power lines.",
+            "Stay indoors during a severe thunderstorm."
+        ]
+    },
+    {
+        "word": "thunder",
+        "ipa": "/ˈθʌndər/",
+        "meaning": "tiếng sấm",
+        "examples": [
+            "Rumbles of thunder echoed across the sky.",
+            "The dog got scared by the loud thunder."
+        ]
+    },
+    {
+        "word": "lightning",
+        "ipa": "/ˈlaɪtnɪŋ/",
+        "meaning": "tia chớp, sét",
+        "examples": [
+            "Flash of lightning illuminated the dark sky.",
+            "Lightning struck a tall pine tree in the park."
+        ]
+    },
+    {
+        "word": "wind",
+        "ipa": "/wɪnd/",
+        "meaning": "gió",
+        "examples": [
+            "A cool breeze wind rustled through the leaves.",
+            "Strong winds made it hard to open the umbrella."
+        ]
+    },
+    {
+        "word": "breeze",
+        "ipa": "/briːz/",
+        "meaning": "cơn gió nhẹ",
+        "examples": [
+            "A gentle sea breeze kept us cool on the beach.",
+            "Soft breezes fluttered the curtains."
+        ]
+    },
+    {
+        "word": "cloud",
+        "ipa": "/klaʊd/",
+        "meaning": "đám mây",
+        "examples": [
+            "Dark clouds gathered in the sky before the storm.",
+            "Fluffy white clouds drifted across the blue sky."
+        ]
+    },
+    {
+        "word": "fog",
+        "ipa": "/fɒɡ/",
+        "meaning": "sương mù dày đặc",
+        "examples": [
+            "Dense fog reduced visibility on the highway.",
+            "The morning fog slowly cleared away."
+        ]
+    },
+    {
+        "word": "mist",
+        "ipa": "/mɪst/",
+        "meaning": "lớp sương mỏng",
+        "examples": [
+            "Light mist covered the lake at sunrise.",
+            "Water mist from the fountain felt refreshing."
+        ]
+    },
+    {
+        "word": "snow",
+        "ipa": "/snəʊ/",
+        "meaning": "tuyết",
+        "examples": [
+            "Soft white snow covered the ground overnight.",
+            "Children love playing in the fresh snow."
+        ]
+    },
+    {
+        "word": "ice",
+        "ipa": "/aɪs/",
+        "meaning": "băng đá",
+        "examples": [
+            "Black ice on the road makes driving dangerous.",
+            "Glaciers are massive sheets of moving ice."
+        ]
+    },
+    {
+        "word": "frost",
+        "ipa": "/frɒst/",
+        "meaning": "lớp băng giá, sương giá",
+        "examples": [
+            "Morning frost covered the grass in winter.",
+            "Early frost can damage tender garden plants."
+        ]
+    },
+    {
+        "word": "rainbow",
+        "ipa": "/ˈreɪnbəʊ/",
+        "meaning": "cầu vồng",
+        "examples": [
+            "A bright rainbow appeared in the sky after rain.",
+            "The rainbow displayed seven vibrant colors."
+        ]
+    },
+    {
+        "word": "sky",
+        "ipa": "/skaɪ/",
+        "meaning": "bầu trời",
+        "examples": [
+            "The clear blue sky had not a single cloud.",
+            "Stars twinkled bright in the night sky."
+        ]
+    },
+    {
+        "word": "sun",
+        "ipa": "/sʌn/",
+        "meaning": "mặt trời",
+        "examples": [
+            "The sun rises in the east every morning.",
+            "Wear sunglasses to protect your eyes from the sun."
+        ]
+    },
+    {
+        "word": "moon",
+        "ipa": "/muːn/",
+        "meaning": "mặt trăng",
+        "examples": [
+            "The full moon shone brightly over the ocean.",
+            "The moon orbits around the planet Earth."
+        ]
+    },
+    {
+        "word": "star",
+        "ipa": "/stɑːr/",
+        "meaning": "ngôi sao",
+        "examples": [
+            "We lay on the grass counting shooting stars.",
+            "Millions of stars glowed in the night sky."
+        ]
+    },
+    {
+        "word": "planet",
+        "ipa": "/ˈplænɪt/",
+        "meaning": "hành tinh",
+        "examples": [
+            "Earth is the third planet from the Sun.",
+            "Astronomers discovered a new distant planet."
+        ]
+    },
+    {
+        "word": "earth",
+        "ipa": "/ɜːθ/",
+        "meaning": "Trái Đất",
+        "examples": [
+            "We must work together to protect planet Earth.",
+            "Earth provides all the natural resources we need."
+        ]
+    },
+    {
+        "word": "universe",
+        "ipa": "/ˈjuːnɪvɜːs/",
+        "meaning": "vũ trụ",
+        "examples": [
+            "The universe contains billions of galaxies.",
+            "Humanity continues to explore the mysteries of the universe."
+        ]
+    },
+    {
+        "word": "sunrise",
+        "ipa": "/ˈsʌnraɪz/",
+        "meaning": "bình minh, mặt trời mọc",
+        "examples": [
+            "We woke up early at 5 a.m. to catch the sunrise.",
+            "The sunrise painted the sky in shades of pink and orange."
+        ]
+    },
+    {
+        "word": "sunset",
+        "ipa": "/ˈsʌnset/",
+        "meaning": "hoàng hôn, mặt trời lặn",
+        "examples": [
+            "Watching the sunset by the sea is romantic.",
+            "The sun sets behind the western hills."
+        ]
+    },
+    {
+        "word": "dawn",
+        "ipa": "/dɔːn/",
+        "meaning": "rạng đông, chạng vạng sáng",
+        "examples": [
+            "Birds start singing at the break of dawn.",
+            "They set off on their journey before dawn."
+        ]
+    },
+    {
+        "word": "dusk",
+        "ipa": "/dʌsk/",
+        "meaning": "chạng vạng tối, hoàng hôn muộn",
+        "examples": [
+            "Street lights turn on automatically at dusk.",
+            "Bats fly out to hunt insects around dusk."
+        ]
+    },
+    {
+        "word": "horizon",
+        "ipa": "/həˈraɪzn/",
+        "meaning": "đường chân trời",
+        "examples": [
+            "A ship appeared on the distant horizon.",
+            "The sun dipped beneath the sea horizon."
+        ]
+    },
+    {
+        "word": "season",
+        "ipa": "/ˈsiːzn/",
+        "meaning": "mùa trong năm",
+        "examples": [
+            "Spring is my absolute favorite season.",
+            "Four distinct seasons divide the year."
+        ]
+    },
+    {
+        "word": "spring",
+        "ipa": "/sprɪŋ/",
+        "meaning": "mùa xuân",
+        "examples": [
+            "Flowers bloom and trees grow green in spring.",
+            "Spring brings mild temperatures and warm rain."
+        ]
+    },
+    {
+        "word": "summer",
+        "ipa": "/ˈsʌmər/",
+        "meaning": "mùa hè",
+        "examples": [
+            "Kids enjoy summer vacation by going swimming.",
+            "Summer days are long and sunny."
+        ]
+    },
+    {
+        "word": "autumn",
+        "ipa": "/ˈɔːtəm/",
+        "meaning": "mùa thu",
+        "examples": [
+            "Leaves turn red and gold in autumn.",
+            "Cool crisp air arrives during late autumn."
+        ]
+    },
+    {
+        "word": "winter",
+        "ipa": "/ˈwɪntər/",
+        "meaning": "mùa đông",
+        "examples": [
+            "Wear warm clothes to stay comfortable during winter.",
+            "Snow falls frequently in Northern winters."
+        ]
+    },
+    {
+        "word": "animal",
+        "ipa": "/ˈænɪml/",
+        "meaning": "động vật",
+        "examples": [
+            "Zoos work to protect endangered animals.",
+            "Dogs and cats are common domestic animals."
+        ]
+    },
+    {
+        "word": "mammal",
+        "ipa": "/ˈmæml/",
+        "meaning": "động vật có vú",
+        "examples": [
+            "Whales and dolphins are marine mammals.",
+            "Mammals feed their young with milk."
+        ]
+    },
+    {
+        "word": "bird",
+        "ipa": "/bɜːd/",
+        "meaning": "loài chim",
+        "examples": [
+            "Many birds fly south during winter months.",
+            "The colorful bird sang a sweet song."
+        ]
+    },
+    {
+        "word": "reptile",
+        "ipa": "/ˈreptaɪl/",
+        "meaning": "loài bò sát",
+        "examples": [
+            "Snakes and lizards are cold-blooded reptiles.",
+            "Reptiles lay eggs on dry land."
+        ]
+    },
+    {
+        "word": "amphibian",
+        "ipa": "/æmˈfɪbiən/",
+        "meaning": "loài lưỡng cư",
+        "examples": [
+            "Frogs are amphibians that live on land and water.",
+            "Amphibians undergo metamorphosis as they grow."
+        ]
+    },
+    {
+        "word": "insect",
+        "ipa": "/ˈɪnsekt/",
+        "meaning": "côn trùng",
+        "examples": [
+            "Bees are essential insects for plant pollination.",
+            "Ants are small social insects that live in colonies."
+        ]
+    },
+    {
+        "word": "fish",
+        "ipa": "/fɪʃ/",
+        "meaning": "cá",
+        "examples": [
+            "School of fish swam together near the coral.",
+            "Fish breathe underwater using gills."
+        ]
+    },
+    {
+        "word": "species",
+        "ipa": "/ˈspiːʃiːz/",
+        "meaning": "loài, chủng loài",
+        "examples": [
+            "Thousands of animal species live in rainforests.",
+            "Some rare species face total extinction."
+        ]
+    },
+    {
+        "word": "extinct",
+        "ipa": "/ɪkˈstɪŋkt/",
+        "meaning": "tuyệt chủng",
+        "examples": [
+            "Dinosaurs became extinct millions of years ago.",
+            "Protection plans help prevent endangered species from going extinct."
+        ]
+    },
+    {
+        "word": "endangered",
+        "ipa": "/ɪnˈdeɪndʒəd/",
+        "meaning": "có nguy cơ tuyệt chủng",
+        "examples": [
+            "Giant pandas are a well-known endangered species.",
+            "Hunting threatens endangered wild tigers."
+        ]
+    },
+    {
+        "word": "pollution",
+        "ipa": "/pəˈluːʃn/",
+        "meaning": "sự ô nhiễm",
+        "examples": [
+            "Air pollution damages lungs and respiratory systems.",
+            "Industrial factories release hazardous river pollution."
+        ]
+    },
+    {
+        "word": "recycle",
+        "ipa": "/ˌriːˈsaɪkl/",
+        "meaning": "tái chế",
+        "examples": [
+            "Recycle plastic bottles and paper to save resources.",
+            "Our city encourages residents to recycle waste."
+        ]
+    },
+    {
+        "word": "reuse",
+        "ipa": "/ˌriːˈjuːz/",
+        "meaning": "tái sử dụng",
+        "examples": [
+            "Reuse glass jars to store food items.",
+            "Reusing cloth bags reduces plastic consumption."
+        ]
+    },
+    {
+        "word": "conservation",
+        "ipa": "/ˌkɒnsəˈveɪʃn/",
+        "meaning": "sự bảo tàng, bảo tồn thiên nhiên",
+        "examples": [
+            "Forest conservation preserves natural habitats.",
+            "Wildlife conservation projects protect endangered species."
+        ]
+    },
+    {
+        "word": "deforestation",
+        "ipa": "/diːˌfɒrɪˈsteɪʃn/",
+        "meaning": "nạn phá rừng",
+        "examples": [
+            "Deforestation leads to severe soil erosion.",
+            "Stopping deforestation slows global warming."
+        ]
+    },
+    {
+        "word": "global warming",
+        "ipa": "/ˈɡləʊbl ˈwɔːmɪŋ/",
+        "meaning": "sự nóng lên toàn cầu",
+        "examples": [
+            "Global warming melts polar ice caps rapidly.",
+            "Reducing carbon emissions limits global warming."
+        ]
+    },
+    {
+        "word": "solar energy",
+        "ipa": "/ˈsəʊlər ˈenədʒi/",
+        "meaning": "năng lượng mặt trời",
+        "examples": [
+            "Solar energy is a clean renewable power source.",
+            "Rooftop solar panels convert sunlight into solar energy."
+        ]
+    },
+    {
+        "word": "renewable energy",
+        "ipa": "/rɪˈnjuːəbl ˈenədʒi/",
+        "meaning": "năng lượng tái tạo",
+        "examples": [
+            "Wind and solar power are forms of renewable energy.",
+            "Investing in renewable energy cuts carbon pollution."
+        ]
+    },
+    {
+        "word": "biodiversity",
+        "ipa": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+        "meaning": "đa dạng sinh học",
+        "examples": [
+            "Tropical ecosystems are rich in biodiversity.",
+            "Preserving biodiversity protects natural balance."
+        ]
+    },
+    {
+        "word": "natural disaster",
+        "ipa": "/ˈnætʃrəl dɪˈzɑːstər/",
+        "meaning": "thảm họa thiên nhiên",
+        "examples": [
+            "Hurricanes and floods are dangerous natural disasters.",
+            "Early warning systems save lives during natural disasters."
+        ]
+    },
+    {
+        "word": "flood",
+        "ipa": "/flʌd/",
+        "meaning": "trận lũ lụt",
+        "examples": [
+            "Heavy rains caused severe floods in low areas.",
+            "Flood waters submerged streets and homes."
+        ]
+    },
+    {
+        "word": "drought",
+        "ipa": "/draʊt/",
+        "meaning": "nạn hạn hán",
+        "examples": [
+            "Long drought dried up rivers and destroyed crops.",
+            "Farmers suffered greatly from the prolonged drought."
+        ]
+    }
+]
