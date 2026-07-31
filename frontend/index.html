@@ -1,86 +1,154 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>English IPA Master</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="./css/style.css">
 </head>
+
 <body>
   <div class="app">
-    <header>
+
+    <header class="app-header">
+      <p class="eyebrow">IPA · Vocabulary · Sentence Practice</p>
       <h1>English IPA Master</h1>
-      <p>IPA • Vocabulary • Sentence Practice</p>
     </header>
+
+    <nav class="mode-switch" role="tablist" aria-label="Practice mode">
+      <button type="button" class="mode-tab is-active" data-mode="vocabulary" role="tab" aria-selected="true">
+        <span class="mode-tab__icon">📚</span> Vocabulary
+      </button>
+      <button type="button" class="mode-tab" data-mode="sentence" role="tab" aria-selected="false">
+        <span class="mode-tab__icon">📝</span> Sentence
+      </button>
+      <span class="mode-tab__glider" aria-hidden="true"></span>
+    </nav>
+    <select id="mode" class="visually-hidden" aria-hidden="true" tabindex="-1">
+      <option value="vocabulary">Vocabulary</option>
+      <option value="sentence">Sentence Practice</option>
+    </select>
 
     <section class="control-card">
       <div class="field">
-        <label for="mode">🎯 Mode</label>
-        <select id="mode">
-          <option value="vocabulary">📚 Vocabulary</option>
-          <option value="sentence">📝 Sentence Practice</option>
-        </select>
-      </div>
-
-      <div class="field">
-        <label for="topic">📂 Topic</label>
+        <label for="topic">Topic</label>
         <div class="topic-row">
           <select id="topic"></select>
-          <button id="randomTopicBtn" class="random-topic-btn" title="Random Topic">🎲</button>
+          <button id="randomTopicBtn" class="dice-btn dice-btn--sm" title="Random topic"
+            aria-label="Random topic">🎲</button>
         </div>
       </div>
 
-      <div class="field">
-        <label for="randomBtn">🔀 Random</label>
-        <button id="randomBtn" class="random-btn">🎲 Random Question</button>
+      <div class="field field--random-topic">
+        <span class="field__label-static">Random Topic</span>
+        <button id="randomTopicBtnBig" class="dice-btn dice-btn--lg" title="Random topic"
+          aria-label="Random topic">🎲</button>
+        <b id="currentTopicBig" class="current-topic-name">—</b>
+      </div>
+
+      <div class="field field--action">
+        <button id="randomBtn" class="btn-pill-outline">
+          <span>🎲</span> Random Question
+        </button>
+        <span class="mini-topic">Current Topic: <b id="currentTopic">—</b></span>
       </div>
     </section>
 
-    <div class="current-topic">
-      <span>Current Topic:</span>
-      <b id="currentTopic">Random</b>
-    </div>
-
-    <main class="card">
+    <main class="card question-card">
+      <p class="eyebrow-card">Quiz Card</p>
       <div id="questionTitle" class="question-title"></div>
-      <div id="ipa" class="ipa">/.../</div>
 
-      <button id="listenBtn" class="listen">🔊 Listen</button>
-
-      <textarea id="answer" rows="3" placeholder="Type your answer..." autocomplete="off" aria-label="Your answer"></textarea>
-
-      <div class="attempt">Attempts left: <b id="attempt">3</b></div>
-
-      <div class="actions">
-        <button id="checkBtn" class="check">✅ Check</button>
-        <button id="nextBtn" class="next" disabled>➡ Next</button>
+      <div class="index-card">
+        <div id="ipa" class="ipa">/.../</div>
       </div>
 
-      <div id="result" class="result"></div>
+      <div class="listen-row">
+        <button id="listenBtn" class="listen-btn">
+          <span class="listen-btn__icon">🔊</span>
+          <span>Listen</span>
+          <span class="speed-indicator">
+            <span id="speedNowDot" class="speed-dot is-current"></span><span id="speedNowLabel">×1</span>
+            <span id="speedNextDot" class="speed-dot"></span><span id="speedNextLabel">×0.75</span>
+          </span>
+        </button>
+      </div>
 
-      <div class="info">
-        <div id="meaning"></div>
-        <div id="structure"></div>
-        <div id="example"></div>
+      <div class="field field--answer">
+        <label for="answer">Your Answer</label>
+        <input type="text" id="answer" placeholder="Type your answer..." autocomplete="off" autocapitalize="off"
+          spellcheck="false" aria-label="Your answer">
+      </div>
+
+      <div class="attempt-row">
+        <span class="attempt-row__label">Attempts left</span>
+        <span id="attemptDots" class="attempt-dots" aria-hidden="true">
+          <span class="dot is-filled"></span>
+          <span class="dot is-filled"></span>
+          <span class="dot is-filled"></span>
+        </span>
+        <b id="attempt" class="visually-hidden">3</b>
+      </div>
+
+      <div class="actions">
+        <button id="checkBtn" class="btn-primary">✓ Check</button>
+        <button id="nextBtn" class="btn-ghost" disabled>Next →</button>
+      </div>
+
+      <div id="result" class="result" role="status" aria-live="polite"></div>
+
+      <div id="infoPanel" class="info">
+        <div id="wordAnswer" class="info__word-row"></div>
+        <div id="meaning" class="info__row"></div>
+        <div id="structure" class="info__row"></div>
+        <div id="example" class="info__row"></div>
       </div>
     </main>
 
     <section class="stats">
       <div class="stat">
-        <span>⭐ Score</span>
+        <span class="stat__icon">⭐</span>
         <b id="score">0</b>
+        <span class="stat__label">Score</span>
       </div>
       <div class="stat">
-        <span>Accuracy</span>
+        <span class="stat__icon">🎯</span>
         <b id="accuracy">0%</b>
+        <span class="stat__label">Accuracy</span>
       </div>
       <div class="stat">
-        <span>🔥 Streak</span>
+        <span class="stat__icon">🔥</span>
         <b id="streak">0</b>
+        <span class="stat__label">Streak</span>
       </div>
     </section>
+
+    <section class="review card">
+      <div class="review__header">
+        <h2>Review Results</h2>
+        <button id="clearHistoryBtn" class="text-btn">Clear</button>
+      </div>
+
+      <div class="review__tabs" role="tablist" aria-label="Filter review">
+        <button type="button" class="review-tab is-active" data-filter="all" role="tab"
+          aria-selected="true">All</button>
+        <button type="button" class="review-tab" data-filter="wrong" role="tab" aria-selected="false">Wrong</button>
+        <button type="button" class="review-tab" data-filter="correct" role="tab" aria-selected="false">Correct</button>
+      </div>
+
+      <div id="reviewList" class="review__list">
+        <p class="review__empty">Your answered questions will show up here.</p>
+      </div>
+    </section>
+
   </div>
 
   <script src="./js/app.js"></script>
 </body>
+
 </html>

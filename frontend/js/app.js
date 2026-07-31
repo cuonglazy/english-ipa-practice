@@ -11,11 +11,19 @@ let answered = false
 
 let voices = []
 let listenCount = 0
-const speedSequence = [2, 1, 0.75]
+const speedSequence = [1, 0.75]
+
+let history = []
+let reviewFilter = 'all'
+
+const HISTORY_KEY = 'ipaMasterHistory'
+const HISTORY_LIMIT = 200
 
 const mode = document.getElementById('mode')
 const topic = document.getElementById('topic')
 const currentTopic = document.getElementById('currentTopic')
+const modeSwitch = document.querySelector('.mode-switch')
+const modeTabs = document.querySelectorAll('.mode-tab')
 
 const topics = {
     vocabulary: [
@@ -39,7 +47,7 @@ const topics = {
     ],
 }
 
-// ---- Voice setup ----
+/* ================= Voice setup ================= */
 function loadVoices() {
     voices = speechSynthesis.getVoices()
 }
@@ -63,7 +71,6 @@ function getFemaleUSVoice() {
     }
 
     let usVoices = voices.filter((v) => v.lang === 'en-US')
-
     let femaleGuess = usVoices.find((v) =>
         /female|woman|zira|aria|samantha|jenny|susan|allison/i.test(v.name)
     )
@@ -72,7 +79,32 @@ function getFemaleUSVoice() {
     return usVoices[0] || null
 }
 
-// ---- Topic / Title ----
+function getVietnameseVoice() {
+    let viVoices = voices.filter((v) => v.lang === 'vi-VN' || v.lang === 'vi')
+    return viVoices[0] || null
+}
+
+/* ================= Mode switch (segmented control) ================= */
+function setMode(value) {
+    mode.value = value
+    modeSwitch.dataset.active = value
+
+    modeTabs.forEach((btn) => {
+        let active = btn.dataset.mode === value
+        btn.classList.toggle('is-active', active)
+        btn.setAttribute('aria-selected', String(active))
+    })
+
+    updateTopics()
+    updateTitle()
+    loadData()
+}
+
+modeTabs.forEach((btn) => {
+    btn.addEventListener('click', () => setMode(btn.dataset.mode))
+})
+
+/* ================= Topic / Title ================= */
 function updateTopics() {
     topic.innerHTML = ''
     topics[mode.value].forEach((item) => {
@@ -91,7 +123,7 @@ function updateTitle() {
             : '📝 Write the sentence'
 }
 
-// ---- Data loading ----
+/* ================= Data loading ================= */
 async function loadData() {
     clearQuestion()
     let selected = topic.value
@@ -106,14 +138,18 @@ async function loadData() {
         if (!res.ok) throw Error(path)
 
         data = await res.json()
-        currentTopic.innerText = topic.options[topic.selectedIndex].text
+        let topicLabel = topic.options[topic.selectedIndex].text
+        currentTopic.innerText = topicLabel
+        document.getElementById('currentTopicBig').innerText = topicLabel
         lastIndex = -1
         nextQuestion()
     } catch (error) {
         console.log(error)
         data = []
         clearQuestion()
-        document.getElementById('result').innerHTML = '❌ Data not found'
+        let result = document.getElementById('result')
+        result.className = 'result is-wrong'
+        result.innerHTML = '❌ Data not found'
     }
 }
 
@@ -124,7 +160,7 @@ async function loadRandomTopic() {
     await loadData()
 }
 
-// ---- Question flow ----
+/* ================= Question flow ================= */
 function nextQuestion() {
     if (data.length === 0) return
 
@@ -139,14 +175,21 @@ function nextQuestion() {
     attempts = 3
     listenCount = 0
 
-    document.getElementById('attempt').innerText = attempts
+    updateAttemptDots()
+    updateSpeedBadge()
     document.getElementById('answer').value = ''
     document.getElementById('nextBtn').disabled = true
-    document.getElementById('result').innerHTML = ''
+
+    let result = document.getElementById('result')
+    result.className = 'result'
+    result.innerHTML = ''
+
+    document.getElementById('wordAnswer').innerHTML = ''
     document.getElementById('meaning').innerHTML = ''
     document.getElementById('structure').innerHTML = ''
     document.getElementById('example').innerHTML = ''
     document.getElementById('ipa').innerText = current.ipa || '/.../'
+    document.getElementById('answer').focus({ preventScroll: true })
 }
 
 function changeQuestion() {
@@ -161,16 +204,127 @@ function normalize(text) {
         .trim()
 }
 
+/* ================= Attempt dots ================= */
+function updateAttemptDots() {
+    let dots = document.querySelectorAll('#attemptDots .dot')
+    dots.forEach((dot, i) => {
+        dot.classList.remove('is-filled', 'is-lost')
+        if (i < attempts) dot.classList.add('is-filled')
+    })
+    document.getElementById('attempt').innerText = attempts
+}
+
+function markDotLost() {
+    let dots = document.querySelectorAll('#attemptDots .dot')
+    dots.forEach((dot, i) => {
+        if (i === attempts) {
+            dot.classList.remove('is-filled')
+            dot.classList.add('is-lost')
+        }
+    })
+    document.getElementById('attempt').innerText = attempts
+}
+
+function spellOutWord(word) {
+    return word
+        .toUpperCase()
+        .split('')
+        .filter((ch) => ch.trim() !== '')
+        .join(', ')
+}
+
+/* ================= Speech helper ================= */
+// Đẩy 1 câu vào hàng đợi phát âm thanh. Nhiều lời gọi liên tiếp sẽ được
+// speechSynthesis phát lần lượt theo đúng thứ tự đã gọi.
+function speakText(text, options = {}) {
+    if (!text) return
+    if (!('speechSynthesis' in window)) return
+
+    let { lang = 'vi-VN', voice = null, rate = 1, pitch = 1 } = options
+
+    let speech = new SpeechSynthesisUtterance(text)
+    speech.lang = lang
+    if (voice) speech.voice = voice
+    speech.rate = rate
+    speech.pitch = pitch
+    speechSynthesis.speak(speech)
+}
+
+/* ================= Roast (wrong answer) ================= */
+// Lần 1 và lần 2 sai: CHỈ đọc câu roast bằng giọng Việt, không có tiếng Anh.
+// Lần 3 sai (hết lượt): đọc câu roast tiếng Việt xong mới đọc từ/câu đúng
+// bằng giọng NỮ tiếng Anh — và chỉ đánh vần khi đang ở chế độ Vocabulary.
+function playRoast(attemptsLeft, correctWord) {
+    if (!('speechSynthesis' in window)) return
+
+    speechSynthesis.cancel()
+
+    let viVoice = getVietnameseVoice()
+
+    if (attemptsLeft === 2) {
+        // Sai lần 1
+        speakText('Ê nha gà gớm làm cho đàng hoàng dùm cái đi', {
+            lang: 'vi-VN',
+            voice: viVoice,
+        })
+        return
+    }
+
+    if (attemptsLeft === 1) {
+        // Sai lần 2
+        speakText('Não của bạn đang ngủ đông rồi hả, hãy tập trung đi', {
+            lang: 'vi-VN',
+            voice: viVoice,
+        })
+        return
+    }
+
+    // Sai lần 3 - hết lượt
+    speakText('Quá trời là gà đi, đáp án phải là:', {
+        lang: 'vi-VN',
+        voice: viVoice,
+    })
+
+    let enVoice = getFemaleUSVoice()
+
+    // Đọc lại từ/câu bằng giọng nữ tiếng Anh
+    speakText(correctWord, { lang: 'en-US', voice: enVoice })
+
+    // Chỉ đánh vần khi ở chế độ Vocabulary, Sentence thì không đánh vần
+    if (mode.value === 'vocabulary') {
+        speakText(spellOutWord(correctWord), {
+            lang: 'en-US',
+            voice: enVoice,
+            rate: 0.85,
+        })
+    }
+}
+
+/* ================= Praise (correct answer) ================= */
+const praisePhrases = ['Good jobs', 'good good good', 'very good']
+
+function playPraise() {
+    if (!('speechSynthesis' in window)) return
+
+    speechSynthesis.cancel()
+
+    let text = praisePhrases[Math.floor(Math.random() * praisePhrases.length)]
+    speakText(text, { lang: 'en-US', voice: getFemaleUSVoice(), pitch: 1.1 })
+}
+
+/* ================= Check answer ================= */
 function checkAnswer() {
     if (answered || !current) return
 
-    let user = normalize(document.getElementById('answer').value)
-    let answer =
-        mode.value === 'vocabulary'
-            ? normalize(current.word)
-            : normalize(current.sentence)
+    let rawUser = document.getElementById('answer').value
+    let user = normalize(rawUser)
+    let correctRaw =
+        mode.value === 'vocabulary' ? current.word : current.sentence
+    let answerNorm = normalize(correctRaw)
 
-    if (user === answer) {
+    let result = document.getElementById('result')
+
+    if (user === answerNorm) {
         answered = true
         correct++
         streak++
@@ -183,28 +337,48 @@ function checkAnswer() {
         score += point
         if (streak % 5 === 0) score += 50
 
-        document.getElementById('result').innerHTML =
-            `✅ Correct!<br>⭐ +${point} points`
+        result.className = 'result is-correct'
+        result.innerHTML = `✅ Correct! <span style="opacity:.7">+${point} pts</span>`
         showInfo()
+        playPraise()
         document.getElementById('nextBtn').disabled = false
+
+        addHistoryEntry({
+            isCorrect: true,
+            prompt: current.ipa || '',
+            correctAnswer: correctRaw,
+            userAnswer: rawUser,
+            topic: currentTopic.innerText,
+            modeLabel: mode.value === 'vocabulary' ? 'Vocabulary' : 'Sentence',
+        })
     } else {
         attempts--
-        document.getElementById('attempt').innerText = attempts
+        markDotLost()
 
         if (attempts > 0) {
-            document.getElementById('result').innerHTML =
-                `❌ Try again<br>Remaining: ${attempts}`
+            result.className = 'result is-wrong'
+            result.innerHTML = `❌ Try again · ${attempts} left`
+            playRoast(attempts, correctRaw)
         } else {
             answered = true
             wrong++
             streak = 0
 
-            let correctAnswer =
-                mode.value === 'vocabulary' ? current.word : current.sentence
-            document.getElementById('result').innerHTML =
-                `❌ Answer:<br><b>${correctAnswer}</b>`
+            result.className = 'result is-wrong'
+            result.innerHTML = `❌ Answer: <b>${correctRaw}</b>`
             showInfo()
             document.getElementById('nextBtn').disabled = false
+            playRoast(attempts, correctRaw)
+
+            addHistoryEntry({
+                isCorrect: false,
+                prompt: current.ipa || '',
+                correctAnswer: correctRaw,
+                userAnswer: rawUser,
+                topic: currentTopic.innerText,
+                modeLabel:
+                    mode.value === 'vocabulary' ? 'Vocabulary' : 'Sentence',
+            })
         }
     }
 
@@ -212,24 +386,33 @@ function checkAnswer() {
 }
 
 function showInfo() {
+    let correctRaw =
+        mode.value === 'vocabulary' ? current.word : current.sentence
+
+    document.getElementById('wordAnswer').innerHTML = `
+    <span class="info-word__label">${mode.value === 'vocabulary' ? '🔤 Word' : '📝 Sentence'}</span>
+    <span class="info-word__value">${correctRaw}</span>
+    ${current.ipa ? `<span class="info-word__ipa">${current.ipa}</span>` : ''}
+  `
+
     document.getElementById('meaning').innerHTML = current.meaning
-        ? `📚 Meaning:<br>${current.meaning}`
+        ? `📚 <b>Meaning</b><br>${current.meaning}`
         : ''
 
     document.getElementById('structure').innerHTML = current.structure
-        ? `🧠 Structure:<br>${current.structure}`
+        ? `🧠 <b>Structure</b><br>${current.structure}`
         : ''
 
-    let example = ''
-    if (Array.isArray(current.example)) {
-        example =
-            current.example[Math.floor(Math.random() * current.example.length)]
-    } else {
-        example = current.example || ''
-    }
+    let examples = Array.isArray(current.examples)
+        ? current.examples
+        : Array.isArray(current.example)
+          ? current.example
+          : current.examples || current.example
+            ? [current.examples || current.example]
+            : []
 
-    document.getElementById('example').innerHTML = example
-        ? `💬 Example:<br>${example}`
+    document.getElementById('example').innerHTML = examples.length
+        ? `💬 <b>Examples</b><ul class="example-list">${examples.map((ex) => `<li>${ex}</li>`).join('')}</ul>`
         : ''
 }
 
@@ -237,17 +420,25 @@ function clearQuestion() {
     current = null
     document.getElementById('ipa').innerText = '/.../'
     document.getElementById('answer').value = ''
+    document.getElementById('wordAnswer').innerHTML = ''
     document.getElementById('meaning').innerHTML = ''
     document.getElementById('structure').innerHTML = ''
     document.getElementById('example').innerHTML = ''
 }
 
-// ---- Audio ----
+/* ================= Audio ================= */
+function updateSpeedBadge() {
+    let nowRate = speedSequence[listenCount % speedSequence.length]
+    let nextRate = speedSequence[(listenCount + 1) % speedSequence.length]
+    document.getElementById('speedNowLabel').innerText = '×' + nowRate
+    document.getElementById('speedNextLabel').innerText = '×' + nextRate
+}
+
 function playAudio() {
     if (!current) return
 
     if (!('speechSynthesis' in window)) {
-        alert('Trình duyệt của bạn không hỗ trợ phát âm thanh.')
+        alert('Your browser does not support text-to-speech.')
         return
     }
 
@@ -261,6 +452,7 @@ function playAudio() {
 
     let rate = speedSequence[listenCount % speedSequence.length]
     listenCount++
+    updateSpeedBadge()
 
     speech.lang = 'en-US'
     speech.rate = rate
@@ -269,7 +461,7 @@ function playAudio() {
     speechSynthesis.speak(speech)
 }
 
-// ---- Stats ----
+/* ================= Stats ================= */
 function updateStats() {
     document.getElementById('streak').innerText = streak
     document.getElementById('score').innerText = score
@@ -279,18 +471,116 @@ function updateStats() {
     document.getElementById('accuracy').innerText = accuracy + '%'
 }
 
-// ---- Event listeners ----
-mode.addEventListener('change', () => {
-    updateTopics()
-    updateTitle()
-    loadData()
+/* ================= Review / History ================= */
+function loadHistory() {
+    try {
+        let raw = localStorage.getItem(HISTORY_KEY)
+        history = raw ? JSON.parse(raw) : []
+    } catch (e) {
+        history = []
+    }
+}
+
+function saveHistory() {
+    try {
+        localStorage.setItem(HISTORY_KEY, JSON.stringify(history))
+    } catch (e) {
+        console.log('Could not save history', e)
+    }
+}
+
+function addHistoryEntry(entry) {
+    entry.time = Date.now()
+    history.unshift(entry)
+    if (history.length > HISTORY_LIMIT) history.length = HISTORY_LIMIT
+    saveHistory()
+    renderReview()
+}
+
+function formatTime(ts) {
+    let d = new Date(ts)
+    return d.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
+}
+
+function escapeHtml(str) {
+    let div = document.createElement('div')
+    div.textContent = str
+    return div.innerHTML
+}
+
+function renderReview() {
+    let list = document.getElementById('reviewList')
+    let filtered = history.filter((item) => {
+        if (reviewFilter === 'correct') return item.isCorrect
+        if (reviewFilter === 'wrong') return !item.isCorrect
+        return true
+    })
+
+    if (filtered.length === 0) {
+        list.innerHTML = `<p class="review__empty">${
+            history.length === 0
+                ? 'Your answered questions will show up here.'
+                : 'Nothing here yet.'
+        }</p>`
+        return
+    }
+
+    list.innerHTML = filtered
+        .map((item) => {
+            let icon = item.isCorrect ? '✅' : '❌'
+            let cls = item.isCorrect ? '' : ' is-wrong'
+            let answerLine = item.isCorrect
+                ? escapeHtml(item.userAnswer)
+                : `<span class="wrong-text">${escapeHtml(item.userAnswer || '(no answer)')}</span> → ${escapeHtml(item.correctAnswer)}`
+
+            return `
+      <div class="review-item${cls}">
+        <span class="review-item__icon">${icon}</span>
+        <div class="review-item__body">
+          <div class="review-item__word">${escapeHtml(item.correctAnswer)}</div>
+          <div class="review-item__answer">${answerLine}</div>
+          <div class="review-item__meta">
+            <span>${escapeHtml(item.modeLabel)}</span>
+            <span>·</span>
+            <span>${escapeHtml(item.topic)}</span>
+            <span>·</span>
+            <span>${formatTime(item.time)}</span>
+          </div>
+        </div>
+      </div>
+    `
+        })
+        .join('')
+}
+
+document.querySelectorAll('.review-tab').forEach((btn) => {
+    btn.addEventListener('click', () => {
+        reviewFilter = btn.dataset.filter
+        document.querySelectorAll('.review-tab').forEach((b) => {
+            b.classList.toggle('is-active', b === btn)
+            b.setAttribute('aria-selected', String(b === btn))
+        })
+        renderReview()
+    })
 })
 
+document.getElementById('clearHistoryBtn').addEventListener('click', () => {
+    if (history.length === 0) return
+    if (!confirm('Clear all review history?')) return
+    history = []
+    saveHistory()
+    renderReview()
+})
+
+/* ================= Event listeners ================= */
 topic.addEventListener('change', loadData)
 
 document.getElementById('randomBtn').addEventListener('click', changeQuestion)
 document
     .getElementById('randomTopicBtn')
+    .addEventListener('click', loadRandomTopic)
+document
+    .getElementById('randomTopicBtnBig')
     .addEventListener('click', loadRandomTopic)
 document.getElementById('listenBtn').addEventListener('click', playAudio)
 document.getElementById('checkBtn').addEventListener('click', checkAnswer)
@@ -303,7 +593,7 @@ document.getElementById('answer').addEventListener('keydown', (e) => {
     }
 })
 
-// ---- Init ----
-updateTopics()
-updateTitle()
-loadData()
+/* ================= Init ================= */
+loadHistory()
+renderReview()
+setMode('vocabulary')
