@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="./css/style.css">
 </head>
@@ -72,11 +72,11 @@
         <button id="listenBtn" class="listen-btn">
           <span class="listen-btn__icon">🔊</span>
           <span>Listen</span>
-          <span class="speed-indicator">
-            <span id="speedNowDot" class="speed-dot is-current"></span><span id="speedNowLabel">×1</span>
-            <span id="speedNextDot" class="speed-dot"></span><span id="speedNextLabel">×0.75</span>
-          </span>
         </button>
+        <div class="speed-select" role="group" aria-label="Playback speed">
+          <button type="button" class="speed-btn is-active" data-rate="1" aria-pressed="true">×1</button>
+          <button type="button" class="speed-btn" data-rate="0.75" aria-pressed="false">×0.75</button>
+        </div>
       </div>
 
       <div class="field field--answer">

@@ -10,8 +10,7 @@ let attempts = 3
 let answered = false
 
 let voices = []
-let listenCount = 0
-const speedSequence = [1, 0.75]
+let selectedRate = 1
 
 let history = []
 let reviewFilter = 'all'
@@ -57,12 +56,13 @@ if (speechSynthesis.onvoiceschanged !== undefined) {
     speechSynthesis.onvoiceschanged = loadVoices
 }
 
-function getFemaleUSVoice() {
+function getFemaleUKVoice() {
     const preferredNames = [
-        'Samantha',
-        'Google US English',
-        'Microsoft Aria Online (Natural) - English (United States)',
-        'Microsoft Zira Desktop - English (United States)',
+        'Microsoft Libby Online (Natural) - English (United Kingdom)',
+        'Microsoft Sonia Online (Natural) - English (United Kingdom)',
+        'Google UK English Female',
+        'Kate',
+        'Serena',
     ]
 
     for (let name of preferredNames) {
@@ -70,17 +70,36 @@ function getFemaleUSVoice() {
         if (found) return found
     }
 
-    let usVoices = voices.filter((v) => v.lang === 'en-US')
-    let femaleGuess = usVoices.find((v) =>
-        /female|woman|zira|aria|samantha|jenny|susan|allison/i.test(v.name)
+    let ukVoices = voices.filter((v) => v.lang === 'en-GB')
+    let femaleGuess = ukVoices.find((v) =>
+        /female|woman|libby|sonia|kate|serena/i.test(v.name)
     )
     if (femaleGuess) return femaleGuess
 
-    return usVoices[0] || null
+    // fallback: any UK voice at all, then any English voice
+    if (ukVoices[0]) return ukVoices[0]
+    let anyEn = voices.filter((v) => v.lang.startsWith('en'))
+    return anyEn[0] || null
 }
 
-function getVietnameseVoice() {
+function getFemaleVietnameseVoice() {
+    const preferredNames = [
+        'Microsoft HoaiMy Online (Natural) - Vietnamese (Vietnam)',
+        'HoaiMy',
+        'Linh',
+    ]
+
+    for (let name of preferredNames) {
+        let found = voices.find((v) => v.name === name)
+        if (found) return found
+    }
+
     let viVoices = voices.filter((v) => v.lang === 'vi-VN' || v.lang === 'vi')
+    let femaleGuess = viVoices.find((v) =>
+        /female|woman|hoaimy|linh|mai|huong|giang|lan|nu\b/i.test(v.name)
+    )
+    if (femaleGuess) return femaleGuess
+
     return viVoices[0] || null
 }
 
@@ -173,10 +192,8 @@ function nextQuestion() {
     current = data[index]
     answered = false
     attempts = 3
-    listenCount = 0
 
     updateAttemptDots()
-    updateSpeedBadge()
     document.getElementById('answer').value = ''
     document.getElementById('nextBtn').disabled = true
 
@@ -259,7 +276,7 @@ function playRoast(attemptsLeft, correctWord) {
 
     speechSynthesis.cancel()
 
-    let viVoice = getVietnameseVoice()
+    let viVoice = getFemaleVietnameseVoice()
     let viRate = 1.15 // tăng tốc độ đọc tiếng Việt, chỉnh số này nếu muốn nhanh/chậm hơn
 
     if (attemptsLeft === 2) {
@@ -289,10 +306,10 @@ function playRoast(attemptsLeft, correctWord) {
         rate: viRate,
     })
 
-    let enVoice = getFemaleUSVoice()
+    let enVoice = getFemaleUKVoice()
 
     // Đọc lại từ/câu bằng giọng nữ tiếng Anh
-    speakText(correctWord, { lang: 'en-US', voice: enVoice })
+    speakText(correctWord, { lang: 'en-GB', voice: enVoice })
 
     // Chỉ đánh vần khi ở chế độ Vocabulary, Sentence thì không đánh vần
     if (mode.value === 'vocabulary') {
@@ -303,7 +320,7 @@ function playRoast(attemptsLeft, correctWord) {
             rate: viRate,
         })
         speakText(spellOutWord(correctWord), {
-            lang: 'en-US',
+            lang: 'en-GB',
             voice: enVoice,
             rate: 0.85,
         })
@@ -319,7 +336,7 @@ function playPraise() {
     speechSynthesis.cancel()
 
     let text = praisePhrases[Math.floor(Math.random() * praisePhrases.length)]
-    speakText(text, { lang: 'en-US', voice: getFemaleUSVoice(), pitch: 1.1 })
+    speakText(text, { lang: 'en-GB', voice: getFemaleUKVoice(), pitch: 1.1 })
 }
 
 /* ================= Check answer ================= */
@@ -437,38 +454,91 @@ function clearQuestion() {
 }
 
 /* ================= Audio ================= */
-function updateSpeedBadge() {
-    let nowRate = speedSequence[listenCount % speedSequence.length]
-    let nextRate = speedSequence[(listenCount + 1) % speedSequence.length]
-    document.getElementById('speedNowLabel').innerText = '×' + nowRate
-    document.getElementById('speedNextLabel').innerText = '×' + nextRate
+function setSelectedRate(rate) {
+    selectedRate = rate
+
+    document.querySelectorAll('.speed-btn').forEach((btn) => {
+        let isActive = parseFloat(btn.dataset.rate) === rate
+        btn.classList.toggle('is-active', isActive)
+        btn.setAttribute('aria-pressed', String(isActive))
+    })
 }
 
-function playAudio() {
-    if (!current) return
+let currentGoogleAudio = null
 
+function playWordViaWebSpeech(text, rate) {
     if (!('speechSynthesis' in window)) {
-        alert('Your browser does not support text-to-speech.')
+        alert('Trình duyệt của bạn không hỗ trợ phát âm thanh.')
         return
     }
 
     speechSynthesis.cancel()
 
-    let text = mode.value === 'vocabulary' ? current.word : current.sentence
     let speech = new SpeechSynthesisUtterance(text)
-
-    let voice = getFemaleUSVoice()
+    let voice = getFemaleUKVoice()
     if (voice) speech.voice = voice
 
-    let rate = speedSequence[listenCount % speedSequence.length]
-    listenCount++
-    updateSpeedBadge()
-
-    speech.lang = 'en-US'
+    speech.lang = 'en-GB'
     speech.rate = rate
     speech.pitch = 1.05
 
     speechSynthesis.speak(speech)
+}
+
+function playWordViaGoogleTTS(text, rate) {
+    return new Promise((resolve, reject) => {
+        let url = `https://translate.google.com/translate_tts?ie=UTF-8&q=${encodeURIComponent(text)}&tl=en-GB&client=tw-ob`
+        let audio = new Audio(url)
+        currentGoogleAudio = audio
+
+        // Một số trình duyệt reset playbackRate về 1 khi audio vừa load xong,
+        // nên phải gán lại tốc độ ở nhiều thời điểm để chắc chắn nó không bị mất.
+        let applyRate = () => {
+            audio.playbackRate = rate
+            audio.preservesPitch = true
+            audio.mozPreservesPitch = true
+            audio.webkitPreservesPitch = true
+        }
+
+        applyRate()
+        audio.addEventListener('loadedmetadata', applyRate)
+        audio.addEventListener('canplay', applyRate)
+
+        audio.addEventListener('ended', resolve)
+        audio.addEventListener('error', () =>
+            reject(new Error('Google TTS unavailable'))
+        )
+
+        audio.play().then(applyRate).catch(reject)
+    })
+}
+
+function playAudio() {
+    if (!current) return
+
+    if (currentGoogleAudio) {
+        currentGoogleAudio.pause()
+        currentGoogleAudio = null
+    }
+    if ('speechSynthesis' in window) speechSynthesis.cancel()
+
+    let text = mode.value === 'vocabulary' ? current.word : current.sentence
+    let rate = selectedRate
+
+    // Google TTS không cho chọn giới tính giọng (chỉ có 1 giọng cố định cho mỗi
+    // ngôn ngữ), nên để đảm bảo đúng giọng NỮ Anh-Mỹ như đã chọn, ưu tiên dùng
+    // Web Speech API trước. Chỉ khi máy hoàn toàn không có giọng tiếng Anh nào
+    // (rất hiếm) mới thử qua Google TTS như phương án cuối.
+    let hasEnglishVoice = voices.some((v) => v.lang.startsWith('en'))
+
+    if (hasEnglishVoice) {
+        playWordViaWebSpeech(text, rate)
+    } else {
+        playWordViaGoogleTTS(text, rate).catch((err) => {
+            console.log('Falling back to Web Speech API:', err.message)
+            playWordViaWebSpeech(text, rate)
+        })
+    }
 }
 
 /* ================= Stats ================= */
@@ -596,6 +666,12 @@ document.getElementById('listenBtn').addEventListener('click', playAudio)
 document.getElementById('checkBtn').addEventListener('click', checkAnswer)
 document.getElementById('nextBtn').addEventListener('click', nextQuestion)
 
+document.querySelectorAll('.speed-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+        setSelectedRate(parseFloat(btn.dataset.rate))
+    })
+})
+
 document.getElementById('answer').addEventListener('keydown', (e) => {
     if (e.key === 'Enter' && !e.shiftKey) {
         e.preventDefault()
@@ -606,4 +682,5 @@ document.getElementById('answer').addEventListener('keydown', (e) => {
 /* ================= Init ================= */
 loadHistory()
 renderReview()
+setSelectedRate(1)
 setMode('vocabulary')
