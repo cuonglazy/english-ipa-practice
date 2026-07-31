@@ -260,12 +260,14 @@ function playRoast(attemptsLeft, correctWord) {
     speechSynthesis.cancel()
 
     let viVoice = getVietnameseVoice()
+    let viRate = 1.15 // tăng tốc độ đọc tiếng Việt, chỉnh số này nếu muốn nhanh/chậm hơn
 
     if (attemptsLeft === 2) {
         // Sai lần 1
         speakText('Ê nha gà gớm làm cho đàng hoàng dùm cái đi', {
             lang: 'vi-VN',
             voice: viVoice,
+            rate: viRate,
         })
         return
     }
@@ -275,6 +277,7 @@ function playRoast(attemptsLeft, correctWord) {
         speakText('Não của bạn đang ngủ đông rồi hả, hãy tập trung đi', {
             lang: 'vi-VN',
             voice: viVoice,
+            rate: viRate,
         })
         return
     }
@@ -283,6 +286,7 @@ function playRoast(attemptsLeft, correctWord) {
     speakText('Quá trời là gà đi, đáp án phải là:', {
         lang: 'vi-VN',
         voice: viVoice,
+        rate: viRate,
     })
 
     let enVoice = getFemaleUSVoice()
@@ -292,6 +296,12 @@ function playRoast(attemptsLeft, correctWord) {
 
     // Chỉ đánh vần khi ở chế độ Vocabulary, Sentence thì không đánh vần
     if (mode.value === 'vocabulary') {
+        // Báo trước "đánh vần:" bằng giọng Việt rồi mới đánh vần từng chữ bằng giọng Anh
+        speakText('đánh vần:', {
+            lang: 'vi-VN',
+            voice: viVoice,
+            rate: viRate,
+        })
         speakText(spellOutWord(correctWord), {
             lang: 'en-US',
             voice: enVoice,
