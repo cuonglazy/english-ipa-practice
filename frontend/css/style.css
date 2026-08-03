@@ -2,33 +2,33 @@
    TOKENS
    ============================================ */
 :root {
-    --ink-900: #0f1b2d;
-    --ink-800: #16243b;
-    --ink-700: #223451;
+    --ink-900: #241b3a;
+    --ink-800: #2f2350;
+    --ink-700: #3c2e63;
 
-    --paper: #faf8f3;
-    --paper-dim: #f0ece2;
-    --paper-line: #d8d2c2;
+    --paper: #fffaf2;
+    --paper-dim: #ffefdd;
+    --paper-line: #ffd9b3;
 
-    --amber: #e8a33d;
-    --amber-dark: #c8811f;
-    --mint: #4fb286;
-    --mint-dark: #368c68;
-    --coral: #e8604c;
-    --coral-dark: #c94631;
+    --amber: #ffb648;
+    --amber-dark: #e2860f;
+    --mint: #6fe0ae;
+    --mint-dark: #2fa876;
+    --coral: #ff8fa3;
+    --coral-dark: #e85d78;
 
-    --ink: #1c2a3a;
-    --ink-soft: #58657a;
-    --ink-faint: #93a0b3;
+    --ink: #402f3a;
+    --ink-soft: #7a6672;
+    --ink-faint: #b3a3ac;
 
-    --radius-lg: 20px;
-    --radius-md: 14px;
-    --radius-sm: 9px;
+    --radius-lg: 28px;
+    --radius-md: 20px;
+    --radius-sm: 14px;
 
-    --shadow-card: 0 20px 45px -20px rgba(6, 12, 24, 0.45);
-    --shadow-soft: 0 8px 20px -10px rgba(6, 12, 24, 0.3);
+    --shadow-card: 0 20px 45px -20px rgba(60, 30, 70, 0.35);
+    --shadow-soft: 0 8px 20px -10px rgba(60, 30, 70, 0.25);
 
-    --font-display: 'Fraunces', Georgia, serif;
+    --font-display: 'Baloo 2', 'Fredoka', system-ui, sans-serif;
     --font-body: 'Inter', 'Segoe UI', system-ui, sans-serif;
     --font-mono: 'JetBrains Mono', 'Courier New', monospace;
 }
@@ -1487,4 +1487,81 @@ input:focus-visible {
     display: block;
     margin: 0 0 6px auto;
     color: var(--coral);
+}
+
+.room-code-badge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.copy-code-btn {
+    border: none;
+    background: rgba(79, 178, 134, 0.2);
+    color: var(--mint);
+    width: 26px;
+    height: 26px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.copy-code-btn:hover {
+    background: rgba(79, 178, 134, 0.32);
+}
+
+.copy-code-btn.is-copied {
+    background: var(--mint);
+    color: #0c2a1f;
+}
+
+/* ============================================
+   CUTE TOUCHES — bouncier buttons, softer body bg
+   ============================================ */
+body {
+    background:
+        radial-gradient(
+            900px 420px at 12% -8%,
+            rgba(255, 182, 72, 0.22),
+            transparent 60%
+        ),
+        radial-gradient(
+            700px 380px at 90% 10%,
+            rgba(255, 143, 163, 0.16),
+            transparent 55%
+        ),
+        linear-gradient(
+            160deg,
+            var(--ink-900) 0%,
+            var(--ink-800) 55%,
+            var(--ink-700) 100%
+        );
+}
+
+.btn-primary:active,
+.btn-ghost:active,
+.btn-pill-outline:active,
+.dice-btn:active,
+.btn-create-quiz:active {
+    transform: scale(0.94) rotate(-2deg);
+}
+
+.btn-primary:hover,
+.btn-create-quiz:hover {
+    transform: translateY(-2px) rotate(1deg);
+}
+
+.stat,
+.card,
+.control-card {
+    transition: transform 0.18s ease;
+}
+
+.stat:hover {
+    transform: translateY(-3px) rotate(-1deg);
 }

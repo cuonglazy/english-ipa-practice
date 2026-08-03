@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="./css/style.css">
 
@@ -35,7 +35,7 @@
 
     <header class="app-header">
       <p class="eyebrow">IPA · Vocabulary · Sentence Practice</p>
-      <h1>English IPA Master</h1>
+      <h1>✨ English IPA Master ✨</h1>
     </header>
 
     <div class="site-stats-bar">
@@ -257,7 +257,10 @@
         <p id="lobbyEmptyState" class="lb-empty">Chưa có phòng nào — tạo hoặc tham gia phòng ở bên trái.</p>
 
         <div id="lobbyRoomInfo" class="is-hidden">
-          <div class="room-code-badge">MÃ PHÒNG: #<span id="lobbyRoomCode"></span></div>
+          <div class="room-code-badge">
+            MÃ PHÒNG: #<span id="lobbyRoomCode"></span>
+            <button id="copyRoomCodeBtn" class="copy-code-btn" title="Copy mã phòng">📋</button>
+          </div>
           <p class="user-panel__label">Danh sách thành viên (<span id="lobbyMemberCount">0</span>)</p>
           <div id="lobbyMemberList" class="lobby-member-list"></div>
           <button id="startBattleBtn" class="btn-primary btn-block is-hidden">Bắt Đầu Trận Đấu 🚀</button>

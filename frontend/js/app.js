@@ -16,7 +16,10 @@ let selectedRate = 1
 let history = []
 let reviewFilter = 'all'
 
-const HISTORY_KEY = 'ipaMasterHistory'
+const HISTORY_KEY_PREFIX = 'ipaMasterHistory_'
+function getHistoryKey() {
+    return HISTORY_KEY_PREFIX + (nickname || 'guest')
+}
 const HISTORY_LIMIT = 200
 
 const mode = document.getElementById('mode')
@@ -277,7 +280,7 @@ function playRoast(attemptsLeft, correctWord) {
     let viRate = 1.15
 
     if (attemptsLeft === 2) {
-        speakText('Ê nha gà công nghiệp, nghiêm túc làm bài đi', {
+        speakText('Ê nha gà gớm làm cho đàng hoàng dùm cái đi', {
             lang: 'vi-VN',
             voice: viVoice,
             rate: viRate,
@@ -286,14 +289,11 @@ function playRoast(attemptsLeft, correctWord) {
     }
 
     if (attemptsLeft === 1) {
-        speakText(
-            'hello chicken, hãy bấm nút tra để xem câu trả lời và trả lời cho chính xác',
-            {
-                lang: 'vi-VN',
-                voice: viVoice,
-                rate: viRate,
-            }
-        )
+        speakText('Não của bạn đang ngủ đông rồi hả, hãy tập trung đi', {
+            lang: 'vi-VN',
+            voice: viVoice,
+            rate: viRate,
+        })
         return
     }
 
@@ -553,7 +553,7 @@ function updateStats() {
 /* ================= Review / History (solo practice) ================= */
 function loadHistory() {
     try {
-        let raw = localStorage.getItem(HISTORY_KEY)
+        let raw = localStorage.getItem(getHistoryKey())
         history = raw ? JSON.parse(raw) : []
     } catch (e) {
         history = []
@@ -562,7 +562,7 @@ function loadHistory() {
 
 function saveHistory() {
     try {
-        localStorage.setItem(HISTORY_KEY, JSON.stringify(history))
+        localStorage.setItem(getHistoryKey(), JSON.stringify(history))
     } catch (e) {
         console.log('Could not save history', e)
     }
@@ -721,6 +721,8 @@ function submitNickname() {
     localStorage.setItem(NICKNAME_KEY, nickname)
     hideNicknameGate()
     applyNickname()
+    loadHistory()
+    renderReview()
     ensureGlobalLeaderboardEntry()
     enforceLeaderboardCap()
     startOnlinePresence()
@@ -964,6 +966,7 @@ async function createRoom() {
                 joinedAt: firebase.firestore.FieldValue.serverTimestamp(),
             })
 
+        console.log('[Create Room] Đã tạo phòng thành công với mã:', code)
         enterRoomLobby(code, true)
     } catch (err) {
         alert('Không tạo được phòng: ' + err.message)
@@ -989,12 +992,20 @@ async function joinRoom() {
         .getElementById('joinRoomCodeInput')
         .value.trim()
         .toUpperCase()
+        .replace(/^#/, '') // phòng trường hợp copy dính dấu # phía trước
+        .replace(/\s+/g, '') // phòng trường hợp dính khoảng trắng ở giữa
     if (!code) return
+
+    console.log('[Join Room] Đang tìm phòng với mã:', code)
 
     try {
         let roomDoc = await db.collection('rooms').doc(code).get()
+        console.log('[Join Room] Kết quả tồn tại:', roomDoc.exists)
+
         if (!roomDoc.exists) {
-            alert('Không tìm thấy phòng với mã này.')
+            alert(
+                `Không tìm thấy phòng với mã "${code}". Kiểm tra lại mã (phân biệt hoa/thường không quan trọng, nhưng cần đúng từng ký tự).`
+            )
             return
         }
         if (roomDoc.data().status !== 'waiting') {
@@ -1027,6 +1038,25 @@ async function joinRoom() {
 }
 
 document.getElementById('createRoomBtn').addEventListener('click', createRoom)
+
+document.getElementById('copyRoomCodeBtn').addEventListener('click', () => {
+    let code = document.getElementById('lobbyRoomCode').innerText
+    if (!code) return
+    navigator.clipboard
+        .writeText(code)
+        .then(() => {
+            let btn = document.getElementById('copyRoomCodeBtn')
+            btn.classList.add('is-copied')
+            btn.innerText = '✓'
+            setTimeout(() => {
+                btn.classList.remove('is-copied')
+                btn.innerText = '📋'
+            }, 1500)
+        })
+        .catch(() => {
+            alert('Không copy được, mã phòng là: ' + code)
+        })
+})
 document.getElementById('joinRoomBtn').addEventListener('click', joinRoom)
 
 function enterRoomLobby(code, hostFlag) {
