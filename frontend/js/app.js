@@ -365,7 +365,7 @@ function checkAnswer() {
         playPraise()
         document.getElementById('nextBtn').disabled = false
 
-        addToGlobalLeaderboard(point)
+        addToGlobalLeaderboard(point, true)
 
         addHistoryEntry({
             isCorrect: true,
@@ -398,6 +398,7 @@ function checkAnswer() {
             showInfo()
             document.getElementById('nextBtn').disabled = false
             playRoast(attempts, correctRaw)
+            addToGlobalLeaderboard(0, false)
 
             addHistoryEntry({
                 isCorrect: false,
@@ -691,6 +692,16 @@ const NICKNAME_KEY = 'ipaMasterNickname'
 let nickname = localStorage.getItem(NICKNAME_KEY) || null
 
 function showNicknameGate() {
+    let lastNickname = localStorage.getItem(NICKNAME_KEY)
+    let box = document.getElementById('returningUserBox')
+
+    if (lastNickname) {
+        document.getElementById('oldNicknameLabel').innerText = lastNickname
+        box.classList.remove('is-hidden')
+    } else {
+        box.classList.add('is-hidden')
+    }
+
     document.getElementById('nicknameGate').classList.remove('is-hidden')
     document.getElementById('nicknameInput').focus()
 }
@@ -701,6 +712,19 @@ function hideNicknameGate() {
 
 function applyNickname() {
     document.getElementById('userPanelNickname').innerText = nickname
+}
+
+async function activateNickname(name) {
+    nickname = name
+    localStorage.setItem(NICKNAME_KEY, nickname)
+    hideNicknameGate()
+    applyNickname()
+    loadHistory()
+    renderReview()
+    await restoreCumulativeStats()
+    ensureGlobalLeaderboardEntry()
+    enforceLeaderboardCap()
+    startOnlinePresence()
 }
 
 function submitNickname() {
@@ -717,15 +741,7 @@ function submitNickname() {
     }
 
     errorEl.innerText = ''
-    nickname = val
-    localStorage.setItem(NICKNAME_KEY, nickname)
-    hideNicknameGate()
-    applyNickname()
-    loadHistory()
-    renderReview()
-    ensureGlobalLeaderboardEntry()
-    enforceLeaderboardCap()
-    startOnlinePresence()
+    activateNickname(val)
 }
 
 document
@@ -736,8 +752,13 @@ document.getElementById('nicknameInput').addEventListener('keydown', (e) => {
     if (e.key === 'Enter') submitNickname()
 })
 
+document.getElementById('continueAsOldBtn').addEventListener('click', () => {
+    let lastNickname = localStorage.getItem(NICKNAME_KEY)
+    if (lastNickname) activateNickname(lastNickname)
+})
+
 document.getElementById('changeNicknameBtn').addEventListener('click', () => {
-    document.getElementById('nicknameInput').value = nickname || ''
+    document.getElementById('nicknameInput').value = ''
     showNicknameGate()
 })
 
@@ -761,21 +782,54 @@ function ensureGlobalLeaderboardEntry() {
         )
 }
 
-function addToGlobalLeaderboard(points) {
-    if (!nickname || !points || typeof db === 'undefined') return
+function addToGlobalLeaderboard(points, isCorrect) {
+    if (!nickname || typeof db === 'undefined') return
+
+    let updates = {
+        nickname,
+        updatedAt: firebase.firestore.FieldValue.serverTimestamp(),
+    }
+    if (points) updates.score = firebase.firestore.FieldValue.increment(points)
+    if (isCorrect === true) {
+        updates.correctCount = firebase.firestore.FieldValue.increment(1)
+    } else if (isCorrect === false) {
+        updates.wrongCount = firebase.firestore.FieldValue.increment(1)
+    }
+
     db.collection('globalLeaderboard')
         .doc(nickname)
-        .set(
-            {
-                nickname,
-                score: firebase.firestore.FieldValue.increment(points),
-                updatedAt: firebase.firestore.FieldValue.serverTimestamp(),
-            },
-            { merge: true }
-        )
+        .set(updates, { merge: true })
         .catch((err) =>
             console.log('Firestore error (leaderboard update):', err.message)
         )
+}
+
+async function restoreCumulativeStats() {
+    score = 0
+    correct = 0
+    wrong = 0
+    streak = 0
+    answeredCount = 0
+
+    if (!nickname || typeof db === 'undefined') {
+        updateStats()
+        return
+    }
+
+    try {
+        let doc = await db.collection('globalLeaderboard').doc(nickname).get()
+        if (doc.exists) {
+            let d = doc.data()
+            score = d.score || 0
+            correct = d.correctCount || 0
+            wrong = d.wrongCount || 0
+            answeredCount = correct + wrong
+        }
+    } catch (err) {
+        console.log('Firestore error (restore stats):', err.message)
+    }
+
+    updateStats()
 }
 
 function renderLeaderboardList(containerId, entries) {
@@ -1353,7 +1407,7 @@ function checkBattleAnswer() {
             })
             .catch((err) => console.log(err.message))
 
-        addToGlobalLeaderboard(point)
+        addToGlobalLeaderboard(point, true)
 
         battleIndex++
         updateBattleProgress()
@@ -1388,6 +1442,8 @@ function checkBattleAnswer() {
                     currentIndex: battleIndex + 1,
                 })
                 .catch((err) => console.log(err.message))
+
+            addToGlobalLeaderboard(0, false)
 
             battleIndex++
             updateBattleProgress()
@@ -1663,6 +1719,7 @@ trackTotalVisit()
 
 if (nickname) {
     applyNickname()
+    restoreCumulativeStats()
     ensureGlobalLeaderboardEntry()
     enforceLeaderboardCap()
     startOnlinePresence()

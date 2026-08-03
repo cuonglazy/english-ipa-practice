@@ -25,6 +25,13 @@
     <div class="gate-card">
       <h2>Chào mừng đến với English IPA Master!</h2>
       <p>Hãy đặt một biệt danh thật chất để tham gia thử thách cùng bạn bè.</p>
+
+      <div id="returningUserBox" class="is-hidden">
+        <button id="continueAsOldBtn" class="btn-primary btn-block">▶️ Tiếp tục với <b
+            id="oldNicknameLabel"></b></button>
+        <div class="lobby-divider">hoặc tạo biệt danh mới</div>
+      </div>
+
       <input type="text" id="nicknameInput" placeholder="Nhập biệt danh..." maxlength="20" autocomplete="off">
       <button id="nicknameSubmitBtn" class="btn-primary btn-block">Bắt đầu ngay →</button>
       <p id="nicknameError" class="gate-error"></p>

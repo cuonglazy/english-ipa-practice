@@ -1565,3 +1565,17 @@ body {
 .stat:hover {
     transform: translateY(-3px) rotate(-1deg);
 }
+
+/* Returning-user shortcut in nickname gate */
+#returningUserBox {
+    margin-bottom: 4px;
+}
+
+#returningUserBox .btn-primary {
+    margin-bottom: 4px;
+}
+
+#returningUserBox .lobby-divider {
+    margin: 16px 0 14px;
+    color: rgba(250, 248, 243, 0.4);
+}
