@@ -230,6 +230,7 @@ function startSession() {
 
     document.getElementById('sessionCompleteView').classList.add('is-hidden')
     document.getElementById('practiceMainCard').classList.remove('is-hidden')
+    document.getElementById('sessionProgressWrap').classList.remove('is-hidden')
 
     renderSessionDots()
     nextQuestion()
@@ -322,7 +323,9 @@ function finishSession() {
         .padStart(2, '0')
     let s = (elapsedSec % 60).toString().padStart(2, '0')
 
+    renderSessionDots()
     document.getElementById('practiceMainCard').classList.add('is-hidden')
+    document.getElementById('sessionProgressWrap').classList.add('is-hidden')
     document.getElementById('sessionCompleteView').classList.remove('is-hidden')
 
     document.getElementById('sessionCompleteRing').innerText =
@@ -753,7 +756,10 @@ function renderReview() {
       <div class="review-item${cls}">
         <span class="review-item__icon">${icon}</span>
         <div class="review-item__body">
-          <div class="review-item__word">${escapeHtml(item.correctAnswer)}</div>
+          <div class="review-item__word-row">
+            <span class="review-item__word">${escapeHtml(item.correctAnswer)}</span>
+            ${item.prompt ? `<span class="review-item__ipa">${escapeHtml(item.prompt)}</span>` : ''}
+          </div>
           <div class="review-item__answer">${answerLine}</div>
           <div class="review-item__meta">
             <span>${escapeHtml(item.modeLabel)}</span>
@@ -810,9 +816,12 @@ document.getElementById('nextBtn').addEventListener('click', skipQuestion)
 document
     .getElementById('practiceAgainBtn')
     .addEventListener('click', startSession)
+document
+    .getElementById('newQuestionSetBtn')
+    .addEventListener('click', startSession)
 document.getElementById('reviewWrongBtn').addEventListener('click', () => {
-    document.getElementById('sessionCompleteView').classList.add('is-hidden')
-    document.getElementById('practiceMainCard').classList.remove('is-hidden')
+    // Chỉ cuộn tới khu vực Review, KHÔNG hiện lại card câu hỏi cũ
+    // (đây là nguyên nhân gây hiện tượng "lùi về câu 19" trước đây)
     reviewFilter = 'wrong'
     document.querySelectorAll('.review-tab').forEach((b) => {
         b.classList.toggle('is-active', b.dataset.filter === 'wrong')

@@ -27,7 +27,8 @@
       <p>Hãy đặt một biệt danh thật chất để tham gia thử thách cùng bạn bè.</p>
 
       <div id="returningUserBox" class="is-hidden">
-        <button id="continueAsOldBtn" class="btn-primary btn-block">▶️ Tiếp tục với <b id="oldNicknameLabel"></b></button>
+        <button id="continueAsOldBtn" class="btn-primary btn-block">▶️ Tiếp tục với <b
+            id="oldNicknameLabel"></b></button>
         <div class="lobby-divider">hoặc tạo biệt danh mới</div>
       </div>
 
@@ -110,7 +111,7 @@
           </div>
         </section>
 
-        <div class="session-progress">
+        <div id="sessionProgressWrap" class="session-progress">
           <div class="session-progress__top">
             <span id="sessionProgressLabel">Câu hỏi 1 / 20</span>
             <span id="sessionProgressPercent">0%</span>
@@ -228,14 +229,18 @@
         <section class="review card">
           <div class="review__header">
             <h2>Review Results</h2>
-            <button id="clearHistoryBtn" class="text-btn">Clear</button>
+            <div class="review__header-actions">
+              <button id="newQuestionSetBtn" class="text-btn text-btn--mint">🔄 Bộ câu hỏi mới</button>
+              <button id="clearHistoryBtn" class="text-btn">Clear</button>
+            </div>
           </div>
 
           <div class="review__tabs" role="tablist" aria-label="Filter review">
             <button type="button" class="review-tab is-active" data-filter="all" role="tab"
               aria-selected="true">All</button>
             <button type="button" class="review-tab" data-filter="wrong" role="tab" aria-selected="false">Wrong</button>
-            <button type="button" class="review-tab" data-filter="correct" role="tab" aria-selected="false">Correct</button>
+            <button type="button" class="review-tab" data-filter="correct" role="tab"
+              aria-selected="false">Correct</button>
           </div>
 
           <div id="reviewList" class="review__list">
@@ -370,7 +375,9 @@
           <div class="progress-box">
             <p class="user-panel__label">Câu hỏi</p>
             <p class="progress-box__count"><span id="battleProgress">0/0</span></p>
-            <div class="progress-bar"><div id="battleProgressBar" class="progress-bar__fill"></div></div>
+            <div class="progress-bar">
+              <div id="battleProgressBar" class="progress-bar__fill"></div>
+            </div>
           </div>
           <div class="personal-stats-box">
             <p class="user-panel__label">Thống kê cá nhân</p>
