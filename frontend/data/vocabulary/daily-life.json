@@ -19,7 +19,7 @@
     },
     {
         "word": "turn off",
-        "ipa": "/tɜːn ɒf/",
+        "ipa": "/tɜːrn ɔːf/",
         "meaning": "tắt",
         "examples": [
             "Please turn off the alarm.",
@@ -37,7 +37,7 @@
     },
     {
         "word": "wash face",
-        "ipa": "/wɒʃ feɪs/",
+        "ipa": "/wɑːʃ feɪs/",
         "meaning": "rửa mặt",
         "examples": [
             "I wash my face with cold water to wake up.",
@@ -55,7 +55,7 @@
     },
     {
         "word": "take a bath",
-        "ipa": "/teɪk ə bɑːθ/",
+        "ipa": "/teɪk ə bæθ/",
         "meaning": "tắm bồn",
         "examples": [
             "She likes to take a bath to relax.",
@@ -64,7 +64,7 @@
     },
     {
         "word": "comb hair",
-        "ipa": "/kəʊm heər/",
+        "ipa": "/koʊm her/",
         "meaning": "chải tóc",
         "examples": [
             "She combs her hair in front of the mirror.",
@@ -118,7 +118,7 @@
     },
     {
         "word": "drink coffee",
-        "ipa": "/drɪŋk ˈkɒfi/",
+        "ipa": "/drɪŋk ˈkɑːfi/",
         "meaning": "uống cà phê",
         "examples": [
             "She drinks coffee to stay awake.",
@@ -136,7 +136,7 @@
     },
     {
         "word": "read the news",
-        "ipa": "/riːd ðə njuːz/",
+        "ipa": "/riːd ðə nuːz/",
         "meaning": "đọc tin tức",
         "examples": [
             "He reads the news on his phone during breakfast.",
@@ -154,7 +154,7 @@
     },
     {
         "word": "leave home",
-        "ipa": "/liːv həʊm/",
+        "ipa": "/liːv hoʊm/",
         "meaning": "rời khỏi nhà",
         "examples": [
             "I leave home at 7:30 a.m. to go to work.",
@@ -163,7 +163,7 @@
     },
     {
         "word": "lock the door",
-        "ipa": "/lɒk ðə dɔːr/",
+        "ipa": "/lɑːk ðə dɔːr/",
         "meaning": "khóa cửa",
         "examples": [
             "Don't forget to lock the door before leaving.",
@@ -181,7 +181,7 @@
     },
     {
         "word": "drive to work",
-        "ipa": "/draɪv tuː wɜːk/",
+        "ipa": "/draɪv tuː wɜːrk/",
         "meaning": "lái xe đi làm",
         "examples": [
             "He drives to work when it rains.",
@@ -217,7 +217,7 @@
     },
     {
         "word": "arrive at work",
-        "ipa": "/əˈraɪv æt wɜːk/",
+        "ipa": "/əˈraɪv æt wɜːrk/",
         "meaning": "đến nơi làm việc",
         "examples": [
             "I usually arrive at work at 8 a.m.",
@@ -262,7 +262,7 @@
     },
     {
         "word": "do housework",
-        "ipa": "/duː ˈhaʊswɜːk/",
+        "ipa": "/duː ˈhaʊswɜːrk/",
         "meaning": "làm việc nhà",
         "examples": [
             "I do housework on Saturday mornings.",
@@ -280,7 +280,7 @@
     },
     {
         "word": "mop the floor",
-        "ipa": "/mɒp ðə flɔːr/",
+        "ipa": "/mɑːp ðə flɔːr/",
         "meaning": "lau nhà",
         "examples": [
             "He mopped the floor to clean up the spilled juice.",
@@ -289,7 +289,7 @@
     },
     {
         "word": "vacuum",
-        "ipa": "/ˈvækjʊəm/",
+        "ipa": "/ˈvækjuːm/",
         "meaning": "hút bụi",
         "examples": [
             "I vacuum the living room rug every weekend.",
@@ -298,7 +298,7 @@
     },
     {
         "word": "wash dishes",
-        "ipa": "/wɒʃ dɪʃɪz/",
+        "ipa": "/wɑːʃ dɪʃɪz/",
         "meaning": "rửa bát đĩa",
         "examples": [
             "It is my turn to wash dishes tonight.",
@@ -316,7 +316,7 @@
     },
     {
         "word": "fold clothes",
-        "ipa": "/fəʊld kləʊðz/",
+        "ipa": "/foʊld kloʊðz/",
         "meaning": "gấp quần áo",
         "examples": [
             "Can you help me fold clothes?",
@@ -325,7 +325,7 @@
     },
     {
         "word": "iron clothes",
-        "ipa": "/ˈaɪən kləʊðz/",
+        "ipa": "/ˈaɪərn kloʊðz/",
         "meaning": "là/ủi quần áo",
         "examples": [
             "I need to iron my shirt for tomorrow.",
@@ -343,7 +343,7 @@
     },
     {
         "word": "water the plants",
-        "ipa": "/ˈwɔːtər ðə plɑːnts/",
+        "ipa": "/ˈwɔːtər ðə plænts/",
         "meaning": "tưới cây",
         "examples": [
             "My grandmother waters the plants every morning.",
@@ -361,7 +361,7 @@
     },
     {
         "word": "walk the dog",
-        "ipa": "/wɔːk ðə dɒɡ/",
+        "ipa": "/wɔːk ðə dɔːɡ/",
         "meaning": "dắt chó đi dạo",
         "examples": [
             "I walk the dog in the park every evening.",
@@ -370,7 +370,7 @@
     },
     {
         "word": "go grocery shopping",
-        "ipa": "/ɡəʊ ˈɡrəʊsəri ˈʃɒpɪŋ/",
+        "ipa": "/ɡoʊ ˈɡroʊsəri ˈʃɑːpɪŋ/",
         "meaning": "đi mua thực phẩm",
         "examples": [
             "We go grocery shopping every weekend.",
@@ -406,7 +406,7 @@
     },
     {
         "word": "clear the table",
-        "ipa": "/klɪər ðə ˈteɪbl/",
+        "ipa": "/klɪr ðə ˈteɪbl/",
         "meaning": "dọn dẹp bàn ăn sau khi ăn",
         "examples": [
             "Help me clear the table after eating.",
@@ -415,7 +415,7 @@
     },
     {
         "word": "watch TV",
-        "ipa": "/wɒtʃ ˌtiː ˈviː/",
+        "ipa": "/wɑːtʃ ˌtiː ˈviː/",
         "meaning": "xem ti vi",
         "examples": [
             "We usually watch TV in the evening.",
@@ -424,7 +424,7 @@
     },
     {
         "word": "surf the internet",
-        "ipa": "/sɜːf ðə ˈɪntənet/",
+        "ipa": "/sɜːrf ðə ˈɪntərnet/",
         "meaning": "lướt mạng",
         "examples": [
             "I like to surf the internet before going to sleep.",
@@ -451,7 +451,7 @@
     },
     {
         "word": "talk on the phone",
-        "ipa": "/tɔːk ɒn ðə fəʊn/",
+        "ipa": "/tɔːk ɑːn ðə foʊn/",
         "meaning": "nói chuyện điện thoại",
         "examples": [
             "She spent an hour talking on the phone with her friend.",
@@ -460,7 +460,7 @@
     },
     {
         "word": "charge phone",
-        "ipa": "/tʃɑːdʒ fəʊn/",
+        "ipa": "/tʃɑːrdʒ foʊn/",
         "meaning": "sạc điện thoại",
         "examples": [
             "I need to charge my phone before leaving.",
@@ -469,7 +469,7 @@
     },
     {
         "word": "set an alarm",
-        "ipa": "/set æn əˈlɑːm/",
+        "ipa": "/set æn əˈlɑːrm/",
         "meaning": "đặt báo thức",
         "examples": [
             "Don't forget to set an alarm for tomorrow morning.",
@@ -478,7 +478,7 @@
     },
     {
         "word": "go to bed",
-        "ipa": "/ɡəʊ tuː bed/",
+        "ipa": "/ɡoʊ tuː bed/",
         "meaning": "đi ngủ",
         "examples": [
             "Children should go to bed early.",
@@ -514,7 +514,7 @@
     },
     {
         "word": "oversleep",
-        "ipa": "/ˌəʊvəˈsliːp/",
+        "ipa": "/ˌoʊvərˈsliːp/",
         "meaning": "ngủ quên",
         "examples": [
             "Sorry I am late, I overslept this morning.",
@@ -532,7 +532,7 @@
     },
     {
         "word": "alarm clock",
-        "ipa": "/əˈlɑːm klɒk/",
+        "ipa": "/əˈlɑːrm klɑːk/",
         "meaning": "đồng hồ báo thức",
         "examples": [
             "My alarm clock rings at 5:30 a.m.",
@@ -550,7 +550,7 @@
     },
     {
         "word": "schedule",
-        "ipa": "/ˈʃedjuːl/",
+        "ipa": "/ˈskedʒuːl/",
         "meaning": "lịch trình",
         "examples": [
             "I have a busy schedule today.",
@@ -586,7 +586,7 @@
     },
     {
         "word": "spare time",
-        "ipa": "/speər taɪm/",
+        "ipa": "/sper taɪm/",
         "meaning": "thời gian nhàn rỗi",
         "examples": [
             "He plays guitar in his spare time.",
@@ -595,7 +595,7 @@
     },
     {
         "word": "weekend",
-        "ipa": "/ˌwiːkˈend/",
+        "ipa": "/ˈwiːkend/",
         "meaning": "cuối tuần",
         "examples": [
             "Have a nice weekend!",
@@ -613,7 +613,7 @@
     },
     {
         "word": "morning",
-        "ipa": "/ˈmɔːnɪŋ/",
+        "ipa": "/ˈmɔːrnɪŋ/",
         "meaning": "buổi sáng",
         "examples": [
             "Good morning, everyone!",
@@ -622,7 +622,7 @@
     },
     {
         "word": "afternoon",
-        "ipa": "/ˌɑːftəˈnuːn/",
+        "ipa": "/ˌæftərˈnuːn/",
         "meaning": "buổi chiều",
         "examples": [
             "The meeting will start in the afternoon.",
@@ -694,7 +694,7 @@
     },
     {
         "word": "bathroom",
-        "ipa": "/ˈbɑːθruːm/",
+        "ipa": "/ˈbæθruːm/",
         "meaning": "phòng tắm / nhà vệ sinh",
         "examples": [
             "Where is the bathroom, please?",
@@ -712,7 +712,7 @@
     },
     {
         "word": "garden",
-        "ipa": "/ˈɡɑːdn/",
+        "ipa": "/ˈɡɑːrdn/",
         "meaning": "vườn",
         "examples": [
             "My grandfather loves working in the garden.",
@@ -721,7 +721,7 @@
     },
     {
         "word": "garage",
-        "ipa": "/ˈɡærɑːʒ/",
+        "ipa": "/ɡəˈrɑːʒ/",
         "meaning": "nhà để xe",
         "examples": [
             "He parked the car in the garage.",
@@ -739,7 +739,7 @@
     },
     {
         "word": "window",
-        "ipa": "/ˈwɪndəʊ/",
+        "ipa": "/ˈwɪndoʊ/",
         "meaning": "cửa sổ",
         "examples": [
             "Open the window to let fresh air in.",
@@ -775,7 +775,7 @@
     },
     {
         "word": "microwave",
-        "ipa": "/ˈmaɪkrəweɪv/",
+        "ipa": "/ˈmaɪkroʊweɪv/",
         "meaning": "lò vi sóng",
         "examples": [
             "Heat up the food in the microwave for two minutes.",
@@ -784,7 +784,7 @@
     },
     {
         "word": "washing machine",
-        "ipa": "/ˈwɒʃɪŋ məˈʃiːn/",
+        "ipa": "/ˈwɑːʃɪŋ məˈʃiːn/",
         "meaning": "máy giặt",
         "examples": [
             "Put your dirty clothes into the washing machine.",
@@ -793,7 +793,7 @@
     },
     {
         "word": "air conditioner",
-        "ipa": "/eər kənˈdɪʃənər/",
+        "ipa": "/er kənˈdɪʃənər/",
         "meaning": "máy điều hòa",
         "examples": [
             "Turn on the air conditioner, it's very hot.",
@@ -838,7 +838,7 @@
     },
     {
         "word": "soap",
-        "ipa": "/səʊp/",
+        "ipa": "/soʊp/",
         "meaning": "xà phòng",
         "examples": [
             "Wash your hands with soap and water.",
@@ -883,7 +883,7 @@
     },
     {
         "word": "wallet",
-        "ipa": "/ˈwɒlɪt/",
+        "ipa": "/ˈwɑːlɪt/",
         "meaning": "ví tiền (nam)",
         "examples": [
             "I forgot my wallet at home.",
@@ -892,7 +892,7 @@
     },
     {
         "word": "purse",
-        "ipa": "/pɜːs/",
+        "ipa": "/pɜːrs/",
         "meaning": "ví/túi xách (nữ)",
         "examples": [
             "She carries her lipstick in her purse.",
@@ -919,7 +919,7 @@
     },
     {
         "word": "pajamas",
-        "ipa": "/pəˈdʒɑːməz/",
+        "ipa": "/pəˈdʒæməz/",
         "meaning": "bộ đồ ngủ",
         "examples": [
             "I change into my pajamas before going to bed.",
@@ -937,7 +937,7 @@
     },
     {
         "word": "pillow",
-        "ipa": "/ˈpɪləʊ/",
+        "ipa": "/ˈpɪloʊ/",
         "meaning": "gối",
         "examples": [
             "I like sleeping with two soft pillows.",
@@ -946,7 +946,7 @@
     },
     {
         "word": "curtain",
-        "ipa": "/ˈkɜːtn/",
+        "ipa": "/ˈkɜːrtn/",
         "meaning": "rèm cửa",
         "examples": [
             "Close the curtain to block the sunlight.",
@@ -955,7 +955,7 @@
     },
     {
         "word": "carpet",
-        "ipa": "/ˈkɑːpɪt/",
+        "ipa": "/ˈkɑːrpɪt/",
         "meaning": "thảm trải sàn",
         "examples": [
             "The dog is lying on the carpet.",
@@ -964,7 +964,7 @@
     },
     {
         "word": "wardrobe",
-        "ipa": "/ˈwɔːdrəʊb/",
+        "ipa": "/ˈwɔːrdroʊb/",
         "meaning": "tủ quần áo",
         "examples": [
             "Hang your coat in the wardrobe.",
@@ -991,7 +991,7 @@
     },
     {
         "word": "comb",
-        "ipa": "/kəʊm/",
+        "ipa": "/koʊm/",
         "meaning": "cái lược",
         "examples": [
             "She looks for her comb in the drawer.",
@@ -1000,7 +1000,7 @@
     },
     {
         "word": "scissors",
-        "ipa": "/ˈsɪzəz/",
+        "ipa": "/ˈsɪzərz/",
         "meaning": "cái kéo",
         "examples": [
             "Be careful when using these sharp scissors.",
@@ -1027,7 +1027,7 @@
     },
     {
         "word": "iron",
-        "ipa": "/ˈaɪən/",
+        "ipa": "/ˈaɪərn/",
         "meaning": "bàn là, bàn ủi",
         "examples": [
             "Don't touch the iron while it is hot.",
@@ -1063,7 +1063,7 @@
     },
     {
         "word": "socket",
-        "ipa": "/ˈsɒkɪt/",
+        "ipa": "/ˈsɑːkɪt/",
         "meaning": "ổ cắm điện",
         "examples": [
             "Don't touch the electrical socket with wet hands.",
@@ -1081,7 +1081,7 @@
     },
     {
         "word": "doorbell",
-        "ipa": "/ˈdɔːbel/",
+        "ipa": "/ˈdɔːrbel/",
         "meaning": "chuông cửa",
         "examples": [
             "Someone is ringing the doorbell.",
@@ -1099,7 +1099,7 @@
     },
     {
         "word": "mailbox",
-        "ipa": "/ˈmeɪlbɒks/",
+        "ipa": "/ˈmeɪlbiɑːks/",
         "meaning": "hòm thư",
         "examples": [
             "There is a letter in the mailbox.",
@@ -1117,7 +1117,7 @@
     },
     {
         "word": "neighborhood",
-        "ipa": "/ˈneɪbəhʊd/",
+        "ipa": "/ˈneɪbərhʊd/",
         "meaning": "Khu dân cư / xóm giềng",
         "examples": [
             "This is a quiet and safe neighborhood.",
@@ -1126,7 +1126,7 @@
     },
     {
         "word": "apartment",
-        "ipa": "/əˈpɑːtmənt/",
+        "ipa": "/əˈpɑːrtmənt/",
         "meaning": "căn hộ",
         "examples": [
             "She lives in a small apartment downtown.",
@@ -1144,7 +1144,7 @@
     },
     {
         "word": "stairs",
-        "ipa": "/steəz/",
+        "ipa": "/sterz/",
         "meaning": "cầu thang bộ",
         "examples": [
             "He walked up the stairs to his room.",
@@ -1189,7 +1189,7 @@
     },
     {
         "word": "backyard",
-        "ipa": "/ˌbækˈjɑːd/",
+        "ipa": "/ˌbækˈjɑːrd/",
         "meaning": "sân sau",
         "examples": [
             "The kids are playing soccer in the backyard.",
@@ -1225,7 +1225,7 @@
     },
     {
         "word": "porch",
-        "ipa": "/pɔːtʃ/",
+        "ipa": "/pɔːrtʃ/",
         "meaning": "hiên nhà",
         "examples": [
             "My grandmother sits on the porch every afternoon.",
@@ -1270,7 +1270,7 @@
     },
     {
         "word": "detergent",
-        "ipa": "/dɪˈtɜːdʒənt/",
+        "ipa": "/dɪˈtɜːrdʒənt/",
         "meaning": "bột giặt / nước giặt",
         "examples": [
             "Add laundry detergent before starting the machine.",
@@ -1279,7 +1279,7 @@
     },
     {
         "word": "clothespin",
-        "ipa": "/ˈkləʊðzpɪn/",
+        "ipa": "/ˈkloʊðzpɪn/",
         "meaning": "kẹp quần áo",
         "examples": [
             "Use clothes pins to secure the clothes on the line.",
@@ -1324,7 +1324,7 @@
     },
     {
         "word": "throw away",
-        "ipa": "/θrəʊ əˈweɪ/",
+        "ipa": "/θroʊ əˈweɪ/",
         "meaning": "vứt đi",
         "examples": [
             "Don't throw away food leftovers.",
@@ -1351,7 +1351,7 @@
     },
     {
         "word": "turn on",
-        "ipa": "/tɜːn ɒn/",
+        "ipa": "/tɜːrn ɑːn/",
         "meaning": "bật (thiết bị)",
         "examples": [
             "Turn on the TV to watch the news.",
@@ -1360,7 +1360,7 @@
     },
     {
         "word": "turn down",
-        "ipa": "/tɜːn daʊn/",
+        "ipa": "/tɜːrn daʊn/",
         "meaning": "vặn nhỏ (âm lượng/nhiệt độ)",
         "examples": [
             "Please turn down the music, it's too loud.",
@@ -1369,7 +1369,7 @@
     },
     {
         "word": "turn up",
-        "ipa": "/tɜːn ʌp/",
+        "ipa": "/tɜːrn ʌp/",
         "meaning": "vặn to (âm lượng/nhiệt độ)",
         "examples": [
             "Can you turn up the radio? I love this song.",
@@ -1405,7 +1405,7 @@
     },
     {
         "word": "prepare meals",
-        "ipa": "/prɪˈpeər miːlz/",
+        "ipa": "/prɪˈper miːlz/",
         "meaning": "chuẩn bị bữa ăn",
         "examples": [
             "She spends an hour preparing meals every day.",
@@ -1414,7 +1414,7 @@
     },
     {
         "word": "leftovers",
-        "ipa": "/ˈleftəʊvəz/",
+        "ipa": "/ˈleftoʊvərz/",
         "meaning": "thức ăn thừa",
         "examples": [
             "We ate leftovers from dinner for lunch.",
@@ -1441,7 +1441,7 @@
     },
     {
         "word": "order food",
-        "ipa": "/ˈɔːdər fuːd/",
+        "ipa": "/ˈɔːrdər fuːd/",
         "meaning": "đặt đồ ăn về nhà",
         "examples": [
             "Let's order food delivery tonight.",
@@ -1450,7 +1450,7 @@
     },
     {
         "word": "grocery list",
-        "ipa": "/ˈɡrəʊsəri lɪst/",
+        "ipa": "/ˈɡroʊsəri lɪst/",
         "meaning": "danh sách đi chợ",
         "examples": [
             "Make a grocery list before going to the supermarket.",
@@ -1459,7 +1459,7 @@
     },
     {
         "word": "supermarket",
-        "ipa": "/ˈsuːpəmɑːkɪt/",
+        "ipa": "/ˈsuːpərmɑːrkɪt/",
         "meaning": "siêu thị",
         "examples": [
             "The supermarket is close to my house.",
@@ -1495,7 +1495,7 @@
     },
     {
         "word": "credit card",
-        "ipa": "/ˈkredɪt kɑːd/",
+        "ipa": "/ˈkredɪt kɑːrd/",
         "meaning": "thẻ tín dụng",
         "examples": [
             "She paid for her groceries with a credit card.",
@@ -1612,7 +1612,7 @@
     },
     {
         "word": "bus stop",
-        "ipa": "/bʌs stɒp/",
+        "ipa": "/bʌs stɑːp/",
         "meaning": "trạm xe buýt",
         "examples": [
             "I am waiting for my friend at the bus stop.",
@@ -1630,7 +1630,7 @@
     },
     {
         "word": "on foot",
-        "ipa": "/ɒn fʊt/",
+        "ipa": "/ɑːn fʊt/",
         "meaning": "đi bộ",
         "examples": [
             "I go to the market on foot.",
@@ -1639,7 +1639,7 @@
     },
     {
         "word": "on time",
-        "ipa": "/ɒn taɪm/",
+        "ipa": "/ɑːn taɪm/",
         "meaning": "đúng giờ",
         "examples": [
             "Please arrive on time for the meeting.",
@@ -1657,7 +1657,7 @@
     },
     {
         "word": "early",
-        "ipa": "/ˈɜːli/",
+        "ipa": "/ˈɜːrli/",
         "meaning": "sớm",
         "examples": [
             "He likes to wake up early in the morning.",
@@ -1675,7 +1675,7 @@
     },
     {
         "word": "tired",
-        "ipa": "/ˈtaɪəd/",
+        "ipa": "/ˈtaɪərd/",
         "meaning": "mệt mỏi",
         "examples": [
             "I feel tired after a long day of work.",
@@ -1702,7 +1702,7 @@
     },
     {
         "word": "bored",
-        "ipa": "/bɔːd/",
+        "ipa": "/bɔːrd/",
         "meaning": "chán nản",
         "examples": [
             "The kids got bored during the long drive.",
@@ -1720,7 +1720,7 @@
     },
     {
         "word": "exercise",
-        "ipa": "/ˈeksəsaɪz/",
+        "ipa": "/ˈeksərsaɪz/",
         "meaning": "tập thể dục",
         "examples": [
             "Regular exercise is good for your heart.",
@@ -1729,7 +1729,7 @@
     },
     {
         "word": "jogging",
-        "ipa": "/ˈdʒɒɡɪŋ/",
+        "ipa": "/ˈdʒɑːɡɪŋ/",
         "meaning": "chạy bộ thể dục",
         "examples": [
             "She goes jogging every morning before work.",
@@ -1738,7 +1738,7 @@
     },
     {
         "word": "yoga",
-        "ipa": "/ˈjəʊɡə/",
+        "ipa": "/ˈjoʊɡə/",
         "meaning": "môn yoga",
         "examples": [
             "She practices yoga to stay flexible and calm.",
@@ -1792,17 +1792,16 @@
     },
     {
         "word": "early bird",
-        "ipa": "/ˈɜːli bɜːd/",
+        "ipa": "/ˈɜːrli bɜːrd/",
         "meaning": "người dậy sớm",
         "examples": [
             "She is an early bird who gets up at 5 a.m.",
             "Early birds enjoy the quiet morning air."
         ]
     },
-
     {
         "word": "alarm",
-        "ipa": "/əˈlɑːm/",
+        "ipa": "/əˈlɑːrm/",
         "meaning": "chuông báo thức",
         "examples": [
             "I woke up before my alarm rang.",
@@ -1838,7 +1837,7 @@
     },
     {
         "word": "blanket fold",
-        "ipa": "/ˈblæŋkɪt fəʊld/",
+        "ipa": "/ˈblæŋkɪt foʊld/",
         "meaning": "gấp chăn",
         "examples": [
             "Remember to fold your blanket nicely.",
@@ -1847,7 +1846,7 @@
     },
     {
         "word": "slippers wear",
-        "ipa": "/ˈslɪpərz weər/",
+        "ipa": "/ˈslɪpərz wer/",
         "meaning": "mang dép đi trong nhà",
         "examples": [
             "Wear slippers so your feet stay clean.",
@@ -1856,7 +1855,7 @@
     },
     {
         "word": "face wash",
-        "ipa": "/feɪs wɒʃ/",
+        "ipa": "/feɪs wɑːʃ/",
         "meaning": "sữa rửa mặt",
         "examples": [
             "I use a gentle face wash every morning.",
@@ -1874,7 +1873,7 @@
     },
     {
         "word": "hairdryer",
-        "ipa": "/ˈheədraɪər/",
+        "ipa": "/ˈherdraɪər/",
         "meaning": "máy sấy tóc",
         "examples": [
             "She uses a hairdryer to dry her wet hair.",
@@ -1883,7 +1882,7 @@
     },
     {
         "word": "hairbrush",
-        "ipa": "/ˈheəbrʌʃ/",
+        "ipa": "/ˈherbrʌʃ/",
         "meaning": "bàn chải tóc",
         "examples": [
             "Use a hairbrush to untangle your hair.",
@@ -1892,7 +1891,7 @@
     },
     {
         "word": "lotion",
-        "ipa": "/ˈləʊʃn/",
+        "ipa": "/ˈloʊʃn/",
         "meaning": "kem dưỡng da",
         "examples": [
             "Apply body lotion after a shower.",
@@ -1919,7 +1918,7 @@
     },
     {
         "word": "perfume",
-        "ipa": "/ˈpɜːfjuːm/",
+        "ipa": "/pərˈfjuːm/",
         "meaning": "nước hoa",
         "examples": [
             "She sprayed some perfume before leaving.",
@@ -1928,7 +1927,7 @@
     },
     {
         "word": "deodorant",
-        "ipa": "/diːˈəʊdərənt/",
+        "ipa": "/diːˈoʊdərənt/",
         "meaning": "lăn / xịt khử mùi",
         "examples": [
             "He applies deodorant after showering.",
@@ -1946,7 +1945,7 @@
     },
     {
         "word": "ironing board",
-        "ipa": "/ˈaɪənɪŋ bɔːd/",
+        "ipa": "/ˈaɪərnɪŋ bɔːrd/",
         "meaning": "cầu là quần áo",
         "examples": [
             "Set up the ironing board near the power outlet.",
@@ -1982,7 +1981,7 @@
     },
     {
         "word": "coat",
-        "ipa": "/kəʊt/",
+        "ipa": "/koʊt/",
         "meaning": "áo khoác ấm / áo măng tô",
         "examples": [
             "Wear a thick coat in winter.",
@@ -1991,7 +1990,7 @@
     },
     {
         "word": "socks",
-        "ipa": "/sɒks/",
+        "ipa": "/sɑːks/",
         "meaning": "đôi tất / vớ",
         "examples": [
             "I wear cotton socks to keep my feet comfortable.",
@@ -2000,7 +1999,7 @@
     },
     {
         "word": "sneakers",
-        "ipa": "/ˈsniːkəz/",
+        "ipa": "/ˈsniːkərz/",
         "meaning": "giày thể thao",
         "examples": [
             "Sneakers are perfect for walking every day.",
@@ -2009,7 +2008,7 @@
     },
     {
         "word": "watch",
-        "ipa": "/wɒtʃ/",
+        "ipa": "/wɑːtʃ/",
         "meaning": "đồng hồ đeo tay",
         "examples": [
             "He checked his watch to see the time.",
@@ -2018,7 +2017,7 @@
     },
     {
         "word": "glasses",
-        "ipa": "/ˈɡlɑːsɪz/",
+        "ipa": "/ˈɡlæsɪz/",
         "meaning": "kính mắt",
         "examples": [
             "I can't read the screen without my glasses.",
@@ -2027,7 +2026,7 @@
     },
     {
         "word": "sunglasses",
-        "ipa": "/ˈsʌnɡlɑːsɪz/",
+        "ipa": "/ˈsʌnɡlæsɪz/",
         "meaning": "kính mát",
         "examples": [
             "Wear sunglasses to protect your eyes from sunlight.",
@@ -2072,7 +2071,7 @@
     },
     {
         "word": "bowl",
-        "ipa": "/bəʊl/",
+        "ipa": "/boʊl/",
         "meaning": "bát / tô",
         "examples": [
             "I ate a bowl of hot soup for breakfast.",
@@ -2090,7 +2089,7 @@
     },
     {
         "word": "fork",
-        "ipa": "/fɔːk/",
+        "ipa": "/fɔːrk/",
         "meaning": "nĩa / dĩa",
         "examples": [
             "Eat your salad with a fork.",
@@ -2108,7 +2107,7 @@
     },
     {
         "word": "chopsticks",
-        "ipa": "/ˈtʃɒpstɪks/",
+        "ipa": "/ˈtʃɑːpstɪks/",
         "meaning": "đôi đũa",
         "examples": [
             "He uses chopsticks to eat noodles.",
@@ -2135,7 +2134,7 @@
     },
     {
         "word": "pot",
-        "ipa": "/pɒt/",
+        "ipa": "/pɑːt/",
         "meaning": "nồi",
         "examples": [
             "The soup is boiling in the pot.",
@@ -2144,7 +2143,7 @@
     },
     {
         "word": "cutting board",
-        "ipa": "/ˈkʌtɪŋ bɔːd/",
+        "ipa": "/ˈkʌtɪŋ bɔːrd/",
         "meaning": "thớt",
         "examples": [
             "Chop vegetables on the cutting board.",
@@ -2171,7 +2170,7 @@
     },
     {
         "word": "mop",
-        "ipa": "/mɒp/",
+        "ipa": "/mɑːp/",
         "meaning": "cây lau nhà",
         "examples": [
             "Wet the mop before wiping the floor.",
@@ -2189,7 +2188,7 @@
     },
     {
         "word": "air freshener",
-        "ipa": "/eər ˈfreʃnər/",
+        "ipa": "/er ˈfreʃnər/",
         "meaning": "xịt phòng / sáp thơm",
         "examples": [
             "Spray some air freshener in the bathroom.",
@@ -2198,7 +2197,7 @@
     },
     {
         "word": "doormat",
-        "ipa": "/ˈdɔːmæt/",
+        "ipa": "/ˈdɔːrmæt/",
         "meaning": "thảm chùi chân",
         "examples": [
             "Wipe your feet on the doormat before stepping inside.",
@@ -2216,7 +2215,7 @@
     },
     {
         "word": "coat rack",
-        "ipa": "/kəʊt ræk/",
+        "ipa": "/koʊt ræk/",
         "meaning": "móc / giá treo áo khoác",
         "examples": [
             "Hang your jacket on the coat rack.",
@@ -2234,7 +2233,7 @@
     },
     {
         "word": "earphones",
-        "ipa": "/ˈɪəfəʊnz/",
+        "ipa": "/ˈɪrfoʊnz/",
         "meaning": "tai nghe",
         "examples": [
             "I plug in my earphones to listen to music.",
@@ -2243,7 +2242,7 @@
     },
     {
         "word": "charging cable",
-        "ipa": "/ˈtʃɑːdʒɪŋ ˈkeɪbl/",
+        "ipa": "/ˈtʃɑːrdʒɪŋ ˈkeɪbl/",
         "meaning": "dây sạc",
         "examples": [
             "Do you have a spare charging cable?",
@@ -2261,7 +2260,7 @@
     },
     {
         "word": "forget",
-        "ipa": "/fəˈɡet/",
+        "ipa": "/fərˈɡet/",
         "meaning": "quên",
         "examples": [
             "Don't forget to lock the back door.",
@@ -2279,7 +2278,7 @@
     },
     {
         "word": "overcook",
-        "ipa": "/ˌəʊvəˈkʊk/",
+        "ipa": "/ˌoʊvərˈkʊk/",
         "meaning": "nấu quá chín / cháy",
         "examples": [
             "Be careful not to overcook the vegetables.",
@@ -2288,7 +2287,7 @@
     },
     {
         "word": "undercook",
-        "ipa": "/ˌʌndəˈkʊk/",
+        "ipa": "/ˌʌndərˈkʊk/",
         "meaning": "nấu chưa chín / tái",
         "examples": [
             "Raw chicken is dangerous if you undercook it.",
@@ -2315,7 +2314,7 @@
     },
     {
         "word": "drop",
-        "ipa": "/drɒp/",
+        "ipa": "/drɑːp/",
         "meaning": "làm rơi",
         "examples": [
             "I accidentally dropped my phone on the floor.",
@@ -2342,7 +2341,7 @@
     },
     {
         "word": "repair",
-        "ipa": "/rɪˈpeər/",
+        "ipa": "/rɪˈper/",
         "meaning": "sửa sang",
         "examples": [
             "We need to repair the roof before rainy season.",
@@ -2378,7 +2377,7 @@
     },
     {
         "word": "clog",
-        "ipa": "/klɒɡ/",
+        "ipa": "/klɑːɡ/",
         "meaning": "bị tắc / nghen",
         "examples": [
             "The bathroom sink is clogged with hair.",
@@ -2432,7 +2431,7 @@
     },
     {
         "word": "matchbox",
-        "ipa": "/ˈmætʃbɒks/",
+        "ipa": "/ˈmætʃbɑːks/",
         "meaning": "hộp quẹt diêm",
         "examples": [
             "Keep the matchbox away from children.",
@@ -2459,7 +2458,7 @@
     },
     {
         "word": "remote control",
-        "ipa": "/rɪˈməʊt kənˈtrəʊl/",
+        "ipa": "/rɪˈmoʊt kənˈtroʊl/",
         "meaning": "điều khiển từ xa",
         "examples": [
             "Where is the TV remote control?",
@@ -2477,7 +2476,7 @@
     },
     {
         "word": "sticky note",
-        "ipa": "/ˈstɪki nəʊt/",
+        "ipa": "/ˈstɪki noʊt/",
         "meaning": "giấy ghi nhớ",
         "examples": [
             "Write your reminder on a sticky note.",
@@ -2504,7 +2503,7 @@
     },
     {
         "word": "notebook",
-        "ipa": "/ˈnəʊtbʊk/",
+        "ipa": "/ˈnoʊtbʊk/",
         "meaning": "sổ tay",
         "examples": [
             "Write your daily tasks in your notebook.",
@@ -2522,7 +2521,7 @@
     },
     {
         "word": "parcel",
-        "ipa": "/ˈpɑːsl/",
+        "ipa": "/ˈpɑːrsl/",
         "meaning": "bưu kiện / bọc hàng",
         "examples": [
             "The delivery man brought a parcel for you.",
@@ -2540,7 +2539,7 @@
     },
     {
         "word": "shortcut",
-        "ipa": "/ˈʃɔːtkʌt/",
+        "ipa": "/ˈʃɔːrtkʌt/",
         "meaning": "đường tắt",
         "examples": [
             "Take a shortcut through the park to save time.",
@@ -2558,7 +2557,7 @@
     },
     {
         "word": "crosswalk",
-        "ipa": "/ˈkrɒswɔːk/",
+        "ipa": "/ˈkrɔːswɔːk/",
         "meaning": "vạch sang đường",
         "examples": [
             "Always cross the street at the crosswalk.",
@@ -2585,7 +2584,7 @@
     },
     {
         "word": "bus fare",
-        "ipa": "/bʌs feər/",
+        "ipa": "/bʌs fer/",
         "meaning": "tiền vé xe buýt",
         "examples": [
             "Prepare exact cash for the bus fare.",
@@ -2603,7 +2602,7 @@
     },
     {
         "word": "park the car",
-        "ipa": "/pɑːk ðə kɑːr/",
+        "ipa": "/pɑːrk ðə kɑːr/",
         "meaning": "đỗ xe ô tô",
         "examples": [
             "It is difficult to park the car in this area.",
@@ -2612,7 +2611,7 @@
     },
     {
         "word": "parking spot",
-        "ipa": "/ˈpɑːkɪŋ spɒt/",
+        "ipa": "/ˈpɑːrkɪŋ spɑːt/",
         "meaning": "chỗ đỗ xe",
         "examples": [
             "I spent fifteen minutes looking for a parking spot.",
@@ -2639,7 +2638,7 @@
     },
     {
         "word": "nod",
-        "ipa": "/nɒd/",
+        "ipa": "/nɑːd/",
         "meaning": "gật đầu",
         "examples": [
             "Nod your head if you agree with me.",
@@ -2675,7 +2674,7 @@
     },
     {
         "word": "gossip",
-        "ipa": "/ˈɡɒsɪp/",
+        "ipa": "/ˈɡɑːsɪp/",
         "meaning": "chuyện phiếm / nói xấu",
         "examples": [
             "Don't waste time listening to gossip.",
@@ -2684,7 +2683,7 @@
     },
     {
         "word": "relax at home",
-        "ipa": "/rɪˈlæks æt həʊm/",
+        "ipa": "/rɪˈlæks æt hoʊm/",
         "meaning": "thư giãn tại nhà",
         "examples": [
             "I prefer to relax at home on Sundays.",
@@ -2693,7 +2692,7 @@
     },
     {
         "word": "go for a walk",
-        "ipa": "/ɡəʊ fɔːr ə wɔːk/",
+        "ipa": "/ɡoʊ fɔːr ə wɔːk/",
         "meaning": "đi dạo",
         "examples": [
             "Let's go for a walk after dinner.",

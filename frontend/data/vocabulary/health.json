@@ -19,7 +19,7 @@
     },
     {
         "word": "cough",
-        "ipa": "/kɒf/",
+        "ipa": "/kɔːf/",
         "meaning": "ho",
         "examples": [
             "He has a dry cough that won't go away.",
@@ -28,7 +28,7 @@
     },
     {
         "word": "sore throat",
-        "ipa": "/sɔːr θrəʊt/",
+        "ipa": "/sɔːr θroʊt/",
         "meaning": "đau họng",
         "examples": [
             "Drinking warm tea helps soothe a sore throat.",
@@ -37,7 +37,7 @@
     },
     {
         "word": "runny nose",
-        "ipa": "/ˈrʌni nəʊz/",
+        "ipa": "/ˈrʌni noʊz/",
         "meaning": "sổ mũi",
         "examples": [
             "He has a runny nose due to his cold.",
@@ -55,7 +55,7 @@
     },
     {
         "word": "stomachache",
-        "ipa": "/ˈstʌmək-eɪk/",
+        "ipa": "/ˈstʌməkeɪk/",
         "meaning": "đau bụng",
         "examples": [
             "Eating too fast gave her a stomachache.",
@@ -100,7 +100,7 @@
     },
     {
         "word": "allergy",
-        "ipa": "/ˈælədʒi/",
+        "ipa": "/ˈælərdʒi/",
         "meaning": "dị ứng",
         "examples": [
             "He has a pollen allergy in the spring.",
@@ -109,7 +109,7 @@
     },
     {
         "word": "allergic",
-        "ipa": "/əˈlɜːdʒɪk/",
+        "ipa": "/əˈlɜːrdʒɪk/",
         "meaning": "bị dị ứng",
         "examples": ["I am allergic to seafood.", "She is allergic to cat fur."]
     },
@@ -124,7 +124,7 @@
     },
     {
         "word": "insomnia",
-        "ipa": "/ɪnˈsɒmniə/",
+        "ipa": "/ɪnˈsɑːmniə/",
         "meaning": "mất ngủ",
         "examples": [
             "Stress can be a primary cause of insomnia.",
@@ -142,7 +142,7 @@
     },
     {
         "word": "cold",
-        "ipa": "/kəʊld/",
+        "ipa": "/koʊld/",
         "meaning": "cảm lạnh",
         "examples": [
             "Drink warm water when you catch a cold.",
@@ -169,7 +169,7 @@
     },
     {
         "word": "bacteria",
-        "ipa": "/bækˈtɪəriə/",
+        "ipa": "/bækˈtɪriə/",
         "meaning": "vi khuẩn",
         "examples": [
             "Soap kills harmful bacteria on hands.",
@@ -187,7 +187,7 @@
     },
     {
         "word": "heart rate",
-        "ipa": "/hɑːt reɪt/",
+        "ipa": "/hɑːrt reɪt/",
         "meaning": "nhịp tim",
         "examples": [
             "Running increases your heart rate.",
@@ -205,7 +205,7 @@
     },
     {
         "word": "asthma",
-        "ipa": "/ˈæsmə/",
+        "ipa": "/ˈæzmə/",
         "meaning": "bệnh hen suyễn",
         "examples": [
             "He carries an inhaler because he has asthma.",
@@ -213,7 +213,6 @@
         ]
     },
     {
-        "word": "crampt",
         "word": "cramp",
         "ipa": "/kræmp/",
         "meaning": "chuột rút",
@@ -251,7 +250,7 @@
     },
     {
         "word": "burn",
-        "ipa": "/bɜːn/",
+        "ipa": "/bɜːrn/",
         "meaning": "vết bỏng",
         "examples": [
             "Run cool water over the mild burn.",
@@ -268,7 +267,6 @@
         ]
     },
     {
-        "word": "scratched",
         "word": "scratch",
         "ipa": "/skrætʃ/",
         "meaning": "vết trầy xước",
@@ -315,7 +313,7 @@
     },
     {
         "word": "vomit",
-        "ipa": "/ˈvɒmɪt/",
+        "ipa": "/ˈvɑːmɪt/",
         "meaning": "nôn mửa",
         "examples": [
             "Food poisoning made him vomit.",
@@ -333,7 +331,7 @@
     },
     {
         "word": "constipation",
-        "ipa": "/ˌkɒnstɪˈpeɪʃn/",
+        "ipa": "/ˌkɑːnstɪˈpeɪʃn/",
         "meaning": "táo bón",
         "examples": [
             "Eating fiber prevents constipation.",
@@ -360,7 +358,7 @@
     },
     {
         "word": "hydrated",
-        "ipa": "/haɪˈdreɪtɪd/",
+        "ipa": "/ˈhaɪdreɪtɪd/",
         "meaning": "đủ nước",
         "examples": [
             "Stay hydrated during long workouts.",
@@ -369,7 +367,7 @@
     },
     {
         "word": "obesity",
-        "ipa": "/əʊˈbiːsəti/",
+        "ipa": "/oʊˈbiːsəti/",
         "meaning": "bệnh béo phì",
         "examples": [
             "A healthy diet prevents obesity.",
@@ -378,7 +376,7 @@
     },
     {
         "word": "overweight",
-        "ipa": "/ˌəʊvəˈweɪt/",
+        "ipa": "/ˌoʊvərˈweɪt/",
         "meaning": "thừa cân",
         "examples": [
             "He became overweight from eating junk food.",
@@ -387,7 +385,7 @@
     },
     {
         "word": "underweight",
-        "ipa": "/ˌʌndəˈweɪt/",
+        "ipa": "/ˌʌndərˈweɪt/",
         "meaning": "thiếu cân",
         "examples": [
             "She eats nutritious food because she is underweight.",
@@ -405,7 +403,7 @@
     },
     {
         "word": "medicine",
-        "ipa": "/ˈmedsn/",
+        "ipa": "/ˈmedɪsn/",
         "meaning": "thuốc",
         "examples": [
             "Take your medicine after meals.",
@@ -432,7 +430,7 @@
     },
     {
         "word": "capsule",
-        "ipa": "/ˈkæpsjuːl/",
+        "ipa": "/ˈkæpsuːl/",
         "meaning": "viên nhộng",
         "examples": [
             "Do not break the capsule open.",
@@ -450,7 +448,7 @@
     },
     {
         "word": "antibiotic",
-        "ipa": "/ˌæntibaɪˈɒtɪk/",
+        "ipa": "/ˌæntibaɪˈɑːtɪk/",
         "meaning": "thuốc kháng sinh",
         "examples": [
             "Finish the full course of your antibiotics.",
@@ -486,7 +484,7 @@
     },
     {
         "word": "plaster",
-        "ipa": "/ˈplɑːstər/",
+        "ipa": "/ˈplæstər/",
         "meaning": "băng dán cá nhân",
         "examples": [
             "Put a plaster on the small cut on your finger.",
@@ -495,7 +493,7 @@
     },
     {
         "word": "first-aid kit",
-        "ipa": "/ˌfɜːst ˈeɪd kɪt/",
+        "ipa": "/ˌfɜːrst ˈeɪd kɪt/",
         "meaning": "hộp sơ cứu",
         "examples": [
             "Every home should have a first-aid kit.",
@@ -504,7 +502,7 @@
     },
     {
         "word": "thermometer",
-        "ipa": "/θəˈmɒmɪtər/",
+        "ipa": "/θərˈmɑːmɪtər/",
         "meaning": "nhiệt kế",
         "examples": [
             "Use a thermometer to measure your body temperature.",
@@ -522,7 +520,7 @@
     },
     {
         "word": "vaccine",
-        "ipa": "/ˈvæksiːn/",
+        "ipa": "/vækˈsiːn/",
         "meaning": "vắc-xin",
         "examples": [
             "Vaccines protect us against dangerous diseases.",
@@ -549,7 +547,7 @@
     },
     {
         "word": "dose",
-        "ipa": "/dəʊs/",
+        "ipa": "/doʊs/",
         "meaning": "liều lượng thuốc",
         "examples": [
             "Never exceed the recommended dose.",
@@ -558,7 +556,7 @@
     },
     {
         "word": "dosage",
-        "ipa": "/ˈdəʊsɪdʒ/",
+        "ipa": "/ˈdoʊsɪdʒ/",
         "meaning": "liều dùng",
         "examples": [
             "Follow the doctor's instructions for the correct dosage.",
@@ -567,7 +565,7 @@
     },
     {
         "word": "pharmacy",
-        "ipa": "/ˈfɑːməsi/",
+        "ipa": "/ˈfɑːrməsi/",
         "meaning": "hiệu thuốc",
         "examples": [
             "I bought this cough syrup at the pharmacy.",
@@ -576,7 +574,7 @@
     },
     {
         "word": "pharmacist",
-        "ipa": "/ˈfɑːməsɪst/",
+        "ipa": "/ˈfɑːrməsɪst/",
         "meaning": "dược sĩ",
         "examples": [
             "The pharmacist explained how to take the pills.",
@@ -585,7 +583,7 @@
     },
     {
         "word": "hospital",
-        "ipa": "/ˈhɒspɪtl/",
+        "ipa": "/ˈhɑːspɪtl/",
         "meaning": "bệnh viện",
         "examples": [
             "He was rushed to the hospital after the accident.",
@@ -603,7 +601,7 @@
     },
     {
         "word": "doctor",
-        "ipa": "/ˈdɒktər/",
+        "ipa": "/ˈdɑːktər/",
         "meaning": "bác sĩ",
         "examples": [
             "Consult a doctor if your symptoms persist.",
@@ -612,7 +610,7 @@
     },
     {
         "word": "nurse",
-        "ipa": "/nɜːs/",
+        "ipa": "/nɜːrs/",
         "meaning": "y tá",
         "examples": [
             "The nurse checked my blood pressure.",
@@ -630,7 +628,7 @@
     },
     {
         "word": "surgeon",
-        "ipa": "/ˈsɜːdʒən/",
+        "ipa": "/ˈsɜːrdʒən/",
         "meaning": "bác sĩ phẫu thuật",
         "examples": [
             "A skilled surgeon performed the heart operation.",
@@ -675,7 +673,7 @@
     },
     {
         "word": "emergency room",
-        "ipa": "/ɪˈmɜːdʒənsi ruːm/",
+        "ipa": "/ɪˈmɜːrdʒənsi ruːm/",
         "meaning": "phòng cấp cứu",
         "examples": [
             "He was taken straight to the emergency room.",
@@ -684,7 +682,7 @@
     },
     {
         "word": "checkup",
-        "ipa": "/ˈtʃek-ʌp/",
+        "ipa": "/ˈtʃek ʌp/",
         "meaning": "cuộc kiểm tra sức khỏe tổng quát",
         "examples": [
             "I go for a medical checkup every year.",
@@ -693,7 +691,7 @@
     },
     {
         "word": "diagnosis",
-        "ipa": "/ˌdaɪəɡˈnəʊsɪs/",
+        "ipa": "/ˌdaɪəɡˈnoʊsɪs/",
         "meaning": "sự chẩn đoán",
         "examples": [
             "Early diagnosis increases the chances of recovery.",
@@ -702,7 +700,7 @@
     },
     {
         "word": "diagnose",
-        "ipa": "/ˈdaɪəɡnəʊz/",
+        "ipa": "/ˌdaɪəɡˈnoʊs/",
         "meaning": "chẩn đoán",
         "examples": [
             "She was diagnosed with a rare condition.",
@@ -729,7 +727,7 @@
     },
     {
         "word": "cure",
-        "ipa": "/kjʊər/",
+        "ipa": "/kjʊr/",
         "meaning": "chữa khỏi / phương thuốc chữa khỏi",
         "examples": [
             "Scientists are searching for a cure for cancer.",
@@ -765,7 +763,7 @@
     },
     {
         "word": "surgery",
-        "ipa": "/ˈsɜːdʒəri/",
+        "ipa": "/ˈsɜːrdʒəri/",
         "meaning": "ca phẫu thuật",
         "examples": [
             "He underwent knee surgery last Monday.",
@@ -774,7 +772,7 @@
     },
     {
         "word": "operation",
-        "ipa": "/ˌɒpəˈreɪʃn/",
+        "ipa": "/ˌɑːpəˈreɪʃn/",
         "meaning": "ca mổ, phẫu thuật",
         "examples": [
             "The operation lasted four hours.",
@@ -882,7 +880,7 @@
     },
     {
         "word": "exercise",
-        "ipa": "/ˈeksəsaɪz/",
+        "ipa": "/ˈeksərsaɪz/",
         "meaning": "tập thể dục",
         "examples": [
             "Exercise for 30 minutes every day.",
@@ -891,7 +889,7 @@
     },
     {
         "word": "workout",
-        "ipa": "/ˈwɜːkaʊt/",
+        "ipa": "/ˈwɜːrkaʊt/",
         "meaning": "buổi tập luyện",
         "examples": [
             "I do a intense cardio workout in the morning.",
@@ -909,7 +907,7 @@
     },
     {
         "word": "jogging",
-        "ipa": "/ˈdʒɒɡɪŋ/",
+        "ipa": "/ˈdʒɑːɡɪŋ/",
         "meaning": "chạy bộ thư giãn",
         "examples": [
             "I go jogging in the park every morning.",
@@ -945,7 +943,7 @@
     },
     {
         "word": "yoga",
-        "ipa": "/ˈjəʊɡə/",
+        "ipa": "/ˈjoʊɡə/",
         "meaning": "tập yoga",
         "examples": [
             "Yoga improves flexibility and reduces stress.",
@@ -972,7 +970,7 @@
     },
     {
         "word": "warm-up",
-        "ipa": "/ˈwɔːm ʌp/",
+        "ipa": "/ˈwɔːrm ʌp/",
         "meaning": "khởi động",
         "examples": [
             "A proper warm-up prevents athletic injuries.",
@@ -999,7 +997,7 @@
     },
     {
         "word": "bone",
-        "ipa": "/bəʊn/",
+        "ipa": "/boʊn/",
         "meaning": "xương",
         "examples": [
             "Calcium is necessary for strong bones.",
@@ -1044,7 +1042,7 @@
     },
     {
         "word": "heart",
-        "ipa": "/hɑːt/",
+        "ipa": "/hɑːrt/",
         "meaning": "trái tim",
         "examples": [
             "Cardio exercises strengthen your heart.",
@@ -1134,7 +1132,7 @@
     },
     {
         "word": "germ",
-        "ipa": "/dʒɜːm/",
+        "ipa": "/dʒɜːrm/",
         "meaning": "mầm bệnh, vi trùng",
         "examples": [
             "Washing hands removes germs.",
@@ -1152,7 +1150,7 @@
     },
     {
         "word": "quarantine",
-        "ipa": "/ˈkwɒrəntiːn/",
+        "ipa": "/ˈkwɔːrəntiːn/",
         "meaning": "sự cách ly",
         "examples": [
             "Travelers were placed in quarantine.",
@@ -1269,7 +1267,7 @@
     },
     {
         "word": "nutrition",
-        "ipa": "/njuːˈtrɪʃn/",
+        "ipa": "/nuˈtrɪʃn/",
         "meaning": "dinh dưỡng",
         "examples": [
             "Proper nutrition is key to peak performance.",
@@ -1296,7 +1294,7 @@
     },
     {
         "word": "detox",
-        "ipa": "/ˈdiːtɒks/",
+        "ipa": "/ˈdiːtɑːks/",
         "meaning": "thải độc cơ thể",
         "examples": [
             "Drinking green tea helps your body detox.",
@@ -1314,7 +1312,7 @@
     },
     {
         "word": "endurance",
-        "ipa": "/ɪnˈdjʊərəns/",
+        "ipa": "/ɪnˈdʊrəns/",
         "meaning": "sự chịu đựng, độ bền",
         "examples": [
             "Long-distance cycling improves endurance.",
@@ -1323,7 +1321,7 @@
     },
     {
         "word": "strength",
-        "ipa": "/streŋθ/",
+        "ipa": "/streŋkθ/",
         "meaning": "sức mạnh, sức khỏe",
         "examples": [
             "Resistance training builds muscle strength.",
@@ -1350,7 +1348,7 @@
     },
     {
         "word": "posture",
-        "ipa": "/ˈpɒstʃər/",
+        "ipa": "/ˈpɑːstʃər/",
         "meaning": "tư thế (ngồi, đứng)",
         "examples": [
             "Good posture prevents back pain.",
@@ -1368,7 +1366,7 @@
     },
     {
         "word": "sedentary",
-        "ipa": "/ˈsedntri/",
+        "ipa": "/ˈsednteri/",
         "meaning": "thụ động, ngồi nhiều",
         "examples": [
             "Avoid a sedentary lifestyle by taking walks.",
@@ -1404,7 +1402,7 @@
     },
     {
         "word": "overcome",
-        "ipa": "/ˌəʊvəˈkʌm/",
+        "ipa": "/ˌoʊvərˈkʌm/",
         "meaning": "vượt qua (bệnh tật/khó khăn)",
         "examples": [
             "She overcame her illness through proper care.",
@@ -1467,7 +1465,7 @@
     },
     {
         "word": "reduce",
-        "ipa": "/ɪmˈpruːv/",
+        "ipa": "/rɪˈduːs/",
         "meaning": "giảm bớt",
         "examples": [
             "Reduce your salt intake to lower blood pressure.",
@@ -1503,7 +1501,7 @@
     },
     {
         "word": "incurable",
-        "ipa": "/ɪnˈkjʊərəbl/",
+        "ipa": "/ɪnˈkjʊrəbl/",
         "meaning": "không thể chữa khỏi",
         "examples": [
             "Some rare genetic diseases are incurable.",
@@ -1512,7 +1510,7 @@
     },
     {
         "word": "chronic",
-        "ipa": "/ˈkrɒnɪk/",
+        "ipa": "/ˈkrɑːnɪk/",
         "meaning": "mãn tính",
         "examples": [
             "He suffers from chronic back pain.",
@@ -1539,7 +1537,7 @@
     },
     {
         "word": "severe",
-        "ipa": "/sɪˈvɪər/",
+        "ipa": "/sɪˈvɪr/",
         "meaning": "trầm trọng, nặng",
         "examples": [
             "He suffered a severe allergic reaction.",
@@ -1611,7 +1609,7 @@
     },
     {
         "word": "cotton pad",
-        "ipa": "/ˈkɒtn pæd/",
+        "ipa": "/ˈkɑːtn pæd/",
         "meaning": "bông tẩy trang, bông y tế",
         "examples": [
             "Use a soft cotton pad to apply antiseptic.",
@@ -1629,7 +1627,7 @@
     },
     {
         "word": "wheelchair",
-        "ipa": "/ˈwiːltʃeər/",
+        "ipa": "/ˈwiːltʃer/",
         "meaning": "xe lăn",
         "examples": [
             "He used a wheelchair after breaking his leg.",
@@ -1683,7 +1681,7 @@
     },
     {
         "word": "cholesterol",
-        "ipa": "/kəˈlestərɒl/",
+        "ipa": "/kəˈlestərɔːl/",
         "meaning": "cholesterol (mỡ máu)",
         "examples": [
             "Avoid fried foods to lower bad cholesterol.",
@@ -1692,7 +1690,7 @@
     },
     {
         "word": "calorie burn",
-        "ipa": "/ˈkæləri bɜːn/",
+        "ipa": "/ˈkæləri bɜːrn/",
         "meaning": "sự đốt cháy calo",
         "examples": [
             "Running maximizes calorie burn during workouts.",
@@ -1701,7 +1699,7 @@
     },
     {
         "word": "heart attack",
-        "ipa": "/hɑːt əˈtæk/",
+        "ipa": "/hɑːrt əˈtæk/",
         "meaning": "cơn đau tim",
         "examples": [
             "Recognize the early signs of a heart attack.",
@@ -1710,7 +1708,7 @@
     },
     {
         "word": "stroke",
-        "ipa": "/strəʊk/",
+        "ipa": "/stroʊk/",
         "meaning": "cơn đột quỵ",
         "examples": [
             "High blood pressure increases the risk of a stroke.",
@@ -1728,7 +1726,7 @@
     },
     {
         "word": "tumor",
-        "ipa": "/ˈtjuːmər/",
+        "ipa": "/ˈtuːmər/",
         "meaning": "khối u",
         "examples": [
             "Biopsy results showed the tumor was benign.",
@@ -1872,7 +1870,7 @@
     },
     {
         "word": "sanitary",
-        "ipa": "/ˈsænətəri/",
+        "ipa": "/ˈsænəteri/",
         "meaning": "sạch sẽ, hợp vệ sinh",
         "examples": [
             "Keep medical tools in sanitary conditions.",
@@ -1899,7 +1897,7 @@
     },
     {
         "word": "ward",
-        "ipa": "/wɔːd/",
+        "ipa": "/wɔːrd/",
         "meaning": "phòng bệnh, khoa bệnh",
         "examples": [
             "She was transferred to the maternity ward.",
@@ -1908,7 +1906,7 @@
     },
     {
         "word": "intensive care",
-        "ipa": "/ɪnˈtensɪv keər/",
+        "ipa": "/ɪnˈtensɪv ker/",
         "meaning": "chăm sóc tích cực (ICU)",
         "examples": [
             "The critically ill patient was moved to intensive care.",
@@ -1926,7 +1924,7 @@
     },
     {
         "word": "first aid",
-        "ipa": "/ˌfɜːst ˈeɪd/",
+        "ipa": "/ˌfɜːrst ˈeɪd/",
         "meaning": "sơ cứu",
         "examples": [
             "Learning first aid helps you handle emergencies.",
@@ -1953,7 +1951,7 @@
     },
     {
         "word": "burnout",
-        "ipa": "/ˈbɜːnaʊt/",
+        "ipa": "/ˈbɜːrnaʊt/",
         "meaning": "sự kiệt sức do làm việc quá độ",
         "examples": [
             "Overworking can easily lead to job burnout.",
@@ -1989,7 +1987,7 @@
     },
     {
         "word": "relapse",
-        "ipa": "/rɪˈlæps/",
+        "ipa": "/ˈriːlæps/",
         "meaning": "sự tái phát bệnh",
         "examples": [
             "Take precautions to avoid a disease relapse.",
@@ -2007,7 +2005,7 @@
     },
     {
         "word": "well-nourished",
-        "ipa": "/ˌwel ˈnʌrɪʃt/",
+        "ipa": "/ˌwel ˈnɜːrɪʃt/",
         "meaning": "được nuôi dưỡng đầy đủ",
         "examples": [
             "A well-nourished body resists infections effectively.",
@@ -2016,7 +2014,7 @@
     },
     {
         "word": "malnutrition",
-        "ipa": "/ˌmælnjuːˈtrɪʃn/",
+        "ipa": "/ˌmælnuˈtrɪʃn/",
         "meaning": "sự suy dinh dưỡng",
         "examples": [
             "Malnutrition affects millions of children in poor regions.",
@@ -2034,7 +2032,7 @@
     },
     {
         "word": "toxic",
-        "ipa": "/ˈtɒksɪk/",
+        "ipa": "/ˈtɑːksɪk/",
         "meaning": "độc hại",
         "examples": [
             "Do not swallow toxic chemical liquids.",
@@ -2043,7 +2041,7 @@
     },
     {
         "word": "detoxification",
-        "ipa": "/diːˌtɒksɪfɪˈkeɪʃn/",
+        "ipa": "/diːˌtɑːksɪfɪˈkeɪʃn/",
         "meaning": "quá trình giải độc",
         "examples": [
             "The kidneys play a crucial role in detoxification.",
@@ -2061,7 +2059,7 @@
     },
     {
         "word": "perspiration",
-        "ipa": "/ˌpɜːspəˈreɪʃn/",
+        "ipa": "/ˌpɜːrspəˈreɪʃn/",
         "meaning": "mồ hôi (từ trang trọng)",
         "examples": [
             "Heavy perspiration occurs during intense exercise.",
@@ -2070,7 +2068,7 @@
     },
     {
         "word": "tear",
-        "ipa": "/tɪər/",
+        "ipa": "/tɪr/",
         "meaning": "nước mắt",
         "examples": [
             "Tears keep your eyes moist and clean.",

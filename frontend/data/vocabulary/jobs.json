@@ -1,7 +1,7 @@
 [
     {
         "word": "job",
-        "ipa": "/dʒɒb/",
+        "ipa": "/dʒɑːb/",
         "meaning": "công việc, nghề nghiệp",
         "examples": [
             "He is looking for a new job in the city.",
@@ -10,7 +10,7 @@
     },
     {
         "word": "career",
-        "ipa": "/kəˈrɪər/",
+        "ipa": "/kəˈrɪr/",
         "meaning": "sự nghiệp",
         "examples": [
             "He wants to build a successful career in finance.",
@@ -19,7 +19,7 @@
     },
     {
         "word": "occupation",
-        "ipa": "/ˌɒkjuˈpeɪʃn/",
+        "ipa": "/ˌɑːkjuˈpeɪʃn/",
         "meaning": "nghề nghiệp (dùng trong hồ sơ)",
         "examples": [
             "Please state your occupation on the form.",
@@ -32,7 +32,7 @@
         "meaning": "nghề chuyên môn",
         "examples": [
             "Law and medicine are respected professions.",
-            "He is a accountant by profession."
+            "He is an accountant by profession."
         ]
     },
     {
@@ -73,7 +73,7 @@
     },
     {
         "word": "colleague",
-        "ipa": "/ˈkɒliːɡ/",
+        "ipa": "/ˈkɑːliːɡ/",
         "meaning": "đồng nghiệp",
         "examples": [
             "I went to lunch with my colleagues.",
@@ -82,7 +82,7 @@
     },
     {
         "word": "coworker",
-        "ipa": "/ˈkəʊwɜːkər/",
+        "ipa": "/ˈkoʊwɜːrkər/",
         "meaning": "đồng nghiệp",
         "examples": [
             "My coworker helped me finish the project.",
@@ -91,7 +91,7 @@
     },
     {
         "word": "boss",
-        "ipa": "/bɒs/",
+        "ipa": "/bɑːs/",
         "meaning": "sếp, cấp trên",
         "examples": [
             "My boss approved my leave request.",
@@ -109,7 +109,7 @@
     },
     {
         "word": "supervisor",
-        "ipa": "/ˈsuːpəvaɪzər/",
+        "ipa": "/ˈsuːpərvaɪzər/",
         "meaning": "người giám sát",
         "examples": [
             "Report any equipment issues to your supervisor.",
@@ -136,7 +136,7 @@
     },
     {
         "word": "staff",
-        "ipa": "/stɑːf/",
+        "ipa": "/stæf/",
         "meaning": "đội ngũ nhân viên",
         "examples": [
             "The hotel staff were friendly and helpful.",
@@ -172,7 +172,7 @@
     },
     {
         "word": "interview",
-        "ipa": "/ˈɪntəvjuː/",
+        "ipa": "/ˈɪntərvjuː/",
         "meaning": "buổi phỏng vấn",
         "examples": [
             "He has a job interview on Tuesday morning.",
@@ -181,7 +181,7 @@
     },
     {
         "word": "interviewer",
-        "ipa": "/ˈɪntəvjuːər/",
+        "ipa": "/ˈɪntərvjuːər/",
         "meaning": "người phỏng vấn",
         "examples": [
             "The interviewer asked about my work experience.",
@@ -199,7 +199,7 @@
     },
     {
         "word": "candidate",
-        "ipa": "/ˈkændɪdət/",
+        "ipa": "/ˈkændɪdeɪt/",
         "meaning": "ứng viên sáng giá",
         "examples": [
             "She is a strong candidate for the job.",
@@ -208,7 +208,7 @@
     },
     {
         "word": "resume",
-        "ipa": "/ˈrezjuːmeɪ/",
+        "ipa": "/ˈrezəmeɪ/",
         "meaning": "sơ yếu lý lịch, CV",
         "examples": [
             "Update your resume before applying for jobs.",
@@ -279,7 +279,6 @@
         ]
     },
     {
-        "word": "resell",
         "word": "resign",
         "ipa": "/rɪˈzaɪn/",
         "meaning": "từ chức, xin nghỉ việc",
@@ -335,7 +334,7 @@
     },
     {
         "word": "bonus",
-        "ipa": "/ˈbəʊnəs/",
+        "ipa": "/ˈboʊnəs/",
         "meaning": "tiền thưởng",
         "examples": [
             "Employees received an end-of-year bonus.",
@@ -353,7 +352,7 @@
     },
     {
         "word": "promotion",
-        "ipa": "/prəˈməʊʃn/",
+        "ipa": "/prəˈmoʊʃn/",
         "meaning": "sự thăng chức",
         "examples": [
             "Congratulations on your recent promotion!",
@@ -362,7 +361,7 @@
     },
     {
         "word": "demotion",
-        "ipa": "/diːˈməʊʃn/",
+        "ipa": "/diːˈmoʊʃn/",
         "meaning": "sự giáng chức",
         "examples": [
             "Repeated errors resulted in his demotion.",
@@ -389,7 +388,7 @@
     },
     {
         "word": "perk",
-        "ipa": "/pɜːk/",
+        "ipa": "/pɜːrk/",
         "meaning": "đặc quyền, đãi ngộ thêm",
         "examples": [
             "Free coffee is one of the office perks.",
@@ -398,7 +397,7 @@
     },
     {
         "word": "workplace",
-        "ipa": "/ˈwɜːkpleɪs/",
+        "ipa": "/ˈwɜːrkpleɪs/",
         "meaning": "nơi làm việc",
         "examples": [
             "We strive to maintain a safe workplace.",
@@ -407,7 +406,7 @@
     },
     {
         "word": "office",
-        "ipa": "/ˈɒfɪs/",
+        "ipa": "/ˈɑːfɪs/",
         "meaning": "văn phòng",
         "examples": [
             "Our office is located in the city center.",
@@ -416,7 +415,7 @@
     },
     {
         "word": "headquarters",
-        "ipa": "/ˌhedˈkwɔːtəz/",
+        "ipa": "/ˈhedkwɔːrtərz/",
         "meaning": "trụ sở chính",
         "examples": [
             "The firm's headquarters are in London.",
@@ -425,7 +424,7 @@
     },
     {
         "word": "branch",
-        "ipa": "/brɑːntʃ/",
+        "ipa": "/bræntʃ/",
         "meaning": "chi nhánh",
         "examples": [
             "The bank opened a new branch downtown.",
@@ -434,7 +433,7 @@
     },
     {
         "word": "department",
-        "ipa": "/dɪˈpɑːtmənt/",
+        "ipa": "/dɪˈpɑːrtmənt/",
         "meaning": "phòng ban",
         "examples": [
             "She works in the accounting department.",
@@ -443,7 +442,7 @@
     },
     {
         "word": "human resources",
-        "ipa": "/ˌhjuːmən rɪˈsɔːsɪz/",
+        "ipa": "/ˌhjuːmən ˈriːsɔːrsɪz/",
         "meaning": "phòng nhân sự (HR)",
         "examples": [
             "Submit your paperwork to human resources.",
@@ -461,7 +460,7 @@
     },
     {
         "word": "marketing",
-        "ipa": "/ˈmɑːkɪtɪŋ/",
+        "ipa": "/ˈmɑːrkɪtɪŋ/",
         "meaning": "phòng tiếp thị / ngành marketing",
         "examples": [
             "Marketing campaigns boost brand awareness.",
@@ -515,7 +514,7 @@
     },
     {
         "word": "part-time",
-        "ipa": "/ˌpɑːt ˈtaɪm/",
+        "ipa": "/ˌpɑːrt ˈtaɪm/",
         "meaning": "bán thời gian",
         "examples": [
             "Students often work part-time in cafes.",
@@ -524,7 +523,7 @@
     },
     {
         "word": "overtime",
-        "ipa": "/ˈəʊvətaɪm/",
+        "ipa": "/ˈoʊvərtaɪm/",
         "meaning": "giờ làm thêm",
         "examples": [
             "She worked overtime to finish the urgent report.",
@@ -542,7 +541,7 @@
     },
     {
         "word": "flexible hours",
-        "ipa": "/ˈfleksəbl ˈaʊəz/",
+        "ipa": "/ˈfleksəbl ˈaʊərz/",
         "meaning": "giờ làm việc linh hoạt",
         "examples": [
             "Parents appreciate having flexible hours.",
@@ -551,7 +550,7 @@
     },
     {
         "word": "workload",
-        "ipa": "/ˈwɜːkləʊd/",
+        "ipa": "/ˈwɜːrkloʊd/",
         "meaning": "khối lượng công việc",
         "examples": [
             "My workload has been heavy this week.",
@@ -569,7 +568,7 @@
     },
     {
         "word": "schedule",
-        "ipa": "/ˈʃedjuːl/",
+        "ipa": "/ˈskedʒuːl/",
         "meaning": "lịch trình, tiến độ",
         "examples": [
             "The project is running ahead of schedule.",
@@ -578,7 +577,7 @@
     },
     {
         "word": "task",
-        "ipa": "/tɑːsk/",
+        "ipa": "/tæsk/",
         "meaning": "nhiệm vụ, công tác",
         "examples": [
             "Focus on completing one task at a time.",
@@ -587,7 +586,7 @@
     },
     {
         "word": "duty",
-        "ipa": "/djuːti/",
+        "ipa": "/ˈduːti/",
         "meaning": "bổn phận, trách nhiệm",
         "examples": [
             "Her primary duty is managing customer calls.",
@@ -596,7 +595,7 @@
     },
     {
         "word": "responsibility",
-        "ipa": "/rɪˌspɒnsəˈbɪləti/",
+        "ipa": "/rɪˌspɑːnsəˈbɪləti/",
         "meaning": "trách nhiệm",
         "examples": [
             "Taking on new responsibility helps career growth.",
@@ -605,7 +604,7 @@
     },
     {
         "word": "accomplish",
-        "ipa": "/əˈkʌmplɪʃ/",
+        "ipa": "/əˈkɑːmplɪʃ/",
         "meaning": "hoàn thành, đạt được",
         "examples": [
             "We accomplished all our goals this quarter.",
@@ -623,7 +622,7 @@
     },
     {
         "word": "target",
-        "ipa": "/ˈtɑːɡɪt/",
+        "ipa": "/ˈtɑːrɡɪt/",
         "meaning": "mục tiêu",
         "examples": [
             "Our team hit the monthly sales target.",
@@ -632,7 +631,7 @@
     },
     {
         "word": "goal",
-        "ipa": "/ɡəʊl/",
+        "ipa": "/ɡoʊl/",
         "meaning": "mục đích, mục tiêu",
         "examples": [
             "His ultimate goal is to become CEO.",
@@ -650,7 +649,7 @@
     },
     {
         "word": "project",
-        "ipa": "/ˈprɒdʒekt/",
+        "ipa": "/ˈprɑːdʒekt/",
         "meaning": "dự án",
         "examples": [
             "I am leading a new software project.",
@@ -659,7 +658,7 @@
     },
     {
         "word": "report",
-        "ipa": "/rɪˈpɔːt/",
+        "ipa": "/rɪˈpɔːrt/",
         "meaning": "báo cáo",
         "examples": [
             "Submit the financial report by Friday.",
@@ -668,7 +667,7 @@
     },
     {
         "word": "presentation",
-        "ipa": "/ˌpreznˈteɪʃn/",
+        "ipa": "/ˌpriːzenˈteɪʃn/",
         "meaning": "bài thuyết trình",
         "examples": [
             "His slide presentation impressed the board.",
@@ -677,7 +676,7 @@
     },
     {
         "word": "proposal",
-        "ipa": "/prəˈpəʊzl/",
+        "ipa": "/prəˈpoʊzl/",
         "meaning": "bản đề xuất, đề án",
         "examples": [
             "The manager reviewed the business proposal.",
@@ -686,7 +685,7 @@
     },
     {
         "word": "contract",
-        "ipa": "/ˈkɒntrækt/",
+        "ipa": "/ˈkɑːntrækt/",
         "meaning": "hợp đồng",
         "examples": [
             "Read all terms carefully before signing the contract.",
@@ -704,7 +703,7 @@
     },
     {
         "word": "negotiate",
-        "ipa": "/nɪˈɡəʊʃieɪt/",
+        "ipa": "/nɪˈɡoʊʃieɪt/",
         "meaning": "đàm phán, thương lượng",
         "examples": [
             "She managed to negotiate a better salary.",
@@ -731,7 +730,7 @@
     },
     {
         "word": "experience",
-        "ipa": "/ɪkˈspɪəriəns/",
+        "ipa": "/ɪkˈspɪriəns/",
         "meaning": "kinh nghiệm",
         "examples": [
             "She has five years of accounting experience.",
@@ -740,7 +739,7 @@
     },
     {
         "word": "qualification",
-        "ipa": "/ˌkwɒlɪfɪˈkeɪʃn/",
+        "ipa": "/ˌkwɑːlɪfɪˈkeɪʃn/",
         "meaning": "bằng cấp, trình độ chuyên môn",
         "examples": [
             "He holds formal qualifications in engineering.",
@@ -749,7 +748,7 @@
     },
     {
         "word": "expertise",
-        "ipa": "/ˌekspɜːˈtiːz/",
+        "ipa": "/ˌekspɜːrˈtiːz/",
         "meaning": "kiến thức chuyên sâu",
         "examples": [
             "She brings deep expertise in digital marketing.",
@@ -758,7 +757,7 @@
     },
     {
         "word": "competent",
-        "ipa": "/ˈkɒmpɪtənt/",
+        "ipa": "/ˈkɑːmpɪtənt/",
         "meaning": "có năng lực, thạo việc",
         "examples": [
             "He is a highly competent software developer.",
@@ -803,7 +802,7 @@
     },
     {
         "word": "freelance",
-        "ipa": "/ˈfriːlɑːns/",
+        "ipa": "/ˈfriːlæns/",
         "meaning": "làm nghề tự do",
         "examples": [
             "She works freelance as a graphic designer.",
@@ -812,7 +811,7 @@
     },
     {
         "word": "remote work",
-        "ipa": "/rɪˈməʊt wɜːk/",
+        "ipa": "/rɪˈmoʊt wɜːrk/",
         "meaning": "làm việc từ xa",
         "examples": [
             "Remote work allows employees to work from home.",
@@ -830,7 +829,7 @@
     },
     {
         "word": "internship",
-        "ipa": "/ˈɪntɜːnʃɪp/",
+        "ipa": "/ˈɪntɜːrnʃɪp/",
         "meaning": "kỳ thực tập",
         "examples": [
             "She secured a summer internship at a law firm.",
@@ -839,7 +838,7 @@
     },
     {
         "word": "intern",
-        "ipa": "/ˈɪntɜːn/",
+        "ipa": "/ˈɪntɜːrn/",
         "meaning": "thực tập sinh",
         "examples": [
             "The new intern shadowed the senior developer.",
@@ -857,7 +856,7 @@
     },
     {
         "word": "occupation hazard",
-        "ipa": "/ˌɒkjuˈpeɪʃn ˈhæzəd/",
+        "ipa": "/ˌɑːkjuˈpeɪʃn ˈhæzərd/",
         "meaning": "nguy hiểm nghề nghiệp",
         "examples": [
             "Construction workers face occupational hazards.",
@@ -866,7 +865,7 @@
     },
     {
         "word": "entrepreneur",
-        "ipa": "/ˌɒntrəprəˈnɜːr/",
+        "ipa": "/ˌɑːntrəprəˈnɜːr/",
         "meaning": "nhà khởi nghiệp, doanh nhân",
         "examples": [
             "The young entrepreneur launched a tech startup.",
@@ -884,7 +883,7 @@
     },
     {
         "word": "startup",
-        "ipa": "/ˈstɑːtʌp/",
+        "ipa": "/ˈstɑːrtʌp/",
         "meaning": "công ty khởi nghiệp",
         "examples": [
             "The AI startup secured new investment funding.",
@@ -893,7 +892,7 @@
     },
     {
         "word": "corporate",
-        "ipa": "/ˈkɔːpərət/",
+        "ipa": "/ˈkɔːrpərət/",
         "meaning": "thuộc về tập đoàn, doanh nghiệp",
         "examples": [
             "He prefers a stable corporate environment.",

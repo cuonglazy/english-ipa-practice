@@ -64,7 +64,7 @@
     },
     {
         "word": "stir-fry",
-        "ipa": "/ˈstɜː fraɪ/",
+        "ipa": "/ˈstɜːr fraɪ/",
         "meaning": "xào",
         "examples": [
             "Stir-fry the vegetables on high heat.",
@@ -82,7 +82,7 @@
     },
     {
         "word": "roast",
-        "ipa": "/rəʊst/",
+        "ipa": "/roʊst/",
         "meaning": "quay, nướng (thịt, rau trong lò)",
         "examples": [
             "My mother roasts a chicken every Sunday.",
@@ -109,7 +109,7 @@
     },
     {
         "word": "chop",
-        "ipa": "/tʃɒp/",
+        "ipa": "/tʃɑːp/",
         "meaning": "băm, chặt, thái miếng",
         "examples": [
             "Chop the onions finely before frying.",
@@ -235,7 +235,7 @@
     },
     {
         "word": "garlic",
-        "ipa": "/ˈɡɑːlɪk/",
+        "ipa": "/ˈɡɑːrlɪk/",
         "meaning": "tỏi",
         "examples": [
             "Fry the garlic until it smells good.",
@@ -298,7 +298,7 @@
     },
     {
         "word": "dough",
-        "ipa": "/dəʊ/",
+        "ipa": "/doʊ/",
         "meaning": "bột đã nhào",
         "examples": [
             "Knead the dough for ten minutes.",
@@ -306,7 +306,6 @@
         ]
     },
     {
-        "sentence": "knead",
         "word": "knead",
         "ipa": "/niːd/",
         "meaning": "nhào bột",
@@ -362,7 +361,7 @@
     },
     {
         "word": "herb",
-        "ipa": "/hɜːb/",
+        "ipa": "/ɜːrb/",
         "meaning": "thảo mộc, rau thơm",
         "examples": [
             "Fresh herbs give food a nice aroma.",
@@ -416,7 +415,7 @@
     },
     {
         "word": "pot",
-        "ipa": "/pɒt/",
+        "ipa": "/pɑːt/",
         "meaning": "nồi",
         "examples": [
             "Put the vegetables into a large pot of water.",
@@ -425,7 +424,7 @@
     },
     {
         "word": "cutting board",
-        "ipa": "/ˈkʌtɪŋ bɔːd/",
+        "ipa": "/ˈkʌtɪŋ bɔːrd/",
         "meaning": "thớt",
         "examples": [
             "Wash the cutting board after chopping raw meat.",
@@ -452,7 +451,7 @@
     },
     {
         "word": "fork",
-        "ipa": "/fɔːk/",
+        "ipa": "/fɔːrk/",
         "meaning": "dĩa, nĩa",
         "examples": [
             "He eats pasta using a fork.",
@@ -461,7 +460,7 @@
     },
     {
         "word": "chopsticks",
-        "ipa": "/ˈtʃɒpstɪks/",
+        "ipa": "/ˈtʃɑːpstɪks/",
         "meaning": "đôi đũa",
         "examples": [
             "Can you use chopsticks comfortably?",
@@ -470,7 +469,7 @@
     },
     {
         "word": "bowl",
-        "ipa": "/bəʊl/",
+        "ipa": "/boʊl/",
         "meaning": "bát, tô",
         "examples": [
             "She ordered a large bowl of noodle soup.",
@@ -497,7 +496,7 @@
     },
     {
         "word": "stove",
-        "ipa": "/stəʊv/",
+        "ipa": "/stoʊv/",
         "meaning": "bếp nấu (bếp gas, bếp điện)",
         "examples": [
             "Turn off the stove after cooking.",
@@ -506,7 +505,7 @@
     },
     {
         "word": "microwave",
-        "ipa": "/ˈmaɪkrəweɪv/",
+        "ipa": "/ˈmaɪkroʊweɪv/",
         "meaning": "lò vi sóng",
         "examples": [
             "Heat up the food in the microwave for two minutes.",
@@ -614,7 +613,7 @@
     },
     {
         "word": "hot",
-        "ipa": "/hɒt/",
+        "ipa": "/hɑːt/",
         "meaning": "nóng / cay",
         "examples": [
             "Be careful, the soup is extremely hot.",
@@ -740,7 +739,7 @@
     },
     {
         "word": "rotten",
-        "ipa": "/ˈrɒtn/",
+        "ipa": "/ˈrɑːtn/",
         "meaning": "thối rữa, hỏng",
         "examples": [
             "Throw away those rotten bananas.",
@@ -767,7 +766,7 @@
     },
     {
         "word": "burnt",
-        "ipa": "/bɜːnt/",
+        "ipa": "/bɜːrnt/",
         "meaning": "bị cháy",
         "examples": [
             "The toast turned out completely burnt.",
@@ -830,7 +829,7 @@
     },
     {
         "word": "starter",
-        "ipa": "/ˈstɑːtər/",
+        "ipa": "/ˈstɑːrtər/",
         "meaning": "món khởi đầu, món khai vị",
         "examples": [
             "I'll have garlic bread as a starter.",
@@ -839,7 +838,7 @@
     },
     {
         "word": "main course",
-        "ipa": "/ˌmeɪn ˈkɔːs/",
+        "ipa": "/ˌmeɪn ˈkɔːrs/",
         "meaning": "món chính",
         "examples": [
             "For the main course, I ordered grilled steak.",
@@ -848,7 +847,7 @@
     },
     {
         "word": "dessert",
-        "ipa": "/dɪˈzɜːt/",
+        "ipa": "/dɪˈzɜːrt/",
         "meaning": "món tráng miệng",
         "examples": [
             "Is anyone interested in ordering dessert?",
@@ -893,7 +892,7 @@
     },
     {
         "word": "coffee",
-        "ipa": "/ˈkɒfi/",
+        "ipa": "/ˈkɑːfi/",
         "meaning": "cà phê",
         "examples": [
             "He drinks two cups of coffee every day.",
@@ -920,7 +919,7 @@
     },
     {
         "word": "soda",
-        "ipa": "/ˈsəʊdə/",
+        "ipa": "/ˈsoʊdə/",
         "meaning": "nước ngọt có ga",
         "examples": [
             "Drinking too much soda is bad for teeth.",
@@ -938,7 +937,7 @@
     },
     {
         "word": "beer",
-        "ipa": "/bɪər/",
+        "ipa": "/bɪr/",
         "meaning": "bia",
         "examples": [
             "They ordered cold beer at the pub.",
@@ -956,7 +955,7 @@
     },
     {
         "word": "cocktail",
-        "ipa": "/ˈkɒkteɪl/",
+        "ipa": "/ˈkɑːkteɪl/",
         "meaning": "rượu cocktail",
         "examples": [
             "She ordered a fruity cocktail at the beach bar.",
@@ -983,7 +982,7 @@
     },
     {
         "word": "restaurant",
-        "ipa": "/ˈrestrɒnt/",
+        "ipa": "/ˈrestrɑːnt/",
         "meaning": "nhà hàng",
         "examples": [
             "We ate at an Italian restaurant yesterday.",
@@ -992,7 +991,7 @@
     },
     {
         "word": "cafe",
-        "ipa": "/ˈkæfeɪ/",
+        "ipa": "/kæˈfeɪ/",
         "meaning": "quán cà phê",
         "examples": [
             "Let's meet at the corner cafe.",
@@ -1010,7 +1009,7 @@
     },
     {
         "word": "fast food",
-        "ipa": "/ˌfɑːst ˈfuːd/",
+        "ipa": "/ˌfæst ˈfuːd/",
         "meaning": "đồ ăn nhanh",
         "examples": [
             "Try not to eat fast food every week.",
@@ -1028,7 +1027,7 @@
     },
     {
         "word": "order",
-        "ipa": "/ˈɔːdər/",
+        "ipa": "/ˈɔːrdər/",
         "meaning": "đặt món / đơn hàng",
         "examples": [
             "Are you ready to order your meal?",
@@ -1082,7 +1081,7 @@
     },
     {
         "word": "reservation",
-        "ipa": "/ˌrezəˈveɪʃn/",
+        "ipa": "/ˌrezərˈveɪʃn/",
         "meaning": "sự đặt bàn / đặt chỗ trước",
         "examples": [
             "I made a reservation for two at 7 p.m.",
@@ -1100,7 +1099,7 @@
     },
     {
         "word": "buffet",
-        "ipa": "/ˈbʊfeɪ/",
+        "ipa": "/bəˈfeɪ/",
         "meaning": "tiệc ăn tự chọn, buffet",
         "examples": [
             "The hotel offers a breakfast buffet.",
@@ -1199,7 +1198,7 @@
     },
     {
         "word": "pork",
-        "ipa": "/pɔːk/",
+        "ipa": "/pɔːrk/",
         "meaning": "thịt lợn, thịt heo",
         "examples": [
             "Pork chops are popular for dinner.",
@@ -1271,7 +1270,7 @@
     },
     {
         "word": "lobster",
-        "ipa": "/ˈlɒbstər/",
+        "ipa": "/ˈlɑːbstər/",
         "meaning": "tôm hùm",
         "examples": [
             "Lobster is often considered a luxury food.",
@@ -1343,7 +1342,7 @@
     },
     {
         "word": "toast",
-        "ipa": "/təʊst/",
+        "ipa": "/toʊst/",
         "meaning": "bánh mì nướng",
         "examples": [
             "I eat toast with butter and jam.",
@@ -1361,7 +1360,7 @@
     },
     {
         "word": "burger",
-        "ipa": "/ˈbɜːɡər/",
+        "ipa": "/ˈbɜːrɡər/",
         "meaning": "bánh burger",
         "examples": [
             "He ordered a cheeseburger and french fries.",
@@ -1379,7 +1378,7 @@
     },
     {
         "word": "pasta",
-        "ipa": "/ˈpæstə/",
+        "ipa": "/ˈpɑːstə/",
         "meaning": "mì Ý, nui",
         "examples": [
             "Boil the pasta until it is al dente.",
@@ -1406,7 +1405,7 @@
     },
     {
         "word": "porridge",
-        "ipa": "/ˈpɒrɪdʒ/",
+        "ipa": "/ˈpɔːrɪdʒ/",
         "meaning": "cháo",
         "examples": [
             "Hot porridge is comforting when you're sick.",
@@ -1433,7 +1432,7 @@
     },
     {
         "word": "yogurt",
-        "ipa": "/ˈjɒɡət/",
+        "ipa": "/ˈjoʊɡərt/",
         "meaning": "sữa chua",
         "examples": [
             "Greek yogurt with honey is a healthy snack.",
@@ -1505,7 +1504,7 @@
     },
     {
         "word": "chocolate",
-        "ipa": "/ˈtʃɒklət/",
+        "ipa": "/ˈtʃɑːklət/",
         "meaning": "sô-cô-la",
         "examples": [
             "Dark chocolate is less sweet than milk chocolate.",
@@ -1523,7 +1522,7 @@
     },
     {
         "word": "waffle",
-        "ipa": "/ˈwɒfl/",
+        "ipa": "/ˈwɑːfl/",
         "meaning": "bánh waffle (bánh tổ ong)",
         "examples": [
             "Crispy waffles topped with berries smell delicious.",
@@ -1595,7 +1594,7 @@
     },
     {
         "word": "corn",
-        "ipa": "/kɔːn/",
+        "ipa": "/kɔːrn/",
         "meaning": "ngô, bắp",
         "examples": [
             "Boiled corn on the cob is a sweet summer treat.",
@@ -1604,7 +1603,7 @@
     },
     {
         "word": "potato",
-        "ipa": "/pəˈteɪtəʊ/",
+        "ipa": "/pəˈteɪtoʊ/",
         "meaning": "khoai tây",
         "examples": [
             "Mashed potatoes pair great with steak.",
@@ -1622,7 +1621,7 @@
     },
     {
         "word": "tomato",
-        "ipa": "/təˈmɑːtəʊ/",
+        "ipa": "/təˈmeɪtoʊ/",
         "meaning": "cà chua",
         "examples": [
             "Slice fresh tomatoes for the sandwich.",
@@ -1676,7 +1675,7 @@
     },
     {
         "word": "broccoli",
-        "ipa": "/ˈbrɒkəli/",
+        "ipa": "/ˈbrɑːkəli/",
         "meaning": "súp lơ xanh, bông cải xanh",
         "examples": [
             "Steamed broccoli makes a healthy side dish.",
@@ -1694,7 +1693,7 @@
     },
     {
         "word": "banana",
-        "ipa": "/bəˈnɑːnə/",
+        "ipa": "/bəˈnænə/",
         "meaning": "quả chuối",
         "examples": [
             "Bananas are rich in potassium.",
@@ -1703,7 +1702,7 @@
     },
     {
         "word": "orange",
-        "ipa": "/ˈɒrɪndʒ/",
+        "ipa": "/ˈɔːrɪndʒ/",
         "meaning": "quả cam",
         "examples": [
             "Squeeze fresh oranges to make juice.",
@@ -1730,7 +1729,7 @@
     },
     {
         "word": "strawberry",
-        "ipa": "/ˈstrɔːbəri/",
+        "ipa": "/ˈstrɔːberi/",
         "meaning": "quả dâu tây",
         "examples": [
             "Fresh strawberries topped with cream.",
@@ -1748,7 +1747,7 @@
     },
     {
         "word": "watermelon",
-        "ipa": "/ˈwɔːtəmelən/",
+        "ipa": "/ˈwɔːtərmelən/",
         "meaning": "quả dưa hấu",
         "examples": [
             "Cold watermelon is perfect on hot days.",
@@ -1766,7 +1765,7 @@
     },
     {
         "word": "mango",
-        "ipa": "/ˈmæŋɡəʊ/",
+        "ipa": "/ˈmæŋɡoʊ/",
         "meaning": "quả xoài",
         "examples": [
             "Ripe mangoes are sweet and fragrant.",
@@ -1784,7 +1783,7 @@
     },
     {
         "word": "coconut",
-        "ipa": "/ˈkəʊkənʌt/",
+        "ipa": "/ˈkoʊkənʌt/",
         "meaning": "quả dừa",
         "examples": [
             "Drink fresh coconut water on the beach.",
@@ -1793,7 +1792,7 @@
     },
     {
         "word": "avocado",
-        "ipa": "/ˌævəˈkɑːdəʊ/",
+        "ipa": "/ˌævəˈkɑːdoʊ/",
         "meaning": "quả bơ",
         "examples": [
             "Spread mashed avocado on toasted bread.",
@@ -1811,7 +1810,7 @@
     },
     {
         "word": "thirsty",
-        "ipa": "/ˈθɜːsti/",
+        "ipa": "/ˈθɜːrsti/",
         "meaning": "khát",
         "examples": [
             "Drink some water if you feel thirsty.",
@@ -1829,7 +1828,7 @@
     },
     {
         "word": "starving",
-        "ipa": "/ˈstɑːvɪŋ/",
+        "ipa": "/ˈstɑːrvɪŋ/",
         "meaning": "đói cồn cào, đói meo",
         "examples": [
             "What's for dinner? I am starving!",
@@ -1865,7 +1864,7 @@
     },
     {
         "word": "swallow",
-        "ipa": "/ˈswɒləʊ/",
+        "ipa": "/ˈswɑːloʊ/",
         "meaning": "nuốt",
         "examples": [
             "Take a sip of water to swallow the medicine.",
@@ -1901,7 +1900,7 @@
     },
     {
         "word": "leftovers",
-        "ipa": "/ˈleftəʊvəz/",
+        "ipa": "/ˈleftoʊvərz/",
         "meaning": "thức ăn thừa",
         "examples": [
             "We can heat up the leftovers for lunch.",
@@ -1919,7 +1918,7 @@
     },
     {
         "word": "vegetarian",
-        "ipa": "/ˌvedʒəˈteəriən/",
+        "ipa": "/ˌvedʒəˈteriən/",
         "meaning": "người ăn chay / món ăn chay",
         "examples": [
             "She has been a vegetarian for five years.",
@@ -1946,7 +1945,7 @@
     },
     {
         "word": "nutrition",
-        "ipa": "/njuːˈtrɪʃn/",
+        "ipa": "/nuˈtrɪʃn/",
         "meaning": "dinh dưỡng",
         "examples": [
             "Good nutrition helps children grow healthy.",
@@ -1955,7 +1954,7 @@
     },
     {
         "word": "nutrient",
-        "ipa": "/ˈnjuːtriənt/",
+        "ipa": "/ˈnuːtriənt/",
         "meaning": "chất dinh dưỡng",
         "examples": [
             "Nuts contain important nutrients and healthy fats.",
@@ -1964,7 +1963,7 @@
     },
     {
         "word": "vitamin",
-        "ipa": "/ˈvɪtəmɪn/",
+        "ipa": "/ˈvaɪtəmɪn/",
         "meaning": "vitamin",
         "examples": [
             "Oranges are rich in vitamin C.",
@@ -1973,7 +1972,7 @@
     },
     {
         "word": "protein",
-        "ipa": "/ˈprəʊtiːn/",
+        "ipa": "/ˈproʊtiːn/",
         "meaning": "chất đạm, protein",
         "examples": [
             "Eggs and chicken breast are full of protein.",
@@ -1982,7 +1981,7 @@
     },
     {
         "word": "carbohydrate",
-        "ipa": "/ˌkɑːbəʊˈhaɪdreɪt/",
+        "ipa": "/ˌkɑːrboʊˈhaɪdreɪt/",
         "meaning": "tinh bột, carbohydrate",
         "examples": [
             "Bread, pasta, and rice are high in carbohydrates.",
@@ -2009,7 +2008,7 @@
     },
     {
         "word": "garnish",
-        "ipa": "/ˈɡɑːnɪʃ/",
+        "ipa": "/ˈɡɑːrnɪʃ/",
         "meaning": "trang trí món ăn",
         "examples": [
             "Garnish the dish with fresh cilantro leaves.",
@@ -2045,7 +2044,7 @@
     },
     {
         "word": "serve",
-        "ipa": "/sɜːv/",
+        "ipa": "/sɜːrv/",
         "meaning": "phục vụ, dọn đồ ăn",
         "examples": [
             "Serve the soup while it is still hot.",

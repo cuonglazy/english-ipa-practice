@@ -19,7 +19,7 @@
     },
     {
         "word": "eco-friendly",
-        "ipa": "/ˈiːkəʊ ˈfrendli/",
+        "ipa": "/ˈiːkoʊ ˈfrendli/",
         "meaning": "thân thiện với môi trường",
         "examples": [
             "Using reusable bags is an eco-friendly choice.",
@@ -46,7 +46,7 @@
     },
     {
         "word": "forest",
-        "ipa": "/ˈfɒrɪst/",
+        "ipa": "/ˈfɔːrɪst/",
         "meaning": "khu rừng",
         "examples": [
             "We went for a long walk in the deep forest.",
@@ -64,7 +64,7 @@
     },
     {
         "word": "rainforest",
-        "ipa": "/ˈreɪnfɒrɪst/",
+        "ipa": "/ˈreɪnfɔːrɪst/",
         "meaning": "rừng mưa nhiệt đới",
         "examples": [
             "The Amazon is the largest rainforest in the world.",
@@ -91,7 +91,7 @@
     },
     {
         "word": "branch",
-        "ipa": "/brɑːntʃ/",
+        "ipa": "/bræntʃ/",
         "meaning": "cành cây",
         "examples": [
             "A bird sat singing on the tree branch.",
@@ -118,7 +118,7 @@
     },
     {
         "word": "plant",
-        "ipa": "/plɑːnt/",
+        "ipa": "/plænt/",
         "meaning": "thực vật, cây trồng",
         "examples": [
             "Water your indoor plants twice a week.",
@@ -136,7 +136,7 @@
     },
     {
         "word": "blossom",
-        "ipa": "/ˈblɒsəm/",
+        "ipa": "/ˈblɑːsəm/",
         "meaning": "hoa (trên cây ăn quả/hoa anh đào)",
         "examples": [
             "Cherry blossoms cover the trees in spring.",
@@ -154,7 +154,7 @@
     },
     {
         "word": "grass",
-        "ipa": "/ɡrɑːs/",
+        "ipa": "/ɡræs/",
         "meaning": "cỏ",
         "examples": [
             "Children love running barefoot on the soft grass.",
@@ -163,7 +163,7 @@
     },
     {
         "word": "moss",
-        "ipa": "/mɒs/",
+        "ipa": "/mɔːs/",
         "meaning": "rêu",
         "examples": [
             "Green moss covers the damp rocks near the river.",
@@ -181,7 +181,7 @@
     },
     {
         "word": "mountain",
-        "ipa": "/ˈmaʊntən/",
+        "ipa": "/ˈmaʊntn/",
         "meaning": "ngọn núi",
         "examples": [
             "Snow covers the peak of the mountain.",
@@ -217,7 +217,7 @@
     },
     {
         "word": "rock",
-        "ipa": "/rɒk/",
+        "ipa": "/rɑːk/",
         "meaning": "hòn đá, đá",
         "examples": [
             "He sat on a large rock by the riverbank.",
@@ -226,7 +226,7 @@
     },
     {
         "word": "stone",
-        "ipa": "/stəʊn/",
+        "ipa": "/stoʊn/",
         "meaning": "viên đá, sỏi",
         "examples": [
             "He skipped a flat stone across the lake surface.",
@@ -262,7 +262,7 @@
     },
     {
         "word": "waterfall",
-        "ipa": "/ˈwɔːtəfɔːl/",
+        "ipa": "/ˈwɔːtərfɔːl/",
         "meaning": "thác nước",
         "examples": [
             "The waterfall cascades down from a high cliff.",
@@ -271,7 +271,7 @@
     },
     {
         "word": "ocean",
-        "ipa": "/ˈəʊʃn/",
+        "ipa": "/ˈoʊʃn/",
         "meaning": "đại dương",
         "examples": [
             "Whales migrate across vast oceans every year.",
@@ -289,7 +289,7 @@
     },
     {
         "word": "coast",
-        "ipa": "/kəʊst/",
+        "ipa": "/koʊst/",
         "meaning": "bờ biển, vùng ven biển",
         "examples": [
             "We drove along the scenic rocky coast.",
@@ -343,7 +343,7 @@
     },
     {
         "word": "coral reef",
-        "ipa": "/ˈkɒrəl riːf/",
+        "ipa": "/ˈkɔːrəl riːf/",
         "meaning": "rạn san hô",
         "examples": [
             "Snorkeling lets you see colorful coral reefs.",
@@ -352,7 +352,7 @@
     },
     {
         "word": "volcano",
-        "ipa": "/vɒlˈkeɪnəʊ/",
+        "ipa": "/vɑːlˈkeɪnoʊ/",
         "meaning": "núi lửa",
         "examples": [
             "Hot lava spewed from the active volcano.",
@@ -361,7 +361,7 @@
     },
     {
         "word": "earthquake",
-        "ipa": "/ˈɜːθkweɪk/",
+        "ipa": "/ˈɜːrθkweɪk/",
         "meaning": "trận động đất",
         "examples": [
             "The sudden earthquake shook buildings across the city.",
@@ -370,7 +370,7 @@
     },
     {
         "word": "desert",
-        "ipa": "/ˈdezət/",
+        "ipa": "/ˈdezərt/",
         "meaning": "hoang mạc, sa mạc",
         "examples": [
             "Camels can survive long periods in the dry desert.",
@@ -379,7 +379,7 @@
     },
     {
         "word": "dune",
-        "ipa": "/djuːn/",
+        "ipa": "/duːn/",
         "meaning": "cồn cát",
         "examples": [
             "Wind shapes giant sand dunes in the desert.",
@@ -442,7 +442,7 @@
     },
     {
         "word": "storm",
-        "ipa": "/stɔːm/",
+        "ipa": "/stɔːrm/",
         "meaning": "cơn bão",
         "examples": [
             "Strong storm winds knocked down power lines.",
@@ -496,7 +496,7 @@
     },
     {
         "word": "fog",
-        "ipa": "/fɒɡ/",
+        "ipa": "/fɑːɡ/",
         "meaning": "sương mù dày đặc",
         "examples": [
             "Dense fog reduced visibility on the highway.",
@@ -514,7 +514,7 @@
     },
     {
         "word": "snow",
-        "ipa": "/snəʊ/",
+        "ipa": "/snoʊ/",
         "meaning": "tuyết",
         "examples": [
             "Soft white snow covered the ground overnight.",
@@ -532,7 +532,7 @@
     },
     {
         "word": "frost",
-        "ipa": "/frɒst/",
+        "ipa": "/frɔːst/",
         "meaning": "lớp băng giá, sương giá",
         "examples": [
             "Morning frost covered the grass in winter.",
@@ -541,7 +541,7 @@
     },
     {
         "word": "rainbow",
-        "ipa": "/ˈreɪnbəʊ/",
+        "ipa": "/ˈreɪnboʊ/",
         "meaning": "cầu vồng",
         "examples": [
             "A bright rainbow appeared in the sky after rain.",
@@ -595,7 +595,7 @@
     },
     {
         "word": "earth",
-        "ipa": "/ɜːθ/",
+        "ipa": "/ɜːrθ/",
         "meaning": "Trái Đất",
         "examples": [
             "We must work together to protect planet Earth.",
@@ -604,7 +604,7 @@
     },
     {
         "word": "universe",
-        "ipa": "/ˈjuːnɪvɜːs/",
+        "ipa": "/ˈjuːnɪvɜːrs/",
         "meaning": "vũ trụ",
         "examples": [
             "The universe contains billions of galaxies.",
@@ -721,7 +721,7 @@
     },
     {
         "word": "bird",
-        "ipa": "/bɜːd/",
+        "ipa": "/bɜːrd/",
         "meaning": "loài chim",
         "examples": [
             "Many birds fly south during winter months.",
@@ -730,7 +730,7 @@
     },
     {
         "word": "reptile",
-        "ipa": "/ˈreptaɪl/",
+        "ipa": "/ˈrepteɪl/",
         "meaning": "loài bò sát",
         "examples": [
             "Snakes and lizards are cold-blooded reptiles.",
@@ -784,7 +784,7 @@
     },
     {
         "word": "endangered",
-        "ipa": "/ɪnˈdeɪndʒəd/",
+        "ipa": "/ɪnˈdeɪndʒərd/",
         "meaning": "có nguy cơ tuyệt chủng",
         "examples": [
             "Giant pandas are a well-known endangered species.",
@@ -820,7 +820,7 @@
     },
     {
         "word": "conservation",
-        "ipa": "/ˌkɒnsəˈveɪʃn/",
+        "ipa": "/ˌkɑːnsərˈveɪʃn/",
         "meaning": "sự bảo tàng, bảo tồn thiên nhiên",
         "examples": [
             "Forest conservation preserves natural habitats.",
@@ -829,7 +829,7 @@
     },
     {
         "word": "deforestation",
-        "ipa": "/diːˌfɒrɪˈsteɪʃn/",
+        "ipa": "/diːˌfɔːrɪˈsteɪʃn/",
         "meaning": "nạn phá rừng",
         "examples": [
             "Deforestation leads to severe soil erosion.",
@@ -838,7 +838,7 @@
     },
     {
         "word": "global warming",
-        "ipa": "/ˈɡləʊbl ˈwɔːmɪŋ/",
+        "ipa": "/ˈɡloʊbl ˈwɔːrmɪŋ/",
         "meaning": "sự nóng lên toàn cầu",
         "examples": [
             "Global warming melts polar ice caps rapidly.",
@@ -847,7 +847,7 @@
     },
     {
         "word": "solar energy",
-        "ipa": "/ˈsəʊlər ˈenədʒi/",
+        "ipa": "/ˈsoʊlər ˈenərdʒi/",
         "meaning": "năng lượng mặt trời",
         "examples": [
             "Solar energy is a clean renewable power source.",
@@ -856,7 +856,7 @@
     },
     {
         "word": "renewable energy",
-        "ipa": "/rɪˈnjuːəbl ˈenədʒi/",
+        "ipa": "/rɪˈnuːəbl ˈenərdʒi/",
         "meaning": "năng lượng tái tạo",
         "examples": [
             "Wind and solar power are forms of renewable energy.",
@@ -865,7 +865,7 @@
     },
     {
         "word": "biodiversity",
-        "ipa": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+        "ipa": "/ˌbaɪoʊdaɪˈvɜːrsəti/",
         "meaning": "đa dạng sinh học",
         "examples": [
             "Tropical ecosystems are rich in biodiversity.",
@@ -874,7 +874,7 @@
     },
     {
         "word": "natural disaster",
-        "ipa": "/ˈnætʃrəl dɪˈzɑːstər/",
+        "ipa": "/ˈnætʃrəl dɪˈzæstər/",
         "meaning": "thảm họa thiên nhiên",
         "examples": [
             "Hurricanes and floods are dangerous natural disasters.",

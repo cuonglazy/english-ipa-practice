@@ -27,8 +27,7 @@
       <p>Hãy đặt một biệt danh thật chất để tham gia thử thách cùng bạn bè.</p>
 
       <div id="returningUserBox" class="is-hidden">
-        <button id="continueAsOldBtn" class="btn-primary btn-block">▶️ Tiếp tục với <b
-            id="oldNicknameLabel"></b></button>
+        <button id="continueAsOldBtn" class="btn-primary btn-block">▶️ Tiếp tục với <b id="oldNicknameLabel"></b></button>
         <div class="lobby-divider">hoặc tạo biệt danh mới</div>
       </div>
 
@@ -111,7 +110,18 @@
           </div>
         </section>
 
-        <main class="card question-card">
+        <div class="session-progress">
+          <div class="session-progress__top">
+            <span id="sessionProgressLabel">Câu hỏi 1 / 20</span>
+            <span id="sessionProgressPercent">0%</span>
+          </div>
+          <div class="session-progress-bar">
+            <div id="sessionProgressFill" class="session-progress-bar__fill"></div>
+          </div>
+          <div id="sessionDots" class="session-dots"></div>
+        </div>
+
+        <main id="practiceMainCard" class="card question-card">
           <p class="eyebrow-card">Quiz Card</p>
           <div id="questionTitle" class="question-title"></div>
 
@@ -152,8 +162,8 @@
           </div>
 
           <div class="actions">
-            <button id="checkBtn" class="btn-primary">✓ Check</button>
-            <button id="nextBtn" class="btn-ghost" disabled>Next →</button>
+            <button id="nextBtn" class="btn-ghost">Bỏ qua</button>
+            <button id="checkBtn" class="btn-primary">✓ Kiểm tra</button>
           </div>
 
           <div id="result" class="result" role="status" aria-live="polite"></div>
@@ -165,6 +175,37 @@
             <div id="example" class="info__row"></div>
           </div>
         </main>
+
+        <section id="sessionCompleteView" class="session-complete card is-hidden">
+          <div class="session-complete__trophy">🏆</div>
+          <h2 id="sessionCompleteTitle">Hoàn thành xuất sắc! 🎉</h2>
+          <p class="session-complete__sub">Bạn đã hoàn thành phiên luyện tập</p>
+
+          <div class="session-complete__ring">
+            <span id="sessionCompleteRing">0/20</span>
+            <span id="sessionCompleteAccuracy" class="session-complete__ring-sub">0%</span>
+          </div>
+
+          <div class="session-complete__stats">
+            <div class="session-complete__stat">
+              <span class="user-panel__label">⏱ Thời gian</span>
+              <b id="sessionCompleteTime">00:00</b>
+            </div>
+            <div class="session-complete__stat">
+              <span class="user-panel__label">🔥 Chuỗi đúng</span>
+              <b id="sessionCompleteStreak">0</b>
+            </div>
+            <div class="session-complete__stat">
+              <span class="user-panel__label">⭐ Điểm</span>
+              <b id="sessionCompletePoints">+0</b>
+            </div>
+          </div>
+
+          <div class="session-complete__actions">
+            <button id="reviewWrongBtn" class="btn-ghost">Ôn tập câu sai</button>
+            <button id="practiceAgainBtn" class="btn-primary">Luyện tập tiếp</button>
+          </div>
+        </section>
 
         <section class="stats">
           <div class="stat">
@@ -194,8 +235,7 @@
             <button type="button" class="review-tab is-active" data-filter="all" role="tab"
               aria-selected="true">All</button>
             <button type="button" class="review-tab" data-filter="wrong" role="tab" aria-selected="false">Wrong</button>
-            <button type="button" class="review-tab" data-filter="correct" role="tab"
-              aria-selected="false">Correct</button>
+            <button type="button" class="review-tab" data-filter="correct" role="tab" aria-selected="false">Correct</button>
           </div>
 
           <div id="reviewList" class="review__list">
@@ -330,9 +370,7 @@
           <div class="progress-box">
             <p class="user-panel__label">Câu hỏi</p>
             <p class="progress-box__count"><span id="battleProgress">0/0</span></p>
-            <div class="progress-bar">
-              <div id="battleProgressBar" class="progress-bar__fill"></div>
-            </div>
+            <div class="progress-bar"><div id="battleProgressBar" class="progress-bar__fill"></div></div>
           </div>
           <div class="personal-stats-box">
             <p class="user-panel__label">Thống kê cá nhân</p>

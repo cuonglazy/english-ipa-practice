@@ -1,1469 +1,1469 @@
 [
-{
-"word": "technology",
-"ipa": "/tekˈnɒlədʒi/",
-"meaning": "công nghệ",
-"examples": [
-"Modern technology makes communication much easier.",
-"She works in the technology sector."
-]
-},
-{
-"word": "computer",
-"ipa": "/kəmˈpjuːtər/",
-"meaning": "máy tính",
-"examples": [
-"I use my computer for work every day.",
-"Turn off your computer before leaving the office."
-]
-},
-{
-"word": "laptop",
-"ipa": "/ˈlæptɒp/",
-"meaning": "máy tính xách tay",
-"examples": [
-"She bought a lightweight laptop for college.",
-"My laptop battery lasts for eight hours."
-]
-},
-{
-"word": "desktop",
-"ipa": "/ˈdesktɒp/",
-"meaning": "máy tính để bàn",
-"examples": [
-"A desktop computer is ideal for heavy gaming.",
-"He set up his new desktop on the table."
-]
-},
-{
-"word": "smartphone",
-"ipa": "/ˈsmɑːtfəʊn/",
-"meaning": "điện thoại thông minh",
-"examples": [
-"Smartphones have become an essential part of daily life.",
-"She checked her smartphone for new messages."
-]
-},
-{
-"word": "tablet",
-"ipa": "/ˈtæblət/",
-"meaning": "máy tính bảng",
-"examples": [
-"He reads digital books on his tablet.",
-"The teacher uses a tablet to show diagrams."
-]
-},
-{
-"word": "screen",
-"ipa": "/skriːn/",
-"meaning": "màn hình",
-"examples": [
-"Don't stare at the screen for too long.",
-"The smartphone features a touch screen."
-]
-},
-{
-"word": "monitor",
-"ipa": "/ˈmɒnɪtər/",
-"meaning": "màn hình máy tính",
-"examples": [
-"He connected two monitors to his workstation.",
-"Adjust the brightness of your monitor."
-]
-},
-{
-"word": "keyboard",
-"ipa": "/ˈkiːbɔːd/",
-"meaning": "bàn phím",
-"examples": [
-"I need a quiet keyboard for night typing.",
-"Clean your keyboard regularly to remove dust."
-]
-},
-{
-"word": "mouse",
-"ipa": "/maʊs/",
-"meaning": "con chuột máy tính",
-"examples": [
-"Wireless mice are very convenient to use.",
-"Click the left button on your mouse."
-]
-},
-{
-"word": "touchpad",
-"ipa": "/ˈtʌtʃpæd/",
-"meaning": "bàn di chuột",
-"examples": [
-"Swipe two fingers on the touchpad to scroll.",
-"The laptop touchpad is very responsive."
-]
-},
-{
-"word": "printer",
-"ipa": "/ˈprɪntər/",
-"meaning": "máy in",
-"examples": [
-"Connect the printer to the wireless network.",
-"The printer is out of paper."
-]
-},
-{
-"word": "scanner",
-"ipa": "/ˈskænər/",
-"meaning": "máy quét, máy scan",
-"examples": [
-"Use the scanner to digitize old documents.",
-"Place the paper face down on the scanner."
-]
-},
-{
-"word": "speaker",
-"ipa": "/ˈspiːkər/",
-"meaning": "loa",
-"examples": [
-"He bought Bluetooth speakers for the party.",
-"Turn up the speaker volume slightly."
-]
-},
-{
-"word": "headphones",
-"ipa": "/ˈhedfəʊnz/",
-"meaning": "tai nghe chụp tai",
-"examples": [
-"Noise-canceling headphones are great for travel.",
-"Put on your headphones to listen to music."
-]
-},
-{
-"word": "earbuds",
-"ipa": "/ˈɪəbʌdz/",
-"meaning": "tai nghe nhét tai",
-"examples": [
-"Wireless earbuds fit comfortably in your ears.",
-"She lost one of her wireless earbuds."
-]
-},
-{
-"word": "microphone",
-"ipa": "/ˈmaɪkrəfəʊn/",
-"meaning": "mic, micro",
-"examples": [
-"Mute your microphone when you are not speaking.",
-"The streamer uses a high-quality microphone."
-]
-},
-{
-"word": "webcam",
-"ipa": "/ˈwebkæm/",
-"meaning": "camera máy tính",
-"examples": [
-"Turn on your webcam during the online meeting.",
-"The webcam records in high definition."
-]
-},
-{
-"word": "charger",
-"ipa": "/ˈtʃɑːdʒər/",
-"meaning": "cục sạc, dây sạc",
-"examples": [
-"Can I borrow your phone charger?",
-"Always unplug the charger after use."
-]
-},
-{
-"word": "battery",
-"ipa": "/ˈbætəri/",
-"meaning": "pin",
-"examples": [
-"My phone battery is running low.",
-"Fast charging extends battery life quickly."
-]
-},
-{
-"word": "cable",
-"ipa": "/ˈkeɪbl/",
-"meaning": "dây cáp",
-"examples": [
-"Use a USB cable to transfer files.",
-"Keep your cables organized to avoid tangles."
-]
-},
-{
-"word": "usb drive",
-"ipa": "/ˌjuː es ˈbiː draɪv/",
-"meaning": "ổ cứng USB, thẻ nhớ USB",
-"examples": [
-"Save your presentation on a USB drive.",
-"Plug the USB drive into the port."
-]
-},
-{
-"word": "hard drive",
-"ipa": "/ˈhɑːd draɪv/",
-"meaning": "ổ cứng máy tính",
-"examples": [
-"Back up your files to an external hard drive.",
-"The hard drive has one terabyte of storage."
-]
-},
-{
-"word": "ssd",
-"ipa": "/ˌes es ˈdiː/",
-"meaning": "ổ cứng thể rắn (SSD)",
-"examples": [
-"An SSD makes your laptop boot much faster.",
-"Replacing an old HDD with an SSD improves speed."
-]
-},
-{
-"word": "memory",
-"ipa": "/ˈmeməri/",
-"meaning": "bộ nhớ",
-"examples": [
-"High RAM memory allows better multitasking.",
-"This application takes up too much memory."
-]
-},
-{
-"word": "processor",
-"ipa": "/ˈprəʊsesər/",
-"meaning": "bộ xử lý (CPU)",
-"examples": [
-"A fast processor improves overall computer speed.",
-"Intel and AMD manufacture computer processors."
-]
-},
-{
-"word": "hardware",
-"ipa": "/ˈhɑːdweər/",
-"meaning": "phần cứng",
-"examples": [
-"Upgrading computer hardware boosts performance.",
-"Hardware includes physical parts like monitors and keyboards."
-]
-},
-{
-"word": "software",
-"ipa": "/ˈsɒftweər/",
-"meaning": "phần mềm",
-"examples": [
-"Install the latest software update today.",
-"Anti-virus software protects your machine."
-]
-},
-{
-"word": "application",
-"ipa": "/ˌæplɪˈkeɪʃn/",
-"meaning": "ứng dụng",
-"examples": [
-"Download the official application from the store.",
-"This web application works smoothly on mobile."
-]
-},
-{
-"word": "app",
-"ipa": "/æp/",
-"meaning": "ứng dụng (viết tắt)",
-"examples": [
-"I use a fitness app to track my steps.",
-"Update your apps to fix security bugs."
-]
-},
-{
-"word": "operating system",
-"ipa": "/ˈɒpəreɪtɪŋ ˈsɪstəm/",
-"meaning": "hệ điều hành",
-"examples": [
-"Windows and macOS are major operating systems.",
-"Restart your device to apply operating system updates."
-]
-},
-{
-"word": "program",
-"ipa": "/ˈprəʊɡræm/",
-"meaning": "chương trình máy tính",
-"examples": [
-"Close background programs to free up resources.",
-"He wrote a simple program to automate tasks."
-]
-},
-{
-"word": "internet",
-"ipa": "/ˈɪntənet/",
-"meaning": "mạng internet",
-"examples": [
-"The internet connects millions of devices globally.",
-"I searched for the solution on the internet."
-]
-},
-{
-"word": "wi-fi",
-"ipa": "/ˈwaɪ faɪ/",
-"meaning": "mạng không dây, Wi-Fi",
-"examples": [
-"Is there free Wi-Fi available here?",
-"Connect your device to the home Wi-Fi network."
-]
-},
-{
-"word": "network",
-"ipa": "/ˈnetwɜːk/",
-"meaning": "mạng lưới, kết nối mạng",
-"examples": [
-"The office network is currently offline.",
-"A secure network prevents unauthorized access."
-]
-},
-{
-"word": "router",
-"ipa": "/ˈruːtər/",
-"meaning": "bộ phát Wi-Fi, cục router",
-"examples": [
-"Restart the router if connection speeds drop.",
-"Place the router in a central location."
-]
-},
-{
-"word": "bandwidth",
-"ipa": "/ˈbændwɪdtθ/",
-"meaning": "băng thông",
-"examples": [
-"Streaming 4K video consumes high bandwidth.",
-"We upgraded our plan for unlimited bandwidth."
-]
-},
-{
-"word": "connection",
-"ipa": "/kəˈnekʃn/",
-"meaning": "sự kết nối",
-"examples": [
-"My internet connection is very stable today.",
-"Check your network settings if connection fails."
-]
-},
-{
-"word": "online",
-"ipa": "/ˈɒnlaɪn/",
-"meaning": "trực tuyến",
-"examples": [
-"She prefers shopping online for convenience.",
-"Are you online right now?"
-]
-},
-{
-"word": "offline",
-"ipa": "/ˌɒfˈlaɪn/",
-"meaning": "ngoại tuyến, không có mạng",
-"examples": [
-"You can read saved articles offline.",
-"The server went offline for maintenance."
-]
-},
-{
-"word": "website",
-"ipa": "/ˈwebsaɪt/",
-"meaning": "trang web",
-"examples": [
-"Visit our official website for more info.",
-"The company redesigned its corporate website."
-]
-},
-{
-"word": "webpage",
-"ipa": "/ˈwebpeɪdʒ/",
-"meaning": "trang mạng (thuộc website)",
-"examples": [
-"Bookmark this webpage for quick reference.",
-"The webpage loaded in less than a second."
-]
-},
-{
-"word": "browser",
-"ipa": "/ˈbraʊzər/",
-"meaning": "trình duyệt web",
-"examples": [
-"Chrome and Firefox are popular web browsers.",
-"Clear your browser cache regularly."
-]
-},
-{
-"word": "search engine",
-"ipa": "/ˈsɜːtʃ ˈendʒɪn/",
-"meaning": "công cụ tìm kiếm",
-"examples": [
-"Google is the most widely used search engine.",
-"Type your keywords into the search engine."
-]
-},
-{
-"word": "url",
-"ipa": "/ˌjuː ɑːr ˈel/",
-"meaning": "địa chỉ trang web (URL)",
-"examples": [
-"Paste the URL into your browser address bar.",
-"Double-check the URL to avoid phishing sites."
-]
-},
-{
-"word": "link",
-"ipa": "/lɪŋk/",
-"meaning": "đường dẫn, liên kết",
-"examples": [
-"Click the link to access the survey.",
-"I emailed you the direct link."
-]
-},
-{
-"word": "download",
-"ipa": "/ˌdaʊnˈləʊd/",
-"meaning": "tải về",
-"examples": [
-"You can download the file for free.",
-"The download finished in three minutes."
-]
-},
-{
-"word": "upload",
-"ipa": "/ˌʌpˈləʊd/",
-"meaning": "tải lên",
-"examples": [
-"Upload your photo to complete your profile.",
-"Fast upload speeds are needed for video calls."
-]
-},
-{
-"word": "stream",
-"ipa": "/striːm/",
-"meaning": "phát trực tuyến, xem trực tuyến",
-"examples": [
-"We stream movies on weekend evenings.",
-"Gamers stream their matches live online."
-]
-},
-{
-"word": "account",
-"ipa": "/əˈkaʊnt/",
-"meaning": "tài khoản",
-"examples": [
-"Create an account to start using the service.",
-"Log out of your account on public computers."
-]
-},
-{
-"word": "username",
-"ipa": "/ˈjuːzəneɪm/",
-"meaning": "tên người dùng, tên đăng nhập",
-"examples": [
-"Enter your registered username and password.",
-"That username is already taken by someone else."
-]
-},
-{
-"word": "password",
-"ipa": "/ˈpɑːswɜːd/",
-"meaning": "mật khẩu",
-"examples": [
-"Use a strong password with numbers and symbols.",
-"Never share your password with anyone."
-]
-},
-{
-"word": "log in",
-"ipa": "/lɒɡ ɪn/",
-"meaning": "đăng nhập",
-"examples": [
-"Log in to access your private Dashboard.",
-"You need to log in first."
-]
-},
-{
-"word": "log out",
-"ipa": "/lɒɡ aʊt/",
-"meaning": "đăng xuất",
-"examples": [
-"Always log out when using a shared terminal.",
-"She logged out after finishing her work."
-]
-},
-{
-"word": "sign up",
-"ipa": "/saɪn ʌp/",
-"meaning": "đăng ký",
-"examples": [
-"Sign up for our newsletter to get updates.",
-"It takes only one minute to sign up."
-]
-},
-{
-"word": "profile",
-"ipa": "/ˈprəʊfaɪl/",
-"meaning": "hồ sơ cá nhân",
-"examples": [
-"Update your profile picture regularly.",
-"Your profile contains contact details."
-]
-},
-{
-"word": "privacy",
-"ipa": "/ˈprɪvəsi/",
-"meaning": "quyền riêng tư",
-"examples": [
-"Adjust your privacy settings on social media.",
-"Protecting user privacy is essential."
-]
-},
-{
-"word": "security",
-"ipa": "/sɪˈkjʊərəti/",
-"meaning": "sự bảo mật",
-"examples": [
-"Enable two-factor authentication for extra security.",
-"Cyber security is a growing concern."
-]
-},
-{
-"word": "data",
-"ipa": "/ˈdeɪtə/",
-"meaning": "dữ liệu",
-"examples": [
-"The app encrypts all personal data.",
-"Save your data before turning off the system."
-]
-},
-{
-"word": "database",
-"ipa": "/ˈdeɪtəbeɪs/",
-"meaning": "cơ sở dữ liệu",
-"examples": [
-"Customer details are stored in a secure database.",
-"Query the database to retrieve sales reports."
-]
-},
-{
-"word": "file",
-"ipa": "/faɪl/",
-"meaning": "tệp, file",
-"examples": [
-"Attach the PDF file to your email.",
-"Organize your files into folders."
-]
-},
-{
-"word": "folder",
-"ipa": "/ˈfəʊldər/",
-"meaning": "thư mục",
-"examples": [
-"Create a new folder on your desktop.",
-"Move old documents into the archive folder."
-]
-},
-{
-"word": "cloud",
-"ipa": "/klaʊd/",
-"meaning": "lưu trữ đám mây",
-"examples": [
-"Photos automatically sync to the cloud.",
-"Cloud storage allows access from anywhere."
-]
-},
-{
-"word": "backup",
-"ipa": "/ˈbækʌp/",
-"meaning": "sao lưu",
-"examples": [
-"Make a weekly backup of important files.",
-"Cloud backups keep your data safe."
-]
-},
-{
-"word": "restore",
-"ipa": "/rɪˈstɔːr/",
-"meaning": "phục hồi",
-"examples": [
-"Restore your files from the recent backup.",
-"The system restored factory default settings."
-]
-},
-{
-"word": "delete",
-"ipa": "/dɪˈliːt/",
-"meaning": "xóa",
-"examples": [
-"Delete unwanted emails to save space.",
-"Be careful not to delete important files."
-]
-},
-{
-"word": "save",
-"ipa": "/seɪv/",
-"meaning": "lưu lại",
-"examples": [
-"Press Ctrl+S to save your work frequently.",
-"Did you save the changes to the document?"
-]
-},
-{
-"word": "edit",
-"ipa": "/ˈedɪt/",
-"meaning": "chỉnh sửa",
-"examples": [
-"Edit the text before sending the final draft.",
-"Use photo software to edit image colors."
-]
-},
-{
-"word": "copy",
-"ipa": "/ˈkɒpi/",
-"meaning": "sao chép",
-"examples": [
-"Copy the text and paste it here.",
-"Make a copy of the contract for your records."
-]
-},
-{
-"word": "paste",
-"ipa": "/peɪst/",
-"meaning": "dán",
-"examples": [
-"Paste the copied URL into the browser.",
-"Select text, copy, and paste it below."
-]
-},
-{
-"word": "cut",
-"ipa": "/kʌt/",
-"meaning": "cắt",
-"examples": [
-"Cut the paragraph and move it to chapter two.",
-"Use the cut shortcut to relocate text."
-]
-},
-{
-"word": "undo",
-"ipa": "/ʌnˈduː/",
-"meaning": "hoàn tác, quay lại bước trước",
-"examples": [
-"Press Ctrl+Z to undo your last action.",
-"You can undo mistake edits easily."
-]
-},
-{
-"word": "redo",
-"ipa": "/ˌriːˈduː/",
-"meaning": "làm lại bước vừa hoàn tác",
-"examples": [
-"Click redo if you undid a change by mistake.",
-"Redo brings back the reverted action."
-]
-},
-{
-"word": "click",
-"ipa": "/klɪk/",
-"meaning": "nhấp chuột",
-"examples": [
-"Click the icon to open the application.",
-"Double-click on the folder to view contents."
-]
-},
-{
-"word": "scroll",
-"ipa": "/skrəʊl/",
-"meaning": "cuộn (màn hình)",
-"examples": [
-"Scroll down to read the full article.",
-"Use the mouse wheel to scroll smoothly."
-]
-},
-{
-"word": "swipe",
-"ipa": "/swaɪp/",
-"meaning": "vuốt (màn hình cảm ứng)",
-"examples": [
-"Swipe left to see the next photo.",
-"Swipe down to refresh the page."
-]
-},
-{
-"word": "drag",
-"ipa": "/dræɡ/",
-"meaning": "kéo (đối tượng)",
-"examples": [
-"Drag the file into the recycle bin.",
-"Drag and drop icons to rearrange your desktop."
-]
-},
-{
-"word": "tap",
-"ipa": "/tæp/",
-"meaning": "chạm nhẹ (màn hình)",
-"examples": [
-"Tap the screen to wake up the tablet.",
-"Tap the button to confirm your payment."
-]
-},
-{
-"word": "search",
-"ipa": "/sɜːtʃ/",
-"meaning": "tìm kiếm",
-"examples": [
-"Search for relevant articles online.",
-"Enter your query in the search bar."
-]
-},
-{
-"word": "install",
-"ipa": "/ɪnˈstɔːl/",
-"meaning": "cài đặt",
-"examples": [
-"Install the software by following on-screen prompts.",
-"It takes two minutes to install the update."
-]
-},
-{
-"word": "uninstall",
-"ipa": "/ˌʌnɪnˈstɔːl/",
-"meaning": "gỡ cài đặt",
-"examples": [
-"Uninstall unused apps to clear space.",
-"Go to settings to uninstall the driver."
-]
-},
-{
-"word": "update",
-"ipa": "/ˌʌpˈdeɪt/",
-"meaning": "cập nhật",
-"examples": [
-"Update your browser for better performance.",
-"The latest update includes security patches."
-]
-},
-{
-"word": "upgrade",
-"ipa": "/ˌʌpˈɡreɪd/",
-"meaning": "nâng cấp",
-"examples": [
-"Upgrade your RAM to run heavy applications.",
-"We upgraded our internet subscription plan."
-]
-},
-{
-"word": "restart",
-"ipa": "/ˌriːˈstɑːt/",
-"meaning": "khởi động lại",
-"examples": [
-"Restart your computer after installing updates.",
-"A simple restart often fixes temporary glitches."
-]
-},
-{
-"word": "reboot",
-"ipa": "/ˌriːˈbuːt/",
-"meaning": "khởi động lại hệ thống",
-"examples": [
-"Reboot the server to apply network settings.",
-"The router needs a reboot."
-]
-},
-{
-"word": "bug",
-"ipa": "/bʌɡ/",
-"meaning": "lỗi phần mềm",
-"examples": [
-"Developers fixed the bug in the recent patch.",
-"A minor software bug caused the crash."
-]
-},
-{
-"word": "glitch",
-"ipa": "/ɡlɪtʃ/",
-"meaning": "sự cố nhỏ, trặc kỹ thuật",
-"examples": [
-"A temporary display glitch made the screen flicker.",
-"The stream paused briefly due to a technical glitch."
-]
-},
-{
-"word": "crash",
-"ipa": "/kræʃ/",
-"meaning": "treo máy, sập ứng dụng",
-"examples": [
-"The application crashed when I tried saving.",
-"System crashes can result in unsaved data loss."
-]
-},
-{
-"word": "freeze",
-"ipa": "/friːz/",
-"meaning": "đơ màn hình",
-"examples": [
-"If the screen freezes, press Ctrl+Alt+Delete.",
-"My laptop freezes when opening too many tabs."
-]
-},
-{
-"word": "virus",
-"ipa": "/ˈvaɪrəs/",
-"meaning": "vi-rút máy tính",
-"examples": [
-"Run a scan to detect computer viruses.",
-"Never click suspicious attachments to avoid viruses."
-]
-},
-{
-"word": "malware",
-"ipa": "/ˈmælweər/",
-"meaning": "mã độc",
-"examples": [
-"Antivirus tools protect your system against malware.",
-"Malware can compromise sensitive financial information."
-]
-},
-{
-"word": "phishing",
-"ipa": "/ˈfɪʃɪŋ/",
-"meaning": "lừa đảo qua mạng",
-"examples": [
-"Beware of phishing emails asking for credit details.",
-"Phishing scams disguise as official bank notices."
-]
-},
-{
-"word": "hacker",
-"ipa": "/ˈhækər/",
-"meaning": "tin tặc",
-"examples": [
-"Hackers attempted to breach the corporate database.",
-"Ethical hackers help companies strengthen security."
-]
-},
-{
-"word": "hack",
-"ipa": "/hæk/",
-"meaning": "thâm nhập trái phép, hack",
-"examples": [
-"His social media account was hacked yesterday.",
-"Strong authentication makes systems hard to hack."
-]
-},
-{
-"word": "firewall",
-"ipa": "/ˈfaɪəwɔːl/",
-"meaning": "tường lửa",
-"examples": [
-"The firewall blocks unauthorized network traffic.",
-"Keep your firewall enabled at all times."
-]
-},
-{
-"word": "encryption",
-"ipa": "/ɪnˈkrɪpʃn/",
-"meaning": "sự mã hóa",
-"examples": [
-"Data encryption keeps online transactions safe.",
-"End-to-end encryption protects messaging privacy."
-]
-},
-{
-"word": "artificial intelligence",
-"ipa": "/ˌɑːtɪˈfɪʃl ɪnˈtelɪdʒəns/",
-"meaning": "trí tuệ nhân tạo",
-"examples": [
-"Artificial intelligence powers modern search tools.",
-"Healthcare uses artificial intelligence for diagnosis."
-]
-},
-{
-"word": "ai",
-"ipa": "/ˌeɪ ˈaɪ/",
-"meaning": "trí tuệ nhân tạo (viết tắt)",
-"examples": [
-"AI tools generate natural language responses.",
-"AI is transforming tech industries rapidly."
-]
-},
-{
-"word": "machine learning",
-"ipa": "/məˈʃiːn ˈlɜːnɪŋ/",
-"meaning": "học máy",
-"examples": [
-"Machine learning models improve with more data.",
-"Recommendation systems rely on machine learning."
-]
-},
-{
-"word": "algorithm",
-"ipa": "/ˈælɡərɪðəm/",
-"meaning": "thuật toán",
-"examples": [
-"Social media feeds use algorithms to rank content.",
-"The algorithm processes search queries fast."
-]
-},
-{
-"word": "automation",
-"ipa": "/ˌɔːtəˈmeɪʃn/",
-"meaning": "sự tự động hóa",
-"examples": [
-"Workplace automation saves time on repetitive tasks.",
-"Robotic automation increases factory efficiency."
-]
-},
-{
-"word": "robot",
-"ipa": "/ˈrəʊbɒt/",
-"meaning": "rô-bốt",
-"examples": [
-"Industrial robots assemble car parts accurately.",
-"Vacuum robots clean living room floors automatically."
-]
-},
-{
-"word": "robotics",
-"ipa": "/rəʊˈbɒtɪks/",
-"meaning": "ngành khoa học rô-bốt",
-"examples": [
-"She studies robotics and automated systems.",
-"Robotics plays a huge role in space exploration."
-]
-},
-{
-"word": "virtual reality",
-"ipa": "/ˈvɜːtʃuəl riˈæləti/",
-"meaning": "thực tế ảo (VR)",
-"examples": [
-"Virtual reality headsets create immersive gaming.",
-"Medical students train using virtual reality simulations."
-]
-},
-{
-"word": "augmented reality",
-"ipa": "/ɔːɡˈmentɪd riˈæləti/",
-"meaning": "thực tế tăng cường (AR)",
-"examples": [
-"Augmented reality overlays digital graphics on real screens.",
-"AR shopping apps let you preview furniture at home."
-]
-},
-{
-"word": "digital",
-"ipa": "/ˈdɪdʒɪtl/",
-"meaning": "kỹ thuật số",
-"examples": [
-"Digital cameras store images electronically.",
-"We live in a fast-paced digital era."
-]
-},
-{
-"word": "cyber",
-"ipa": "/ˈsaɪbər/",
-"meaning": "thuộc về mạng/không gian mạng",
-"examples": [
-"Companies invest heavily in cyber security.",
-"Cyber threats evolve constantly."
-]
-},
-{
-"word": "cyberspace",
-"ipa": "/ˈsaɪbəspeɪs/",
-"meaning": "không gian mạng",
-"examples": [
-"Information circulates rapidly in cyberspace.",
-"Laws exist to maintain order in cyberspace."
-]
-},
-{
-"word": "device",
-"ipa": "/dɪˈvaɪs/",
-"meaning": "thiết bị",
-"examples": [
-"Disconnect all electronics before storm season.",
-"Smart home devices automate lighting."
-]
-},
-{
-"word": "gadget",
-"ipa": "/ˈɡædʒɪt/",
-"meaning": "dụng cụ/thiết bị điện tử nhỏ",
-"examples": [
-"He loves buying the latest kitchen gadgets.",
-"Smartwatches are useful fitness gadgets."
-]
-},
-{
-"word": "smart home",
-"ipa": "/smɑːt həʊm/",
-"meaning": "nhà thông minh",
-"examples": [
-"Smart home tech controls thermostats via phone.",
-"Voice assistants help manage smart home devices."
-]
-},
-{
-"word": "smartwatch",
-"ipa": "/ˈsmɑːtwɒtʃ/",
-"meaning": "đồng hồ thông minh",
-"examples": [
-"Her smartwatch tracks heart rate and daily steps.",
-"You can read text notifications on your smartwatch."
-]
-},
-{
-"word": "bluetooth",
-"ipa": "/ˈbluːtuːθ/",
-"meaning": "kết nối Bluetooth",
-"examples": [
-"Pair your wireless headphones via Bluetooth.",
-"Turn on Bluetooth to transfer files locally."
-]
-},
-{
-"word": "notification",
-"ipa": "/ˌnəʊtɪfɪˈkeɪʃn/",
-"meaning": "thông báo",
-"examples": [
-"I turned off push notifications during work hours.",
-"Check your phone for unread notifications."
-]
-},
-{
-"word": "message",
-"ipa": "/ˈmesɪdʒ/",
-"meaning": "tin nhắn",
-"examples": [
-"Send me a message when you arrive.",
-"He replied to my text message instantly."
-]
-},
-{
-"word": "text",
-"ipa": "/tekst/",
-"meaning": "nhắn tin",
-"examples": [
-"Text me the address so I can navigate.",
-"I'll text you as soon as the meeting ends."
-]
-},
-{
-"word": "email",
-"ipa": "/ˈiːmeɪl/",
-"meaning": "thư điện tử, email",
-"examples": [
-"Check your inbox for the confirmation email.",
-"She sent an email to customer support."
-]
-},
-{
-"word": "inbox",
-"ipa": "/ˈɪnbɒks/",
-"meaning": "hộp thư đến",
-"examples": [
-"My email inbox is full of unread messages.",
-"Check your inbox for activation details."
-]
-},
-{
-"word": "spam",
-"ipa": "/spæm/",
-"meaning": "thư rác",
-"examples": [
-"Check your spam folder if email hasn't arrived.",
-"Filters block promotional spam automatically."
-]
-},
-{
-"word": "social media",
-"ipa": "/ˈsəʊʃl ˈmiːdiə/",
-"meaning": "mạng xã hội",
-"examples": [
-"She shares travel photos on social media.",
-"Social media connects people across continents."
-]
-},
-{
-"word": "feed",
-"ipa": "/fiːd/",
-"meaning": "bảng tin (mạng xã hội)",
-"examples": [
-"Scroll down your news feed for updates.",
-"Algorithms organize posts on your main feed."
-]
-},
-{
-"word": "post",
-"ipa": "/pəʊst/",
-"meaning": "bài đăng / đăng bài",
-"examples": [
-"He published a new post on his tech blog.",
-"Think carefully before you post online."
-]
-},
-{
-"word": "comment",
-"ipa": "/ˈkɒment/",
-"meaning": "bình luận",
-"examples": [
-"Leave a comment below the video.",
-"She replied to every user comment."
-]
-},
-{
-"word": "share",
-"ipa": "/ʃeər/",
-"meaning": "chia sẻ",
-"examples": [
-"Share this article with your colleagues.",
-"Click the button to share the post."
-]
-},
-{
-"word": "like",
-"ipa": "/laɪk/",
-"meaning": "thích (lượt thích)",
-"examples": [
-"Her photo received hundreds of likes.",
-"Hit the like button if you enjoyed the video."
-]
-},
-{
-"word": "follow",
-"ipa": "/ˈfɒləʊ/",
-"meaning": "theo dõi",
-"examples": [
-"Follow our page for daily tech tips.",
-"Millions of users follow the account."
-]
-},
-{
-"word": "follower",
-"ipa": "/ˈfɒləwər/",
-"meaning": "người theo dõi",
-"examples": [
-"The channel gained 10,000 followers this month.",
-"Influencers engage regularly with their followers."
-]
-},
-{
-"word": "subscriber",
-"ipa": "/səbˈskraɪbər/",
-"meaning": "người đăng ký kênh",
-"examples": [
-"Subscribers receive exclusive content weekly.",
-"The YouTube channel hit one million subscribers."
-]
-},
-{
-"word": "subscribe",
-"ipa": "/səbˈskraɪb/",
-"meaning": "đăng ký kênh/dịch vụ",
-"examples": [
-"Subscribe to our podcast on Spotify.",
-"Click subscribe to get notified of new uploads."
-]
-},
-{
-"word": "channel",
-"ipa": "/ˈtʃænl/",
-"meaning": "kênh truyền thông",
-"examples": [
-"He launched an educational tech channel.",
-"Switch to the news channel for live updates."
-]
-},
-{
-"word": "video call",
-"ipa": "/ˈvɪdiəʊ kɔːl/",
-"meaning": "cuộc gọi video",
-"examples": [
-"We had a family video call on Sunday.",
-"The team joined a video call to discuss plans."
-]
-},
-{
-"word": "e-commerce",
-"ipa": "/ˈiː kɒmɜːs/",
-"meaning": "thương mại điện tử",
-"examples": [
-"E-commerce sales spike during holiday seasons.",
-"She manages an online e-commerce storefront."
-]
-},
-{
-"word": "digital payment",
-"ipa": "/ˈdɪdʒɪtl ˈpeɪmənt/",
-"meaning": "thanh toán kỹ thuật số",
-"examples": [
-"Digital payments are fast and secure.",
-"Scan the QR code to complete digital payment."
-]
-},
-{
-"word": "qr code",
-"ipa": "/ˌkjuː ˈɑː kəʊd/",
-"meaning": "mã QR",
-"examples": [
-"Scan the QR code to view the menu.",
-"Each ticket displays a unique QR code."
-]
-},
-{
-"word": "developer",
-"ipa": "/dɪˈveləpər/",
-"meaning": "lập trình viên, người phát triển",
-"examples": [
-"He works as a senior software developer.",
-"Developers fixed bugs in the latest patch."
-]
-},
-{
-"word": "programmer",
-"ipa": "/ˈprəʊɡræmər/",
-"meaning": "lập trình viên",
-"examples": [
-"The programmer wrote clean, efficient code.",
-"She trained as a python programmer."
-]
-},
-{
-"word": "coder",
-"ipa": "/ˈkəʊdər/",
-"meaning": "người viết mã, coder",
-"examples": [
-"Coders build websites and applications.",
-"He joined a coding bootcamp to become a coder."
-]
-},
-{
-"word": "code",
-"ipa": "/kəʊd/",
-"meaning": "mã lập trình / viết mã",
-"examples": [
-"Review the source code for logical errors.",
-"She learned how to code in HTML and CSS."
-]
-},
-{
-"word": "programming language",
-"ipa": "/ˈprəʊɡræmɪŋ ˈlæŋɡwɪdʒ/",
-"meaning": "ngôn ngữ lập trình",
-"examples": [
-"Python is a popular programming language.",
-"Which programming language should beginners learn first?"
-]
-},
-{
-"word": "syntax",
-"ipa": "/ˈsɪntæks/",
-"meaning": "cú pháp lập trình",
-"examples": [
-"Check your code syntax for missing brackets.",
-"Correct syntax is necessary for execution."
-]
-},
-{
-"word": "debug",
-"ipa": "/ˌdiːˈbʌɡ/",
-"meaning": "sửa lỗi lập trình",
-"examples": [
-"Developers debug code to resolve crashes.",
-"Use debugging tools to inspect variables."
-]
-},
-{
-"word": "interface",
-"ipa": "/ˈɪntəfeɪs/",
-"meaning": "giao diện",
-"examples": [
-"The user interface is simple and clean.",
-"Good interface design improves user experience."
-]
-},
-{
-"word": "ui",
-"ipa": "/ˌjuː ˈaɪ/",
-"meaning": "giao diện người dùng (UI)",
-"examples": [
-"UI designers focus on visual layouts.",
-"The app features an intuitive UI."
-]
-},
-{
-"word": "ux",
-"ipa": "/ˌjuː ˈeks/",
-"meaning": "trải nghiệm người dùng (UX)",
-"examples": [
-"Good UX makes navigation smooth and effortless.",
-"UX research gathers feedback from real testers."
-]
-},
-{
-"word": "compatibility",
-"ipa": "/kəmˌpætəˈbɪləti/",
-"meaning": "tính tương thích",
-"examples": [
-"Check software compatibility before installing.",
-"This app maintains cross-platform compatibility."
-]
-},
-{
-"word": "sync",
-"ipa": "/sɪŋk/",
-"meaning": "đồng bộ hóa",
-"examples": [
-"Sync your calendar across all mobile devices.",
-"Data syncs automatically when online."
-]
-},
-{
-"word": "latency",
-"ipa": "/ˈleɪtənsi/",
-"meaning": "độ trễ mạng",
-"examples": [
-"Low latency is essential for online multiplayer games.",
-"High latency causes video lagging during streams."
-]
-},
-{
-"word": "lag",
-"ipa": "/læɡ/",
-"meaning": "sự giật lag, trễ",
-"examples": [
-"Close background apps to reduce game lag.",
-"The video stream experienced noticeable lag."
-]
-},
-{
-"word": "ping",
-"ipa": "/pɪŋ/",
-"meaning": "tốc độ phản hồi mạng (ping)",
-"examples": [
-"A lower ping value ensures smoother gameplay.",
-"My ping dropped after switching to fiber optic."
-]
-},
-{
-"word": "server",
-"ipa": "/ˈsɜːvər/",
-"meaning": "máy chủ",
-"examples": [
-"The game server undergoes weekly maintenance.",
-"Data is hosted on cloud servers."
-]
-},
-{
-"word": "domain",
-"ipa": "/ˈdəʊmeɪn/",
-"meaning": "tên miền website",
-"examples": [
-"Register a custom domain name for your business.",
-"The domain renewal is due next month."
-]
-},
-{
-"word": "hosting",
-"ipa": "/ˈhəʊstɪŋ/",
-"meaning": "dịch vụ lưu trữ web (hosting)",
-"examples": [
-"Choose a reliable web hosting provider.",
-"Cloud hosting guarantees high website uptime."
-]
-},
-{
-"word": "tech-savvy",
-"ipa": "/tek ˈsævi/",
-"meaning": "am hiểu công nghệ",
-"examples": [
-"Younger generations are generally tech-savvy.",
-"She is tech-savvy and fixes office IT issues."
-]
-},
-{
-"word": "obsolete",
-"ipa": "/ˈɒbsəliːt/",
-"meaning": "lỗi thời, lạc hậu",
-"examples": [
-"Floppy disks are completely obsolete today.",
-"Rapid advances make old electronics obsolete fast."
-]
-},
-{
-"word": "cutting-edge",
-"ipa": "/ˌkʌtɪŋ ˈedʒ/",
-"meaning": "tiên tiến, mới nhất",
-"examples": [
-"The lab utilizes cutting-edge medical technology.",
-"They research cutting-edge AI developments."
-]
-},
-{
-"word": "state-of-the-art",
-"ipa": "/ˌsteɪt əv ði ˈɑːt/",
-"meaning": "hiện đại nhất",
-"examples": [
-"The facility is equipped with state-of-the-art tech.",
-"This studio uses state-of-the-art recording gear."
-]
-},
-{
-"word": "user-friendly",
-"ipa": "/ˌjuːzə ˈfrendli/",
-"meaning": "dễ sử dụng",
-"examples": [
-"The app interface is intuitive and user-friendly.",
-"Designing user-friendly products increases adoption."
-]
-},
-{
-"word": "portable",
-"ipa": "/ˈpɔːtəbl/",
-"meaning": "máy/thiết bị có thể mang theo",
-"examples": [
-"A portable power bank keeps phones charged outdoors.",
-"Laptops are convenient portable computers."
-]
-},
-{
-"word": "wireless",
-"ipa": "/ˈwaɪələs/",
-"meaning": "không dây",
-"examples": [
-"Wireless charging pads simplify battery top-ups.",
-"I upgraded to a wireless keyboard."
-]
-},
-{
-"word": "rechargeable",
-"ipa": "/ˌriːˈtʃɑːdʒəbl/",
-"meaning": "có thể sạc lại",
-"examples": [
-"Use rechargeable batteries to reduce electronic waste.",
-"The mouse features a built-in rechargeable battery."
-]
-},
-{
-"word": "high-tech",
-"ipa": "/ˌhaɪ ˈtek/",
-"meaning": "công nghệ cao",
-"examples": [
-"The city built a new high-tech innovation park.",
-"High-tech devices streamline office operations."
-]
-},
-{
-"word": "innovative",
-"ipa": "/ˈɪnəveɪtɪv/",
-"meaning": "có tính đổi mới, sáng tạo",
-"examples": [
-"Startups introduce innovative solutions to markets.",
-"Her team developed an innovative mobile feature."
-]
-},
-{
-"word": "innovation",
-"ipa": "/ˌɪnəˈveɪʃn/",
-"meaning": "sự đổi mới công nghệ",
-"examples": [
-"Technological innovation drives economic growth.",
-"The company encourages innovation among engineers."
-]
-}
+    {
+        "word": "technology",
+        "ipa": "/tekˈnɑːlədʒi/",
+        "meaning": "công nghệ",
+        "examples": [
+            "Modern technology makes communication much easier.",
+            "She works in the technology sector."
+        ]
+    },
+    {
+        "word": "computer",
+        "ipa": "/kəmˈpjuːtər/",
+        "meaning": "máy tính",
+        "examples": [
+            "I use my computer for work every day.",
+            "Turn off your computer before leaving the office."
+        ]
+    },
+    {
+        "word": "laptop",
+        "ipa": "/ˈlæptɑːp/",
+        "meaning": "máy tính xách tay",
+        "examples": [
+            "She bought a lightweight laptop for college.",
+            "My laptop battery lasts for eight hours."
+        ]
+    },
+    {
+        "word": "desktop",
+        "ipa": "/ˈdesktɑːp/",
+        "meaning": "máy tính để bàn",
+        "examples": [
+            "A desktop computer is ideal for heavy gaming.",
+            "He set up his new desktop on the table."
+        ]
+    },
+    {
+        "word": "smartphone",
+        "ipa": "/ˈsmɑːrtfoʊn/",
+        "meaning": "điện thoại thông minh",
+        "examples": [
+            "Smartphones have become an essential part of daily life.",
+            "She checked her smartphone for new messages."
+        ]
+    },
+    {
+        "word": "tablet",
+        "ipa": "/ˈtæblət/",
+        "meaning": "máy tính bảng",
+        "examples": [
+            "He reads digital books on his tablet.",
+            "The teacher uses a tablet to show diagrams."
+        ]
+    },
+    {
+        "word": "screen",
+        "ipa": "/skriːn/",
+        "meaning": "màn hình",
+        "examples": [
+            "Don't stare at the screen for too long.",
+            "The smartphone features a touch screen."
+        ]
+    },
+    {
+        "word": "monitor",
+        "ipa": "/ˈmɑːnɪtər/",
+        "meaning": "màn hình máy tính",
+        "examples": [
+            "He connected two monitors to his workstation.",
+            "Adjust the brightness of your monitor."
+        ]
+    },
+    {
+        "word": "keyboard",
+        "ipa": "/ˈkiːbɔːrd/",
+        "meaning": "bàn phím",
+        "examples": [
+            "I need a quiet keyboard for night typing.",
+            "Clean your keyboard regularly to remove dust."
+        ]
+    },
+    {
+        "word": "mouse",
+        "ipa": "/maʊs/",
+        "meaning": "con chuột máy tính",
+        "examples": [
+            "Wireless mice are very convenient to use.",
+            "Click the left button on your mouse."
+        ]
+    },
+    {
+        "word": "touchpad",
+        "ipa": "/ˈtʌtʃpæd/",
+        "meaning": "bàn di chuột",
+        "examples": [
+            "Swipe two fingers on the touchpad to scroll.",
+            "The laptop touchpad is very responsive."
+        ]
+    },
+    {
+        "word": "printer",
+        "ipa": "/ˈprɪntər/",
+        "meaning": "máy in",
+        "examples": [
+            "Connect the printer to the wireless network.",
+            "The printer is out of paper."
+        ]
+    },
+    {
+        "word": "scanner",
+        "ipa": "/ˈskænər/",
+        "meaning": "máy quét, máy scan",
+        "examples": [
+            "Use the scanner to digitize old documents.",
+            "Place the paper face down on the scanner."
+        ]
+    },
+    {
+        "word": "speaker",
+        "ipa": "/ˈspiːkər/",
+        "meaning": "loa",
+        "examples": [
+            "He bought Bluetooth speakers for the party.",
+            "Turn up the speaker volume slightly."
+        ]
+    },
+    {
+        "word": "headphones",
+        "ipa": "/ˈhedfoʊnz/",
+        "meaning": "tai nghe chụp tai",
+        "examples": [
+            "Noise-canceling headphones are great for travel.",
+            "Put on your headphones to listen to music."
+        ]
+    },
+    {
+        "word": "earbuds",
+        "ipa": "/ˈɪrbʌdz/",
+        "meaning": "tai nghe nhét tai",
+        "examples": [
+            "Wireless earbuds fit comfortably in your ears.",
+            "She lost one of her wireless earbuds."
+        ]
+    },
+    {
+        "word": "microphone",
+        "ipa": "/ˈmaɪkrəfoʊn/",
+        "meaning": "mic, micro",
+        "examples": [
+            "Mute your microphone when you are not speaking.",
+            "The streamer uses a high-quality microphone."
+        ]
+    },
+    {
+        "word": "webcam",
+        "ipa": "/ˈwebkæm/",
+        "meaning": "camera máy tính",
+        "examples": [
+            "Turn on your webcam during the online meeting.",
+            "The webcam records in high definition."
+        ]
+    },
+    {
+        "word": "charger",
+        "ipa": "/ˈtʃɑːrdʒər/",
+        "meaning": "cục sạc, dây sạc",
+        "examples": [
+            "Can I borrow your phone charger?",
+            "Always unplug the charger after use."
+        ]
+    },
+    {
+        "word": "battery",
+        "ipa": "/ˈbætəri/",
+        "meaning": "pin",
+        "examples": [
+            "My phone battery is running low.",
+            "Fast charging extends battery life quickly."
+        ]
+    },
+    {
+        "word": "cable",
+        "ipa": "/ˈkeɪbl/",
+        "meaning": "dây cáp",
+        "examples": [
+            "Use a USB cable to transfer files.",
+            "Keep your cables organized to avoid tangles."
+        ]
+    },
+    {
+        "word": "usb drive",
+        "ipa": "/ˌjuː es ˈbiː draɪv/",
+        "meaning": "ổ cứng USB, thẻ nhớ USB",
+        "examples": [
+            "Save your presentation on a USB drive.",
+            "Plug the USB drive into the port."
+        ]
+    },
+    {
+        "word": "hard drive",
+        "ipa": "/ˈhɑːrd draɪv/",
+        "meaning": "ổ cứng máy tính",
+        "examples": [
+            "Back up your files to an external hard drive.",
+            "The hard drive has one terabyte of storage."
+        ]
+    },
+    {
+        "word": "ssd",
+        "ipa": "/ˌes es ˈdiː/",
+        "meaning": "ổ cứng thể rắn (SSD)",
+        "examples": [
+            "An SSD makes your laptop boot much faster.",
+            "Replacing an old HDD with an SSD improves speed."
+        ]
+    },
+    {
+        "word": "memory",
+        "ipa": "/ˈmeməri/",
+        "meaning": "bộ nhớ",
+        "examples": [
+            "High RAM memory allows better multitasking.",
+            "This application takes up too much memory."
+        ]
+    },
+    {
+        "word": "processor",
+        "ipa": "/ˈprɑːsesər/",
+        "meaning": "bộ xử lý (CPU)",
+        "examples": [
+            "A fast processor improves overall computer speed.",
+            "Intel and AMD manufacture computer processors."
+        ]
+    },
+    {
+        "word": "hardware",
+        "ipa": "/ˈhɑːrdwer/",
+        "meaning": "phần cứng",
+        "examples": [
+            "Upgrading computer hardware boosts performance.",
+            "Hardware includes physical parts like monitors and keyboards."
+        ]
+    },
+    {
+        "word": "software",
+        "ipa": "/ˈsɔːftwer/",
+        "meaning": "phần mềm",
+        "examples": [
+            "Install the latest software update today.",
+            "Anti-virus software protects your machine."
+        ]
+    },
+    {
+        "word": "application",
+        "ipa": "/ˌæplɪˈkeɪʃn/",
+        "meaning": "ứng dụng",
+        "examples": [
+            "Download the official application from the store.",
+            "This web application works smoothly on mobile."
+        ]
+    },
+    {
+        "word": "app",
+        "ipa": "/æp/",
+        "meaning": "ứng dụng (viết tắt)",
+        "examples": [
+            "I use a fitness app to track my steps.",
+            "Update your apps to fix security bugs."
+        ]
+    },
+    {
+        "word": "operating system",
+        "ipa": "/ˈɑːpəreɪtɪŋ ˈsɪstəm/",
+        "meaning": "hệ điều hành",
+        "examples": [
+            "Windows and macOS are major operating systems.",
+            "Restart your device to apply operating system updates."
+        ]
+    },
+    {
+        "word": "program",
+        "ipa": "/ˈproʊɡræm/",
+        "meaning": "chương trình máy tính",
+        "examples": [
+            "Close background programs to free up resources.",
+            "He wrote a simple program to automate tasks."
+        ]
+    },
+    {
+        "word": "internet",
+        "ipa": "/ˈɪntərnet/",
+        "meaning": "mạng internet",
+        "examples": [
+            "The internet connects millions of devices globally.",
+            "I searched for the solution on the internet."
+        ]
+    },
+    {
+        "word": "wi-fi",
+        "ipa": "/ˈwaɪ faɪ/",
+        "meaning": "mạng không dây, Wi-Fi",
+        "examples": [
+            "Is there free Wi-Fi available here?",
+            "Connect your device to the home Wi-Fi network."
+        ]
+    },
+    {
+        "word": "network",
+        "ipa": "/ˈnetwɜːrk/",
+        "meaning": "mạng lưới, kết nối mạng",
+        "examples": [
+            "The office network is currently offline.",
+            "A secure network prevents unauthorized access."
+        ]
+    },
+    {
+        "word": "router",
+        "ipa": "/ˈraʊtər/",
+        "meaning": "bộ phát Wi-Fi, cục router",
+        "examples": [
+            "Restart the router if connection speeds drop.",
+            "Place the router in a central location."
+        ]
+    },
+    {
+        "word": "bandwidth",
+        "ipa": "/ˈbændwɪdtθ/",
+        "meaning": "băng thông",
+        "examples": [
+            "Streaming 4K video consumes high bandwidth.",
+            "We upgraded our plan for unlimited bandwidth."
+        ]
+    },
+    {
+        "word": "connection",
+        "ipa": "/kəˈnekʃn/",
+        "meaning": "sự kết nối",
+        "examples": [
+            "My internet connection is very stable today.",
+            "Check your network settings if connection fails."
+        ]
+    },
+    {
+        "word": "online",
+        "ipa": "/ˌɑːnˈlaɪn/",
+        "meaning": "trực tuyến",
+        "examples": [
+            "She prefers shopping online for convenience.",
+            "Are you online right now?"
+        ]
+    },
+    {
+        "word": "offline",
+        "ipa": "/ˌɑːfˈlaɪn/",
+        "meaning": "ngoại tuyến, không có mạng",
+        "examples": [
+            "You can read saved articles offline.",
+            "The server went offline for maintenance."
+        ]
+    },
+    {
+        "word": "website",
+        "ipa": "/ˈwebsaɪt/",
+        "meaning": "trang web",
+        "examples": [
+            "Visit our official website for more info.",
+            "The company redesigned its corporate website."
+        ]
+    },
+    {
+        "word": "webpage",
+        "ipa": "/ˈwebpeɪdʒ/",
+        "meaning": "trang mạng (thuộc website)",
+        "examples": [
+            "Bookmark this webpage for quick reference.",
+            "The webpage loaded in less than a second."
+        ]
+    },
+    {
+        "word": "browser",
+        "ipa": "/ˈbraʊzər/",
+        "meaning": "trình duyệt web",
+        "examples": [
+            "Chrome and Firefox are popular web browsers.",
+            "Clear your browser cache regularly."
+        ]
+    },
+    {
+        "word": "search engine",
+        "ipa": "/ˈsɜːrtʃ ˈendʒɪn/",
+        "meaning": "công cụ tìm kiếm",
+        "examples": [
+            "Google is the most widely used search engine.",
+            "Type your keywords into the search engine."
+        ]
+    },
+    {
+        "word": "url",
+        "ipa": "/ˌjuː ɑːr ˈel/",
+        "meaning": "địa chỉ trang web (URL)",
+        "examples": [
+            "Paste the URL into your browser address bar.",
+            "Double-check the URL to avoid phishing sites."
+        ]
+    },
+    {
+        "word": "link",
+        "ipa": "/lɪŋk/",
+        "meaning": "đường dẫn, liên kết",
+        "examples": [
+            "Click the link to access the survey.",
+            "I emailed you the direct link."
+        ]
+    },
+    {
+        "word": "download",
+        "ipa": "/ˌdaʊnˈloʊd/",
+        "meaning": "tải về",
+        "examples": [
+            "You can download the file for free.",
+            "The download finished in three minutes."
+        ]
+    },
+    {
+        "word": "upload",
+        "ipa": "/ˌʌpˈloʊd/",
+        "meaning": "tải lên",
+        "examples": [
+            "Upload your photo to complete your profile.",
+            "Fast upload speeds are needed for video calls."
+        ]
+    },
+    {
+        "word": "stream",
+        "ipa": "/striːm/",
+        "meaning": "phát trực tuyến, xem trực tuyến",
+        "examples": [
+            "We stream movies on weekend evenings.",
+            "Gamers stream their matches live online."
+        ]
+    },
+    {
+        "word": "account",
+        "ipa": "/əˈkaʊnt/",
+        "meaning": "tài khoản",
+        "examples": [
+            "Create an account to start using the service.",
+            "Log out of your account on public computers."
+        ]
+    },
+    {
+        "word": "username",
+        "ipa": "/ˈjuːzərneɪm/",
+        "meaning": "tên người dùng, tên đăng nhập",
+        "examples": [
+            "Enter your registered username and password.",
+            "That username is already taken by someone else."
+        ]
+    },
+    {
+        "word": "password",
+        "ipa": "/ˈpæswɜːrd/",
+        "meaning": "mật khẩu",
+        "examples": [
+            "Use a strong password with numbers and symbols.",
+            "Never share your password with anyone."
+        ]
+    },
+    {
+        "word": "log in",
+        "ipa": "/lɔːɡ ɪn/",
+        "meaning": "đăng nhập",
+        "examples": [
+            "Log in to access your private Dashboard.",
+            "You need to log in first."
+        ]
+    },
+    {
+        "word": "log out",
+        "ipa": "/lɔːɡ aʊt/",
+        "meaning": "đăng xuất",
+        "examples": [
+            "Always log out when using a shared terminal.",
+            "She logged out after finishing her work."
+        ]
+    },
+    {
+        "word": "sign up",
+        "ipa": "/saɪn ʌp/",
+        "meaning": "đăng ký",
+        "examples": [
+            "Sign up for our newsletter to get updates.",
+            "It takes only one minute to sign up."
+        ]
+    },
+    {
+        "word": "profile",
+        "ipa": "/ˈproʊfaɪl/",
+        "meaning": "hồ sơ cá nhân",
+        "examples": [
+            "Update your profile picture regularly.",
+            "Your profile contains contact details."
+        ]
+    },
+    {
+        "word": "privacy",
+        "ipa": "/ˈpraɪvəsi/",
+        "meaning": "quyền riêng tư",
+        "examples": [
+            "Adjust your privacy settings on social media.",
+            "Protecting user privacy is essential."
+        ]
+    },
+    {
+        "word": "security",
+        "ipa": "/səˈkjʊrəti/",
+        "meaning": "sự bảo mật",
+        "examples": [
+            "Enable two-factor authentication for extra security.",
+            "Cyber security is a growing concern."
+        ]
+    },
+    {
+        "word": "data",
+        "ipa": "/ˈdeɪtə/",
+        "meaning": "dữ liệu",
+        "examples": [
+            "The app encrypts all personal data.",
+            "Save your data before turning off the system."
+        ]
+    },
+    {
+        "word": "database",
+        "ipa": "/ˈdeɪtəbeɪs/",
+        "meaning": "cơ sở dữ liệu",
+        "examples": [
+            "Customer details are stored in a secure database.",
+            "Query the database to retrieve sales reports."
+        ]
+    },
+    {
+        "word": "file",
+        "ipa": "/faɪl/",
+        "meaning": "tệp, file",
+        "examples": [
+            "Attach the PDF file to your email.",
+            "Organize your files into folders."
+        ]
+    },
+    {
+        "word": "folder",
+        "ipa": "/ˈfoʊldər/",
+        "meaning": "thư mục",
+        "examples": [
+            "Create a new folder on your desktop.",
+            "Move old documents into the archive folder."
+        ]
+    },
+    {
+        "word": "cloud",
+        "ipa": "/klaʊd/",
+        "meaning": "lưu trữ đám mây",
+        "examples": [
+            "Photos automatically sync to the cloud.",
+            "Cloud storage allows access from anywhere."
+        ]
+    },
+    {
+        "word": "backup",
+        "ipa": "/ˈbækʌp/",
+        "meaning": "sao lưu",
+        "examples": [
+            "Make a weekly backup of important files.",
+            "Cloud backups keep your data safe."
+        ]
+    },
+    {
+        "word": "restore",
+        "ipa": "/rɪˈstɔːr/",
+        "meaning": "phục hồi",
+        "examples": [
+            "Restore your files from the recent backup.",
+            "The system restored factory default settings."
+        ]
+    },
+    {
+        "word": "delete",
+        "ipa": "/dɪˈliːt/",
+        "meaning": "xóa",
+        "examples": [
+            "Delete unwanted emails to save space.",
+            "Be careful not to delete important files."
+        ]
+    },
+    {
+        "word": "save",
+        "ipa": "/seɪv/",
+        "meaning": "lưu lại",
+        "examples": [
+            "Press Ctrl+S to save your work frequently.",
+            "Did you save the changes to the document?"
+        ]
+    },
+    {
+        "word": "edit",
+        "ipa": "/ˈedɪt/",
+        "meaning": "chỉnh sửa",
+        "examples": [
+            "Edit the text before sending the final draft.",
+            "Use photo software to edit image colors."
+        ]
+    },
+    {
+        "word": "copy",
+        "ipa": "/ˈkɑːpi/",
+        "meaning": "sao chép",
+        "examples": [
+            "Copy the text and paste it here.",
+            "Make a copy of the contract for your records."
+        ]
+    },
+    {
+        "word": "paste",
+        "ipa": "/peɪst/",
+        "meaning": "dán",
+        "examples": [
+            "Paste the copied URL into the browser.",
+            "Select text, copy, and paste it below."
+        ]
+    },
+    {
+        "word": "cut",
+        "ipa": "/kʌt/",
+        "meaning": "cắt",
+        "examples": [
+            "Cut the paragraph and move it to chapter two.",
+            "Use the cut shortcut to relocate text."
+        ]
+    },
+    {
+        "word": "undo",
+        "ipa": "/ʌnˈduː/",
+        "meaning": "hoàn tác, quay lại bước trước",
+        "examples": [
+            "Press Ctrl+Z to undo your last action.",
+            "You can undo mistake edits easily."
+        ]
+    },
+    {
+        "word": "redo",
+        "ipa": "/ˌriːˈduː/",
+        "meaning": "làm lại bước vừa hoàn tác",
+        "examples": [
+            "Click redo if you undid a change by mistake.",
+            "Redo brings back the reverted action."
+        ]
+    },
+    {
+        "word": "click",
+        "ipa": "/klɪk/",
+        "meaning": "nhấp chuột",
+        "examples": [
+            "Click the icon to open the application.",
+            "Double-click on the folder to view contents."
+        ]
+    },
+    {
+        "word": "scroll",
+        "ipa": "/skroʊl/",
+        "meaning": "cuộn (màn hình)",
+        "examples": [
+            "Scroll down to read the full article.",
+            "Use the mouse wheel to scroll smoothly."
+        ]
+    },
+    {
+        "word": "swipe",
+        "ipa": "/swaɪp/",
+        "meaning": "vuốt (màn hình cảm ứng)",
+        "examples": [
+            "Swipe left to see the next photo.",
+            "Swipe down to refresh the page."
+        ]
+    },
+    {
+        "word": "drag",
+        "ipa": "/dræɡ/",
+        "meaning": "kéo (đối tượng)",
+        "examples": [
+            "Drag the file into the recycle bin.",
+            "Drag and drop icons to rearrange your desktop."
+        ]
+    },
+    {
+        "word": "tap",
+        "ipa": "/tæp/",
+        "meaning": "chạm nhẹ (màn hình)",
+        "examples": [
+            "Tap the screen to wake up the tablet.",
+            "Tap the button to confirm your payment."
+        ]
+    },
+    {
+        "word": "search",
+        "ipa": "/sɜːrtʃ/",
+        "meaning": "tìm kiếm",
+        "examples": [
+            "Search for relevant articles online.",
+            "Enter your query in the search bar."
+        ]
+    },
+    {
+        "word": "install",
+        "ipa": "/ɪnˈstɔːl/",
+        "meaning": "cài đặt",
+        "examples": [
+            "Install the software by following on-screen prompts.",
+            "It takes two minutes to install the update."
+        ]
+    },
+    {
+        "word": "uninstall",
+        "ipa": "/ˌʌnɪnˈstɔːl/",
+        "meaning": "gỡ cài đặt",
+        "examples": [
+            "Uninstall unused apps to clear space.",
+            "Go to settings to uninstall the driver."
+        ]
+    },
+    {
+        "word": "update",
+        "ipa": "/ˌʌpˈdeɪt/",
+        "meaning": "cập nhật",
+        "examples": [
+            "Update your browser for better performance.",
+            "The latest update includes security patches."
+        ]
+    },
+    {
+        "word": "upgrade",
+        "ipa": "/ˌʌpˈɡreɪd/",
+        "meaning": "nâng cấp",
+        "examples": [
+            "Upgrade your RAM to run heavy applications.",
+            "We upgraded our internet subscription plan."
+        ]
+    },
+    {
+        "word": "restart",
+        "ipa": "/ˌriːˈstɑːrt/",
+        "meaning": "khởi động lại",
+        "examples": [
+            "Restart your computer after installing updates.",
+            "A simple restart often fixes temporary glitches."
+        ]
+    },
+    {
+        "word": "reboot",
+        "ipa": "/ˌriːˈbuːt/",
+        "meaning": "khởi động lại hệ thống",
+        "examples": [
+            "Reboot the server to apply network settings.",
+            "The router needs a reboot."
+        ]
+    },
+    {
+        "word": "bug",
+        "ipa": "/bʌɡ/",
+        "meaning": "lỗi phần mềm",
+        "examples": [
+            "Developers fixed the bug in the recent patch.",
+            "A minor software bug caused the crash."
+        ]
+    },
+    {
+        "word": "glitch",
+        "ipa": "/ɡlɪtʃ/",
+        "meaning": "sự cố nhỏ, trặc kỹ thuật",
+        "examples": [
+            "A temporary display glitch made the screen flicker.",
+            "The stream paused briefly due to a technical glitch."
+        ]
+    },
+    {
+        "word": "crash",
+        "ipa": "/kræʃ/",
+        "meaning": "treo máy, sập ứng dụng",
+        "examples": [
+            "The application crashed when I tried saving.",
+            "System crashes can result in unsaved data loss."
+        ]
+    },
+    {
+        "word": "freeze",
+        "ipa": "/friːz/",
+        "meaning": "đơ màn hình",
+        "examples": [
+            "If the screen freezes, press Ctrl+Alt+Delete.",
+            "My laptop freezes when opening too many tabs."
+        ]
+    },
+    {
+        "word": "virus",
+        "ipa": "/ˈvaɪrəs/",
+        "meaning": "vi-rút máy tính",
+        "examples": [
+            "Run a scan to detect computer viruses.",
+            "Never click suspicious attachments to avoid viruses."
+        ]
+    },
+    {
+        "word": "malware",
+        "ipa": "/ˈmælwer/",
+        "meaning": "mã độc",
+        "examples": [
+            "Antivirus tools protect your system against malware.",
+            "Malware can compromise sensitive financial information."
+        ]
+    },
+    {
+        "word": "phishing",
+        "ipa": "/ˈfɪʃɪŋ/",
+        "meaning": "lừa đảo qua mạng",
+        "examples": [
+            "Beware of phishing emails asking for credit details.",
+            "Phishing scams disguise as official bank notices."
+        ]
+    },
+    {
+        "word": "hacker",
+        "ipa": "/ˈhækər/",
+        "meaning": "tin tặc",
+        "examples": [
+            "Hackers attempted to breach the corporate database.",
+            "Ethical hackers help companies strengthen security."
+        ]
+    },
+    {
+        "word": "hack",
+        "ipa": "/hæk/",
+        "meaning": "thâm nhập trái phép, hack",
+        "examples": [
+            "His social media account was hacked yesterday.",
+            "Strong authentication makes systems hard to hack."
+        ]
+    },
+    {
+        "word": "firewall",
+        "ipa": "/ˈfaɪərwɔːl/",
+        "meaning": "tường lửa",
+        "examples": [
+            "The firewall blocks unauthorized network traffic.",
+            "Keep your firewall enabled at all times."
+        ]
+    },
+    {
+        "word": "encryption",
+        "ipa": "/ɪnˈkrɪpʃn/",
+        "meaning": "sự mã hóa",
+        "examples": [
+            "Data encryption keeps online transactions safe.",
+            "End-to-end encryption protects messaging privacy."
+        ]
+    },
+    {
+        "word": "artificial intelligence",
+        "ipa": "/ˌɑːrtɪˈfɪʃl ɪnˈtelɪdʒəns/",
+        "meaning": "trí tuệ nhân tạo",
+        "examples": [
+            "Artificial intelligence powers modern search tools.",
+            "Healthcare uses artificial intelligence for diagnosis."
+        ]
+    },
+    {
+        "word": "ai",
+        "ipa": "/ˌeɪ ˈaɪ/",
+        "meaning": "trí tuệ nhân tạo (viết tắt)",
+        "examples": [
+            "AI tools generate natural language responses.",
+            "AI is transforming tech industries rapidly."
+        ]
+    },
+    {
+        "word": "machine learning",
+        "ipa": "/məˈʃiːn ˈlɜːrnɪŋ/",
+        "meaning": "học máy",
+        "examples": [
+            "Machine learning models improve with more data.",
+            "Recommendation systems rely on machine learning."
+        ]
+    },
+    {
+        "word": "algorithm",
+        "ipa": "/ˈælɡərɪðəm/",
+        "meaning": "thuật toán",
+        "examples": [
+            "Social media feeds use algorithms to rank content.",
+            "The algorithm processes search queries fast."
+        ]
+    },
+    {
+        "word": "automation",
+        "ipa": "/ˌɔːtəˈmeɪʃn/",
+        "meaning": "sự tự động hóa",
+        "examples": [
+            "Workplace automation saves time on repetitive tasks.",
+            "Robotic automation increases factory efficiency."
+        ]
+    },
+    {
+        "word": "robot",
+        "ipa": "/ˈroʊbɑːt/",
+        "meaning": "rô-bốt",
+        "examples": [
+            "Industrial robots assemble car parts accurately.",
+            "Vacuum robots clean living room floors automatically."
+        ]
+    },
+    {
+        "word": "robotics",
+        "ipa": "/roʊˈbɑːtɪks/",
+        "meaning": "ngành khoa học rô-bốt",
+        "examples": [
+            "She studies robotics and automated systems.",
+            "Robotics plays a huge role in space exploration."
+        ]
+    },
+    {
+        "word": "virtual reality",
+        "ipa": "/ˈvɜːrtʃuəl riˈæləti/",
+        "meaning": "thực tế ảo (VR)",
+        "examples": [
+            "Virtual reality headsets create immersive gaming.",
+            "Medical students train using virtual reality simulations."
+        ]
+    },
+    {
+        "word": "augmented reality",
+        "ipa": "/ɔːɡˈmentɪd riˈæləti/",
+        "meaning": "thực tế tăng cường (AR)",
+        "examples": [
+            "Augmented reality overlays digital graphics on real screens.",
+            "AR shopping apps let you preview furniture at home."
+        ]
+    },
+    {
+        "word": "digital",
+        "ipa": "/ˈdɪdʒɪtl/",
+        "meaning": "kỹ thuật số",
+        "examples": [
+            "Digital cameras store images electronically.",
+            "We live in a fast-paced digital era."
+        ]
+    },
+    {
+        "word": "cyber",
+        "ipa": "/ˈsaɪbər/",
+        "meaning": "thuộc về mạng/không gian mạng",
+        "examples": [
+            "Companies invest heavily in cyber security.",
+            "Cyber threats evolve constantly."
+        ]
+    },
+    {
+        "word": "cyberspace",
+        "ipa": "/ˈsaɪbərspeɪs/",
+        "meaning": "không gian mạng",
+        "examples": [
+            "Information circulates rapidly in cyberspace.",
+            "Laws exist to maintain order in cyberspace."
+        ]
+    },
+    {
+        "word": "device",
+        "ipa": "/dɪˈvaɪs/",
+        "meaning": "thiết bị",
+        "examples": [
+            "Disconnect all electronics before storm season.",
+            "Smart home devices automate lighting."
+        ]
+    },
+    {
+        "word": "gadget",
+        "ipa": "/ˈɡædʒɪt/",
+        "meaning": "dụng cụ/thiết bị điện tử nhỏ",
+        "examples": [
+            "He loves buying the latest kitchen gadgets.",
+            "Smartwatches are useful fitness gadgets."
+        ]
+    },
+    {
+        "word": "smart home",
+        "ipa": "/smɑːrt hoʊm/",
+        "meaning": "nhà thông minh",
+        "examples": [
+            "Smart home tech controls thermostats via phone.",
+            "Voice assistants help manage smart home devices."
+        ]
+    },
+    {
+        "word": "smartwatch",
+        "ipa": "/ˈsmɑːrtwɑːtʃ/",
+        "meaning": "đồng hồ thông minh",
+        "examples": [
+            "Her smartwatch tracks heart rate and daily steps.",
+            "You can read text notifications on your smartwatch."
+        ]
+    },
+    {
+        "word": "bluetooth",
+        "ipa": "/ˈbluːtuːθ/",
+        "meaning": "kết nối Bluetooth",
+        "examples": [
+            "Pair your wireless headphones via Bluetooth.",
+            "Turn on Bluetooth to transfer files locally."
+        ]
+    },
+    {
+        "word": "notification",
+        "ipa": "/ˌnoʊtɪfɪˈkeɪʃn/",
+        "meaning": "thông báo",
+        "examples": [
+            "I turned off push notifications during work hours.",
+            "Check your phone for unread notifications."
+        ]
+    },
+    {
+        "word": "message",
+        "ipa": "/ˈmesɪdʒ/",
+        "meaning": "tin nhắn",
+        "examples": [
+            "Send me a message when you arrive.",
+            "He replied to my text message instantly."
+        ]
+    },
+    {
+        "word": "text",
+        "ipa": "/tekst/",
+        "meaning": "nhắn tin",
+        "examples": [
+            "Text me the address so I can navigate.",
+            "I'll text you as soon as the meeting ends."
+        ]
+    },
+    {
+        "word": "email",
+        "ipa": "/ˈiːmeɪl/",
+        "meaning": "thư điện tử, email",
+        "examples": [
+            "Check your inbox for the confirmation email.",
+            "She sent an email to customer support."
+        ]
+    },
+    {
+        "word": "inbox",
+        "ipa": "/ˈɪnbɑːks/",
+        "meaning": "hộp thư đến",
+        "examples": [
+            "My email inbox is full of unread messages.",
+            "Check your inbox for activation details."
+        ]
+    },
+    {
+        "word": "spam",
+        "ipa": "/spæm/",
+        "meaning": "thư rác",
+        "examples": [
+            "Check your spam folder if email hasn't arrived.",
+            "Filters block promotional spam automatically."
+        ]
+    },
+    {
+        "word": "social media",
+        "ipa": "/ˈsoʊʃl ˈmiːdiə/",
+        "meaning": "mạng xã hội",
+        "examples": [
+            "She shares travel photos on social media.",
+            "Social media connects people across continents."
+        ]
+    },
+    {
+        "word": "feed",
+        "ipa": "/fiːd/",
+        "meaning": "bảng tin (mạng xã hội)",
+        "examples": [
+            "Scroll down your news feed for updates.",
+            "Algorithms organize posts on your main feed."
+        ]
+    },
+    {
+        "word": "post",
+        "ipa": "/poʊst/",
+        "meaning": "bài đăng / đăng bài",
+        "examples": [
+            "He published a new post on his tech blog.",
+            "Think carefully before you post online."
+        ]
+    },
+    {
+        "word": "comment",
+        "ipa": "/ˈkɑːment/",
+        "meaning": "bình luận",
+        "examples": [
+            "Leave a comment below the video.",
+            "She replied to every user comment."
+        ]
+    },
+    {
+        "word": "share",
+        "ipa": "/ʃer/",
+        "meaning": "chia sẻ",
+        "examples": [
+            "Share this article with your colleagues.",
+            "Click the button to share the post."
+        ]
+    },
+    {
+        "word": "like",
+        "ipa": "/laɪk/",
+        "meaning": "thích (lượt thích)",
+        "examples": [
+            "Her photo received hundreds of likes.",
+            "Hit the like button if you enjoyed the video."
+        ]
+    },
+    {
+        "word": "follow",
+        "ipa": "/ˈfɑːloʊ/",
+        "meaning": "theo dõi",
+        "examples": [
+            "Follow our page for daily tech tips.",
+            "Millions of users follow the account."
+        ]
+    },
+    {
+        "word": "follower",
+        "ipa": "/ˈfɑːloʊər/",
+        "meaning": "người theo dõi",
+        "examples": [
+            "The channel gained 10,000 followers this month.",
+            "Influencers engage regularly with their followers."
+        ]
+    },
+    {
+        "word": "subscriber",
+        "ipa": "/səbˈskraɪbər/",
+        "meaning": "người đăng ký kênh",
+        "examples": [
+            "Subscribers receive exclusive content weekly.",
+            "The YouTube channel hit one million subscribers."
+        ]
+    },
+    {
+        "word": "subscribe",
+        "ipa": "/səbˈskraɪb/",
+        "meaning": "đăng ký kênh/dịch vụ",
+        "examples": [
+            "Subscribe to our podcast on Spotify.",
+            "Click subscribe to get notified of new uploads."
+        ]
+    },
+    {
+        "word": "channel",
+        "ipa": "/ˈtʃænl/",
+        "meaning": "kênh truyền thông",
+        "examples": [
+            "He launched an educational tech channel.",
+            "Switch to the news channel for live updates."
+        ]
+    },
+    {
+        "word": "video call",
+        "ipa": "/ˈvɪdioʊ kɔːl/",
+        "meaning": "cuộc gọi video",
+        "examples": [
+            "We had a family video call on Sunday.",
+            "The team joined a video call to discuss plans."
+        ]
+    },
+    {
+        "word": "e-commerce",
+        "ipa": "/ˈiː kɑːmɜːrs/",
+        "meaning": "thương mại điện tử",
+        "examples": [
+            "E-commerce sales spike during holiday seasons.",
+            "She manages an online e-commerce storefront."
+        ]
+    },
+    {
+        "word": "digital payment",
+        "ipa": "/ˈdɪdʒɪtl ˈpeɪmənt/",
+        "meaning": "thanh toán kỹ thuật số",
+        "examples": [
+            "Digital payments are fast and secure.",
+            "Scan the QR code to complete digital payment."
+        ]
+    },
+    {
+        "word": "qr code",
+        "ipa": "/ˌkjuː ˈɑːr koʊd/",
+        "meaning": "mã QR",
+        "examples": [
+            "Scan the QR code to view the menu.",
+            "Each ticket displays a unique QR code."
+        ]
+    },
+    {
+        "word": "developer",
+        "ipa": "/dɪˈveləpər/",
+        "meaning": "lập trình viên, người phát triển",
+        "examples": [
+            "He works as a senior software developer.",
+            "Developers fixed bugs in the latest patch."
+        ]
+    },
+    {
+        "word": "programmer",
+        "ipa": "/ˈproʊɡræmər/",
+        "meaning": "lập trình viên",
+        "examples": [
+            "The programmer wrote clean, efficient code.",
+            "She trained as a python programmer."
+        ]
+    },
+    {
+        "word": "coder",
+        "ipa": "/ˈkoʊdər/",
+        "meaning": "người viết mã, coder",
+        "examples": [
+            "Coders build websites and applications.",
+            "He joined a coding bootcamp to become a coder."
+        ]
+    },
+    {
+        "word": "code",
+        "ipa": "/koʊd/",
+        "meaning": "mã lập trình / viết mã",
+        "examples": [
+            "Review the source code for logical errors.",
+            "She learned how to code in HTML and CSS."
+        ]
+    },
+    {
+        "word": "programming language",
+        "ipa": "/ˈproʊɡræmɪŋ ˈlæŋɡwɪdʒ/",
+        "meaning": "ngôn ngữ lập trình",
+        "examples": [
+            "Python is a popular programming language.",
+            "Which programming language should beginners learn first?"
+        ]
+    },
+    {
+        "word": "syntax",
+        "ipa": "/ˈsɪntæks/",
+        "meaning": "cú pháp lập trình",
+        "examples": [
+            "Check your code syntax for missing brackets.",
+            "Correct syntax is necessary for execution."
+        ]
+    },
+    {
+        "word": "debug",
+        "ipa": "/ˌdiːˈbʌɡ/",
+        "meaning": "sửa lỗi lập trình",
+        "examples": [
+            "Developers debug code to resolve crashes.",
+            "Use debugging tools to inspect variables."
+        ]
+    },
+    {
+        "word": "interface",
+        "ipa": "/ˈɪntərfeɪs/",
+        "meaning": "giao diện",
+        "examples": [
+            "The user interface is simple and clean.",
+            "Good interface design improves user experience."
+        ]
+    },
+    {
+        "word": "ui",
+        "ipa": "/ˌjuː ˈaɪ/",
+        "meaning": "giao diện người dùng (UI)",
+        "examples": [
+            "UI designers focus on visual layouts.",
+            "The app features an intuitive UI."
+        ]
+    },
+    {
+        "word": "ux",
+        "ipa": "/ˌjuː ˈeks/",
+        "meaning": "trải nghiệm người dùng (UX)",
+        "examples": [
+            "Good UX makes navigation smooth and effortless.",
+            "UX research gathers feedback from real testers."
+        ]
+    },
+    {
+        "word": "compatibility",
+        "ipa": "/kəmˌpætəˈbɪləti/",
+        "meaning": "tính tương thích",
+        "examples": [
+            "Check software compatibility before installing.",
+            "This app maintains cross-platform compatibility."
+        ]
+    },
+    {
+        "word": "sync",
+        "ipa": "/sɪŋk/",
+        "meaning": "đồng bộ hóa",
+        "examples": [
+            "Sync your calendar across all mobile devices.",
+            "Data syncs automatically when online."
+        ]
+    },
+    {
+        "word": "latency",
+        "ipa": "/ˈleɪtənsi/",
+        "meaning": "độ trễ mạng",
+        "examples": [
+            "Low latency is essential for online multiplayer games.",
+            "High latency causes video lagging during streams."
+        ]
+    },
+    {
+        "word": "lag",
+        "ipa": "/læɡ/",
+        "meaning": "sự giật lag, trễ",
+        "examples": [
+            "Close background apps to reduce game lag.",
+            "The video stream experienced noticeable lag."
+        ]
+    },
+    {
+        "word": "ping",
+        "ipa": "/pɪŋ/",
+        "meaning": "tốc độ phản hồi mạng (ping)",
+        "examples": [
+            "A lower ping value ensures smoother gameplay.",
+            "My ping dropped after switching to fiber optic."
+        ]
+    },
+    {
+        "word": "server",
+        "ipa": "/ˈsɜːrvər/",
+        "meaning": "máy chủ",
+        "examples": [
+            "The game server undergoes weekly maintenance.",
+            "Data is hosted on cloud servers."
+        ]
+    },
+    {
+        "word": "domain",
+        "ipa": "/doʊˈmeɪn/",
+        "meaning": "tên miền website",
+        "examples": [
+            "Register a custom domain name for your business.",
+            "The domain renewal is due next month."
+        ]
+    },
+    {
+        "word": "hosting",
+        "ipa": "/ˈhoʊstɪŋ/",
+        "meaning": "dịch vụ lưu trữ web (hosting)",
+        "examples": [
+            "Choose a reliable web hosting provider.",
+            "Cloud hosting guarantees high website uptime."
+        ]
+    },
+    {
+        "word": "tech-savvy",
+        "ipa": "/tek ˈsævi/",
+        "meaning": "am hiểu công nghệ",
+        "examples": [
+            "Younger generations are generally tech-savvy.",
+            "She is tech-savvy and fixes office IT issues."
+        ]
+    },
+    {
+        "word": "obsolete",
+        "ipa": "/ˌɑːbsəˈliːt/",
+        "meaning": "lỗi thời, lạc hậu",
+        "examples": [
+            "Floppy disks are completely obsolete today.",
+            "Rapid advances make old electronics obsolete fast."
+        ]
+    },
+    {
+        "word": "cutting-edge",
+        "ipa": "/ˌkʌtɪŋ ˈedʒ/",
+        "meaning": "tiên tiến, mới nhất",
+        "examples": [
+            "The lab utilizes cutting-edge medical technology.",
+            "They research cutting-edge AI developments."
+        ]
+    },
+    {
+        "word": "state-of-the-art",
+        "ipa": "/ˌsteɪt əv ðə ˈɑːrt/",
+        "meaning": "hiện đại nhất",
+        "examples": [
+            "The facility is equipped with state-of-the-art tech.",
+            "This studio uses state-of-the-art recording gear."
+        ]
+    },
+    {
+        "word": "user-friendly",
+        "ipa": "/ˌjuːzər ˈfrendli/",
+        "meaning": "dễ sử dụng",
+        "examples": [
+            "The app interface is intuitive and user-friendly.",
+            "Designing user-friendly products increases adoption."
+        ]
+    },
+    {
+        "word": "portable",
+        "ipa": "/ˈpɔːrtəbl/",
+        "meaning": "máy/thiết bị có thể mang theo",
+        "examples": [
+            "A portable power bank keeps phones charged outdoors.",
+            "Laptops are convenient portable computers."
+        ]
+    },
+    {
+        "word": "wireless",
+        "ipa": "/ˈwaɪərləs/",
+        "meaning": "không dây",
+        "examples": [
+            "Wireless charging pads simplify battery top-ups.",
+            "I upgraded to a wireless keyboard."
+        ]
+    },
+    {
+        "word": "rechargeable",
+        "ipa": "/ˌriːˈtʃɑːrdʒəbl/",
+        "meaning": "có thể sạc lại",
+        "examples": [
+            "Use rechargeable batteries to reduce electronic waste.",
+            "The mouse features a built-in rechargeable battery."
+        ]
+    },
+    {
+        "word": "high-tech",
+        "ipa": "/ˌhaɪ ˈtek/",
+        "meaning": "công nghệ cao",
+        "examples": [
+            "The city built a new high-tech innovation park.",
+            "High-tech devices streamline office operations."
+        ]
+    },
+    {
+        "word": "innovative",
+        "ipa": "/ˈɪnəveɪtɪv/",
+        "meaning": "có tính đổi mới, sáng tạo",
+        "examples": [
+            "Startups introduce innovative solutions to markets.",
+            "Her team developed an innovative mobile feature."
+        ]
+    },
+    {
+        "word": "innovation",
+        "ipa": "/ˌɪnəˈveɪʃn/",
+        "meaning": "sự đổi mới công nghệ",
+        "examples": [
+            "Technological innovation drives economic growth.",
+            "The company encourages innovation among engineers."
+        ]
+    }
 ]

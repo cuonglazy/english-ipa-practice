@@ -19,7 +19,7 @@
     },
     {
         "word": "journey",
-        "ipa": "/ˈdʒɜːni/",
+        "ipa": "/ˈdʒɜːrni/",
         "meaning": "hành trình",
         "examples": [
             "The train journey took five hours.",
@@ -28,7 +28,7 @@
     },
     {
         "word": "tour",
-        "ipa": "/tʊər/",
+        "ipa": "/tʊr/",
         "meaning": "chuyến tham quan",
         "examples": [
             "We booked a guided tour of the city.",
@@ -37,7 +37,7 @@
     },
     {
         "word": "tourism",
-        "ipa": "/ˈtʊərɪzəm/",
+        "ipa": "/ˈtʊrɪzəm/",
         "meaning": "ngành du lịch",
         "examples": [
             "Tourism is vital for the local economy.",
@@ -46,7 +46,7 @@
     },
     {
         "word": "tourist",
-        "ipa": "/ˈtʊərɪst/",
+        "ipa": "/ˈtʊrɪst/",
         "meaning": "khách du lịch",
         "examples": [
             "The museum was crowded with tourists.",
@@ -73,7 +73,7 @@
     },
     {
         "word": "itinerary",
-        "ipa": "/aɪˈtɪnərəri/",
+        "ipa": "/aɪˈtɪnəreri/",
         "meaning": "lịch trình chuyến đi",
         "examples": [
             "Check the itinerary for tomorrow's sightseeing.",
@@ -127,7 +127,7 @@
     },
     {
         "word": "passport",
-        "ipa": "/ˈpɑːspɔːt/",
+        "ipa": "/ˈpæspɔːrt/",
         "meaning": "hộ chiếu",
         "examples": [
             "Make sure your passport is valid for six months.",
@@ -154,7 +154,7 @@
     },
     {
         "word": "boarding pass",
-        "ipa": "/ˈbɔːdɪŋ pɑːs/",
+        "ipa": "/ˈbɔːrdɪŋ pæs/",
         "meaning": "thẻ lên máy bay",
         "examples": [
             "Print your boarding pass at the kiosk.",
@@ -163,7 +163,7 @@
     },
     {
         "word": "airport",
-        "ipa": "/ˈeəpɔːt/",
+        "ipa": "/ˈerpɔːrt/",
         "meaning": "sân bay",
         "examples": [
             "Arrive at the airport two hours early.",
@@ -172,7 +172,7 @@
     },
     {
         "word": "airline",
-        "ipa": "/ˈeəlaɪn/",
+        "ipa": "/ˈerlaɪn/",
         "meaning": "hãng hàng không",
         "examples": [
             "Which airline are you flying with?",
@@ -190,7 +190,7 @@
     },
     {
         "word": "terminal",
-        "ipa": "/ˈtɜːmɪnl/",
+        "ipa": "/ˈtɜːrmɪnl/",
         "meaning": "nhà ga sân bay",
         "examples": [
             "International flights depart from terminal two.",
@@ -226,7 +226,7 @@
     },
     {
         "word": "security check",
-        "ipa": "/sɪˈkjʊərəti tʃek/",
+        "ipa": "/səˈkjʊrəti tʃek/",
         "meaning": "kiểm tra an ninh",
         "examples": [
             "Take off your jacket for the security check.",
@@ -253,7 +253,7 @@
     },
     {
         "word": "duty-free",
-        "ipa": "/ˌdjuːti ˈfriː/",
+        "ipa": "/ˌduːti ˈfriː/",
         "meaning": "miễn thuế",
         "examples": [
             "She bought perfume at the duty-free shop.",
@@ -262,7 +262,7 @@
     },
     {
         "word": "departure",
-        "ipa": "/dɪˈpɑːtʃər/",
+        "ipa": "/dɪˈpɑːrtʃər/",
         "meaning": "sự khởi hành, giờ đi",
         "examples": [
             "Check the departure board for gate changes.",
@@ -280,7 +280,7 @@
     },
     {
         "word": "take off",
-        "ipa": "/teɪk ɒf/",
+        "ipa": "/teɪk ɔːf/",
         "meaning": "cất cánh",
         "examples": [
             "The plane will take off in ten minutes.",
@@ -298,7 +298,7 @@
     },
     {
         "word": "layover",
-        "ipa": "/ˈleɪəʊvər/",
+        "ipa": "/ˈleɪoʊvər/",
         "meaning": "thời gian quá cảnh, trạm dừng nghỉ",
         "examples": [
             "We had a three-hour layover in Tokyo.",
@@ -343,7 +343,7 @@
     },
     {
         "word": "window seat",
-        "ipa": "/ˈwɪndəʊ siːt/",
+        "ipa": "/ˈwɪndoʊ siːt/",
         "meaning": "chỗ ngồi cạnh cửa sổ",
         "examples": [
             "I prefer a window seat to enjoy the view.",
@@ -361,7 +361,7 @@
     },
     {
         "word": "overhead bin",
-        "ipa": "/ˈəʊvəhed bɪn/",
+        "ipa": "/ˈoʊvərhed bɪn/",
         "meaning": "ngăn hành lý trên cao",
         "examples": [
             "Place your carry-on bag in the overhead bin.",
@@ -370,7 +370,7 @@
     },
     {
         "word": "carry-on",
-        "ipa": "/ˈkæri ɒn/",
+        "ipa": "/ˈkæri ɑːn/",
         "meaning": "hành lý xách tay",
         "examples": [
             "Each passenger is allowed one carry-on item.",
@@ -397,7 +397,7 @@
     },
     {
         "word": "hotel",
-        "ipa": "/həʊˈtel/",
+        "ipa": "/hoʊˈtel/",
         "meaning": "khách sạn",
         "examples": [
             "We stayed at a cozy beachfront hotel.",
@@ -406,7 +406,7 @@
     },
     {
         "word": "resort",
-        "ipa": "/rɪˈzɔːt/",
+        "ipa": "/rɪˈzɔːrt/",
         "meaning": "khu nghỉ dưỡng",
         "examples": [
             "They spent their honeymoon at a luxury resort.",
@@ -415,7 +415,7 @@
     },
     {
         "word": "hostel",
-        "ipa": "/ˈhɒstl/",
+        "ipa": "/ˈhɑːstl/",
         "meaning": "nhà trọ du lịch, ktx du lịch",
         "examples": [
             "Hostels are great for budget travelers.",
@@ -424,7 +424,7 @@
     },
     {
         "word": "homestay",
-        "ipa": "/ˈhəʊmsteɪ/",
+        "ipa": "/ˈhoʊmsteɪ/",
         "meaning": "hình thức ở nhà dân",
         "examples": [
             "Staying at a homestay offers a local culture experience.",
@@ -433,7 +433,7 @@
     },
     {
         "word": "motel",
-        "ipa": "/məʊˈtel/",
+        "ipa": "/moʊˈtel/",
         "meaning": "khách sạn dọc đường (cho người đi xe)",
         "examples": [
             "We stopped at a roadside motel for the night.",
@@ -460,7 +460,7 @@
     },
     {
         "word": "reservation",
-        "ipa": "/ˌrezəˈveɪʃn/",
+        "ipa": "/ˌrezərˈveɪʃn/",
         "meaning": "sự đặt chỗ trước",
         "examples": [
             "I have a hotel reservation under the name Smith.",
@@ -523,7 +523,7 @@
     },
     {
         "word": "amenity",
-        "ipa": "/əˈmiːnəti/",
+        "ipa": "/əˈmenəti/",
         "meaning": "tiện nghi (khách sạn, nơi ở)",
         "examples": [
             "Hotel amenities include Wi-Fi and a fitness center.",
@@ -532,7 +532,7 @@
     },
     {
         "word": "room service",
-        "ipa": "/ruːm ˈsɜːvɪs/",
+        "ipa": "/ruːm ˈsɜːrvɪs/",
         "meaning": "dịch vụ phục vụ tại phòng",
         "examples": [
             "We ordered late-night snacks through room service.",
@@ -550,7 +550,7 @@
     },
     {
         "word": "key card",
-        "ipa": "/kiː kɑːd/",
+        "ipa": "/kiː kɑːrd/",
         "meaning": "thẻ chìa khóa mở phòng",
         "examples": [
             "Tap your key card on the door handle.",
@@ -559,7 +559,7 @@
     },
     {
         "word": "lobby",
-        "ipa": "/ˈlɒbi/",
+        "ipa": "/ˈlɑːbi/",
         "meaning": "sảnh chờ",
         "examples": [
             "Meet me in the hotel lobby at 8 a.m.",
@@ -568,7 +568,7 @@
     },
     {
         "word": "transportation",
-        "ipa": "/ˌtrænspɔːˈteɪʃn/",
+        "ipa": "/ˌtrænspərˈteɪʃn/",
         "meaning": "phương tiện giao thông, sự vận chuyển",
         "examples": [
             "Public transportation in this city is fast and cheap.",
@@ -604,7 +604,7 @@
     },
     {
         "word": "metro",
-        "ipa": "/ˈmetrəʊ/",
+        "ipa": "/ˈmetroʊ/",
         "meaning": "hệ thống tàu điện ngầm",
         "examples": [
             "Paris has an extensive metro network.",
@@ -676,7 +676,7 @@
     },
     {
         "word": "fare",
-        "ipa": "/feər/",
+        "ipa": "/fer/",
         "meaning": "tiền xe, giá vé",
         "examples": [
             "Pay the bus fare when you step inside.",
@@ -694,7 +694,7 @@
     },
     {
         "word": "schedule",
-        "ipa": "/ˈʃedjuːl/",
+        "ipa": "/ˈskedʒuːl/",
         "meaning": "lịch trình, thời gian biểu",
         "examples": [
             "Check the train schedule before heading out.",
@@ -712,7 +712,7 @@
     },
     {
         "word": "on time",
-        "ipa": "/ɒn taɪm/",
+        "ipa": "/ɑːn taɪm/",
         "meaning": "đúng giờ",
         "examples": [
             "The flight landed right on time.",
@@ -757,7 +757,7 @@
     },
     {
         "word": "tour guide",
-        "ipa": "/tʊər ɡaɪd/",
+        "ipa": "/tʊr ɡaɪd/",
         "meaning": "hướng dẫn viên du lịch",
         "examples": [
             "The tour guide explained historical facts clearly.",
@@ -784,7 +784,7 @@
     },
     {
         "word": "landmark",
-        "ipa": "/ˈlændmɑːk/",
+        "ipa": "/ˈlændmɑːrk/",
         "meaning": "địa danh nổi tiếng, mốc lịch sử",
         "examples": [
             "This ancient church is an iconic city landmark.",
@@ -793,7 +793,7 @@
     },
     {
         "word": "souvenir",
-        "ipa": "/ˌsuːvəˈnɪər/",
+        "ipa": "/ˌsuːvəˈnɪr/",
         "meaning": "quà lưu niệm",
         "examples": [
             "I bought a handcrafted magnet as a souvenir.",
@@ -802,7 +802,7 @@
     },
     {
         "word": "monument",
-        "ipa": "/ˈmɒnjumənt/",
+        "ipa": "/ˈmɑːnjumənt/",
         "meaning": "đài tưởng niệm, di tích",
         "examples": [
             "Flowers were placed at the historical monument.",
@@ -811,7 +811,7 @@
     },
     {
         "word": "museum",
-        "ipa": "/mjuːˈziːəm/",
+        "ipa": "/mjuˈziːəm/",
         "meaning": "bảo tàng",
         "examples": [
             "The art museum displays paintings by famous masters.",
@@ -820,7 +820,7 @@
     },
     {
         "word": "excursion",
-        "ipa": "/ɪkˈskɜːʃn/",
+        "ipa": "/ɪkˈskɜːrʒn/",
         "meaning": "chuyến tham quan dã ngoại",
         "examples": [
             "They booked a day excursion to the countryside.",
@@ -865,7 +865,7 @@
     },
     {
         "word": "overseas",
-        "ipa": "/ˌəʊvəˈsiːz/",
+        "ipa": "/ˌoʊvərˈsiːz/",
         "meaning": "ở hải ngoại, nước ngoài",
         "examples": [
             "They booked an overseas trip for their anniversary.",
@@ -874,7 +874,7 @@
     },
     {
         "word": "border",
-        "ipa": "/ˈbɔːdər/",
+        "ipa": "/ˈbɔːrdər/",
         "meaning": "biên giới",
         "examples": [
             "Show your travel documents at the country border.",
@@ -883,7 +883,7 @@
     },
     {
         "word": "currency",
-        "ipa": "/ˈkʌrənsi/",
+        "ipa": "/ˈkɜːrənsi/",
         "meaning": "tiền tệ",
         "examples": [
             "The local currency in Japan is the Yen.",
@@ -910,7 +910,7 @@
     },
     {
         "word": "credit card",
-        "ipa": "/ˈkredɪt kɑːd/",
+        "ipa": "/ˈkredɪt kɑːrd/",
         "meaning": "thẻ tín dụng",
         "examples": [
             "Most hotels accept major international credit cards.",
@@ -928,7 +928,7 @@
     },
     {
         "word": "insurance",
-        "ipa": "/ɪnˈʃʊərəns/",
+        "ipa": "/ɪnˈʃʊrəns/",
         "meaning": "bảo hiểm",
         "examples": [
             "Travel insurance covers medical emergencies abroad.",
@@ -955,7 +955,7 @@
     },
     {
         "word": "time zone",
-        "ipa": "/ˈtaɪm zəʊn/",
+        "ipa": "/ˈtaɪm zoʊn/",
         "meaning": "múi giờ",
         "examples": [
             "London is in a different time zone from New York.",
@@ -982,7 +982,7 @@
     },
     {
         "word": "lost",
-        "ipa": "/lɒst/",
+        "ipa": "/lɔːst/",
         "meaning": "bị lạc",
         "examples": [
             "We got lost in the narrow winding streets.",
@@ -991,7 +991,7 @@
     },
     {
         "word": "ask for directions",
-        "ipa": "/ɑːsk fɔːr dəˈrekʃnz/",
+        "ipa": "/æsk fɔːr dəˈrekʃnz/",
         "meaning": "hỏi đường",
         "examples": [
             "Don't hesitate to ask for directions from locals.",
@@ -1045,7 +1045,7 @@
     },
     {
         "word": "sunburn",
-        "ipa": "/ˈsʌnbɜːn/",
+        "ipa": "/ˈsʌnbɜːrn/",
         "meaning": "cháy nắng",
         "examples": [
             "Wear a wide hat to prevent severe sunburn.",
@@ -1054,7 +1054,7 @@
     },
     {
         "word": "sunglasses",
-        "ipa": "/ˈsʌnɡlɑːsɪz/",
+        "ipa": "/ˈsʌnɡlæsɪz/",
         "meaning": "kính râm",
         "examples": [
             "Put on your sunglasses on bright sunny days.",
@@ -1126,7 +1126,7 @@
     },
     {
         "word": "exotic",
-        "ipa": "/ɪɡˈzɒtɪk/",
+        "ipa": "/ɪɡˈzɑːtɪk/",
         "meaning": "độc đáo, từ nước ngoài xa xôi",
         "examples": [
             "They loved trying exotic tropical fruits.",
@@ -1135,7 +1135,7 @@
     },
     {
         "word": "local",
-        "ipa": "/ˈləʊkl/",
+        "ipa": "/ˈloʊkl/",
         "meaning": "địa phương",
         "examples": [
             "Try eating at local food stalls for authentic taste.",
@@ -1171,7 +1171,7 @@
     },
     {
         "word": "hospitality",
-        "ipa": "/ˌhɒspɪˈtæləti/",
+        "ipa": "/ˌhɑːspɪˈtæləti/",
         "meaning": "lòng hiếu khách",
         "examples": [
             "We were touched by the warm hospitality of the locals.",
@@ -1189,7 +1189,7 @@
     },
     {
         "word": "off-peak season",
-        "ipa": "/ˌɒf ˈpiːk ˈsiːzn/",
+        "ipa": "/ˌɔːf ˈpiːk ˈsiːzn/",
         "meaning": "mùa thấp điểm du lịch",
         "examples": [
             "Off-peak season offers cheaper rates and fewer crowds.",
@@ -1207,7 +1207,7 @@
     },
     {
         "word": "affordable",
-        "ipa": "/əˈfɔːdəbl/",
+        "ipa": "/əˈfɔːrdəbl/",
         "meaning": "giá cả phải chăng",
         "examples": [
             "The hotel offers clean and affordable rooms.",
@@ -1243,7 +1243,7 @@
     },
     {
         "word": "harbor",
-        "ipa": "/ˈhɑːbər/",
+        "ipa": "/ˈhɑːrbər/",
         "meaning": "bến cảng",
         "examples": [
             "Fishing boats anchored safely in the harbor.",
@@ -1252,7 +1252,7 @@
     },
     {
         "word": "port",
-        "ipa": "/pɔːt/",
+        "ipa": "/pɔːrt/",
         "meaning": "cảng biển",
         "examples": [
             "The ferry departed from the main sea port.",
@@ -1270,7 +1270,7 @@
     },
     {
         "word": "platform",
-        "ipa": "/ˈplætfɔːm/",
+        "ipa": "/ˈplætfɔːrm/",
         "meaning": "sân ga, thềm ga",
         "examples": [
             "The train to London arrives at platform four.",
@@ -1279,7 +1279,7 @@
     },
     {
         "word": "stopover",
-        "ipa": "/ˈstɒpəʊvər/",
+        "ipa": "/ˈstɑːpoʊvər/",
         "meaning": "điểm dừng chân qua đêm trên đường",
         "examples": [
             "We enjoyed a one-night stopover in Singapore.",
@@ -1306,7 +1306,7 @@
     },
     {
         "word": "driver's license",
-        "ipa": "/ˈdraɪvəz ˈlaɪsns/",
+        "ipa": "/ˈdraɪvərz ˈlaɪsns/",
         "meaning": "bằng lái xe",
         "examples": [
             "Carry an international driver's license to rent a car.",
@@ -1333,7 +1333,7 @@
     },
     {
         "word": "road trip",
-        "ipa": "/rəʊd trɪp/",
+        "ipa": "/roʊd trɪp/",
         "meaning": "chuyến du lịch đường bộ bằng ô tô",
         "examples": [
             "We packed snacks and music for our weekend road trip.",
@@ -1351,7 +1351,7 @@
     },
     {
         "word": "wander",
-        "ipa": "/ˈwɒndər/",
+        "ipa": "/ˈwɑːndər/",
         "meaning": "đi lang thang, tản bộ",
         "examples": [
             "I love to wander through old European markets.",
@@ -1360,7 +1360,7 @@
     },
     {
         "word": "roam",
-        "ipa": "/rəʊm/",
+        "ipa": "/roʊm/",
         "meaning": "đi rong chơi, du ngoạn",
         "examples": [
             "Wild horses roam freely in the valley.",
@@ -1369,7 +1369,7 @@
     },
     {
         "word": "set off",
-        "ipa": "/set ɒf/",
+        "ipa": "/set ɔːf/",
         "meaning": "khởi hành lên đường",
         "examples": [
             "We set off early at dawn to avoid traffic.",

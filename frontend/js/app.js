@@ -30,6 +30,7 @@ const modeTabs = document.querySelectorAll('.mode-tab')
 
 const topics = {
     vocabulary: [
+        { value: 'random-all', text: '🎲 Random (Tất cả chủ đề)' },
         { value: 'daily-life', text: '🏠 Daily Life' },
         { value: 'hobbies', text: '🎨 Hobbies' },
         { value: 'jobs', text: '💼 Jobs' },
@@ -43,6 +44,7 @@ const topics = {
         { value: 'dreams', text: '✨ Dreams' },
     ],
     sentence: [
+        { value: 'random-all', text: '🎲 Random (Tất cả chủ đề)' },
         { value: 'conditional', text: 'Conditional' },
         { value: 'wh-question', text: 'WH Question' },
         { value: 'daily', text: 'Daily Sentence' },
@@ -146,25 +148,38 @@ function updateTitle() {
 }
 
 /* ================= Data loading ================= */
+async function fetchTopicFile(modeVal, topicVal) {
+    let path =
+        modeVal === 'vocabulary'
+            ? `./data/vocabulary/${topicVal}.json`
+            : `./data/sentences/${topicVal}.json`
+    let res = await fetch(path)
+    if (!res.ok) throw new Error(path)
+    return res.json()
+}
+
 async function loadData() {
     clearQuestion()
     let selected = topic.value
 
-    let path =
-        mode.value === 'vocabulary'
-            ? `./data/vocabulary/${selected}.json`
-            : `./data/sentences/${selected}.json`
-
     try {
-        let res = await fetch(path)
-        if (!res.ok) throw Error(path)
-
-        data = await res.json()
         let topicLabel = topic.options[topic.selectedIndex].text
+
+        if (selected === 'random-all') {
+            let realTopics = topics[mode.value].filter(
+                (t) => t.value !== 'random-all'
+            )
+            let allSets = await Promise.all(
+                realTopics.map((t) => fetchTopicFile(mode.value, t.value))
+            )
+            data = allSets.flat()
+        } else {
+            data = await fetchTopicFile(mode.value, selected)
+        }
+
         currentTopic.innerText = topicLabel
         document.getElementById('currentTopicBig').innerText = topicLabel
-        lastIndex = -1
-        nextQuestion()
+        startSession()
     } catch (error) {
         console.log(error)
         data = []
@@ -176,27 +191,100 @@ async function loadData() {
 }
 
 async function loadRandomTopic() {
-    let list = topics[mode.value]
+    let list = topics[mode.value].filter((t) => t.value !== 'random-all')
     let randomTopic = list[Math.floor(Math.random() * list.length)]
     topic.value = randomTopic.value
     await loadData()
 }
 
-/* ================= Question flow ================= */
-function nextQuestion() {
+/* ================= Session (shuffle-bag: no repeats until the whole pool is used) ================= */
+const SESSION_SIZE = 20
+
+let sessionQuestions = []
+let sessionIndex = 0
+let sessionStatus = [] // 'correct' | 'wrong' | null (chưa làm)
+let sessionCorrectCount = 0
+let sessionPoints = 0
+let sessionStartTime = null
+
+function shuffleArray(arr) {
+    let copy = [...arr]
+    for (let i = copy.length - 1; i > 0; i--) {
+        let j = Math.floor(Math.random() * (i + 1))
+        ;[copy[i], copy[j]] = [copy[j], copy[i]]
+    }
+    return copy
+}
+
+function startSession() {
     if (data.length === 0) return
 
-    let index
-    do {
-        index = Math.floor(Math.random() * data.length)
-    } while (index === lastIndex && data.length > 1)
+    let shuffled = shuffleArray(data)
+    let size = Math.min(SESSION_SIZE, shuffled.length)
+    sessionQuestions = shuffled.slice(0, size)
+    sessionIndex = 0
+    sessionStatus = new Array(size).fill(null)
+    sessionCorrectCount = 0
+    sessionPoints = 0
+    sessionStartTime = Date.now()
 
-    lastIndex = index
-    current = data[index]
+    document.getElementById('sessionCompleteView').classList.add('is-hidden')
+    document.getElementById('practiceMainCard').classList.remove('is-hidden')
+
+    renderSessionDots()
+    nextQuestion()
+}
+
+function renderSessionDots() {
+    let el = document.getElementById('sessionDots')
+    el.innerHTML = sessionQuestions
+        .map((q, i) => {
+            let cls =
+                sessionStatus[i] === 'correct'
+                    ? 'is-correct'
+                    : sessionStatus[i] === 'wrong'
+                      ? 'is-wrong'
+                      : i === sessionIndex
+                        ? 'is-current'
+                        : ''
+            let content =
+                sessionStatus[i] === 'correct'
+                    ? '✓'
+                    : sessionStatus[i] === 'wrong'
+                      ? '✕'
+                      : i + 1
+            return `<span class="session-dot ${cls}">${content}</span>`
+        })
+        .join('')
+
+    let currentDot = el.querySelector('.is-current')
+    if (currentDot)
+        currentDot.scrollIntoView({ inline: 'center', block: 'nearest' })
+}
+
+function updateSessionProgress() {
+    let total = sessionQuestions.length
+    let pct = total > 0 ? Math.round((sessionIndex / total) * 100) : 0
+    document.getElementById('sessionProgressLabel').innerText =
+        `Câu hỏi ${Math.min(sessionIndex + 1, total)} / ${total}`
+    document.getElementById('sessionProgressPercent').innerText = pct + '%'
+    document.getElementById('sessionProgressFill').style.width = pct + '%'
+    renderSessionDots()
+}
+
+/* ================= Question flow ================= */
+function nextQuestion() {
+    if (sessionIndex >= sessionQuestions.length) {
+        finishSession()
+        return
+    }
+
+    current = sessionQuestions[sessionIndex]
     answered = false
     attempts = 3
 
     updateAttemptDots()
+    updateSessionProgress()
     document.getElementById('answer').value = ''
     document.getElementById('nextBtn').disabled = true
 
@@ -214,8 +302,46 @@ function nextQuestion() {
     document.getElementById('answer').focus({ preventScroll: true })
 }
 
-function changeQuestion() {
+function skipQuestion() {
+    if (!current || answered) return
+    answered = true
+    sessionStatus[sessionIndex] = 'wrong'
+    sessionIndex++
     nextQuestion()
+}
+
+function finishSession() {
+    let total = sessionQuestions.length
+    let accuracy =
+        total > 0 ? Math.round((sessionCorrectCount / total) * 100) : 0
+    let elapsedSec = sessionStartTime
+        ? Math.round((Date.now() - sessionStartTime) / 1000)
+        : 0
+    let m = Math.floor(elapsedSec / 60)
+        .toString()
+        .padStart(2, '0')
+    let s = (elapsedSec % 60).toString().padStart(2, '0')
+
+    document.getElementById('practiceMainCard').classList.add('is-hidden')
+    document.getElementById('sessionCompleteView').classList.remove('is-hidden')
+
+    document.getElementById('sessionCompleteRing').innerText =
+        `${sessionCorrectCount}/${total}`
+    document.getElementById('sessionCompleteAccuracy').innerText =
+        accuracy + '%'
+    document.getElementById('sessionCompleteTime').innerText = `${m}:${s}`
+    document.getElementById('sessionCompleteStreak').innerText = streak
+    document.getElementById('sessionCompletePoints').innerText =
+        '+' + sessionPoints
+
+    let title = document.getElementById('sessionCompleteTitle')
+    if (accuracy >= 90) title.innerText = 'Hoàn thành xuất sắc! 🎉'
+    else if (accuracy >= 70) title.innerText = 'Làm tốt lắm! 👏'
+    else title.innerText = 'Đã xong phiên luyện tập!'
+}
+
+function changeQuestion() {
+    startSession()
 }
 
 function normalize(text) {
@@ -363,7 +489,10 @@ function checkAnswer() {
         result.innerHTML = `✅ Correct! <span style="opacity:.7">+${point} pts</span>`
         showInfo()
         playPraise()
-        document.getElementById('nextBtn').disabled = false
+
+        sessionStatus[sessionIndex] = 'correct'
+        sessionCorrectCount++
+        sessionPoints += point
 
         addToGlobalLeaderboard(point, true)
 
@@ -375,6 +504,9 @@ function checkAnswer() {
             topic: currentTopic.innerText,
             modeLabel: mode.value === 'vocabulary' ? 'Vocabulary' : 'Sentence',
         })
+
+        sessionIndex++
+        setTimeout(nextQuestion, 900)
     } else {
         attempts--
         markDotLost()
@@ -396,9 +528,10 @@ function checkAnswer() {
             result.className = 'result is-wrong'
             result.innerHTML = `❌ Answer: <b>${correctRaw}</b>`
             showInfo()
-            document.getElementById('nextBtn').disabled = false
             playRoast(attempts, correctRaw)
             addToGlobalLeaderboard(0, false)
+
+            sessionStatus[sessionIndex] = 'wrong'
 
             addHistoryEntry({
                 isCorrect: false,
@@ -409,6 +542,9 @@ function checkAnswer() {
                 modeLabel:
                     mode.value === 'vocabulary' ? 'Vocabulary' : 'Sentence',
             })
+
+            sessionIndex++
+            setTimeout(nextQuestion, 2200)
         }
     }
 
@@ -670,7 +806,23 @@ document.getElementById('hintBtn').addEventListener('click', () => {
         mode.value === 'vocabulary' ? current.word : current.sentence
     document.getElementById('hintReveal').innerText = `👀 ${correctRaw}`
 })
-document.getElementById('nextBtn').addEventListener('click', nextQuestion)
+document.getElementById('nextBtn').addEventListener('click', skipQuestion)
+document
+    .getElementById('practiceAgainBtn')
+    .addEventListener('click', startSession)
+document.getElementById('reviewWrongBtn').addEventListener('click', () => {
+    document.getElementById('sessionCompleteView').classList.add('is-hidden')
+    document.getElementById('practiceMainCard').classList.remove('is-hidden')
+    reviewFilter = 'wrong'
+    document.querySelectorAll('.review-tab').forEach((b) => {
+        b.classList.toggle('is-active', b.dataset.filter === 'wrong')
+        b.setAttribute('aria-selected', String(b.dataset.filter === 'wrong'))
+    })
+    renderReview()
+    document
+        .querySelector('.review')
+        .scrollIntoView({ behavior: 'smooth', block: 'start' })
+})
 
 document.querySelectorAll('.speed-btn[data-rate]').forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -1716,14 +1868,5 @@ renderReview()
 setSelectedRate(1)
 setMode('vocabulary')
 trackTotalVisit()
-
-if (nickname) {
-    applyNickname()
-    restoreCumulativeStats()
-    ensureGlobalLeaderboardEntry()
-    enforceLeaderboardCap()
-    startOnlinePresence()
-} else {
-    showNicknameGate()
-}
+showNicknameGate()
 listenGlobalLeaderboard()

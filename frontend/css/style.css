@@ -194,18 +194,11 @@ body {
     gap: 6px;
     min-height: 44px;
     white-space: nowrap;
-    transition:
-        background 0.15s ease,
-        transform 0.12s ease;
+    transition: background 0.15s ease, transform 0.12s ease;
 }
 
-.btn-create-quiz:hover {
-    background: var(--mint-dark);
-    color: #fff;
-}
-.btn-create-quiz:active {
-    transform: scale(0.96);
-}
+.btn-create-quiz:hover { background: var(--mint-dark); color: #fff; }
+.btn-create-quiz:active { transform: scale(0.96); }
 
 /* ============================================
    CARDS (shared)
@@ -1108,9 +1101,7 @@ input:focus-visible {
 }
 
 @media (min-width: 1080px) {
-    .app {
-        max-width: 1080px;
-    }
+    .app { max-width: 1080px; }
 
     .practice-grid {
         grid-template-columns: 260px 1fr 260px;
@@ -1223,12 +1214,8 @@ input:focus-visible {
     height: 1px;
     background: rgba(250, 248, 243, 0.15);
 }
-.lobby-divider::before {
-    left: 0;
-}
-.lobby-divider::after {
-    right: 0;
-}
+.lobby-divider::before { left: 0; }
+.lobby-divider::after { right: 0; }
 
 .room-code-badge {
     background: rgba(79, 178, 134, 0.15);
@@ -1302,9 +1289,7 @@ input:focus-visible {
 }
 
 @media (min-width: 1080px) {
-    .app:has(.battle-view:not(.is-hidden)) {
-        max-width: 1080px;
-    }
+    .app:has(.battle-view:not(.is-hidden)) { max-width: 1080px; }
     .battle-columns {
         grid-template-columns: 260px 1fr 260px;
         align-items: start;
@@ -1460,9 +1445,7 @@ input:focus-visible {
     display: flex;
     align-items: center;
     justify-content: center;
-    transition:
-        transform 0.15s ease,
-        background 0.15s ease;
+    transition: transform 0.15s ease, background 0.15s ease;
 }
 
 .hint-btn:hover {
@@ -1525,22 +1508,9 @@ input:focus-visible {
    ============================================ */
 body {
     background:
-        radial-gradient(
-            900px 420px at 12% -8%,
-            rgba(255, 182, 72, 0.22),
-            transparent 60%
-        ),
-        radial-gradient(
-            700px 380px at 90% 10%,
-            rgba(255, 143, 163, 0.16),
-            transparent 55%
-        ),
-        linear-gradient(
-            160deg,
-            var(--ink-900) 0%,
-            var(--ink-800) 55%,
-            var(--ink-700) 100%
-        );
+        radial-gradient(900px 420px at 12% -8%, rgba(255, 182, 72, 0.22), transparent 60%),
+        radial-gradient(700px 380px at 90% 10%, rgba(255, 143, 163, 0.16), transparent 55%),
+        linear-gradient(160deg, var(--ink-900) 0%, var(--ink-800) 55%, var(--ink-700) 100%);
 }
 
 .btn-primary:active,
@@ -1578,4 +1548,164 @@ body {
 #returningUserBox .lobby-divider {
     margin: 16px 0 14px;
     color: rgba(250, 248, 243, 0.4);
+}
+
+/* ============================================
+   SESSION PROGRESS (thanh tiến trình + dãy chấm câu hỏi)
+   ============================================ */
+.session-progress {
+    background: var(--paper);
+    border-radius: var(--radius-md);
+    padding: 14px 18px;
+    margin-bottom: 14px;
+    box-shadow: var(--shadow-soft);
+}
+
+.session-progress__top {
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--font-mono);
+    font-weight: 700;
+    font-size: 0.85rem;
+    color: var(--ink-soft);
+    margin-bottom: 8px;
+}
+
+.session-progress__top span:last-child {
+    color: var(--mint-dark);
+}
+
+.session-progress-bar {
+    height: 8px;
+    border-radius: 999px;
+    background: var(--paper-dim);
+    overflow: hidden;
+    margin-bottom: 12px;
+}
+
+.session-progress-bar__fill {
+    height: 100%;
+    background: var(--mint);
+    border-radius: 999px;
+    width: 0%;
+    transition: width 0.3s ease;
+}
+
+.session-dots {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    padding-bottom: 2px;
+    scrollbar-width: thin;
+}
+
+.session-dot {
+    flex-shrink: 0;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--paper-dim);
+    color: var(--ink-faint);
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.session-dot.is-current {
+    background: var(--amber);
+    color: #fff;
+    box-shadow: 0 0 0 3px rgba(255, 182, 72, 0.3);
+}
+
+.session-dot.is-correct {
+    background: var(--mint);
+    color: #0c2a1f;
+}
+
+.session-dot.is-wrong {
+    background: var(--coral);
+    color: #4a0d18;
+}
+
+/* ============================================
+   SESSION COMPLETE (màn hình hoàn thành)
+   ============================================ */
+.session-complete {
+    padding: 32px 24px;
+    text-align: center;
+    margin-bottom: 14px;
+}
+
+.session-complete__trophy {
+    font-size: 3rem;
+    margin-bottom: 6px;
+}
+
+.session-complete h2 {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    margin: 0 0 4px;
+    color: var(--ink-900);
+}
+
+.session-complete__sub {
+    color: var(--ink-soft);
+    font-size: 0.9rem;
+    margin: 0 0 22px;
+}
+
+.session-complete__ring {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 8px solid var(--mint);
+    margin: 0 auto 22px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#sessionCompleteRing {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1.6rem;
+    color: var(--ink-900);
+}
+
+.session-complete__ring-sub {
+    font-size: 0.85rem;
+    color: var(--mint-dark);
+    font-weight: 700;
+}
+
+.session-complete__stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+.session-complete__stat {
+    background: var(--paper-dim);
+    border-radius: var(--radius-sm);
+    padding: 12px 6px;
+}
+
+.session-complete__stat b {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 1.1rem;
+    color: var(--ink-900);
+    margin-top: 4px;
+}
+
+.session-complete__actions {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
 }
