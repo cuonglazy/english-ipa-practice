@@ -151,8 +151,8 @@ function updateTitle() {
 async function fetchTopicFile(modeVal, topicVal) {
     let path =
         modeVal === 'vocabulary'
-            ? `./data/vocabulary/${topicVal}.json`
-            : `./data/sentences/${topicVal}.json`
+            ? `../data/vocabulary/${topicVal}.json`
+            : `../data/sentences/${topicVal}.json`
     let res = await fetch(path)
     if (!res.ok) throw new Error(path)
     return res.json()
@@ -1102,8 +1102,8 @@ updateLobbyTopics()
 async function fetchQuestionsFor(modeVal, topicVal) {
     let path =
         modeVal === 'vocabulary'
-            ? `./data/vocabulary/${topicVal}.json`
-            : `./data/sentences/${topicVal}.json`
+            ? `../data/vocabulary/${topicVal}.json`
+            : `../data/sentences/${topicVal}.json`
     let res = await fetch(path)
     if (!res.ok)
         throw new Error('Không tải được dữ liệu câu hỏi cho chủ đề này.')

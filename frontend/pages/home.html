@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <meta name="theme-color" content="#0b0f19">
+    <title>Trang chủ · Evolve</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config = { theme: { extend: { fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] } } } }</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: Inter, system-ui, sans-serif
+        }
+
+        .soft-grid {
+            background-image: linear-gradient(rgba(255, 255, 255, .018) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, .018) 1px, transparent 1px);
+            background-size: 28px 28px
+        }
+    </style>
+</head>
+
+<body data-page="home" class="bg-[#0b0f19] text-white min-h-screen">
+    <div id="sidebar-root"></div>
+    <main class="md:ml-60 px-5 md:px-10 py-6 md:py-8 pb-24 md:pb-10 max-w-7xl">
+        <header class="flex justify-between items-center mb-7">
+            <div>
+                <p class="text-indigo-300 text-[10px] font-bold tracking-[.18em] mb-2">YOUR LEARNING SPACE</p>
+                <h1 class="text-2xl md:text-3xl font-extrabold">Chào cậu, <span id="greetingName">bạn</span>! 👋</h1>
+                <p class="text-slate-400 text-sm mt-2">Hôm nay chúng mình cùng chinh phục một mục tiêu nhỏ nhé.</p>
+            </div>
+            <div id="avatarInitial"
+                class="w-10 h-10 rounded-full bg-gradient-to-br from-indigo-400 to-cyan-300 flex items-center justify-center text-sm font-extrabold text-[#0b0f19]">
+                ?</div>
+        </header>
+        <section
+            class="soft-grid relative overflow-hidden rounded-3xl border border-indigo-400/20 bg-gradient-to-br from-indigo-500/20 via-[#11172a] to-cyan-500/10 p-6 md:p-9 mb-6">
+            <div class="relative z-10 max-w-xl"><span
+                    class="inline-flex items-center gap-2 rounded-full bg-emerald-400/10 text-emerald-300 px-3 py-1.5 text-[10px] font-bold"><i
+                        class="w-1.5 h-1.5 rounded-full bg-emerald-300"></i>KẾ HOẠCH HÔM NAY · 25 PHÚT</span>
+                <h2 class="text-2xl md:text-4xl font-extrabold mt-5 leading-tight">Tiếp tục hành trình<br><span
+                        class="text-indigo-300">English Foundations</span></h2>
+                <p class="text-slate-400 text-sm mt-3 mb-6">Một bài học cân bằng nghe, nói, đọc và viết đang chờ bạn.
+                </p><a href="skills.html"
+                    class="inline-flex rounded-full bg-indigo-400 hover:bg-indigo-300 text-indigo-950 font-extrabold text-sm px-5 py-3 transition">Tiếp
+                    tục học →</a>
+            </div>
+            <div
+                class="hidden lg:grid absolute right-14 top-1/2 -translate-y-1/2 w-36 h-36 rounded-full border-[10px] border-white/5 place-items-center">
+                <div
+                    class="absolute inset-[-10px] rounded-full border-[10px] border-cyan-300 border-l-transparent border-b-transparent rotate-45">
+                </div>
+                <div class="text-center"><b class="block text-2xl">32%</b><small class="text-slate-500 text-[9px]">mục
+                        tiêu ngày</small></div>
+            </div>
+        </section>
+        <div id="noNicknameBanner"
+            class="hidden mb-6 rounded-xl bg-amber-400/10 border border-amber-400/30 px-4 py-3 text-sm text-amber-200">
+            Bạn chưa đặt biệt danh — tên sẽ được tạo khi bắt đầu luyện IPA.</div>
+        <section class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-7">
+            <article class="bg-[#101526] border border-white/5 rounded-2xl p-4"><span>📄</span><b id="statQuestions"
+                    class="block text-2xl mt-2">0</b><small class="text-slate-500">Câu đã luyện</small></article>
+            <article class="bg-[#101526] border border-white/5 rounded-2xl p-4"><span>✅</span><b id="statAccuracy"
+                    class="block text-2xl mt-2">0%</b><small class="text-slate-500">Độ chính xác</small></article>
+            <article class="bg-[#101526] border border-white/5 rounded-2xl p-4"><span>🔥</span><b id="statStreak"
+                    class="block text-2xl mt-2">0</b><small class="text-slate-500">Chuỗi ngày</small></article>
+            <article class="bg-[#101526] border border-white/5 rounded-2xl p-4"><span>⭐</span><b id="statXP"
+                    class="block text-2xl mt-2">0</b><small class="text-slate-500">Tổng XP</small></article>
+        </section>
+        <div class="flex justify-between items-end mb-3">
+            <div>
+                <p class="text-indigo-300 text-[10px] font-bold tracking-widest">GIÁO TRÌNH</p>
+                <h2 class="font-bold text-lg">Học đủ 4 kỹ năng</h2>
+            </div><a href="skills.html" class="text-indigo-300 text-xs font-semibold">Xem tất cả →</a>
+        </div>
+        <section class="grid sm:grid-cols-2 xl:grid-cols-4 gap-3 mb-7"><a href="skills.html?skill=listening"
+                class="group rounded-2xl bg-[#101526] border border-white/5 hover:border-emerald-400/30 p-5 transition"><span
+                    class="text-2xl">🎧</span>
+                <h3 class="font-bold mt-4">Listening</h3>
+                <p class="text-slate-500 text-xs mt-1">Nghe ý chính và chi tiết</p>
+                <div class="h-1.5 bg-white/5 mt-4 rounded-full"><i
+                        class="block h-full w-[42%] bg-emerald-400 rounded-full"></i></div>
+            </a><a href="skills.html?skill=speaking"
+                class="rounded-2xl bg-[#101526] border border-white/5 hover:border-amber-400/30 p-5 transition"><span
+                    class="text-2xl">🎙️</span>
+                <h3 class="font-bold mt-4">Speaking</h3>
+                <p class="text-slate-500 text-xs mt-1">Phát âm và phản xạ</p>
+                <div class="h-1.5 bg-white/5 mt-4 rounded-full"><i
+                        class="block h-full w-[28%] bg-amber-400 rounded-full"></i></div>
+            </a><a href="skills.html?skill=reading"
+                class="rounded-2xl bg-[#101526] border border-white/5 hover:border-purple-400/30 p-5 transition"><span
+                    class="text-2xl">📖</span>
+                <h3 class="font-bold mt-4">Reading</h3>
+                <p class="text-slate-500 text-xs mt-1">Đọc nhanh, hiểu đúng</p>
+                <div class="h-1.5 bg-white/5 mt-4 rounded-full"><i
+                        class="block h-full w-[56%] bg-purple-400 rounded-full"></i></div>
+            </a><a href="skills.html?skill=writing"
+                class="rounded-2xl bg-[#101526] border border-white/5 hover:border-pink-400/30 p-5 transition"><span
+                    class="text-2xl">✍️</span>
+                <h3 class="font-bold mt-4">Writing</h3>
+                <p class="text-slate-500 text-xs mt-1">Viết câu và đoạn văn</p>
+                <div class="h-1.5 bg-white/5 mt-4 rounded-full"><i
+                        class="block h-full w-[18%] bg-pink-400 rounded-full"></i></div>
+            </a></section>
+        <section class="grid lg:grid-cols-3 gap-3">
+            <article class="lg:col-span-2 bg-[#101526] border border-white/5 rounded-2xl p-5">
+                <div class="flex justify-between">
+                    <h2 class="font-bold">Hoạt động gần đây</h2><a href="ipa-practice.html"
+                        class="text-indigo-300 text-xs">Luyện ngay →</a>
+                </div>
+                <div id="recentActivityList" class="space-y-3 mt-4">
+                    <p class="text-slate-500 text-sm">Chưa có hoạt động nào.</p>
+                </div>
+            </article>
+            <article
+                class="rounded-2xl p-5 bg-gradient-to-br from-purple-600/25 to-indigo-900/10 border border-purple-500/20">
+                <span class="text-2xl">✨</span>
+                <h2 class="font-bold mt-3">Teacher Studio</h2>
+                <p class="text-slate-400 text-xs mt-2 mb-5">Tạo quiz, lưu bản nháp và chuẩn bị bài cho học sinh.</p><a
+                    href="teacher-studio.html"
+                    class="inline-flex bg-purple-300 text-purple-950 font-bold text-xs px-4 py-2 rounded-full">Tạo quiz
+                    →</a>
+            </article>
+        </section>
+    </main>
+    <script src="../js/layout.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-firestore-compat.js"></script>
+    <script src="../js/firebase-config.js"></script>
+    <script>
+        const nickname = localStorage.getItem('ipaMasterNickname'); if (nickname) { greetingName.textContent = nickname; avatarInitial.textContent = nickname[0].toUpperCase() } else noNicknameBanner.classList.remove('hidden'); function esc(v) { const d = document.createElement('div'); d.textContent = v; return d.innerHTML } async function load() { if (!nickname) return; try { const doc = await db.collection('globalLeaderboard').doc(nickname).get(); if (doc.exists) { const d = doc.data(), correct = d.correctCount || 0, wrong = d.wrongCount || 0, total = correct + wrong; statQuestions.textContent = total; statAccuracy.textContent = (total ? Math.round(correct / total * 100) : 0) + '%'; statXP.textContent = (d.score || 0).toLocaleString('vi-VN') } } catch (e) { console.info('Dùng thống kê cục bộ:', e.message) } try { const s = JSON.parse(localStorage.getItem('ipaMasterStreak_' + nickname) || '{}'); statStreak.textContent = s.streak || 0; const h = JSON.parse(localStorage.getItem('ipaMasterHistory_' + nickname) || '[]').slice(0, 4); if (h.length) recentActivityList.innerHTML = h.map(i => `<div class="flex gap-3 items-center"><span class="w-7 h-7 rounded-full grid place-items-center ${i.isCorrect ? 'bg-emerald-400/10 text-emerald-300' : 'bg-rose-400/10 text-rose-300'}">${i.isCorrect ? '✓' : '×'}</span><div><b class="text-sm">${esc(i.correctAnswer)}</b><p class="text-slate-500 text-xs">${esc(i.topic || 'Luyện tập')}</p></div></div>`).join('') } catch { } } load();
+    </script>
+</body>
+
+</html>

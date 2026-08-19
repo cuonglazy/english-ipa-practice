@@ -1,0 +1,74 @@
+<aside class="sidebar fixed inset-y-0 left-0 w-60 bg-[#0d1220] border-r border-white/5 hidden md:flex flex-col z-40">
+  <a href="home.html" class="flex items-center gap-2.5 px-5 py-5"><img src="../images/Evolve-logo.png" alt="Evolve"
+      class="w-9 h-9 rounded-full ring-1 ring-indigo-400/40"><span><b
+        class="block text-white text-[15px] tracking-wide">EVOLVE</b><small class="text-slate-500 text-[11px]">Learn
+        Daily</small></span></a>
+  <nav class="flex-1 px-3 mt-2 space-y-1">
+    <a href="home.html" data-page="home" class="evolve-nav-link"><span>🏠</span><b>Trang chủ</b></a>
+    <a href="skills.html" data-page="skills" class="evolve-nav-link"><span>🎓</span><b>Học tập</b></a>
+    <a href="teacher-studio.html" data-page="teacher" class="evolve-nav-link"><span>✨</span><b>Tạo quiz</b></a>
+    <a href="ipa-practice.html" data-page="practice" class="evolve-nav-link"><span>🔤</span><b>Luyện IPA</b></a>
+  </nav>
+  <div class="p-4">
+    <div class="rounded-2xl border border-indigo-400/20 bg-indigo-400/10 p-4">
+      <p class="text-[10px] text-indigo-300 font-bold mb-1">ENGLISH FOUNDATIONS</p>
+      <p class="text-xs text-white font-semibold">A1 · 24% hoàn thành</p>
+      <div class="h-1 bg-white/10 rounded-full mt-3"><i class="block h-full w-1/4 bg-indigo-400 rounded-full"></i></div>
+    </div>
+  </div>
+</aside>
+<nav
+  class="mobile-nav fixed bottom-0 inset-x-0 md:hidden z-50 grid grid-cols-4 bg-[#0d1220]/95 border-t border-white/10 backdrop-blur-xl pb-[env(safe-area-inset-bottom)]">
+  <a href="home.html" data-page="home"><span>🏠</span><small>Trang chủ</small></a><a href="skills.html"
+    data-page="skills"><span>🎓</span><small>Học</small></a><a href="teacher-studio.html"
+    data-page="teacher"><span>✨</span><small>Quiz</small></a><a href="ipa-practice.html"
+    data-page="practice"><span>🔤</span><small>IPA</small></a>
+</nav>
+<style>
+  .evolve-nav-link {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+    padding: .7rem .8rem;
+    border-radius: .75rem;
+    color: #94a3b8;
+    font-size: .875rem;
+    transition: .2s
+  }
+
+  .evolve-nav-link:hover,
+  .evolve-nav-link.is-active {
+    background: rgba(129, 140, 248, .14);
+    color: #fff
+  }
+
+  .evolve-nav-link.is-active {
+    box-shadow: inset 3px 0 #818cf8
+  }
+
+  .evolve-nav-link span {
+    width: 1.25rem;
+    text-align: center
+  }
+
+  .mobile-nav a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    padding: 9px 3px;
+    color: #64748b
+  }
+
+  .mobile-nav a span {
+    font-size: 18px
+  }
+
+  .mobile-nav a small {
+    font-size: 9px
+  }
+
+  .mobile-nav a.is-active {
+    color: #a5b4fc
+  }
+</style>

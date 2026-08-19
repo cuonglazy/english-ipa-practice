@@ -1,18 +1,22 @@
-// Nhúng sidebar dùng chung vào mọi trang Evolve.
-// Mỗi trang chỉ cần: <div id="sidebar-root"></div> và <body data-page="home|skills|review|analytics|settings">
-
 async function mountEvolveSidebar() {
-  try {
-    let res = await fetch('../Evolve/partials/sidebar.html')
-    let html = await res.text()
-    document.getElementById('sidebar-root').innerHTML = html
+  const root = document.getElementById('sidebar-root')
+  if (!root) return
 
-    let currentPage = document.body.dataset.page
-    document.querySelectorAll('.evolve-nav-link').forEach((link) => {
-      link.classList.toggle('is-active', link.dataset.page === currentPage)
+  try {
+    const response = await fetch('../components/sidebar.html')
+    if (!response.ok) throw new Error(`HTTP ${response.status}`)
+    root.innerHTML = await response.text()
+
+    const currentPage = document.body.dataset.page
+    root.querySelectorAll('[data-page]').forEach((link) => {
+      const isActive = link.dataset.page === currentPage
+      link.classList.toggle('is-active', isActive)
+      if (isActive) link.setAttribute('aria-current', 'page')
     })
-  } catch (err) {
-    console.log('Không tải được sidebar dùng chung:', err.message)
+
+    window.dispatchEvent(new CustomEvent('evolve:layout-ready'))
+  } catch (error) {
+    console.error('Không thể tải điều hướng:', error.message)
   }
 }
 
