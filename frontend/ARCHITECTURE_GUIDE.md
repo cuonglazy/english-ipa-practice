@@ -55,7 +55,7 @@ Hiện tại phần lớn tính năng tương tác là Client Component vì dữ
 - `tsconfig.json`: bật TypeScript strict, hỗ trợ JSX và alias `@/*`.
 - `postcss.config.mjs`: nối Tailwind CSS 4 vào quá trình build CSS.
 - `eslint.config.mjs`: luật kiểm tra lỗi và quy ước code Next/React.
-- `netlify.toml`: bảo Netlify chạy từ `frontend`, dùng `npm run build` và publish `.next`.
+- `netlify.toml`: bảo Netlify chạy từ `frontend`, dùng `npm run build` và publish static export trong `out`.
 - `app/layout.tsx`: layout gốc, font Plus Jakarta Sans self-hosted, metadata và favicon/logo.
 - `app/globals.css`: token màu, typography, layout desktop/mobile và style component.
 

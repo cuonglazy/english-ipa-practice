@@ -40,12 +40,12 @@ Trước khi commit, xác nhận `node_modules`, `.next` và `.netlify` không x
 | --- | --- |
 | Base directory | `frontend` |
 | Build command | `npm run build` |
-| Publish directory | `.next` |
+| Publish directory | `out` |
 | Node version | `22` |
 
 6. Chọn **Deploy**.
 
-Repository đã có `netlify.toml`, nên các giá trị trên thông thường được đọc tự động.
+Repository đã có `netlify.toml`, nên các giá trị trên thông thường được đọc tự động. Frontend hiện xuất static site vào `frontend/out`; không đặt Publish directory thành `.next` trong Netlify UI.
 
 ## 4. Cấu hình Firebase trước khi kiểm tra Quiz
 

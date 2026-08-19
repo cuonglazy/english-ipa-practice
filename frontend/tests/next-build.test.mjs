@@ -26,6 +26,9 @@ test("Next.js production build contains every EVOLVE route", () => {
   for (const route of expectedRoutes) {
     assert.equal(route in manifest, true, `Missing built route: ${route}`);
   }
+  for (const page of ["index.html", "quiz/index.html", "quiz/play/index.html", "practice/index.html"]) {
+    assert.equal(existsSync(new URL(`../out/${page}`, import.meta.url)), true, `Missing static Netlify page: ${page}`);
+  }
 });
 
 test("the CEFR roadmap covers every level from A1 to C2", () => {
@@ -107,6 +110,7 @@ test("Git and Netlify keep reproducible Node configuration without generated out
   const gitignore = readFileSync(new URL("../../.gitignore", import.meta.url), "utf8");
   assert.equal(packageJson.engines.node, `>=${nodeVersion}`);
   assert.equal(netlify.includes(`NODE_VERSION = "${nodeVersion}"`), true);
+  assert.equal(netlify.includes('publish = "out"'), true, "Netlify must publish the static Next.js export.");
   for (const ignored of ["frontend/node_modules/", "frontend/.next/", "frontend/.env.*"]) assert.equal(gitignore.includes(ignored), true, `Missing generated/private ignore rule: ${ignored}`);
 });
 
