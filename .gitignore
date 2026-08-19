@@ -1,0 +1,32 @@
+# Dependencies and generated frontend output
+frontend/node_modules/
+frontend/.next/
+frontend/.vinext/
+frontend/out/
+frontend/dist/
+frontend/.netlify/
+frontend/.firebase/
+frontend/coverage/
+frontend/*.tsbuildinfo
+
+# Local environment files
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Java build and IDE output
+backend/target/
+backend/.idea/
+*.class
+
+# Editor and operating-system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
