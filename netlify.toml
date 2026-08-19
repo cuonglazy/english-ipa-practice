@@ -1,3 +1,9 @@
 [build]
   base = "frontend"
-  publish = "."
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22.13.0"
+  NPM_FLAGS = "--prefer-offline --no-audit"
+  NEXT_TELEMETRY_DISABLED = "1"
