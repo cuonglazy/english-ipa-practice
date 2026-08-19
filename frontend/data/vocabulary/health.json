@@ -270,6 +270,7 @@
         "word": "scratch",
         "ipa": "/skrætʃ/",
         "meaning": "vết trầy xước",
+        "partOfSpeech": "noun",
         "examples": [
             "The cat gave him a minor scratch.",
             "Clean the scratch with soap and water."
@@ -477,6 +478,7 @@
         "word": "bandage",
         "ipa": "/ˈbændɪdʒ/",
         "meaning": "băng cá nhân, băng gạc",
+        "partOfSpeech": "noun",
         "examples": [
             "Wrap a clean bandage around the injury.",
             "Change the bandage daily to keep it clean."
@@ -1584,6 +1586,7 @@
         "word": "scratch",
         "ipa": "/skrætʃ/",
         "meaning": "gãi (ngứa)",
+        "partOfSpeech": "verb",
         "examples": [
             "Try not to scratch mosquito bites.",
             "Scratching your skin can cause an infection."
@@ -1593,6 +1596,7 @@
         "word": "bandage",
         "ipa": "/ˈbændɪdʒ/",
         "meaning": "băng bó",
+        "partOfSpeech": "verb",
         "examples": [
             "The nurse bandaged his cut leg.",
             "Keep the injury clean and bandaged."
