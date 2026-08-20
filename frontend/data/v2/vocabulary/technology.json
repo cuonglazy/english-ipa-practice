@@ -1,0 +1,5386 @@
+{
+  "schemaVersion": 2,
+  "contentType": "vocabulary",
+  "topicId": "technology",
+  "items": [
+    {
+      "id": "vocab-technology-0001",
+      "type": "vocabulary",
+      "term": "technology",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "công nghệ",
+      "pronunciations": {
+        "default": {
+          "ipa": "/tekˈnɑːlədʒi/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0001-ex-01",
+          "text": "Modern technology makes communication much easier."
+        },
+        {
+          "id": "vocab-technology-0001-ex-02",
+          "text": "She works in the technology sector."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0002",
+      "type": "vocabulary",
+      "term": "computer",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "máy tính",
+      "pronunciations": {
+        "default": {
+          "ipa": "/kəmˈpjuːtər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0002-ex-01",
+          "text": "I use my computer for work every day."
+        },
+        {
+          "id": "vocab-technology-0002-ex-02",
+          "text": "Turn off your computer before leaving the office."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0003",
+      "type": "vocabulary",
+      "term": "laptop",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "máy tính xách tay",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈlæptɑːp/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0003-ex-01",
+          "text": "She bought a lightweight laptop for college."
+        },
+        {
+          "id": "vocab-technology-0003-ex-02",
+          "text": "My laptop battery lasts for eight hours."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0004",
+      "type": "vocabulary",
+      "term": "desktop",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "máy tính để bàn",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈdesktɑːp/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0004-ex-01",
+          "text": "A desktop computer is ideal for heavy gaming."
+        },
+        {
+          "id": "vocab-technology-0004-ex-02",
+          "text": "He set up his new desktop on the table."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0005",
+      "type": "vocabulary",
+      "term": "smartphone",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "điện thoại thông minh",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈsmɑːrtfoʊn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0005-ex-01",
+          "text": "Smartphones have become an essential part of daily life."
+        },
+        {
+          "id": "vocab-technology-0005-ex-02",
+          "text": "She checked her smartphone for new messages."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0006",
+      "type": "vocabulary",
+      "term": "tablet",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "máy tính bảng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈtæblət/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0006-ex-01",
+          "text": "He reads digital books on his tablet."
+        },
+        {
+          "id": "vocab-technology-0006-ex-02",
+          "text": "The teacher uses a tablet to show diagrams."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0007",
+      "type": "vocabulary",
+      "term": "screen",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "màn hình",
+      "pronunciations": {
+        "default": {
+          "ipa": "/skriːn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0007-ex-01",
+          "text": "Don't stare at the screen for too long."
+        },
+        {
+          "id": "vocab-technology-0007-ex-02",
+          "text": "The smartphone features a touch screen."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0008",
+      "type": "vocabulary",
+      "term": "monitor",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "màn hình máy tính",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈmɑːnɪtər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0008-ex-01",
+          "text": "He connected two monitors to his workstation."
+        },
+        {
+          "id": "vocab-technology-0008-ex-02",
+          "text": "Adjust the brightness of your monitor."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0009",
+      "type": "vocabulary",
+      "term": "keyboard",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "bàn phím",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈkiːbɔːrd/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0009-ex-01",
+          "text": "I need a quiet keyboard for night typing."
+        },
+        {
+          "id": "vocab-technology-0009-ex-02",
+          "text": "Clean your keyboard regularly to remove dust."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0010",
+      "type": "vocabulary",
+      "term": "mouse",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "con chuột máy tính",
+      "pronunciations": {
+        "default": {
+          "ipa": "/maʊs/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0010-ex-01",
+          "text": "Wireless mice are very convenient to use."
+        },
+        {
+          "id": "vocab-technology-0010-ex-02",
+          "text": "Click the left button on your mouse."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0011",
+      "type": "vocabulary",
+      "term": "touchpad",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "bàn di chuột",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈtʌtʃpæd/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0011-ex-01",
+          "text": "Swipe two fingers on the touchpad to scroll."
+        },
+        {
+          "id": "vocab-technology-0011-ex-02",
+          "text": "The laptop touchpad is very responsive."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0012",
+      "type": "vocabulary",
+      "term": "printer",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "máy in",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈprɪntər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0012-ex-01",
+          "text": "Connect the printer to the wireless network."
+        },
+        {
+          "id": "vocab-technology-0012-ex-02",
+          "text": "The printer is out of paper."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0013",
+      "type": "vocabulary",
+      "term": "scanner",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "máy quét, máy scan",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈskænər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0013-ex-01",
+          "text": "Use the scanner to digitize old documents."
+        },
+        {
+          "id": "vocab-technology-0013-ex-02",
+          "text": "Place the paper face down on the scanner."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0014",
+      "type": "vocabulary",
+      "term": "speaker",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "loa",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈspiːkər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0014-ex-01",
+          "text": "He bought Bluetooth speakers for the party."
+        },
+        {
+          "id": "vocab-technology-0014-ex-02",
+          "text": "Turn up the speaker volume slightly."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0015",
+      "type": "vocabulary",
+      "term": "headphones",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "tai nghe chụp tai",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈhedfoʊnz/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0015-ex-01",
+          "text": "Noise-canceling headphones are great for travel."
+        },
+        {
+          "id": "vocab-technology-0015-ex-02",
+          "text": "Put on your headphones to listen to music."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0016",
+      "type": "vocabulary",
+      "term": "earbuds",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "tai nghe nhét tai",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈɪrbʌdz/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0016-ex-01",
+          "text": "Wireless earbuds fit comfortably in your ears."
+        },
+        {
+          "id": "vocab-technology-0016-ex-02",
+          "text": "She lost one of her wireless earbuds."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0017",
+      "type": "vocabulary",
+      "term": "microphone",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "mic, micro",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈmaɪkrəfoʊn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0017-ex-01",
+          "text": "Mute your microphone when you are not speaking."
+        },
+        {
+          "id": "vocab-technology-0017-ex-02",
+          "text": "The streamer uses a high-quality microphone."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0018",
+      "type": "vocabulary",
+      "term": "webcam",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "camera máy tính",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈwebkæm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0018-ex-01",
+          "text": "Turn on your webcam during the online meeting."
+        },
+        {
+          "id": "vocab-technology-0018-ex-02",
+          "text": "The webcam records in high definition."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0019",
+      "type": "vocabulary",
+      "term": "charger",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "cục sạc, dây sạc",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈtʃɑːrdʒər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0019-ex-01",
+          "text": "Can I borrow your phone charger?"
+        },
+        {
+          "id": "vocab-technology-0019-ex-02",
+          "text": "Always unplug the charger after use."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0020",
+      "type": "vocabulary",
+      "term": "battery",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "pin",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈbætəri/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0020-ex-01",
+          "text": "My phone battery is running low."
+        },
+        {
+          "id": "vocab-technology-0020-ex-02",
+          "text": "Fast charging extends battery life quickly."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0021",
+      "type": "vocabulary",
+      "term": "cable",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "dây cáp",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈkeɪbl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0021-ex-01",
+          "text": "Use a USB cable to transfer files."
+        },
+        {
+          "id": "vocab-technology-0021-ex-02",
+          "text": "Keep your cables organized to avoid tangles."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0022",
+      "type": "vocabulary",
+      "term": "usb drive",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "ổ cứng USB, thẻ nhớ USB",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌjuː es ˈbiː draɪv/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0022-ex-01",
+          "text": "Save your presentation on a USB drive."
+        },
+        {
+          "id": "vocab-technology-0022-ex-02",
+          "text": "Plug the USB drive into the port."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0023",
+      "type": "vocabulary",
+      "term": "hard drive",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "ổ cứng máy tính",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈhɑːrd draɪv/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0023-ex-01",
+          "text": "Back up your files to an external hard drive."
+        },
+        {
+          "id": "vocab-technology-0023-ex-02",
+          "text": "The hard drive has one terabyte of storage."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0024",
+      "type": "vocabulary",
+      "term": "ssd",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "ổ cứng thể rắn (SSD)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌes es ˈdiː/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0024-ex-01",
+          "text": "An SSD makes your laptop boot much faster."
+        },
+        {
+          "id": "vocab-technology-0024-ex-02",
+          "text": "Replacing an old HDD with an SSD improves speed."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0025",
+      "type": "vocabulary",
+      "term": "memory",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "bộ nhớ",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈmeməri/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0025-ex-01",
+          "text": "High RAM memory allows better multitasking."
+        },
+        {
+          "id": "vocab-technology-0025-ex-02",
+          "text": "This application takes up too much memory."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0026",
+      "type": "vocabulary",
+      "term": "processor",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "bộ xử lý (CPU)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈprɑːsesər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0026-ex-01",
+          "text": "A fast processor improves overall computer speed."
+        },
+        {
+          "id": "vocab-technology-0026-ex-02",
+          "text": "Intel and AMD manufacture computer processors."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0027",
+      "type": "vocabulary",
+      "term": "hardware",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "phần cứng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈhɑːrdwer/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0027-ex-01",
+          "text": "Upgrading computer hardware boosts performance."
+        },
+        {
+          "id": "vocab-technology-0027-ex-02",
+          "text": "Hardware includes physical parts like monitors and keyboards."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0028",
+      "type": "vocabulary",
+      "term": "software",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "phần mềm",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈsɔːftwer/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0028-ex-01",
+          "text": "Install the latest software update today."
+        },
+        {
+          "id": "vocab-technology-0028-ex-02",
+          "text": "Anti-virus software protects your machine."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0029",
+      "type": "vocabulary",
+      "term": "application",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "ứng dụng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌæplɪˈkeɪʃn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0029-ex-01",
+          "text": "Download the official application from the store."
+        },
+        {
+          "id": "vocab-technology-0029-ex-02",
+          "text": "This web application works smoothly on mobile."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0030",
+      "type": "vocabulary",
+      "term": "app",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "ứng dụng (viết tắt)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/æp/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0030-ex-01",
+          "text": "I use a fitness app to track my steps."
+        },
+        {
+          "id": "vocab-technology-0030-ex-02",
+          "text": "Update your apps to fix security bugs."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0031",
+      "type": "vocabulary",
+      "term": "operating system",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "hệ điều hành",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈɑːpəreɪtɪŋ ˈsɪstəm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0031-ex-01",
+          "text": "Windows and macOS are major operating systems."
+        },
+        {
+          "id": "vocab-technology-0031-ex-02",
+          "text": "Restart your device to apply operating system updates."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0032",
+      "type": "vocabulary",
+      "term": "program",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "chương trình máy tính",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈproʊɡræm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0032-ex-01",
+          "text": "Close background programs to free up resources."
+        },
+        {
+          "id": "vocab-technology-0032-ex-02",
+          "text": "He wrote a simple program to automate tasks."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0033",
+      "type": "vocabulary",
+      "term": "internet",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "mạng internet",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈɪntərnet/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0033-ex-01",
+          "text": "The internet connects millions of devices globally."
+        },
+        {
+          "id": "vocab-technology-0033-ex-02",
+          "text": "I searched for the solution on the internet."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0034",
+      "type": "vocabulary",
+      "term": "wi-fi",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "mạng không dây, Wi-Fi",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈwaɪ faɪ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0034-ex-01",
+          "text": "Is there free Wi-Fi available here?"
+        },
+        {
+          "id": "vocab-technology-0034-ex-02",
+          "text": "Connect your device to the home Wi-Fi network."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0035",
+      "type": "vocabulary",
+      "term": "network",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "mạng lưới, kết nối mạng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈnetwɜːrk/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0035-ex-01",
+          "text": "The office network is currently offline."
+        },
+        {
+          "id": "vocab-technology-0035-ex-02",
+          "text": "A secure network prevents unauthorized access."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0036",
+      "type": "vocabulary",
+      "term": "router",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "bộ phát Wi-Fi, cục router",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈraʊtər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0036-ex-01",
+          "text": "Restart the router if connection speeds drop."
+        },
+        {
+          "id": "vocab-technology-0036-ex-02",
+          "text": "Place the router in a central location."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0037",
+      "type": "vocabulary",
+      "term": "bandwidth",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "băng thông",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈbændwɪdtθ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0037-ex-01",
+          "text": "Streaming 4K video consumes high bandwidth."
+        },
+        {
+          "id": "vocab-technology-0037-ex-02",
+          "text": "We upgraded our plan for unlimited bandwidth."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0038",
+      "type": "vocabulary",
+      "term": "connection",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "sự kết nối",
+      "pronunciations": {
+        "default": {
+          "ipa": "/kəˈnekʃn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0038-ex-01",
+          "text": "My internet connection is very stable today."
+        },
+        {
+          "id": "vocab-technology-0038-ex-02",
+          "text": "Check your network settings if connection fails."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0039",
+      "type": "vocabulary",
+      "term": "online",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "trực tuyến",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌɑːnˈlaɪn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0039-ex-01",
+          "text": "She prefers shopping online for convenience."
+        },
+        {
+          "id": "vocab-technology-0039-ex-02",
+          "text": "Are you online right now?"
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0040",
+      "type": "vocabulary",
+      "term": "offline",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "ngoại tuyến, không có mạng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌɑːfˈlaɪn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0040-ex-01",
+          "text": "You can read saved articles offline."
+        },
+        {
+          "id": "vocab-technology-0040-ex-02",
+          "text": "The server went offline for maintenance."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0041",
+      "type": "vocabulary",
+      "term": "website",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "trang web",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈwebsaɪt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0041-ex-01",
+          "text": "Visit our official website for more info."
+        },
+        {
+          "id": "vocab-technology-0041-ex-02",
+          "text": "The company redesigned its corporate website."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0042",
+      "type": "vocabulary",
+      "term": "webpage",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "trang mạng (thuộc website)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈwebpeɪdʒ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0042-ex-01",
+          "text": "Bookmark this webpage for quick reference."
+        },
+        {
+          "id": "vocab-technology-0042-ex-02",
+          "text": "The webpage loaded in less than a second."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0043",
+      "type": "vocabulary",
+      "term": "browser",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "trình duyệt web",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈbraʊzər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0043-ex-01",
+          "text": "Chrome and Firefox are popular web browsers."
+        },
+        {
+          "id": "vocab-technology-0043-ex-02",
+          "text": "Clear your browser cache regularly."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0044",
+      "type": "vocabulary",
+      "term": "search engine",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "công cụ tìm kiếm",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈsɜːrtʃ ˈendʒɪn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0044-ex-01",
+          "text": "Google is the most widely used search engine."
+        },
+        {
+          "id": "vocab-technology-0044-ex-02",
+          "text": "Type your keywords into the search engine."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0045",
+      "type": "vocabulary",
+      "term": "url",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "địa chỉ trang web (URL)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌjuː ɑːr ˈel/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0045-ex-01",
+          "text": "Paste the URL into your browser address bar."
+        },
+        {
+          "id": "vocab-technology-0045-ex-02",
+          "text": "Double-check the URL to avoid phishing sites."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0046",
+      "type": "vocabulary",
+      "term": "link",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "đường dẫn, liên kết",
+      "pronunciations": {
+        "default": {
+          "ipa": "/lɪŋk/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0046-ex-01",
+          "text": "Click the link to access the survey."
+        },
+        {
+          "id": "vocab-technology-0046-ex-02",
+          "text": "I emailed you the direct link."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0047",
+      "type": "vocabulary",
+      "term": "download",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "tải về",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌdaʊnˈloʊd/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0047-ex-01",
+          "text": "You can download the file for free."
+        },
+        {
+          "id": "vocab-technology-0047-ex-02",
+          "text": "The download finished in three minutes."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0048",
+      "type": "vocabulary",
+      "term": "upload",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "tải lên",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌʌpˈloʊd/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0048-ex-01",
+          "text": "Upload your photo to complete your profile."
+        },
+        {
+          "id": "vocab-technology-0048-ex-02",
+          "text": "Fast upload speeds are needed for video calls."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0049",
+      "type": "vocabulary",
+      "term": "stream",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "phát trực tuyến, xem trực tuyến",
+      "pronunciations": {
+        "default": {
+          "ipa": "/striːm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0049-ex-01",
+          "text": "We stream movies on weekend evenings."
+        },
+        {
+          "id": "vocab-technology-0049-ex-02",
+          "text": "Gamers stream their matches live online."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0050",
+      "type": "vocabulary",
+      "term": "account",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "tài khoản",
+      "pronunciations": {
+        "default": {
+          "ipa": "/əˈkaʊnt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0050-ex-01",
+          "text": "Create an account to start using the service."
+        },
+        {
+          "id": "vocab-technology-0050-ex-02",
+          "text": "Log out of your account on public computers."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0051",
+      "type": "vocabulary",
+      "term": "username",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "tên người dùng, tên đăng nhập",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈjuːzərneɪm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0051-ex-01",
+          "text": "Enter your registered username and password."
+        },
+        {
+          "id": "vocab-technology-0051-ex-02",
+          "text": "That username is already taken by someone else."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0052",
+      "type": "vocabulary",
+      "term": "password",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "mật khẩu",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈpæswɜːrd/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0052-ex-01",
+          "text": "Use a strong password with numbers and symbols."
+        },
+        {
+          "id": "vocab-technology-0052-ex-02",
+          "text": "Never share your password with anyone."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0053",
+      "type": "vocabulary",
+      "term": "log in",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "đăng nhập",
+      "pronunciations": {
+        "default": {
+          "ipa": "/lɔːɡ ɪn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0053-ex-01",
+          "text": "Log in to access your private Dashboard."
+        },
+        {
+          "id": "vocab-technology-0053-ex-02",
+          "text": "You need to log in first."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0054",
+      "type": "vocabulary",
+      "term": "log out",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "đăng xuất",
+      "pronunciations": {
+        "default": {
+          "ipa": "/lɔːɡ aʊt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0054-ex-01",
+          "text": "Always log out when using a shared terminal."
+        },
+        {
+          "id": "vocab-technology-0054-ex-02",
+          "text": "She logged out after finishing her work."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0055",
+      "type": "vocabulary",
+      "term": "sign up",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "đăng ký",
+      "pronunciations": {
+        "default": {
+          "ipa": "/saɪn ʌp/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0055-ex-01",
+          "text": "Sign up for our newsletter to get updates."
+        },
+        {
+          "id": "vocab-technology-0055-ex-02",
+          "text": "It takes only one minute to sign up."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0056",
+      "type": "vocabulary",
+      "term": "profile",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "hồ sơ cá nhân",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈproʊfaɪl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0056-ex-01",
+          "text": "Update your profile picture regularly."
+        },
+        {
+          "id": "vocab-technology-0056-ex-02",
+          "text": "Your profile contains contact details."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0057",
+      "type": "vocabulary",
+      "term": "privacy",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "quyền riêng tư",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈpraɪvəsi/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0057-ex-01",
+          "text": "Adjust your privacy settings on social media."
+        },
+        {
+          "id": "vocab-technology-0057-ex-02",
+          "text": "Protecting user privacy is essential."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0058",
+      "type": "vocabulary",
+      "term": "security",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "sự bảo mật",
+      "pronunciations": {
+        "default": {
+          "ipa": "/səˈkjʊrəti/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0058-ex-01",
+          "text": "Enable two-factor authentication for extra security."
+        },
+        {
+          "id": "vocab-technology-0058-ex-02",
+          "text": "Cyber security is a growing concern."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0059",
+      "type": "vocabulary",
+      "term": "data",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "dữ liệu",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈdeɪtə/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0059-ex-01",
+          "text": "The app encrypts all personal data."
+        },
+        {
+          "id": "vocab-technology-0059-ex-02",
+          "text": "Save your data before turning off the system."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0060",
+      "type": "vocabulary",
+      "term": "database",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "cơ sở dữ liệu",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈdeɪtəbeɪs/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0060-ex-01",
+          "text": "Customer details are stored in a secure database."
+        },
+        {
+          "id": "vocab-technology-0060-ex-02",
+          "text": "Query the database to retrieve sales reports."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0061",
+      "type": "vocabulary",
+      "term": "file",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "tệp, file",
+      "pronunciations": {
+        "default": {
+          "ipa": "/faɪl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0061-ex-01",
+          "text": "Attach the PDF file to your email."
+        },
+        {
+          "id": "vocab-technology-0061-ex-02",
+          "text": "Organize your files into folders."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0062",
+      "type": "vocabulary",
+      "term": "folder",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "thư mục",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈfoʊldər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0062-ex-01",
+          "text": "Create a new folder on your desktop."
+        },
+        {
+          "id": "vocab-technology-0062-ex-02",
+          "text": "Move old documents into the archive folder."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0063",
+      "type": "vocabulary",
+      "term": "cloud",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "lưu trữ đám mây",
+      "pronunciations": {
+        "default": {
+          "ipa": "/klaʊd/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0063-ex-01",
+          "text": "Photos automatically sync to the cloud."
+        },
+        {
+          "id": "vocab-technology-0063-ex-02",
+          "text": "Cloud storage allows access from anywhere."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0064",
+      "type": "vocabulary",
+      "term": "backup",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "sao lưu",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈbækʌp/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0064-ex-01",
+          "text": "Make a weekly backup of important files."
+        },
+        {
+          "id": "vocab-technology-0064-ex-02",
+          "text": "Cloud backups keep your data safe."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0065",
+      "type": "vocabulary",
+      "term": "restore",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "phục hồi",
+      "pronunciations": {
+        "default": {
+          "ipa": "/rɪˈstɔːr/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0065-ex-01",
+          "text": "Restore your files from the recent backup."
+        },
+        {
+          "id": "vocab-technology-0065-ex-02",
+          "text": "The system restored factory default settings."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0066",
+      "type": "vocabulary",
+      "term": "delete",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "xóa",
+      "pronunciations": {
+        "default": {
+          "ipa": "/dɪˈliːt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0066-ex-01",
+          "text": "Delete unwanted emails to save space."
+        },
+        {
+          "id": "vocab-technology-0066-ex-02",
+          "text": "Be careful not to delete important files."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0067",
+      "type": "vocabulary",
+      "term": "save",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "lưu lại",
+      "pronunciations": {
+        "default": {
+          "ipa": "/seɪv/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0067-ex-01",
+          "text": "Press Ctrl+S to save your work frequently."
+        },
+        {
+          "id": "vocab-technology-0067-ex-02",
+          "text": "Did you save the changes to the document?"
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0068",
+      "type": "vocabulary",
+      "term": "edit",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "chỉnh sửa",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈedɪt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0068-ex-01",
+          "text": "Edit the text before sending the final draft."
+        },
+        {
+          "id": "vocab-technology-0068-ex-02",
+          "text": "Use photo software to edit image colors."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0069",
+      "type": "vocabulary",
+      "term": "copy",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "sao chép",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈkɑːpi/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0069-ex-01",
+          "text": "Copy the text and paste it here."
+        },
+        {
+          "id": "vocab-technology-0069-ex-02",
+          "text": "Make a copy of the contract for your records."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0070",
+      "type": "vocabulary",
+      "term": "paste",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "dán",
+      "pronunciations": {
+        "default": {
+          "ipa": "/peɪst/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0070-ex-01",
+          "text": "Paste the copied URL into the browser."
+        },
+        {
+          "id": "vocab-technology-0070-ex-02",
+          "text": "Select text, copy, and paste it below."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0071",
+      "type": "vocabulary",
+      "term": "cut",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "cắt",
+      "pronunciations": {
+        "default": {
+          "ipa": "/kʌt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0071-ex-01",
+          "text": "Cut the paragraph and move it to chapter two."
+        },
+        {
+          "id": "vocab-technology-0071-ex-02",
+          "text": "Use the cut shortcut to relocate text."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0072",
+      "type": "vocabulary",
+      "term": "undo",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "hoàn tác, quay lại bước trước",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ʌnˈduː/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0072-ex-01",
+          "text": "Press Ctrl+Z to undo your last action."
+        },
+        {
+          "id": "vocab-technology-0072-ex-02",
+          "text": "You can undo mistake edits easily."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0073",
+      "type": "vocabulary",
+      "term": "redo",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "làm lại bước vừa hoàn tác",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌriːˈduː/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0073-ex-01",
+          "text": "Click redo if you undid a change by mistake."
+        },
+        {
+          "id": "vocab-technology-0073-ex-02",
+          "text": "Redo brings back the reverted action."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0074",
+      "type": "vocabulary",
+      "term": "click",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "nhấp chuột",
+      "pronunciations": {
+        "default": {
+          "ipa": "/klɪk/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0074-ex-01",
+          "text": "Click the icon to open the application."
+        },
+        {
+          "id": "vocab-technology-0074-ex-02",
+          "text": "Double-click on the folder to view contents."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0075",
+      "type": "vocabulary",
+      "term": "scroll",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "cuộn (màn hình)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/skroʊl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0075-ex-01",
+          "text": "Scroll down to read the full article."
+        },
+        {
+          "id": "vocab-technology-0075-ex-02",
+          "text": "Use the mouse wheel to scroll smoothly."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0076",
+      "type": "vocabulary",
+      "term": "swipe",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "vuốt (màn hình cảm ứng)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/swaɪp/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0076-ex-01",
+          "text": "Swipe left to see the next photo."
+        },
+        {
+          "id": "vocab-technology-0076-ex-02",
+          "text": "Swipe down to refresh the page."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0077",
+      "type": "vocabulary",
+      "term": "drag",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "kéo (đối tượng)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/dræɡ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0077-ex-01",
+          "text": "Drag the file into the recycle bin."
+        },
+        {
+          "id": "vocab-technology-0077-ex-02",
+          "text": "Drag and drop icons to rearrange your desktop."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0078",
+      "type": "vocabulary",
+      "term": "tap",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "chạm nhẹ (màn hình)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/tæp/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0078-ex-01",
+          "text": "Tap the screen to wake up the tablet."
+        },
+        {
+          "id": "vocab-technology-0078-ex-02",
+          "text": "Tap the button to confirm your payment."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0079",
+      "type": "vocabulary",
+      "term": "search",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "tìm kiếm",
+      "pronunciations": {
+        "default": {
+          "ipa": "/sɜːrtʃ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0079-ex-01",
+          "text": "Search for relevant articles online."
+        },
+        {
+          "id": "vocab-technology-0079-ex-02",
+          "text": "Enter your query in the search bar."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0080",
+      "type": "vocabulary",
+      "term": "install",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "cài đặt",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ɪnˈstɔːl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0080-ex-01",
+          "text": "Install the software by following on-screen prompts."
+        },
+        {
+          "id": "vocab-technology-0080-ex-02",
+          "text": "It takes two minutes to install the update."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0081",
+      "type": "vocabulary",
+      "term": "uninstall",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "gỡ cài đặt",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌʌnɪnˈstɔːl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0081-ex-01",
+          "text": "Uninstall unused apps to clear space."
+        },
+        {
+          "id": "vocab-technology-0081-ex-02",
+          "text": "Go to settings to uninstall the driver."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0082",
+      "type": "vocabulary",
+      "term": "update",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "cập nhật",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌʌpˈdeɪt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0082-ex-01",
+          "text": "Update your browser for better performance."
+        },
+        {
+          "id": "vocab-technology-0082-ex-02",
+          "text": "The latest update includes security patches."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0083",
+      "type": "vocabulary",
+      "term": "upgrade",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "nâng cấp",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌʌpˈɡreɪd/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0083-ex-01",
+          "text": "Upgrade your RAM to run heavy applications."
+        },
+        {
+          "id": "vocab-technology-0083-ex-02",
+          "text": "We upgraded our internet subscription plan."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0084",
+      "type": "vocabulary",
+      "term": "restart",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "khởi động lại",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌriːˈstɑːrt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0084-ex-01",
+          "text": "Restart your computer after installing updates."
+        },
+        {
+          "id": "vocab-technology-0084-ex-02",
+          "text": "A simple restart often fixes temporary glitches."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0085",
+      "type": "vocabulary",
+      "term": "reboot",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "khởi động lại hệ thống",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌriːˈbuːt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0085-ex-01",
+          "text": "Reboot the server to apply network settings."
+        },
+        {
+          "id": "vocab-technology-0085-ex-02",
+          "text": "The router needs a reboot."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0086",
+      "type": "vocabulary",
+      "term": "bug",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "lỗi phần mềm",
+      "pronunciations": {
+        "default": {
+          "ipa": "/bʌɡ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0086-ex-01",
+          "text": "Developers fixed the bug in the recent patch."
+        },
+        {
+          "id": "vocab-technology-0086-ex-02",
+          "text": "A minor software bug caused the crash."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0087",
+      "type": "vocabulary",
+      "term": "glitch",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "sự cố nhỏ, trặc kỹ thuật",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ɡlɪtʃ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0087-ex-01",
+          "text": "A temporary display glitch made the screen flicker."
+        },
+        {
+          "id": "vocab-technology-0087-ex-02",
+          "text": "The stream paused briefly due to a technical glitch."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0088",
+      "type": "vocabulary",
+      "term": "crash",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "treo máy, sập ứng dụng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/kræʃ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0088-ex-01",
+          "text": "The application crashed when I tried saving."
+        },
+        {
+          "id": "vocab-technology-0088-ex-02",
+          "text": "System crashes can result in unsaved data loss."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0089",
+      "type": "vocabulary",
+      "term": "freeze",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "đơ màn hình",
+      "pronunciations": {
+        "default": {
+          "ipa": "/friːz/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0089-ex-01",
+          "text": "If the screen freezes, press Ctrl+Alt+Delete."
+        },
+        {
+          "id": "vocab-technology-0089-ex-02",
+          "text": "My laptop freezes when opening too many tabs."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0090",
+      "type": "vocabulary",
+      "term": "virus",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "vi-rút máy tính",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈvaɪrəs/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0090-ex-01",
+          "text": "Run a scan to detect computer viruses."
+        },
+        {
+          "id": "vocab-technology-0090-ex-02",
+          "text": "Never click suspicious attachments to avoid viruses."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0091",
+      "type": "vocabulary",
+      "term": "malware",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "mã độc",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈmælwer/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0091-ex-01",
+          "text": "Antivirus tools protect your system against malware."
+        },
+        {
+          "id": "vocab-technology-0091-ex-02",
+          "text": "Malware can compromise sensitive financial information."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0092",
+      "type": "vocabulary",
+      "term": "phishing",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "lừa đảo qua mạng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈfɪʃɪŋ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0092-ex-01",
+          "text": "Beware of phishing emails asking for credit details."
+        },
+        {
+          "id": "vocab-technology-0092-ex-02",
+          "text": "Phishing scams disguise as official bank notices."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0093",
+      "type": "vocabulary",
+      "term": "hacker",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "tin tặc",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈhækər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0093-ex-01",
+          "text": "Hackers attempted to breach the corporate database."
+        },
+        {
+          "id": "vocab-technology-0093-ex-02",
+          "text": "Ethical hackers help companies strengthen security."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0094",
+      "type": "vocabulary",
+      "term": "hack",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "thâm nhập trái phép, hack",
+      "pronunciations": {
+        "default": {
+          "ipa": "/hæk/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0094-ex-01",
+          "text": "His social media account was hacked yesterday."
+        },
+        {
+          "id": "vocab-technology-0094-ex-02",
+          "text": "Strong authentication makes systems hard to hack."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0095",
+      "type": "vocabulary",
+      "term": "firewall",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "tường lửa",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈfaɪərwɔːl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0095-ex-01",
+          "text": "The firewall blocks unauthorized network traffic."
+        },
+        {
+          "id": "vocab-technology-0095-ex-02",
+          "text": "Keep your firewall enabled at all times."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0096",
+      "type": "vocabulary",
+      "term": "encryption",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "sự mã hóa",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ɪnˈkrɪpʃn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0096-ex-01",
+          "text": "Data encryption keeps online transactions safe."
+        },
+        {
+          "id": "vocab-technology-0096-ex-02",
+          "text": "End-to-end encryption protects messaging privacy."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0097",
+      "type": "vocabulary",
+      "term": "artificial intelligence",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "trí tuệ nhân tạo",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌɑːrtɪˈfɪʃl ɪnˈtelɪdʒəns/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0097-ex-01",
+          "text": "Artificial intelligence powers modern search tools."
+        },
+        {
+          "id": "vocab-technology-0097-ex-02",
+          "text": "Healthcare uses artificial intelligence for diagnosis."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0098",
+      "type": "vocabulary",
+      "term": "ai",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "trí tuệ nhân tạo (viết tắt)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌeɪ ˈaɪ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0098-ex-01",
+          "text": "AI tools generate natural language responses."
+        },
+        {
+          "id": "vocab-technology-0098-ex-02",
+          "text": "AI is transforming tech industries rapidly."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0099",
+      "type": "vocabulary",
+      "term": "machine learning",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "học máy",
+      "pronunciations": {
+        "default": {
+          "ipa": "/məˈʃiːn ˈlɜːrnɪŋ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0099-ex-01",
+          "text": "Machine learning models improve with more data."
+        },
+        {
+          "id": "vocab-technology-0099-ex-02",
+          "text": "Recommendation systems rely on machine learning."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0100",
+      "type": "vocabulary",
+      "term": "algorithm",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "thuật toán",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈælɡərɪðəm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0100-ex-01",
+          "text": "Social media feeds use algorithms to rank content."
+        },
+        {
+          "id": "vocab-technology-0100-ex-02",
+          "text": "The algorithm processes search queries fast."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0101",
+      "type": "vocabulary",
+      "term": "automation",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "sự tự động hóa",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌɔːtəˈmeɪʃn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0101-ex-01",
+          "text": "Workplace automation saves time on repetitive tasks."
+        },
+        {
+          "id": "vocab-technology-0101-ex-02",
+          "text": "Robotic automation increases factory efficiency."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0102",
+      "type": "vocabulary",
+      "term": "robot",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "rô-bốt",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈroʊbɑːt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0102-ex-01",
+          "text": "Industrial robots assemble car parts accurately."
+        },
+        {
+          "id": "vocab-technology-0102-ex-02",
+          "text": "Vacuum robots clean living room floors automatically."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0103",
+      "type": "vocabulary",
+      "term": "robotics",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "ngành khoa học rô-bốt",
+      "pronunciations": {
+        "default": {
+          "ipa": "/roʊˈbɑːtɪks/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0103-ex-01",
+          "text": "She studies robotics and automated systems."
+        },
+        {
+          "id": "vocab-technology-0103-ex-02",
+          "text": "Robotics plays a huge role in space exploration."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0104",
+      "type": "vocabulary",
+      "term": "virtual reality",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "thực tế ảo (VR)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈvɜːrtʃuəl riˈæləti/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0104-ex-01",
+          "text": "Virtual reality headsets create immersive gaming."
+        },
+        {
+          "id": "vocab-technology-0104-ex-02",
+          "text": "Medical students train using virtual reality simulations."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0105",
+      "type": "vocabulary",
+      "term": "augmented reality",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "thực tế tăng cường (AR)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ɔːɡˈmentɪd riˈæləti/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0105-ex-01",
+          "text": "Augmented reality overlays digital graphics on real screens."
+        },
+        {
+          "id": "vocab-technology-0105-ex-02",
+          "text": "AR shopping apps let you preview furniture at home."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0106",
+      "type": "vocabulary",
+      "term": "digital",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "kỹ thuật số",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈdɪdʒɪtl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0106-ex-01",
+          "text": "Digital cameras store images electronically."
+        },
+        {
+          "id": "vocab-technology-0106-ex-02",
+          "text": "We live in a fast-paced digital era."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0107",
+      "type": "vocabulary",
+      "term": "cyber",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "thuộc về mạng/không gian mạng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈsaɪbər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0107-ex-01",
+          "text": "Companies invest heavily in cyber security."
+        },
+        {
+          "id": "vocab-technology-0107-ex-02",
+          "text": "Cyber threats evolve constantly."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0108",
+      "type": "vocabulary",
+      "term": "cyberspace",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "không gian mạng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈsaɪbərspeɪs/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0108-ex-01",
+          "text": "Information circulates rapidly in cyberspace."
+        },
+        {
+          "id": "vocab-technology-0108-ex-02",
+          "text": "Laws exist to maintain order in cyberspace."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0109",
+      "type": "vocabulary",
+      "term": "device",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "thiết bị",
+      "pronunciations": {
+        "default": {
+          "ipa": "/dɪˈvaɪs/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0109-ex-01",
+          "text": "Disconnect all electronics before storm season."
+        },
+        {
+          "id": "vocab-technology-0109-ex-02",
+          "text": "Smart home devices automate lighting."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0110",
+      "type": "vocabulary",
+      "term": "gadget",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "dụng cụ/thiết bị điện tử nhỏ",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈɡædʒɪt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0110-ex-01",
+          "text": "He loves buying the latest kitchen gadgets."
+        },
+        {
+          "id": "vocab-technology-0110-ex-02",
+          "text": "Smartwatches are useful fitness gadgets."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0111",
+      "type": "vocabulary",
+      "term": "smart home",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "nhà thông minh",
+      "pronunciations": {
+        "default": {
+          "ipa": "/smɑːrt hoʊm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0111-ex-01",
+          "text": "Smart home tech controls thermostats via phone."
+        },
+        {
+          "id": "vocab-technology-0111-ex-02",
+          "text": "Voice assistants help manage smart home devices."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0112",
+      "type": "vocabulary",
+      "term": "smartwatch",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "đồng hồ thông minh",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈsmɑːrtwɑːtʃ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0112-ex-01",
+          "text": "Her smartwatch tracks heart rate and daily steps."
+        },
+        {
+          "id": "vocab-technology-0112-ex-02",
+          "text": "You can read text notifications on your smartwatch."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0113",
+      "type": "vocabulary",
+      "term": "bluetooth",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "kết nối Bluetooth",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈbluːtuːθ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0113-ex-01",
+          "text": "Pair your wireless headphones via Bluetooth."
+        },
+        {
+          "id": "vocab-technology-0113-ex-02",
+          "text": "Turn on Bluetooth to transfer files locally."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0114",
+      "type": "vocabulary",
+      "term": "notification",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "thông báo",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌnoʊtɪfɪˈkeɪʃn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0114-ex-01",
+          "text": "I turned off push notifications during work hours."
+        },
+        {
+          "id": "vocab-technology-0114-ex-02",
+          "text": "Check your phone for unread notifications."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0115",
+      "type": "vocabulary",
+      "term": "message",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "tin nhắn",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈmesɪdʒ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0115-ex-01",
+          "text": "Send me a message when you arrive."
+        },
+        {
+          "id": "vocab-technology-0115-ex-02",
+          "text": "He replied to my text message instantly."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0116",
+      "type": "vocabulary",
+      "term": "text",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "nhắn tin",
+      "pronunciations": {
+        "default": {
+          "ipa": "/tekst/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0116-ex-01",
+          "text": "Text me the address so I can navigate."
+        },
+        {
+          "id": "vocab-technology-0116-ex-02",
+          "text": "I'll text you as soon as the meeting ends."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0117",
+      "type": "vocabulary",
+      "term": "email",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "thư điện tử, email",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈiːmeɪl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0117-ex-01",
+          "text": "Check your inbox for the confirmation email."
+        },
+        {
+          "id": "vocab-technology-0117-ex-02",
+          "text": "She sent an email to customer support."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0118",
+      "type": "vocabulary",
+      "term": "inbox",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "hộp thư đến",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈɪnbɑːks/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0118-ex-01",
+          "text": "My email inbox is full of unread messages."
+        },
+        {
+          "id": "vocab-technology-0118-ex-02",
+          "text": "Check your inbox for activation details."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0119",
+      "type": "vocabulary",
+      "term": "spam",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "thư rác",
+      "pronunciations": {
+        "default": {
+          "ipa": "/spæm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0119-ex-01",
+          "text": "Check your spam folder if email hasn't arrived."
+        },
+        {
+          "id": "vocab-technology-0119-ex-02",
+          "text": "Filters block promotional spam automatically."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0120",
+      "type": "vocabulary",
+      "term": "social media",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "mạng xã hội",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈsoʊʃl ˈmiːdiə/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0120-ex-01",
+          "text": "She shares travel photos on social media."
+        },
+        {
+          "id": "vocab-technology-0120-ex-02",
+          "text": "Social media connects people across continents."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0121",
+      "type": "vocabulary",
+      "term": "feed",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "bảng tin (mạng xã hội)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/fiːd/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0121-ex-01",
+          "text": "Scroll down your news feed for updates."
+        },
+        {
+          "id": "vocab-technology-0121-ex-02",
+          "text": "Algorithms organize posts on your main feed."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0122",
+      "type": "vocabulary",
+      "term": "post",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "bài đăng / đăng bài",
+      "pronunciations": {
+        "default": {
+          "ipa": "/poʊst/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0122-ex-01",
+          "text": "He published a new post on his tech blog."
+        },
+        {
+          "id": "vocab-technology-0122-ex-02",
+          "text": "Think carefully before you post online."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0123",
+      "type": "vocabulary",
+      "term": "comment",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "bình luận",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈkɑːment/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0123-ex-01",
+          "text": "Leave a comment below the video."
+        },
+        {
+          "id": "vocab-technology-0123-ex-02",
+          "text": "She replied to every user comment."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0124",
+      "type": "vocabulary",
+      "term": "share",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "chia sẻ",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ʃer/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0124-ex-01",
+          "text": "Share this article with your colleagues."
+        },
+        {
+          "id": "vocab-technology-0124-ex-02",
+          "text": "Click the button to share the post."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0125",
+      "type": "vocabulary",
+      "term": "like",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "thích (lượt thích)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/laɪk/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0125-ex-01",
+          "text": "Her photo received hundreds of likes."
+        },
+        {
+          "id": "vocab-technology-0125-ex-02",
+          "text": "Hit the like button if you enjoyed the video."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0126",
+      "type": "vocabulary",
+      "term": "follow",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "theo dõi",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈfɑːloʊ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0126-ex-01",
+          "text": "Follow our page for daily tech tips."
+        },
+        {
+          "id": "vocab-technology-0126-ex-02",
+          "text": "Millions of users follow the account."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0127",
+      "type": "vocabulary",
+      "term": "follower",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "người theo dõi",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈfɑːloʊər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0127-ex-01",
+          "text": "The channel gained 10,000 followers this month."
+        },
+        {
+          "id": "vocab-technology-0127-ex-02",
+          "text": "Influencers engage regularly with their followers."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0128",
+      "type": "vocabulary",
+      "term": "subscriber",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "người đăng ký kênh",
+      "pronunciations": {
+        "default": {
+          "ipa": "/səbˈskraɪbər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0128-ex-01",
+          "text": "Subscribers receive exclusive content weekly."
+        },
+        {
+          "id": "vocab-technology-0128-ex-02",
+          "text": "The YouTube channel hit one million subscribers."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0129",
+      "type": "vocabulary",
+      "term": "subscribe",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "đăng ký kênh/dịch vụ",
+      "pronunciations": {
+        "default": {
+          "ipa": "/səbˈskraɪb/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0129-ex-01",
+          "text": "Subscribe to our podcast on Spotify."
+        },
+        {
+          "id": "vocab-technology-0129-ex-02",
+          "text": "Click subscribe to get notified of new uploads."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0130",
+      "type": "vocabulary",
+      "term": "channel",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "kênh truyền thông",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈtʃænl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0130-ex-01",
+          "text": "He launched an educational tech channel."
+        },
+        {
+          "id": "vocab-technology-0130-ex-02",
+          "text": "Switch to the news channel for live updates."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0131",
+      "type": "vocabulary",
+      "term": "video call",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "cuộc gọi video",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈvɪdioʊ kɔːl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0131-ex-01",
+          "text": "We had a family video call on Sunday."
+        },
+        {
+          "id": "vocab-technology-0131-ex-02",
+          "text": "The team joined a video call to discuss plans."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0132",
+      "type": "vocabulary",
+      "term": "e-commerce",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "thương mại điện tử",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈiː kɑːmɜːrs/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0132-ex-01",
+          "text": "E-commerce sales spike during holiday seasons."
+        },
+        {
+          "id": "vocab-technology-0132-ex-02",
+          "text": "She manages an online e-commerce storefront."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0133",
+      "type": "vocabulary",
+      "term": "digital payment",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "thanh toán kỹ thuật số",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈdɪdʒɪtl ˈpeɪmənt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0133-ex-01",
+          "text": "Digital payments are fast and secure."
+        },
+        {
+          "id": "vocab-technology-0133-ex-02",
+          "text": "Scan the QR code to complete digital payment."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0134",
+      "type": "vocabulary",
+      "term": "qr code",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "mã QR",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌkjuː ˈɑːr koʊd/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0134-ex-01",
+          "text": "Scan the QR code to view the menu."
+        },
+        {
+          "id": "vocab-technology-0134-ex-02",
+          "text": "Each ticket displays a unique QR code."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0135",
+      "type": "vocabulary",
+      "term": "developer",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "lập trình viên, người phát triển",
+      "pronunciations": {
+        "default": {
+          "ipa": "/dɪˈveləpər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0135-ex-01",
+          "text": "He works as a senior software developer."
+        },
+        {
+          "id": "vocab-technology-0135-ex-02",
+          "text": "Developers fixed bugs in the latest patch."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0136",
+      "type": "vocabulary",
+      "term": "programmer",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "lập trình viên",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈproʊɡræmər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0136-ex-01",
+          "text": "The programmer wrote clean, efficient code."
+        },
+        {
+          "id": "vocab-technology-0136-ex-02",
+          "text": "She trained as a python programmer."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0137",
+      "type": "vocabulary",
+      "term": "coder",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "người viết mã, coder",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈkoʊdər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0137-ex-01",
+          "text": "Coders build websites and applications."
+        },
+        {
+          "id": "vocab-technology-0137-ex-02",
+          "text": "He joined a coding bootcamp to become a coder."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0138",
+      "type": "vocabulary",
+      "term": "code",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "mã lập trình / viết mã",
+      "pronunciations": {
+        "default": {
+          "ipa": "/koʊd/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0138-ex-01",
+          "text": "Review the source code for logical errors."
+        },
+        {
+          "id": "vocab-technology-0138-ex-02",
+          "text": "She learned how to code in HTML and CSS."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0139",
+      "type": "vocabulary",
+      "term": "programming language",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "ngôn ngữ lập trình",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈproʊɡræmɪŋ ˈlæŋɡwɪdʒ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0139-ex-01",
+          "text": "Python is a popular programming language."
+        },
+        {
+          "id": "vocab-technology-0139-ex-02",
+          "text": "Which programming language should beginners learn first?"
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0140",
+      "type": "vocabulary",
+      "term": "syntax",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "cú pháp lập trình",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈsɪntæks/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0140-ex-01",
+          "text": "Check your code syntax for missing brackets."
+        },
+        {
+          "id": "vocab-technology-0140-ex-02",
+          "text": "Correct syntax is necessary for execution."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0141",
+      "type": "vocabulary",
+      "term": "debug",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "sửa lỗi lập trình",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌdiːˈbʌɡ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0141-ex-01",
+          "text": "Developers debug code to resolve crashes."
+        },
+        {
+          "id": "vocab-technology-0141-ex-02",
+          "text": "Use debugging tools to inspect variables."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0142",
+      "type": "vocabulary",
+      "term": "interface",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "giao diện",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈɪntərfeɪs/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0142-ex-01",
+          "text": "The user interface is simple and clean."
+        },
+        {
+          "id": "vocab-technology-0142-ex-02",
+          "text": "Good interface design improves user experience."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0143",
+      "type": "vocabulary",
+      "term": "ui",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "giao diện người dùng (UI)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌjuː ˈaɪ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0143-ex-01",
+          "text": "UI designers focus on visual layouts."
+        },
+        {
+          "id": "vocab-technology-0143-ex-02",
+          "text": "The app features an intuitive UI."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0144",
+      "type": "vocabulary",
+      "term": "ux",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "trải nghiệm người dùng (UX)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌjuː ˈeks/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0144-ex-01",
+          "text": "Good UX makes navigation smooth and effortless."
+        },
+        {
+          "id": "vocab-technology-0144-ex-02",
+          "text": "UX research gathers feedback from real testers."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0145",
+      "type": "vocabulary",
+      "term": "compatibility",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "tính tương thích",
+      "pronunciations": {
+        "default": {
+          "ipa": "/kəmˌpætəˈbɪləti/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0145-ex-01",
+          "text": "Check software compatibility before installing."
+        },
+        {
+          "id": "vocab-technology-0145-ex-02",
+          "text": "This app maintains cross-platform compatibility."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0146",
+      "type": "vocabulary",
+      "term": "sync",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "đồng bộ hóa",
+      "pronunciations": {
+        "default": {
+          "ipa": "/sɪŋk/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0146-ex-01",
+          "text": "Sync your calendar across all mobile devices."
+        },
+        {
+          "id": "vocab-technology-0146-ex-02",
+          "text": "Data syncs automatically when online."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0147",
+      "type": "vocabulary",
+      "term": "latency",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "độ trễ mạng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈleɪtənsi/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0147-ex-01",
+          "text": "Low latency is essential for online multiplayer games."
+        },
+        {
+          "id": "vocab-technology-0147-ex-02",
+          "text": "High latency causes video lagging during streams."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0148",
+      "type": "vocabulary",
+      "term": "lag",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "sự giật lag, trễ",
+      "pronunciations": {
+        "default": {
+          "ipa": "/læɡ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0148-ex-01",
+          "text": "Close background apps to reduce game lag."
+        },
+        {
+          "id": "vocab-technology-0148-ex-02",
+          "text": "The video stream experienced noticeable lag."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0149",
+      "type": "vocabulary",
+      "term": "ping",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "tốc độ phản hồi mạng (ping)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/pɪŋ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0149-ex-01",
+          "text": "A lower ping value ensures smoother gameplay."
+        },
+        {
+          "id": "vocab-technology-0149-ex-02",
+          "text": "My ping dropped after switching to fiber optic."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0150",
+      "type": "vocabulary",
+      "term": "server",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "máy chủ",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈsɜːrvər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0150-ex-01",
+          "text": "The game server undergoes weekly maintenance."
+        },
+        {
+          "id": "vocab-technology-0150-ex-02",
+          "text": "Data is hosted on cloud servers."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0151",
+      "type": "vocabulary",
+      "term": "domain",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "tên miền website",
+      "pronunciations": {
+        "default": {
+          "ipa": "/doʊˈmeɪn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0151-ex-01",
+          "text": "Register a custom domain name for your business."
+        },
+        {
+          "id": "vocab-technology-0151-ex-02",
+          "text": "The domain renewal is due next month."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0152",
+      "type": "vocabulary",
+      "term": "hosting",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "dịch vụ lưu trữ web (hosting)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈhoʊstɪŋ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0152-ex-01",
+          "text": "Choose a reliable web hosting provider."
+        },
+        {
+          "id": "vocab-technology-0152-ex-02",
+          "text": "Cloud hosting guarantees high website uptime."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0153",
+      "type": "vocabulary",
+      "term": "tech-savvy",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "am hiểu công nghệ",
+      "pronunciations": {
+        "default": {
+          "ipa": "/tek ˈsævi/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0153-ex-01",
+          "text": "Younger generations are generally tech-savvy."
+        },
+        {
+          "id": "vocab-technology-0153-ex-02",
+          "text": "She is tech-savvy and fixes office IT issues."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0154",
+      "type": "vocabulary",
+      "term": "obsolete",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "lỗi thời, lạc hậu",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌɑːbsəˈliːt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0154-ex-01",
+          "text": "Floppy disks are completely obsolete today."
+        },
+        {
+          "id": "vocab-technology-0154-ex-02",
+          "text": "Rapid advances make old electronics obsolete fast."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0155",
+      "type": "vocabulary",
+      "term": "cutting-edge",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "tiên tiến, mới nhất",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌkʌtɪŋ ˈedʒ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0155-ex-01",
+          "text": "The lab utilizes cutting-edge medical technology."
+        },
+        {
+          "id": "vocab-technology-0155-ex-02",
+          "text": "They research cutting-edge AI developments."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0156",
+      "type": "vocabulary",
+      "term": "state-of-the-art",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "hiện đại nhất",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌsteɪt əv ðə ˈɑːrt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0156-ex-01",
+          "text": "The facility is equipped with state-of-the-art tech."
+        },
+        {
+          "id": "vocab-technology-0156-ex-02",
+          "text": "This studio uses state-of-the-art recording gear."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0157",
+      "type": "vocabulary",
+      "term": "user-friendly",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "dễ sử dụng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌjuːzər ˈfrendli/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0157-ex-01",
+          "text": "The app interface is intuitive and user-friendly."
+        },
+        {
+          "id": "vocab-technology-0157-ex-02",
+          "text": "Designing user-friendly products increases adoption."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0158",
+      "type": "vocabulary",
+      "term": "portable",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "máy/thiết bị có thể mang theo",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈpɔːrtəbl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0158-ex-01",
+          "text": "A portable power bank keeps phones charged outdoors."
+        },
+        {
+          "id": "vocab-technology-0158-ex-02",
+          "text": "Laptops are convenient portable computers."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0159",
+      "type": "vocabulary",
+      "term": "wireless",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "không dây",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈwaɪərləs/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0159-ex-01",
+          "text": "Wireless charging pads simplify battery top-ups."
+        },
+        {
+          "id": "vocab-technology-0159-ex-02",
+          "text": "I upgraded to a wireless keyboard."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0160",
+      "type": "vocabulary",
+      "term": "rechargeable",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "có thể sạc lại",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌriːˈtʃɑːrdʒəbl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0160-ex-01",
+          "text": "Use rechargeable batteries to reduce electronic waste."
+        },
+        {
+          "id": "vocab-technology-0160-ex-02",
+          "text": "The mouse features a built-in rechargeable battery."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0161",
+      "type": "vocabulary",
+      "term": "high-tech",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "công nghệ cao",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌhaɪ ˈtek/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0161-ex-01",
+          "text": "The city built a new high-tech innovation park."
+        },
+        {
+          "id": "vocab-technology-0161-ex-02",
+          "text": "High-tech devices streamline office operations."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0162",
+      "type": "vocabulary",
+      "term": "innovative",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "có tính đổi mới, sáng tạo",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈɪnəveɪtɪv/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0162-ex-01",
+          "text": "Startups introduce innovative solutions to markets."
+        },
+        {
+          "id": "vocab-technology-0162-ex-02",
+          "text": "Her team developed an innovative mobile feature."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    },
+    {
+      "id": "vocab-technology-0163",
+      "type": "vocabulary",
+      "term": "innovation",
+      "cefr": null,
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": null,
+      "meaningVi": "sự đổi mới công nghệ",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌɪnəˈveɪʃn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0163-ex-01",
+          "text": "Technological innovation drives economic growth."
+        },
+        {
+          "id": "vocab-technology-0163-ex-02",
+          "text": "The company encourages innovation among engineers."
+        }
+      ],
+      "collocations": [],
+      "tags": [],
+      "status": "draft",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      }
+    }
+  ]
+}

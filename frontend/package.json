@@ -11,6 +11,8 @@
         "start": "next start",
         "lint": "eslint . --ignore-pattern .next",
         "typecheck": "tsc --noEmit",
+        "data:migrate:v2": "node scripts/migrate-vocabulary-v2.mjs",
+        "data:check:v2": "node scripts/check-learning-data-v2.mjs",
         "test": "npm run typecheck && npm run lint && npm run build && node --test tests/next-build.test.mjs",
         "check": "npm run typecheck && npm run lint"
     },
