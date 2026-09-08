@@ -1,0 +1,737 @@
+{
+  "schemaVersion": 1,
+  "topicId": "daily-life",
+  "source": "data/v2/vocabulary/daily-life.json",
+  "count": 25,
+  "items": [
+    {
+      "id": "vocab-daily-life-0026",
+      "term": "check email",
+      "currentMeaningVi": "kiểm tra email",
+      "currentIpa": "/tʃek ˈiːmeɪl/",
+      "currentExamples": [
+        "First thing I do is check my email.",
+        "He checks his email frequently."
+      ],
+      "review": {
+        "canonicalTerm": "check email",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to look at your email messages to see if you have received anything new",
+        "collocations": [
+          "check email regularly",
+          "check email in the morning",
+          "check work email"
+        ],
+        "tags": [
+          "communication",
+          "technology",
+          "routine"
+        ],
+        "approved": true,
+        "notes": "Keep the headword form; possessive determiners vary by context."
+      }
+    },
+    {
+      "id": "vocab-daily-life-0027",
+      "term": "attend a meeting",
+      "currentMeaningVi": "tham dự cuộc họp",
+      "currentIpa": "/əˈtend ə ˈmiːtɪŋ/",
+      "currentExamples": [
+        "I have to attend a meeting at 10 a.m.",
+        "She attended an important meeting yesterday."
+      ],
+      "review": {
+        "canonicalTerm": "attend a meeting",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to be present at and take part in a meeting",
+        "collocations": [
+          "attend a meeting",
+          "attend an important meeting",
+          "attend a team meeting"
+        ],
+        "tags": [
+          "work",
+          "meeting",
+          "office"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0028",
+      "term": "take a break",
+      "currentMeaningVi": "nghỉ giải lao",
+      "currentIpa": "/teɪk ə breɪk/",
+      "currentExamples": [
+        "Let's take a break for ten minutes.",
+        "He works continuously without taking a break."
+      ],
+      "review": {
+        "canonicalTerm": "take a break",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to stop working or doing an activity for a short time in order to rest",
+        "collocations": [
+          "take a short break",
+          "take a lunch break",
+          "take a break from work"
+        ],
+        "tags": [
+          "work",
+          "rest",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0029",
+      "term": "have lunch",
+      "currentMeaningVi": "ăn trưa",
+      "currentIpa": "/hæv lʌntʃ/",
+      "currentExamples": [
+        "We usually have lunch at the company canteen.",
+        "She had lunch with her colleague."
+      ],
+      "review": {
+        "canonicalTerm": "have lunch",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to eat the meal that is usually eaten in the middle of the day",
+        "collocations": [
+          "have lunch at noon",
+          "have lunch together",
+          "have lunch with colleagues"
+        ],
+        "tags": [
+          "food",
+          "meal",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0030",
+      "term": "do housework",
+      "currentMeaningVi": "làm việc nhà",
+      "currentIpa": "/duː ˈhaʊswɜːrk/",
+      "currentExamples": [
+        "I do housework on Saturday mornings.",
+        "Everyone in the family helps do housework."
+      ],
+      "review": {
+        "canonicalTerm": "do housework",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to do jobs that keep a home clean and organized",
+        "collocations": [
+          "do housework every day",
+          "help with housework",
+          "do the housework"
+        ],
+        "tags": [
+          "home",
+          "chores",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0031",
+      "term": "sweep the floor",
+      "currentMeaningVi": "quét nhà",
+      "currentIpa": "/swiːp ðə flɔːr/",
+      "currentExamples": [
+        "She sweeps the floor twice a day.",
+        "I need to sweep the floor after cooking."
+      ],
+      "review": {
+        "canonicalTerm": "sweep the floor",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to clean a floor using a broom",
+        "collocations": [
+          "sweep the floor daily",
+          "sweep the kitchen floor",
+          "sweep the floor clean"
+        ],
+        "tags": [
+          "home",
+          "cleaning",
+          "chores"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0032",
+      "term": "mop the floor",
+      "currentMeaningVi": "lau nhà",
+      "currentIpa": "/mɑːp ðə flɔːr/",
+      "currentExamples": [
+        "He mopped the floor to clean up the spilled juice.",
+        "Please mop the floor after sweeping."
+      ],
+      "review": {
+        "canonicalTerm": "mop the floor",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to clean a floor using a wet mop",
+        "collocations": [
+          "mop the floor",
+          "mop the kitchen floor",
+          "mop the floor after sweeping"
+        ],
+        "tags": [
+          "home",
+          "cleaning",
+          "chores"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0033",
+      "term": "vacuum",
+      "currentMeaningVi": "hút bụi",
+      "currentIpa": "/ˈvækjuːm/",
+      "currentExamples": [
+        "I vacuum the living room rug every weekend.",
+        "She is vacuuming the stairs."
+      ],
+      "review": {
+        "canonicalTerm": "vacuum",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "verb",
+        "definitionEn": "to clean a floor, carpet, or other surface with a vacuum cleaner",
+        "collocations": [
+          "vacuum the floor",
+          "vacuum the carpet",
+          "vacuum the living room"
+        ],
+        "tags": [
+          "home",
+          "cleaning",
+          "chores"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0034",
+      "term": "wash dishes",
+      "currentMeaningVi": "rửa bát đĩa",
+      "currentIpa": "/wɑːʃ dɪʃɪz/",
+      "currentExamples": [
+        "It is my turn to wash dishes tonight.",
+        "He washes dishes while listening to music."
+      ],
+      "review": {
+        "canonicalTerm": "wash dishes",
+        "alternativeForms": [
+          "wash the dishes"
+        ],
+        "cefr": "A1",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to clean plates, bowls, cups, and other items used for eating or cooking",
+        "collocations": [
+          "wash dishes after dinner",
+          "wash the dishes by hand",
+          "help wash dishes"
+        ],
+        "tags": [
+          "home",
+          "cleaning",
+          "chores"
+        ],
+        "approved": true,
+        "notes": "Both forms are natural; keep the legacy headword to preserve pronunciation consistency."
+      }
+    },
+    {
+      "id": "vocab-daily-life-0035",
+      "term": "do laundry",
+      "currentMeaningVi": "giặt quần áo",
+      "currentIpa": "/duː ˈlɔːndri/",
+      "currentExamples": [
+        "I do laundry every Sunday.",
+        "She is doing laundry right now."
+      ],
+      "review": {
+        "canonicalTerm": "do laundry",
+        "alternativeForms": [
+          "do the laundry"
+        ],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to wash dirty clothes, usually by hand or in a washing machine",
+        "collocations": [
+          "do laundry on weekends",
+          "do the laundry",
+          "finish the laundry"
+        ],
+        "tags": [
+          "home",
+          "clothes",
+          "chores"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0036",
+      "term": "fold clothes",
+      "currentMeaningVi": "gấp quần áo",
+      "currentIpa": "/foʊld kloʊðz/",
+      "currentExamples": [
+        "Can you help me fold clothes?",
+        "She folded the dried clothes carefully."
+      ],
+      "review": {
+        "canonicalTerm": "fold clothes",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to bend clothes neatly so that they can be stored",
+        "collocations": [
+          "fold clean clothes",
+          "fold clothes neatly",
+          "fold the laundry"
+        ],
+        "tags": [
+          "home",
+          "clothes",
+          "chores"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0037",
+      "term": "iron clothes",
+      "currentMeaningVi": "là/ủi quần áo",
+      "currentIpa": "/ˈaɪərn kloʊðz/",
+      "currentExamples": [
+        "I need to iron my shirt for tomorrow.",
+        "He irons his clothes every evening."
+      ],
+      "review": {
+        "canonicalTerm": "iron clothes",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to make clothes smooth by pressing them with a hot iron",
+        "collocations": [
+          "iron clothes",
+          "iron a shirt",
+          "iron clothes carefully"
+        ],
+        "tags": [
+          "home",
+          "clothes",
+          "chores"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0038",
+      "term": "take out the trash",
+      "currentMeaningVi": "đi đổ rác",
+      "currentIpa": "/teɪk aʊt ðə træʃ/",
+      "currentExamples": [
+        "Don't forget to take out the trash.",
+        "He takes out the trash before going to bed."
+      ],
+      "review": {
+        "canonicalTerm": "take out the trash",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to carry household trash outside so that it can be collected",
+        "collocations": [
+          "take out the trash",
+          "take the trash outside",
+          "take out the trash at night"
+        ],
+        "tags": [
+          "home",
+          "cleaning",
+          "chores"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0039",
+      "term": "water the plants",
+      "currentMeaningVi": "tưới cây",
+      "currentIpa": "/ˈwɔːtər ðə plænts/",
+      "currentExamples": [
+        "My grandmother waters the plants every morning.",
+        "I need to water the plants in the garden."
+      ],
+      "review": {
+        "canonicalTerm": "water the plants",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to give water to plants so that they can grow and stay healthy",
+        "collocations": [
+          "water the plants daily",
+          "water indoor plants",
+          "water the garden plants"
+        ],
+        "tags": [
+          "home",
+          "plants",
+          "chores"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0040",
+      "term": "feed the pet",
+      "currentMeaningVi": "cho thú cưng ăn",
+      "currentIpa": "/fiːd ðə pet/",
+      "currentExamples": [
+        "Did you feed the cat this morning?",
+        "She feeds her dog twice a day."
+      ],
+      "review": {
+        "canonicalTerm": "feed the pet",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to give food to a pet",
+        "collocations": [
+          "feed the pet",
+          "feed the dog",
+          "feed the cat"
+        ],
+        "tags": [
+          "home",
+          "pets",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0041",
+      "term": "walk the dog",
+      "currentMeaningVi": "dắt chó đi dạo",
+      "currentIpa": "/wɔːk ðə dɔːɡ/",
+      "currentExamples": [
+        "I walk the dog in the park every evening.",
+        "He takes a walk with his dog after dinner."
+      ],
+      "review": {
+        "canonicalTerm": "walk the dog",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to take a dog outside for exercise",
+        "collocations": [
+          "walk the dog every day",
+          "walk the dog in the park",
+          "take the dog for a walk"
+        ],
+        "tags": [
+          "pets",
+          "exercise",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0042",
+      "term": "go grocery shopping",
+      "currentMeaningVi": "đi mua thực phẩm",
+      "currentIpa": "/ɡoʊ ˈɡroʊsəri ˈʃɑːpɪŋ/",
+      "currentExamples": [
+        "We go grocery shopping every weekend.",
+        "She is going grocery shopping after work."
+      ],
+      "review": {
+        "canonicalTerm": "go grocery shopping",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to go to a store to buy food and other everyday household items",
+        "collocations": [
+          "go grocery shopping weekly",
+          "go grocery shopping after work",
+          "go grocery shopping together"
+        ],
+        "tags": [
+          "shopping",
+          "food",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0043",
+      "term": "cook dinner",
+      "currentMeaningVi": "nấu bữa tối",
+      "currentIpa": "/kʊk ˈdɪnər/",
+      "currentExamples": [
+        "My mom is cooking dinner in the kitchen.",
+        "I usually cook dinner for my family."
+      ],
+      "review": {
+        "canonicalTerm": "cook dinner",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to prepare and cook the evening meal",
+        "collocations": [
+          "cook dinner at home",
+          "cook dinner for the family",
+          "cook dinner together"
+        ],
+        "tags": [
+          "food",
+          "cooking",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0044",
+      "term": "set the table",
+      "currentMeaningVi": "dọn bàn ăn",
+      "currentIpa": "/set ðə ˈteɪbl/",
+      "currentExamples": [
+        "Please set the table for dinner.",
+        "She set the table with plates and spoons."
+      ],
+      "review": {
+        "canonicalTerm": "set the table",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to put plates, glasses, cutlery, and other items on a table before a meal",
+        "collocations": [
+          "set the table for dinner",
+          "help set the table",
+          "set the table properly"
+        ],
+        "tags": [
+          "food",
+          "home",
+          "chores"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0045",
+      "term": "have dinner",
+      "currentMeaningVi": "ăn tối",
+      "currentIpa": "/hæv ˈdɪnər/",
+      "currentExamples": [
+        "We have dinner together at 7 p.m.",
+        "They had dinner at a nice restaurant."
+      ],
+      "review": {
+        "canonicalTerm": "have dinner",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to eat the main evening meal",
+        "collocations": [
+          "have dinner together",
+          "have dinner at home",
+          "have dinner with family"
+        ],
+        "tags": [
+          "food",
+          "meal",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0046",
+      "term": "clear the table",
+      "currentMeaningVi": "dọn dẹp bàn ăn sau khi ăn",
+      "currentIpa": "/klɪr ðə ˈteɪbl/",
+      "currentExamples": [
+        "Help me clear the table after eating.",
+        "He cleared the table and brought dishes to the sink."
+      ],
+      "review": {
+        "canonicalTerm": "clear the table",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to remove plates, glasses, and other items from the table after a meal",
+        "collocations": [
+          "clear the table after dinner",
+          "help clear the table",
+          "clear the table quickly"
+        ],
+        "tags": [
+          "home",
+          "food",
+          "chores"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0047",
+      "term": "watch TV",
+      "currentMeaningVi": "xem ti vi",
+      "currentIpa": "/wɑːtʃ ˌtiː ˈviː/",
+      "currentExamples": [
+        "We usually watch TV in the evening.",
+        "He watches TV to relax after a long day."
+      ],
+      "review": {
+        "canonicalTerm": "watch TV",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to look at programs or other content shown on television",
+        "collocations": [
+          "watch TV in the evening",
+          "watch TV together",
+          "watch TV for an hour"
+        ],
+        "tags": [
+          "leisure",
+          "entertainment",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0048",
+      "term": "surf the internet",
+      "currentMeaningVi": "lướt mạng",
+      "currentIpa": "/sɜːrf ðə ˈɪntərnet/",
+      "currentExamples": [
+        "I like to surf the internet before going to sleep.",
+        "She spent two hours surfing the internet."
+      ],
+      "review": {
+        "canonicalTerm": "surf the internet",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to spend time looking at different websites on the internet",
+        "collocations": [
+          "surf the internet at night",
+          "surf the internet for information",
+          "spend time surfing the internet"
+        ],
+        "tags": [
+          "technology",
+          "internet",
+          "leisure"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0049",
+      "term": "listen to music",
+      "currentMeaningVi": "nghe nhạc",
+      "currentIpa": "/ˈlɪsn tuː ˈmjuːzɪk/",
+      "currentExamples": [
+        "Listening to music helps me reduce stress.",
+        "She listens to music while studying."
+      ],
+      "review": {
+        "canonicalTerm": "listen to music",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to pay attention to music that is being played",
+        "collocations": [
+          "listen to music every day",
+          "listen to relaxing music",
+          "listen to music while studying"
+        ],
+        "tags": [
+          "music",
+          "leisure",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0050",
+      "term": "read a book",
+      "currentMeaningVi": "đọc sách",
+      "currentIpa": "/riːd ə bʊk/",
+      "currentExamples": [
+        "I try to read a book every month.",
+        "He is reading a book in the living room."
+      ],
+      "review": {
+        "canonicalTerm": "read a book",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to spend time reading a book",
+        "collocations": [
+          "read a book before bed",
+          "read a good book",
+          "read a book every month"
+        ],
+        "tags": [
+          "reading",
+          "leisure",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    }
+  ]
+}

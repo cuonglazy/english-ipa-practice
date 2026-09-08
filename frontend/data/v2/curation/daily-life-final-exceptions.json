@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "topicId": "daily-life",
+  "source": "data/v2/vocabulary/daily-life.json",
+  "count": 6,
+  "items": [
+    {
+      "id": "vocab-daily-life-0052",
+      "term": "charge your phone",
+      "currentMeaningVi": "sạc điện thoại",
+      "currentIpa": "/tʃɑːrdʒ foʊn/",
+      "currentExamples": [],
+      "review": {
+        "canonicalTerm": "charge your phone",
+        "canonicalIpa": "/tʃɑːrdʒ jʊr foʊn/",
+        "alternativeForms": [
+          "charge phone"
+        ],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to connect your phone to a power source so that its battery gains power",
+        "collocations": [
+          "charge your phone overnight",
+          "charge your phone fully",
+          "charge your phone before leaving"
+        ],
+        "tags": [
+          "technology",
+          "phone",
+          "routine"
+        ],
+        "approved": true,
+        "notes": "IPA sync after canonical cleanup from 'charge phone' to 'charge your phone'."
+      }
+    },
+    {
+      "id": "vocab-daily-life-0114",
+      "term": "combining",
+      "currentMeaningVi": "sự kết hợp",
+      "currentIpa": "/kəmˈbaɪnɪŋ/",
+      "currentExamples": [
+        "Combining work and rest is necessary for health.",
+        "She likes combining different flavors in her cooking."
+      ],
+      "review": {
+        "canonicalTerm": "combine",
+        "canonicalIpa": "/kəmˈbaɪn/",
+        "alternativeForms": [
+          "combining"
+        ],
+        "cefr": "B1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to join two or more things together to form a single thing or to use them together",
+        "collocations": [
+          "combine work and rest",
+          "combine different flavors",
+          "combine two ideas"
+        ],
+        "tags": [
+          "daily-life",
+          "actions",
+          "general"
+        ],
+        "approved": true,
+        "notes": "Legacy headword was a gerund form; canonicalized to the base verb."
+      }
+    },
+    {
+      "id": "vocab-daily-life-0205",
+      "term": "blanket fold",
+      "currentMeaningVi": "gấp chăn",
+      "currentIpa": "/ˈblæŋkɪt foʊld/",
+      "currentExamples": [
+        "Remember to fold your blanket nicely.",
+        "She folds the blanket before leaving her room."
+      ],
+      "review": {
+        "canonicalTerm": "fold a blanket",
+        "canonicalIpa": "/foʊld ə ˈblæŋkɪt/",
+        "alternativeForms": [
+          "blanket fold"
+        ],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to bend a blanket over on itself so that it becomes smaller and tidy",
+        "collocations": [
+          "fold a blanket neatly",
+          "fold the blanket after waking up",
+          "fold a blanket in half"
+        ],
+        "tags": [
+          "home",
+          "household",
+          "routine"
+        ],
+        "approved": true,
+        "notes": "Replaced unnatural legacy word order with a natural verb phrase."
+      }
+    },
+    {
+      "id": "vocab-daily-life-0206",
+      "term": "slippers wear",
+      "currentMeaningVi": "mang dép đi trong nhà",
+      "currentIpa": "/ˈslɪpərz wer/",
+      "currentExamples": [
+        "Wear slippers so your feet stay clean.",
+        "She put on her warm slippers."
+      ],
+      "review": {
+        "canonicalTerm": "wear slippers",
+        "canonicalIpa": "/wer ˈslɪpərz/",
+        "alternativeForms": [
+          "slippers wear"
+        ],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to have slippers on your feet, especially while you are at home",
+        "collocations": [
+          "wear slippers at home",
+          "wear warm slippers",
+          "wear slippers indoors"
+        ],
+        "tags": [
+          "home",
+          "clothing",
+          "routine"
+        ],
+        "approved": true,
+        "notes": "Replaced unnatural legacy word order with a natural verb phrase."
+      }
+    },
+    {
+      "id": "vocab-daily-life-0208",
+      "term": "towel dry",
+      "currentMeaningVi": "lau khô bằng khăn",
+      "currentIpa": "/ˈtaʊəl draɪ/",
+      "currentExamples": [
+        "Towel dry your face after washing it.",
+        "He towel dried his hair after taking a shower."
+      ],
+      "review": {
+        "canonicalTerm": "dry with a towel",
+        "canonicalIpa": "/draɪ wɪð ə ˈtaʊəl/",
+        "alternativeForms": [
+          "towel dry",
+          "towel-dry"
+        ],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to remove water from something by using a towel",
+        "collocations": [
+          "dry your face with a towel",
+          "dry your hair with a towel",
+          "gently dry with a towel"
+        ],
+        "tags": [
+          "personal-care",
+          "home",
+          "routine"
+        ],
+        "approved": true,
+        "notes": "Canonical learner-facing phrase is clearer than the legacy compound form."
+      }
+    },
+    {
+      "id": "vocab-daily-life-0293",
+      "term": "wave hand",
+      "currentMeaningVi": "vẫy tay",
+      "currentIpa": "/weɪv hænd/",
+      "currentExamples": [
+        "Wave your hand to say goodbye.",
+        "She waved her hand at her friend across the street."
+      ],
+      "review": {
+        "canonicalTerm": "wave your hand",
+        "canonicalIpa": "/weɪv jʊr hænd/",
+        "alternativeForms": [
+          "wave hand"
+        ],
+        "cefr": "A1",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to move your hand from side to side as a greeting, signal, or way of saying goodbye",
+        "collocations": [
+          "wave your hand goodbye",
+          "wave your hand at someone",
+          "wave your hand in the air"
+        ],
+        "tags": [
+          "communication",
+          "gestures",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": "Added the natural possessive determiner for the learner-facing phrase."
+      }
+    }
+  ]
+}

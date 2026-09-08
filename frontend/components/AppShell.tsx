@@ -5,43 +5,28 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useState, type ReactNode } from "react";
 import {
-  BarChart3,
-  BookOpenCheck,
-  Compass,
-  FlaskConical,
+  BookOpen,
   Home,
-  Languages,
   LogIn,
   LogOut,
   Moon,
   RotateCcw,
-  Settings,
-  Sparkles,
   Sun,
-  Trophy,
+  UserRound,
   type LucideIcon,
 } from "lucide-react";
-import { getCurrentUser, getGuestNickname, getPracticeResults, logout, type PublicUser } from "@/lib/storage";
+import { getCurrentUser, getGuestNickname, getSmartReviewItems, logout, type PublicUser } from "@/lib/storage";
 import { applyTheme, getTheme, saveTheme, type ThemeMode } from "@/lib/theme";
 
 type NavigationItem = { href: string; label: string; mobileLabel: string; icon: LucideIcon; badge?: boolean };
 
 const learningNavigation: NavigationItem[] = [
-  { href: "/", label: "Tổng quan", mobileLabel: "Home", icon: Home },
-  { href: "/practice", label: "Skill Lab", mobileLabel: "Kỹ năng", icon: FlaskConical },
-  { href: "/roadmap", label: "Lộ trình A1–C2", mobileLabel: "Lộ trình", icon: Compass },
-  { href: "/grammar", label: "Ngữ pháp", mobileLabel: "Ngữ pháp", icon: BookOpenCheck },
-  { href: "/review", label: "Ôn tập", mobileLabel: "Ôn tập", icon: RotateCcw, badge: true },
-  { href: "/analytics", label: "Tiến độ", mobileLabel: "Tiến độ", icon: BarChart3 },
+  { href: "/", label: "Home", mobileLabel: "Home", icon: Home },
+  { href: "/learn", label: "Learn", mobileLabel: "Learn", icon: BookOpen },
+  { href: "/review", label: "Review", mobileLabel: "Review", icon: RotateCcw, badge: true },
+  { href: "/me", label: "Me", mobileLabel: "Me", icon: UserRound },
 ];
-
-const creativeNavigation: NavigationItem[] = [
-  { href: "/quiz", label: "Quiz Studio", mobileLabel: "Quiz", icon: Sparkles },
-  { href: "/ipa", label: "Luyện IPA", mobileLabel: "IPA", icon: Languages },
-  { href: "/leaderboard", label: "Xếp hạng", mobileLabel: "Hạng", icon: Trophy },
-];
-
-const mobileNavigation = [learningNavigation[0], learningNavigation[1], learningNavigation[2], creativeNavigation[0], learningNavigation[4]];
+const mobileNavigation = learningNavigation;
 
 function initials(name: string) {
   return name.split(" ").filter(Boolean).slice(-2).map((part) => part[0]).join("").toLocaleUpperCase("vi") || "E";
@@ -60,7 +45,7 @@ export function AppShell({ children }: { children: ReactNode }) {
       const currentUser = getCurrentUser();
       setUser(currentUser);
       setGuestName(getGuestNickname());
-      setReviewCount(currentUser ? getPracticeResults().filter((item) => !item.correct).length : 0);
+      setReviewCount(currentUser ? getSmartReviewItems().length : 0);
       const currentTheme = getTheme(); setTheme(currentTheme); applyTheme(currentTheme);
     });
     return () => window.cancelAnimationFrame(frame);
@@ -93,11 +78,11 @@ export function AppShell({ children }: { children: ReactNode }) {
   return <div className="app-shell">
     <aside className="desktop-sidebar">
       <Link className="brand" href="/" aria-label="EVOLVE home"><Image className="brand-logo" src="/Evolve-logo.png" alt="" width={38} height={38} priority unoptimized /><span><strong>EVOLVE</strong><small>Learn with purpose</small></span></Link>
-      <nav className="sidebar-nav" aria-label="Điều hướng chính"><section><p className="nav-caption">Học tập</p>{renderNavigation(learningNavigation)}</section><section><p className="nav-caption">Sáng tạo</p>{renderNavigation(creativeNavigation)}</section></nav>
+      <nav className="sidebar-nav" aria-label="Điều hướng chính"><section><p className="nav-caption">EVOLVE</p>{renderNavigation(learningNavigation)}</section></nav>
       <div className="sidebar-account">
         <button className="theme-toggle" onClick={toggleTheme}><span>{theme === "dark" ? <Sun aria-hidden="true" size={17} /> : <Moon aria-hidden="true" size={17} />}</span><span><strong>{theme === "dark" ? "Giao diện sáng" : "Giao diện tối"}</strong><small>Đổi chế độ hiển thị</small></span></button>
         {user ? <div className="profile-card"><Link className="profile-main" href="/settings"><span className="avatar">{initials(displayName)}</span><span><strong>{displayName}</strong><small>{user.role === "teacher" ? "Tài khoản giáo viên" : "Tiến độ đang được lưu"}</small></span></Link><button className="logout-button" onClick={signOut} title="Đăng xuất" aria-label="Đăng xuất"><LogOut aria-hidden="true" size={16} /></button></div> : <Link className="profile-card guest-profile" href="/login"><span className="avatar">{initials(displayName)}</span><span><strong>{displayName}</strong><small>Đăng nhập để lưu</small></span><LogIn aria-hidden="true" size={16} /></Link>}
-        <Link className={`settings-link ${pathname.startsWith("/settings") ? "is-active" : ""}`} href="/settings"><span><Settings aria-hidden="true" size={17} /></span>Cài đặt</Link>
+        <Link className={`settings-link ${pathname.startsWith("/me") ? "is-active" : ""}`} href="/me"><span><UserRound aria-hidden="true" size={17} /></span>Hồ sơ học tập</Link>
       </div>
     </aside>
     <header className="mobile-header"><Link className="brand compact" href="/"><Image className="brand-logo" src="/Evolve-logo.png" alt="" width={34} height={34} unoptimized /><strong>EVOLVE</strong></Link><div className="mobile-header-actions"><button className="theme-icon-button" onClick={toggleTheme} aria-label={theme === "dark" ? "Chuyển sang giao diện sáng" : "Chuyển sang giao diện tối"}>{theme === "dark" ? <Sun size={18} /> : <Moon size={18} />}</button>{user && <button className="mobile-logout-button" onClick={signOut} aria-label="Đăng xuất" title="Đăng xuất"><LogOut aria-hidden="true" size={18} /></button>}<Link className="avatar" href={user ? "/settings" : "/login"} aria-label={user ? "Mở cài đặt" : "Đăng nhập"}>{initials(displayName)}</Link></div></header>

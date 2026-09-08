@@ -1,0 +1,85 @@
+{
+  "generatedAt": "2026-08-26T04:26:29.200Z",
+  "mode": "apply",
+  "totalScanned": 821,
+  "totalCurated": 771,
+  "byTopic": {
+    "conditional": {
+      "scanned": 220,
+      "curated": 220,
+      "byCefr": {
+        "A1": 0,
+        "A2": 56,
+        "B1": 109,
+        "B2": 55,
+        "C1": 0,
+        "C2": 0
+      }
+    },
+    "daily": {
+      "scanned": 207,
+      "curated": 157,
+      "byCefr": {
+        "A1": 30,
+        "A2": 127,
+        "B1": 50,
+        "B2": 0,
+        "C1": 0,
+        "C2": 0
+      }
+    },
+    "wh-question": {
+      "scanned": 194,
+      "curated": 194,
+      "byCefr": {
+        "A1": 49,
+        "A2": 126,
+        "B1": 19,
+        "B2": 0,
+        "C1": 0,
+        "C2": 0
+      }
+    },
+    "wish": {
+      "scanned": 200,
+      "curated": 200,
+      "byCefr": {
+        "A1": 0,
+        "A2": 0,
+        "B1": 98,
+        "B2": 102,
+        "C1": 0,
+        "C2": 0
+      }
+    }
+  },
+  "byCefr": {
+    "A1": 79,
+    "A2": 309,
+    "B1": 276,
+    "B2": 157,
+    "C1": 0,
+    "C2": 0
+  },
+  "suspiciousItems": [],
+  "reasons": {},
+  "invariants": {
+    "totalBefore": 821,
+    "totalAfter": 821,
+    "uniqueIdsBefore": 821,
+    "uniqueIdsAfter": 821,
+    "idsAdded": [],
+    "idsRemoved": [],
+    "preservedFieldsVerified": true,
+    "statusBefore": {
+      "draft": 771,
+      "reviewed": 50,
+      "published": 0
+    },
+    "statusAfter": {
+      "draft": 0,
+      "reviewed": 821,
+      "published": 0
+    }
+  }
+}

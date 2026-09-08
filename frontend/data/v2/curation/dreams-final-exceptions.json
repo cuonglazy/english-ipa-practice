@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "topicId": "dreams",
+  "source": "data/v2/vocabulary/dreams.json",
+  "count": 4,
+  "items": [
+    {
+      "id": "vocab-dreams-0102",
+      "term": "make a reality",
+      "currentMeaningVi": "biến thành hiện thực",
+      "currentIpa": "/meɪk ə riˈæləti/",
+      "currentExamples": [
+        "He worked hard to make his dream a reality.",
+        "We need a good strategy to make this project a reality."
+      ],
+      "review": {
+        "canonicalTerm": "make something a reality",
+        "canonicalIpa": "/meɪk ˈsʌmθɪŋ ə riˈæləti/",
+        "alternativeForms": [
+          "make a reality"
+        ],
+        "cefr": "B1",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to turn an idea, plan, hope, or dream into something real",
+        "collocations": [
+          "make a dream a reality",
+          "make a plan a reality"
+        ],
+        "tags": [
+          "dreams",
+          "goals",
+          "achievement"
+        ],
+        "approved": true,
+        "notes": "Canonicalized the incomplete legacy phrase."
+      }
+    },
+    {
+      "id": "vocab-dreams-0135",
+      "term": "stand on own feet",
+      "currentMeaningVi": "tự đứng trên đôi chân mình",
+      "currentIpa": "/stænd ɑːn oʊn fiːt/",
+      "currentExamples": [
+        "It is time for him to stand on his own feet.",
+        "She learned to stand on her own feet after college."
+      ],
+      "review": {
+        "canonicalTerm": "stand on your own feet",
+        "canonicalIpa": "/stænd ɑːn jʊr oʊn fiːt/",
+        "alternativeForms": [
+          "stand on own feet"
+        ],
+        "cefr": "B1",
+        "partOfSpeech": "idiom",
+        "definitionEn": "to become independent and able to support or manage yourself",
+        "collocations": [
+          "learn to stand on your own feet",
+          "stand on your own feet financially"
+        ],
+        "tags": [
+          "dreams",
+          "independence",
+          "life-goals"
+        ],
+        "approved": true,
+        "notes": "Added the natural possessive determiner."
+      }
+    },
+    {
+      "id": "vocab-dreams-0252",
+      "term": "destiny maker",
+      "currentMeaningVi": "người tự quyết định số phận",
+      "currentIpa": "/ˈdestəni ˈmeɪkər/",
+      "currentExamples": [
+        "Be a destiny maker instead of blaming circumstances.",
+        "Hardworking people are true destiny makers."
+      ],
+      "review": {
+        "canonicalTerm": "master of your own destiny",
+        "canonicalIpa": "/ˈmæstər əv jʊr oʊn ˈdestəni/",
+        "alternativeForms": [
+          "destiny maker"
+        ],
+        "cefr": "B2",
+        "partOfSpeech": "idiom",
+        "definitionEn": "a person who takes responsibility for shaping their own future",
+        "collocations": [
+          "be the master of your own destiny",
+          "become the master of your own destiny"
+        ],
+        "tags": [
+          "dreams",
+          "destiny",
+          "self-determination"
+        ],
+        "approved": true,
+        "notes": "Replaced the uncommon legacy expression with a natural idiom."
+      }
+    },
+    {
+      "id": "vocab-dreams-0253",
+      "term": "reach realization",
+      "currentMeaningVi": "đạt tới sự ngộ ra/hiện thực hóa",
+      "currentIpa": "/riːtʃ ˌriːələˈzeɪʃn/",
+      "currentExamples": [
+        "He reached the realization that happiness is a choice.",
+        "After years of work, she reached full realization of her plans."
+      ],
+      "review": {
+        "canonicalTerm": "realization",
+        "canonicalIpa": "/ˌriːələˈzeɪʃn/",
+        "alternativeForms": [
+          "reach realization"
+        ],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the act of becoming aware of something, or the process of making something real",
+        "collocations": [
+          "come to a realization",
+          "full realization",
+          "realization of a plan"
+        ],
+        "tags": [
+          "dreams",
+          "awareness",
+          "achievement"
+        ],
+        "approved": true,
+        "notes": "Replaced the awkward legacy collocation with the natural headword noun."
+      }
+    }
+  ]
+}

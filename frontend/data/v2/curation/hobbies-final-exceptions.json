@@ -1,0 +1,186 @@
+{
+    "schemaVersion": 1,
+    "topicId": "hobbies",
+    "source": "data/v2/vocabulary/hobbies.json",
+    "count": 8,
+    "items": [
+        {
+            "id": "vocab-hobbies-0014",
+            "term": "skateboard",
+            "currentMeaningVi": "trượt ván / ván trượt",
+            "currentIpa": "/ˈskeɪtbɔːrd/",
+            "currentExamples": [
+                "Teenagers love to skateboard at the park.",
+                "He got a new skateboard for his birthday."
+            ],
+            "review": {
+                "canonicalTerm": "skateboard",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a narrow board with four small wheels used for riding and performing tricks",
+                "collocations": ["ride a skateboard", "skateboard tricks"],
+                "tags": ["hobbies", "sports"],
+                "approved": true,
+                "notes": "Source examples mix noun and verb senses; canonical entry keeps the concrete noun sense."
+            }
+        },
+        {
+            "id": "vocab-hobbies-0063",
+            "term": "figure",
+            "currentMeaningVi": "mô hình nhân vật",
+            "currentIpa": "/ˈfɪɡjər/",
+            "currentExamples": [
+                "He displays action figures on his shelf.",
+                "Collecting anime figures is an expensive hobby."
+            ],
+            "review": {
+                "canonicalTerm": "action figure",
+                "canonicalIpa": "/ˈækʃən ˌfɪɡjər/",
+                "alternativeForms": ["figure"],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a small model of a character, often collected or displayed",
+                "collocations": [
+                    "collect action figures",
+                    "anime action figure"
+                ],
+                "tags": ["hobbies", "collecting"],
+                "approved": true,
+                "notes": "Narrowed the ambiguous legacy headword to the collecting sense shown by the examples."
+            }
+        },
+        {
+            "id": "vocab-hobbies-0164",
+            "term": "plant",
+            "currentMeaningVi": "cây trồng / trồng cây",
+            "currentIpa": "/plænt/",
+            "currentExamples": [
+                "Water indoor plants regularly.",
+                "They planted a new apple tree in the yard."
+            ],
+            "review": {
+                "canonicalTerm": "plant",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a living organism such as a flower, herb, or tree that can be grown as part of gardening",
+                "collocations": ["indoor plant", "water a plant"],
+                "tags": ["hobbies", "gardening"],
+                "approved": true,
+                "notes": "Source mixes noun and verb senses; canonical entry keeps the noun sense for the gardening vocabulary set."
+            }
+        },
+        {
+            "id": "vocab-hobbies-0189",
+            "term": "professional",
+            "currentMeaningVi": "chuyên nghiệp",
+            "currentIpa": "/prəˈfeʃənl/",
+            "currentExamples": [
+                "She became a professional ballet dancer.",
+                "He seeks advice from a professional coach."
+            ],
+            "review": {
+                "canonicalTerm": "professional",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "doing an activity as a paid occupation or at a very high standard of skill",
+                "collocations": ["professional dancer", "professional coach"],
+                "tags": ["hobbies", "skill"],
+                "approved": true,
+                "notes": "Examples consistently support the adjective sense."
+            }
+        },
+        {
+            "id": "vocab-hobbies-0219",
+            "term": "bat",
+            "currentMeaningVi": "gậy đấu (bóng chày, bóng bàn)",
+            "currentIpa": "/bæt/",
+            "currentExamples": [
+                "He swung the wooden baseball bat.",
+                "Use a table tennis bat with good grip rubber."
+            ],
+            "review": {
+                "canonicalTerm": "bat",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a piece of sports equipment used to hit a ball, such as in baseball or table tennis",
+                "collocations": ["baseball bat", "table tennis bat"],
+                "tags": ["hobbies", "sports", "equipment"],
+                "approved": true,
+                "notes": "Kept the shared sports-equipment noun sense supported by both examples."
+            }
+        },
+        {
+            "id": "vocab-hobbies-0220",
+            "term": "club",
+            "currentMeaningVi": "gậy đánh golf / câu lạc bộ",
+            "currentIpa": "/klʌb/",
+            "currentExamples": [
+                "Choose the right golf club for long distance.",
+                "I joined a local photography club."
+            ],
+            "review": {
+                "canonicalTerm": "golf club",
+                "canonicalIpa": "/ɡɑːlf klʌb/",
+                "alternativeForms": ["club"],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a specially shaped stick used to hit a golf ball",
+                "collocations": ["golf club set", "choose a golf club"],
+                "tags": ["hobbies", "sports", "golf"],
+                "approved": true,
+                "notes": "Narrowed the ambiguous legacy term to the sports-equipment sense required by its surrounding vocabulary."
+            }
+        },
+        {
+            "id": "vocab-hobbies-0240",
+            "term": "gardening glove",
+            "currentMeaningVi": "găng tay làm vườn",
+            "currentIpa": "/ˈɡɑːrdnɪŋ ɡlʌv/",
+            "currentExamples": [
+                "Wear heavy gardening gloves to trim roses.",
+                "Gardening gloves protect hands from thorns and dirt."
+            ],
+            "review": {
+                "canonicalTerm": "gardening gloves",
+                "canonicalIpa": "/ˈɡɑːrdnɪŋ ɡlʌvz/",
+                "alternativeForms": ["gardening glove"],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "protective gloves worn while gardening",
+                "collocations": [
+                    "wear gardening gloves",
+                    "protective gardening gloves"
+                ],
+                "tags": ["hobbies", "gardening", "equipment"],
+                "approved": true,
+                "notes": "Canonicalized to the natural plural form used for the pair of gloves."
+            }
+        },
+        {
+            "id": "vocab-hobbies-0256",
+            "term": "favourite",
+            "currentMeaningVi": "yêu thích nhất",
+            "currentIpa": "/ˈfeɪvərɪt/",
+            "currentExamples": [
+                "Playing tennis is my absolute favourite pastime.",
+                "What is your favourite genre of music?"
+            ],
+            "review": {
+                "canonicalTerm": "favorite",
+                "canonicalIpa": "/ˈfeɪvərɪt/",
+                "alternativeForms": ["favourite"],
+                "cefr": "A1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "liked more than other people or things of the same kind",
+                "collocations": ["favorite hobby", "favorite genre"],
+                "tags": ["hobbies", "preference"],
+                "approved": true,
+                "notes": "Normalized to American-English spelling; source also contains a noun use, but the learner-facing canonical entry uses the adjective sense."
+            }
+        }
+    ]
+}

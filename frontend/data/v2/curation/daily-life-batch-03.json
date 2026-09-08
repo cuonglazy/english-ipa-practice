@@ -1,0 +1,735 @@
+{
+  "schemaVersion": 1,
+  "topicId": "daily-life",
+  "source": "data/v2/vocabulary/daily-life.json",
+  "count": 25,
+  "items": [
+    {
+      "id": "vocab-daily-life-0051",
+      "term": "talk on the phone",
+      "currentMeaningVi": "nói chuyện điện thoại",
+      "currentIpa": null,
+      "currentExamples": [
+        "She spent an hour talking on the phone with her friend.",
+        "I am talking on the phone with my mom."
+      ],
+      "review": {
+        "canonicalTerm": "talk on the phone",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to speak with someone using a telephone",
+        "collocations": [
+          "talk on the phone with someone",
+          "talk on the phone for a long time",
+          "talk on the phone at work"
+        ],
+        "tags": [
+          "communication",
+          "phone",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0052",
+      "term": "charge phone",
+      "currentMeaningVi": "sạc điện thoại",
+      "currentIpa": null,
+      "currentExamples": [
+        "I need to charge my phone before leaving.",
+        "My phone is low on battery, I must charge it."
+      ],
+      "review": {
+        "canonicalTerm": "charge your phone",
+        "alternativeForms": [
+          "charge phone"
+        ],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to connect your phone to a power source so that its battery gains power",
+        "collocations": [
+          "charge your phone overnight",
+          "charge your phone fully",
+          "charge your phone before leaving"
+        ],
+        "tags": [
+          "technology",
+          "phone",
+          "routine"
+        ],
+        "approved": true,
+        "notes": "Preferred natural learner-facing form: charge your phone."
+      }
+    },
+    {
+      "id": "vocab-daily-life-0053",
+      "term": "set an alarm",
+      "currentMeaningVi": "đặt báo thức",
+      "currentIpa": null,
+      "currentExamples": [
+        "Don't forget to set an alarm for tomorrow morning.",
+        "I set an alarm for 6 o'clock."
+      ],
+      "review": {
+        "canonicalTerm": "set an alarm",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to arrange for an alarm to sound at a particular time",
+        "collocations": [
+          "set an alarm for 6 a.m.",
+          "set an alarm on your phone",
+          "set an alarm for tomorrow"
+        ],
+        "tags": [
+          "time",
+          "sleep",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0054",
+      "term": "go to bed",
+      "currentMeaningVi": "đi ngủ",
+      "currentIpa": null,
+      "currentExamples": [
+        "Children should go to bed early.",
+        "I usually go to bed around 10:30 p.m."
+      ],
+      "review": {
+        "canonicalTerm": "go to bed",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to get into bed because you are going to sleep",
+        "collocations": [
+          "go to bed early",
+          "go to bed late",
+          "go to bed at ten"
+        ],
+        "tags": [
+          "sleep",
+          "routine",
+          "home"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0055",
+      "term": "fall asleep",
+      "currentMeaningVi": "chìm vào giấc ngủ",
+      "currentIpa": null,
+      "currentExamples": [
+        "He was so tired that he fell asleep quickly.",
+        "I often fall asleep while watching TV."
+      ],
+      "review": {
+        "canonicalTerm": "fall asleep",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to begin sleeping",
+        "collocations": [
+          "fall asleep quickly",
+          "fall asleep easily",
+          "fall asleep on the sofa"
+        ],
+        "tags": [
+          "sleep",
+          "routine",
+          "health"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0056",
+      "term": "wake up late",
+      "currentMeaningVi": "thức dậy muộn",
+      "currentIpa": null,
+      "currentExamples": [
+        "I often wake up late on Sunday mornings.",
+        "He woke up late because his alarm didn't ring."
+      ],
+      "review": {
+        "canonicalTerm": "wake up late",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to stop sleeping later than usual or later than planned",
+        "collocations": [
+          "wake up late on weekends",
+          "wake up late in the morning",
+          "wake up late for work"
+        ],
+        "tags": [
+          "sleep",
+          "morning",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0057",
+      "term": "take a nap",
+      "currentMeaningVi": "chợp mắt/ngủ trưa",
+      "currentIpa": null,
+      "currentExamples": [
+        "A short nap in the afternoon gives me more energy.",
+        "He usually takes a 20-minute nap after lunch."
+      ],
+      "review": {
+        "canonicalTerm": "take a nap",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to sleep for a short time, usually during the day",
+        "collocations": [
+          "take a short nap",
+          "take an afternoon nap",
+          "take a nap after lunch"
+        ],
+        "tags": [
+          "sleep",
+          "rest",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0058",
+      "term": "oversleep",
+      "currentMeaningVi": "ngủ quên",
+      "currentIpa": null,
+      "currentExamples": [
+        "Sorry I am late, I overslept this morning.",
+        "If you go to bed late, you will oversleep."
+      ],
+      "review": {
+        "canonicalTerm": "oversleep",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to sleep longer than intended and wake up too late",
+        "collocations": [
+          "oversleep in the morning",
+          "oversleep and miss the bus",
+          "accidentally oversleep"
+        ],
+        "tags": [
+          "sleep",
+          "morning",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0059",
+      "term": "stay up late",
+      "currentMeaningVi": "thức khuya",
+      "currentIpa": null,
+      "currentExamples": [
+        "Staying up late is bad for your health.",
+        "He stayed up late to finish his project."
+      ],
+      "review": {
+        "canonicalTerm": "stay up late",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to remain awake until a late time instead of going to bed",
+        "collocations": [
+          "stay up late at night",
+          "stay up late studying",
+          "stay up late on weekends"
+        ],
+        "tags": [
+          "sleep",
+          "night",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0060",
+      "term": "alarm clock",
+      "currentMeaningVi": "đồng hồ báo thức",
+      "currentIpa": null,
+      "currentExamples": [
+        "My alarm clock rings at 5:30 a.m.",
+        "The alarm clock woke everyone up."
+      ],
+      "review": {
+        "canonicalTerm": "alarm clock",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a clock or device that makes a sound at a set time to wake you up",
+        "collocations": [
+          "set the alarm clock",
+          "alarm clock rings",
+          "digital alarm clock"
+        ],
+        "tags": [
+          "time",
+          "sleep",
+          "objects"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0061",
+      "term": "daily routine",
+      "currentMeaningVi": "thói quen hàng ngày",
+      "currentIpa": null,
+      "currentExamples": [
+        "Exercise is an important part of my daily routine.",
+        "She has a strict daily routine."
+      ],
+      "review": {
+        "canonicalTerm": "daily routine",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the usual set of activities that a person does every day",
+        "collocations": [
+          "follow a daily routine",
+          "change your daily routine",
+          "part of a daily routine"
+        ],
+        "tags": [
+          "routine",
+          "lifestyle",
+          "time"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0062",
+      "term": "schedule",
+      "currentMeaningVi": "lịch trình",
+      "currentIpa": null,
+      "currentExamples": [
+        "I have a busy schedule today.",
+        "Let's check the schedule for next week."
+      ],
+      "review": {
+        "canonicalTerm": "schedule",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a plan that shows when activities or events are expected to happen",
+        "collocations": [
+          "busy schedule",
+          "work schedule",
+          "check the schedule"
+        ],
+        "tags": [
+          "time",
+          "planning",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0063",
+      "term": "habit",
+      "currentMeaningVi": "thói quen",
+      "currentIpa": null,
+      "currentExamples": [
+        "Reading books is a good habit.",
+        "He has a habit of biting his nails."
+      ],
+      "review": {
+        "canonicalTerm": "habit",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "something that you do regularly, often without thinking about it",
+        "collocations": [
+          "good habit",
+          "bad habit",
+          "develop a habit"
+        ],
+        "tags": [
+          "routine",
+          "lifestyle",
+          "behavior"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0064",
+      "term": "timetable",
+      "currentMeaningVi": "thời khóa biểu",
+      "currentIpa": null,
+      "currentExamples": [
+        "The school timetable changes every semester.",
+        "Check the bus timetable before going out."
+      ],
+      "review": {
+        "canonicalTerm": "timetable",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a list or plan showing the times when events, classes, or services happen",
+        "collocations": [
+          "school timetable",
+          "bus timetable",
+          "check the timetable"
+        ],
+        "tags": [
+          "time",
+          "planning",
+          "education"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0065",
+      "term": "free time",
+      "currentMeaningVi": "thời gian rảnh",
+      "currentIpa": null,
+      "currentExamples": [
+        "What do you like to do in your free time?",
+        "I don't have much free time these days."
+      ],
+      "review": {
+        "canonicalTerm": "free time",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "time when you do not have to work, study, or do necessary tasks",
+        "collocations": [
+          "in your free time",
+          "have free time",
+          "spend your free time"
+        ],
+        "tags": [
+          "leisure",
+          "time",
+          "lifestyle"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0066",
+      "term": "spare time",
+      "currentMeaningVi": "thời gian nhàn rỗi",
+      "currentIpa": null,
+      "currentExamples": [
+        "He plays guitar in his spare time.",
+        "She enjoys gardening in her spare time."
+      ],
+      "review": {
+        "canonicalTerm": "spare time",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "time when you are free from work, study, or other responsibilities",
+        "collocations": [
+          "in your spare time",
+          "have some spare time",
+          "spend spare time"
+        ],
+        "tags": [
+          "leisure",
+          "time",
+          "lifestyle"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0067",
+      "term": "weekend",
+      "currentMeaningVi": "cuối tuần",
+      "currentIpa": null,
+      "currentExamples": [
+        "Have a nice weekend!",
+        "We are going camping this weekend."
+      ],
+      "review": {
+        "canonicalTerm": "weekend",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "Saturday and Sunday, or the period at the end of the working week",
+        "collocations": [
+          "at the weekend",
+          "this weekend",
+          "weekend plans"
+        ],
+        "tags": [
+          "time",
+          "calendar",
+          "leisure"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0068",
+      "term": "weekday",
+      "currentMeaningVi": "ngày trong tuần (từ thứ 2 đến thứ 6)",
+      "currentIpa": null,
+      "currentExamples": [
+        "Traffic is heavy on weekdays.",
+        "I work from Monday to Friday on weekdays."
+      ],
+      "review": {
+        "canonicalTerm": "weekday",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a day from Monday to Friday, especially when people normally work or study",
+        "collocations": [
+          "on weekdays",
+          "weekday morning",
+          "weekday schedule"
+        ],
+        "tags": [
+          "time",
+          "calendar",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0069",
+      "term": "morning",
+      "currentMeaningVi": "buổi sáng",
+      "currentIpa": null,
+      "currentExamples": [
+        "Good morning, everyone!",
+        "I feel most energetic in the morning."
+      ],
+      "review": {
+        "canonicalTerm": "morning",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the early part of the day, from when you wake up until around noon",
+        "collocations": [
+          "in the morning",
+          "early morning",
+          "tomorrow morning"
+        ],
+        "tags": [
+          "time",
+          "day",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0070",
+      "term": "afternoon",
+      "currentMeaningVi": "buổi chiều",
+      "currentIpa": null,
+      "currentExamples": [
+        "The meeting will start in the afternoon.",
+        "It was hot this afternoon."
+      ],
+      "review": {
+        "canonicalTerm": "afternoon",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the part of the day between noon and evening",
+        "collocations": [
+          "in the afternoon",
+          "this afternoon",
+          "late afternoon"
+        ],
+        "tags": [
+          "time",
+          "day",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0071",
+      "term": "evening",
+      "currentMeaningVi": "buổi tối",
+      "currentIpa": null,
+      "currentExamples": [
+        "We like to walk in the evening.",
+        "He spent the evening watching movies."
+      ],
+      "review": {
+        "canonicalTerm": "evening",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the part of the day between late afternoon and night",
+        "collocations": [
+          "in the evening",
+          "this evening",
+          "early evening"
+        ],
+        "tags": [
+          "time",
+          "day",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0072",
+      "term": "night",
+      "currentMeaningVi": "ban đêm",
+      "currentIpa": null,
+      "currentExamples": [
+        "The stars are bright at night.",
+        "Good night and sweet dreams!"
+      ],
+      "review": {
+        "canonicalTerm": "night",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the dark part of the day when most people sleep",
+        "collocations": [
+          "at night",
+          "last night",
+          "all night"
+        ],
+        "tags": [
+          "time",
+          "day",
+          "sleep"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0073",
+      "term": "midnight",
+      "currentMeaningVi": "nửa đêm",
+      "currentIpa": null,
+      "currentExamples": [
+        "The party finished around midnight.",
+        "He was still working at midnight."
+      ],
+      "review": {
+        "canonicalTerm": "midnight",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "twelve o'clock at night",
+        "collocations": [
+          "at midnight",
+          "around midnight",
+          "after midnight"
+        ],
+        "tags": [
+          "time",
+          "night",
+          "calendar"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0074",
+      "term": "noon",
+      "currentMeaningVi": "buổi trưa (12h trưa)",
+      "currentIpa": null,
+      "currentExamples": [
+        "Let's meet at noon for lunch.",
+        "The sun is strongest at noon."
+      ],
+      "review": {
+        "canonicalTerm": "noon",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "twelve o'clock in the middle of the day",
+        "collocations": [
+          "at noon",
+          "around noon",
+          "before noon"
+        ],
+        "tags": [
+          "time",
+          "day",
+          "calendar"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0075",
+      "term": "living room",
+      "currentMeaningVi": "phòng khách",
+      "currentIpa": null,
+      "currentExamples": [
+        "The family is watching television in the living room.",
+        "Our living room is big and bright."
+      ],
+      "review": {
+        "canonicalTerm": "living room",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a room in a home where people usually sit, relax, and spend time together",
+        "collocations": [
+          "in the living room",
+          "living room furniture",
+          "large living room"
+        ],
+        "tags": [
+          "home",
+          "rooms",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    }
+  ]
+}

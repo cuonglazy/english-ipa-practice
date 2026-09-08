@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "topicId": "family",
+  "source": "data/v2/vocabulary/family.json",
+  "count": 4,
+  "items": [
+    {
+      "id": "vocab-family-0127",
+      "term": "upbring",
+      "currentMeaningVi": "dạy dỗ, nuôi nấng",
+      "currentIpa": "/ˈʌpbrɪŋ/",
+      "currentExamples": [
+        "She tries to upbring her kids with moral values.",
+        "Good principles guide how they upbring children."
+      ],
+      "review": {
+        "canonicalTerm": "bring up",
+        "canonicalIpa": "/brɪŋ ʌp/",
+        "alternativeForms": [
+          "upbring"
+        ],
+        "cefr": "B1",
+        "partOfSpeech": "phrasal-verb",
+        "definitionEn": "to care for and educate a child while the child is growing up",
+        "collocations": [
+          "bring up children",
+          "bring up a child well"
+        ],
+        "tags": [
+          "family",
+          "parenting"
+        ],
+        "approved": true,
+        "notes": "Replaced nonstandard legacy verb “upbring” with the natural phrasal verb."
+      }
+    },
+    {
+      "id": "vocab-family-0190",
+      "term": "tied the knot",
+      "currentMeaningVi": "đã kết hôn",
+      "currentIpa": "/taɪd ðə nɑːt/",
+      "currentExamples": [
+        "They tied the knot after dating for five years.",
+        "My sister tied the knot last Saturday."
+      ],
+      "review": {
+        "canonicalTerm": "tie the knot",
+        "canonicalIpa": "/taɪ ðə nɑːt/",
+        "alternativeForms": [
+          "tied the knot"
+        ],
+        "cefr": "B2",
+        "partOfSpeech": "idiom",
+        "definitionEn": "to get married",
+        "collocations": [
+          "decide to tie the knot",
+          "finally tie the knot"
+        ],
+        "tags": [
+          "family",
+          "marriage",
+          "idiom"
+        ],
+        "approved": true,
+        "notes": "Canonicalized the inflected past-tense form to the dictionary form."
+      }
+    },
+    {
+      "id": "vocab-family-0207",
+      "term": "homebaked",
+      "currentMeaningVi": "nhà làm / tự nướng tại nhà",
+      "currentIpa": "/ˈhoʊmbeɪkt/",
+      "currentExamples": [
+        "Grandma welcomed us with fresh homebaked cake.",
+        "There is nothing better than homebaked bread."
+      ],
+      "review": {
+        "canonicalTerm": "home-baked",
+        "canonicalIpa": "/ˌhoʊmˈbeɪkt/",
+        "alternativeForms": [
+          "homebaked"
+        ],
+        "cefr": "B1",
+        "partOfSpeech": "adjective",
+        "definitionEn": "baked at home rather than bought ready-made",
+        "collocations": [
+          "home-baked bread",
+          "home-baked cake"
+        ],
+        "tags": [
+          "family",
+          "home",
+          "food"
+        ],
+        "approved": true,
+        "notes": "Normalized spelling to the standard hyphenated adjective."
+      }
+    },
+    {
+      "id": "vocab-family-0208",
+      "term": "homecooked",
+      "currentMeaningVi": "cơm nhà nấu",
+      "currentIpa": "/ˈhoʊm kʊkt/",
+      "currentExamples": [
+        "I miss homecooked meals when I travel.",
+        "She prepared a delicious homecooked meal for guests."
+      ],
+      "review": {
+        "canonicalTerm": "home-cooked",
+        "canonicalIpa": "/ˌhoʊmˈkʊkt/",
+        "alternativeForms": [
+          "homecooked"
+        ],
+        "cefr": "B1",
+        "partOfSpeech": "adjective",
+        "definitionEn": "prepared and cooked at home rather than bought ready-made",
+        "collocations": [
+          "home-cooked meal",
+          "home-cooked food"
+        ],
+        "tags": [
+          "family",
+          "home",
+          "food"
+        ],
+        "approved": true,
+        "notes": "Normalized spelling to the standard hyphenated adjective."
+      }
+    }
+  ]
+}

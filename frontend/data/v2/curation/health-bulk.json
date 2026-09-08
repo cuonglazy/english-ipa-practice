@@ -1,0 +1,4901 @@
+{
+    "schemaVersion": 1,
+    "topicId": "health",
+    "source": "data/v2/vocabulary/health.json",
+    "count": 233,
+    "items": [
+        {
+            "id": "vocab-health-0001",
+            "term": "headache",
+            "currentMeaningVi": "đau đầu",
+            "currentIpa": "/ˈhedeɪk/",
+            "currentExamples": [
+                "I have a terrible headache today.",
+                "Take some rest if you have a headache."
+            ],
+            "review": {
+                "canonicalTerm": "headache",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "pain in the head",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0002",
+            "term": "fever",
+            "currentMeaningVi": "sốt",
+            "currentIpa": "/ˈfiːvər/",
+            "currentExamples": [
+                "She stayed home because she had a high fever.",
+                "Drink plenty of water when you have a fever."
+            ],
+            "review": {
+                "canonicalTerm": "fever",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a body temperature that is higher than normal",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0003",
+            "term": "cough",
+            "currentMeaningVi": "ho",
+            "currentIpa": "/kɔːf/",
+            "currentExamples": [
+                "He has a dry cough that won't go away.",
+                "Cover your mouth when you cough."
+            ],
+            "review": {
+                "canonicalTerm": "cough",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the act or symptom of forcing air suddenly from the lungs",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0004",
+            "term": "sore throat",
+            "currentMeaningVi": "đau họng",
+            "currentIpa": "/sɔːr θroʊt/",
+            "currentExamples": [
+                "Drinking warm tea helps soothe a sore throat.",
+                "I woke up with a sore throat this morning."
+            ],
+            "review": {
+                "canonicalTerm": "sore throat",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "pain or irritation in the throat",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0005",
+            "term": "runny nose",
+            "currentMeaningVi": "sổ mũi",
+            "currentIpa": "/ˈrʌni noʊz/",
+            "currentExamples": [
+                "He has a runny nose due to his cold.",
+                "Keep tissues handy if you have a runny nose."
+            ],
+            "review": {
+                "canonicalTerm": "runny nose",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a condition in which liquid mucus comes from the nose",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0006",
+            "term": "toothache",
+            "currentMeaningVi": "đau răng",
+            "currentIpa": "/ˈtuːθeɪk/",
+            "currentExamples": [
+                "I need to see a dentist for my toothache.",
+                "Eating sweets made his toothache worse."
+            ],
+            "review": {
+                "canonicalTerm": "toothache",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "pain in or around a tooth",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0007",
+            "term": "stomachache",
+            "currentMeaningVi": "đau bụng",
+            "currentIpa": "/ˈstʌməkeɪk/",
+            "currentExamples": [
+                "Eating too fast gave her a stomachache.",
+                "Lie down if you feel a severe stomachache."
+            ],
+            "review": {
+                "canonicalTerm": "stomachache",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "pain in the stomach or abdomen",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0008",
+            "term": "backache",
+            "currentMeaningVi": "đau lưng",
+            "currentIpa": "/ˈbækeɪk/",
+            "currentExamples": [
+                "Sitting all day causes a backache.",
+                "He does stretching exercises to ease his backache."
+            ],
+            "review": {
+                "canonicalTerm": "backache",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "pain in the back",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0009",
+            "term": "dizzy",
+            "currentMeaningVi": "chóng mặt",
+            "currentIpa": "/ˈdɪzi/",
+            "currentExamples": [
+                "I felt dizzy after standing up too quickly.",
+                "Sit down immediately if you feel dizzy."
+            ],
+            "review": {
+                "canonicalTerm": "dizzy",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "feeling as if you or your surroundings are spinning",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0010",
+            "term": "nausea",
+            "currentMeaningVi": "buồn nôn",
+            "currentIpa": "/ˈnɔːziə/",
+            "currentExamples": [
+                "Motion sickness often causes nausea.",
+                "Ginger tea can help relieve nausea."
+            ],
+            "review": {
+                "canonicalTerm": "nausea",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a feeling that you may vomit",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0011",
+            "term": "fatigue",
+            "currentMeaningVi": "mệt mỏi, kiệt sức",
+            "currentIpa": "/fəˈtiːɡ/",
+            "currentExamples": [
+                "Lack of sleep leads to chronic fatigue.",
+                "She felt intense fatigue after the long workout."
+            ],
+            "review": {
+                "canonicalTerm": "fatigue",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "extreme tiredness or lack of energy",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0012",
+            "term": "allergy",
+            "currentMeaningVi": "dị ứng",
+            "currentIpa": "/ˈælərdʒi/",
+            "currentExamples": [
+                "He has a pollen allergy in the spring.",
+                "Tell the doctor if you have a peanut allergy."
+            ],
+            "review": {
+                "canonicalTerm": "allergy",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a harmful reaction of the body to a substance that is normally harmless",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0013",
+            "term": "allergic",
+            "currentMeaningVi": "bị dị ứng",
+            "currentIpa": "/əˈlɜːrdʒɪk/",
+            "currentExamples": [
+                "I am allergic to seafood.",
+                "She is allergic to cat fur."
+            ],
+            "review": {
+                "canonicalTerm": "allergic",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "having an allergy to a particular substance",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0014",
+            "term": "sneeze",
+            "currentMeaningVi": "hắt hơi",
+            "currentIpa": "/sniːz/",
+            "currentExamples": [
+                "Dust makes me sneeze repeatedly.",
+                "Bless you when someone sneezes!"
+            ],
+            "review": {
+                "canonicalTerm": "sneeze",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "verb",
+                "definitionEn": "to suddenly force air out through the nose and mouth",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0015",
+            "term": "insomnia",
+            "currentMeaningVi": "mất ngủ",
+            "currentIpa": "/ɪnˈsɑːmniə/",
+            "currentExamples": [
+                "Stress can be a primary cause of insomnia.",
+                "She suffers from insomnia almost every night."
+            ],
+            "review": {
+                "canonicalTerm": "insomnia",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "difficulty falling asleep or staying asleep",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0016",
+            "term": "flu",
+            "currentMeaningVi": "cúm",
+            "currentIpa": "/fluː/",
+            "currentExamples": [
+                "Get a flu shot before the winter starts.",
+                "He caught the flu and stayed in bed."
+            ],
+            "review": {
+                "canonicalTerm": "flu",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a common infectious illness caused by influenza viruses",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0017",
+            "term": "cold",
+            "currentMeaningVi": "cảm lạnh",
+            "currentIpa": "/koʊld/",
+            "currentExamples": [
+                "Drink warm water when you catch a cold.",
+                "She has a mild cold this week."
+            ],
+            "review": {
+                "canonicalTerm": "cold",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a common mild infection of the nose and throat",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0018",
+            "term": "infection",
+            "currentMeaningVi": "sự nhiễm trùng",
+            "currentIpa": "/ɪnˈfekʃn/",
+            "currentExamples": [
+                "Clean the wound to prevent an infection.",
+                "Antibiotics are used to treat bacterial infections."
+            ],
+            "review": {
+                "canonicalTerm": "infection",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a condition caused by harmful microorganisms entering the body",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0019",
+            "term": "virus",
+            "currentMeaningVi": "vi-rút",
+            "currentIpa": "/ˈvaɪrəs/",
+            "currentExamples": [
+                "Wash your hands to protect against viruses.",
+                "The common cold is caused by a virus."
+            ],
+            "review": {
+                "canonicalTerm": "virus",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a very small infectious agent that can reproduce only inside living cells",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0020",
+            "term": "bacteria",
+            "currentMeaningVi": "vi khuẩn",
+            "currentIpa": "/bækˈtɪriə/",
+            "currentExamples": [
+                "Soap kills harmful bacteria on hands.",
+                "Not all bacteria are bad for your body."
+            ],
+            "review": {
+                "canonicalTerm": "bacteria",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "microscopic organisms, some of which can cause disease",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0021",
+            "term": "blood pressure",
+            "currentMeaningVi": "huyết áp",
+            "currentIpa": "/blʌd ˈpreʃər/",
+            "currentExamples": [
+                "Exercise helps lower high blood pressure.",
+                "Check your blood pressure regularly."
+            ],
+            "review": {
+                "canonicalTerm": "blood pressure",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the force of blood pushing against the walls of the arteries",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0022",
+            "term": "heart rate",
+            "currentMeaningVi": "nhịp tim",
+            "currentIpa": "/hɑːrt reɪt/",
+            "currentExamples": [
+                "Running increases your heart rate.",
+                "A normal resting heart rate is around 70 bpm."
+            ],
+            "review": {
+                "canonicalTerm": "heart rate",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the number of times the heart beats in a minute",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0023",
+            "term": "diabetes",
+            "currentMeaningVi": "bệnh tiểu đường",
+            "currentIpa": "/ˌdaɪəˈbiːtiːz/",
+            "currentExamples": [
+                "Limiting sugar intake helps manage diabetes.",
+                "He was diagnosed with diabetes last year."
+            ],
+            "review": {
+                "canonicalTerm": "diabetes",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a disease in which the body cannot properly control blood sugar",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0024",
+            "term": "asthma",
+            "currentMeaningVi": "bệnh hen suyễn",
+            "currentIpa": "/ˈæzmə/",
+            "currentExamples": [
+                "He carries an inhaler because he has asthma.",
+                "Cold air can trigger an asthma attack."
+            ],
+            "review": {
+                "canonicalTerm": "asthma",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a condition that makes breathing difficult because the airways become narrow or inflamed",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0025",
+            "term": "cramp",
+            "currentMeaningVi": "chuột rút",
+            "currentIpa": "/kræmp/",
+            "currentExamples": [
+                "He got a muscle cramp while swimming.",
+                "Stretch your legs to avoid getting a cramp."
+            ],
+            "review": {
+                "canonicalTerm": "cramp",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a sudden painful tightening of a muscle",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0026",
+            "term": "swelling",
+            "currentMeaningVi": "sự sưng tấy",
+            "currentIpa": "/ˈswelɪŋ/",
+            "currentExamples": [
+                "Apply ice to reduce the swelling.",
+                "The swelling on his ankle went down."
+            ],
+            "review": {
+                "canonicalTerm": "swelling",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "an increase in size caused by injury, inflammation, or fluid",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0027",
+            "term": "bruise",
+            "currentMeaningVi": "vết bầm tím",
+            "currentIpa": "/bruːz/",
+            "currentExamples": [
+                "She got a big bruise on her leg after falling.",
+                "The bruise slowly faded away."
+            ],
+            "review": {
+                "canonicalTerm": "bruise",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a dark mark on the skin caused by bleeding under the surface",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0028",
+            "term": "cut",
+            "currentMeaningVi": "vết cắt, vết thương",
+            "currentIpa": "/kʌt/",
+            "currentExamples": [
+                "Put a bandage on that small cut.",
+                "He got a minor cut while chopping food."
+            ],
+            "review": {
+                "canonicalTerm": "cut",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a wound caused by something sharp",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0029",
+            "term": "burn",
+            "currentMeaningVi": "vết bỏng",
+            "currentIpa": "/bɜːrn/",
+            "currentExamples": [
+                "Run cool water over the mild burn.",
+                "Be careful not to burn your hands on the stove."
+            ],
+            "review": {
+                "canonicalTerm": "burn",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "an injury caused by heat, chemicals, electricity, or radiation",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0030",
+            "term": "wound",
+            "currentMeaningVi": "vết thương sâu",
+            "currentIpa": "/wuːnd/",
+            "currentExamples": [
+                "The doctor disinfected the open wound.",
+                "It took weeks for the wound to heal completely."
+            ],
+            "review": {
+                "canonicalTerm": "wound",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "an injury in which the skin or body tissue is damaged",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0031",
+            "term": "scratch",
+            "currentMeaningVi": "vết trầy xước",
+            "currentIpa": "/skrætʃ/",
+            "currentExamples": [
+                "The cat gave him a minor scratch.",
+                "Clean the scratch with soap and water."
+            ],
+            "review": {
+                "canonicalTerm": "scratch",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a small shallow cut or mark on the skin",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0032",
+            "term": "sprain",
+            "currentMeaningVi": "bong gân",
+            "currentIpa": "/spreɪn/",
+            "currentExamples": [
+                "He sprained his wrist playing basketball.",
+                "Rest your foot if you have an ankle sprain."
+            ],
+            "review": {
+                "canonicalTerm": "sprain",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "an injury caused by stretching or twisting a ligament",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0033",
+            "term": "fracture",
+            "currentMeaningVi": "rạn/gãy xương",
+            "currentIpa": "/ˈfræktʃər/",
+            "currentExamples": [
+                "The X-ray showed a bone fracture.",
+                "It takes months to recover from a leg fracture."
+            ],
+            "review": {
+                "canonicalTerm": "fracture",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a crack or break in a bone",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0034",
+            "term": "bleed",
+            "currentMeaningVi": "chảy máu",
+            "currentIpa": "/bliːd/",
+            "currentExamples": [
+                "Press firmly on the wound to stop it from bleeding.",
+                "His nose started to bleed suddenly."
+            ],
+            "review": {
+                "canonicalTerm": "bleed",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to lose blood from the body",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0035",
+            "term": "faint",
+            "currentMeaningVi": "ngất xỉu",
+            "currentIpa": "/feɪnt/",
+            "currentExamples": [
+                "She felt weak and nearly fainted.",
+                "Standing in the heat caused him to faint."
+            ],
+            "review": {
+                "canonicalTerm": "faint",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to briefly lose consciousness",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0036",
+            "term": "vomit",
+            "currentMeaningVi": "nôn mửa",
+            "currentIpa": "/ˈvɑːmɪt/",
+            "currentExamples": [
+                "Food poisoning made him vomit.",
+                "Drink clear fluids after vomiting."
+            ],
+            "review": {
+                "canonicalTerm": "vomit",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to force the contents of the stomach out through the mouth",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0037",
+            "term": "diarrhea",
+            "currentMeaningVi": "tiêu chảy",
+            "currentIpa": "/ˌdaɪəˈriːə/",
+            "currentExamples": [
+                "Contaminated water can cause diarrhea.",
+                "Drink electrolytes to recover from diarrhea."
+            ],
+            "review": {
+                "canonicalTerm": "diarrhea",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a condition involving frequent loose or watery bowel movements",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0038",
+            "term": "constipation",
+            "currentMeaningVi": "táo bón",
+            "currentIpa": "/ˌkɑːnstɪˈpeɪʃn/",
+            "currentExamples": [
+                "Eating fiber prevents constipation.",
+                "Drink more water to relieve constipation."
+            ],
+            "review": {
+                "canonicalTerm": "constipation",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "difficulty passing stool or having bowel movements less often than usual",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0039",
+            "term": "indigestion",
+            "currentMeaningVi": "khó tiêu",
+            "currentIpa": "/ˌɪndɪˈdʒestʃən/",
+            "currentExamples": [
+                "Eating late at night causes indigestion.",
+                "Take an antacid to ease indigestion."
+            ],
+            "review": {
+                "canonicalTerm": "indigestion",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "pain or discomfort after eating caused by difficulty digesting food",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0040",
+            "term": "dehydration",
+            "currentMeaningVi": "sự mất nước",
+            "currentIpa": "/ˌdiːhaɪˈdreɪʃn/",
+            "currentExamples": [
+                "Severe dehydration requires medical attention.",
+                "Drink fluids to prevent dehydration on hot days."
+            ],
+            "review": {
+                "canonicalTerm": "dehydration",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a condition in which the body does not have enough water",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0041",
+            "term": "hydrated",
+            "currentMeaningVi": "đủ nước",
+            "currentIpa": "/ˈhaɪdreɪtɪd/",
+            "currentExamples": [
+                "Stay hydrated during long workouts.",
+                "Water keeps your skin healthy and hydrated."
+            ],
+            "review": {
+                "canonicalTerm": "hydrated",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "having enough water in the body",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0042",
+            "term": "obesity",
+            "currentMeaningVi": "bệnh béo phì",
+            "currentIpa": "/oʊˈbiːsəti/",
+            "currentExamples": [
+                "A healthy diet prevents obesity.",
+                "Obesity increases the risk of heart disease."
+            ],
+            "review": {
+                "canonicalTerm": "obesity",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a medical condition involving excessive body fat",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0043",
+            "term": "overweight",
+            "currentMeaningVi": "thừa cân",
+            "currentIpa": "/ˌoʊvərˈweɪt/",
+            "currentExamples": [
+                "He became overweight from eating junk food.",
+                "Regular exercise helps if you are overweight."
+            ],
+            "review": {
+                "canonicalTerm": "overweight",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "weighing more than is considered healthy for one's height",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0044",
+            "term": "underweight",
+            "currentMeaningVi": "thiếu cân",
+            "currentIpa": "/ˌʌndərˈweɪt/",
+            "currentExamples": [
+                "She eats nutritious food because she is underweight.",
+                "Being severely underweight affects your immune system."
+            ],
+            "review": {
+                "canonicalTerm": "underweight",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "weighing less than is considered healthy for one's height",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0045",
+            "term": "prescription",
+            "currentMeaningVi": "đơn thuốc",
+            "currentIpa": "/prɪˈskrɪpʃn/",
+            "currentExamples": [
+                "The doctor gave me a prescription for antibiotics.",
+                "Get your prescription filled at the pharmacy."
+            ],
+            "review": {
+                "canonicalTerm": "prescription",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a doctor's written instruction for medicine or treatment",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0046",
+            "term": "medicine",
+            "currentMeaningVi": "thuốc",
+            "currentIpa": "/ˈmedɪsn/",
+            "currentExamples": [
+                "Take your medicine after meals.",
+                "Keep all medicine out of reach of children."
+            ],
+            "review": {
+                "canonicalTerm": "medicine",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a substance used to prevent, treat, or relieve illness",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0047",
+            "term": "pill",
+            "currentMeaningVi": "viên thuốc",
+            "currentIpa": "/pɪl/",
+            "currentExamples": [
+                "Swallow the pill with a glass of water.",
+                "I take a vitamin pill every morning."
+            ],
+            "review": {
+                "canonicalTerm": "pill",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a small solid dose of medicine that is swallowed",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0048",
+            "term": "tablet",
+            "currentMeaningVi": "viên nén",
+            "currentIpa": "/ˈtæblət/",
+            "currentExamples": [
+                "Take two tablets every six hours.",
+                "Dissolve the tablet in warm water."
+            ],
+            "review": {
+                "canonicalTerm": "tablet",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a small compressed solid form of medicine",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0049",
+            "term": "capsule",
+            "currentMeaningVi": "viên nhộng",
+            "currentIpa": "/ˈkæpsuːl/",
+            "currentExamples": [
+                "Do not break the capsule open.",
+                "She swallowed the antibiotic capsule."
+            ],
+            "review": {
+                "canonicalTerm": "capsule",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "medicine contained in a small dissolvable shell",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0050",
+            "term": "painkiller",
+            "currentMeaningVi": "thuốc giảm đau",
+            "currentIpa": "/ˈpeɪnkɪlər/",
+            "currentExamples": [
+                "A painkiller helped relieve my headache.",
+                "Don't take too many painkillers."
+            ],
+            "review": {
+                "canonicalTerm": "painkiller",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "medicine used to reduce or remove pain",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0051",
+            "term": "antibiotic",
+            "currentMeaningVi": "thuốc kháng sinh",
+            "currentIpa": "/ˌæntibaɪˈɑːtɪk/",
+            "currentExamples": [
+                "Finish the full course of your antibiotics.",
+                "Antibiotics kill bacterial infections."
+            ],
+            "review": {
+                "canonicalTerm": "antibiotic",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "medicine used to treat infections caused by bacteria",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0052",
+            "term": "ointment",
+            "currentMeaningVi": "thuốc mỡ",
+            "currentIpa": "/ˈɔɪntmənt/",
+            "currentExamples": [
+                "Apply the ointment directly to the skin rash.",
+                "This soothing ointment speeds up healing."
+            ],
+            "review": {
+                "canonicalTerm": "ointment",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a smooth oily medicine applied to the skin",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0053",
+            "term": "syrup",
+            "currentMeaningVi": "thuốc si-rô",
+            "currentIpa": "/ˈsɪrəp/",
+            "currentExamples": [
+                "The doctor gave the child cough syrup.",
+                "Take one spoonful of syrup twice a day."
+            ],
+            "review": {
+                "canonicalTerm": "syrup",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a thick sweet liquid, sometimes used as a form of medicine",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0054",
+            "term": "bandage",
+            "currentMeaningVi": "băng cá nhân, băng gạc",
+            "currentIpa": "/ˈbændɪdʒ/",
+            "currentExamples": [
+                "Wrap a clean bandage around the injury.",
+                "Change the bandage daily to keep it clean."
+            ],
+            "review": {
+                "canonicalTerm": "bandage",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a strip of material used to cover or support an injury",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0055",
+            "term": "plaster",
+            "currentMeaningVi": "băng dán cá nhân",
+            "currentIpa": "/ˈplæstər/",
+            "currentExamples": [
+                "Put a plaster on the small cut on your finger.",
+                "Do you have a spare plaster?"
+            ],
+            "review": {
+                "canonicalTerm": "plaster",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a small adhesive dressing used to cover a minor cut or wound",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0056",
+            "term": "first-aid kit",
+            "currentMeaningVi": "hộp sơ cứu",
+            "currentIpa": "/ˌfɜːrst ˈeɪd kɪt/",
+            "currentExamples": [
+                "Every home should have a first-aid kit.",
+                "Keep a first-aid kit in your car."
+            ],
+            "review": {
+                "canonicalTerm": "first-aid kit",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a container holding basic supplies for treating minor injuries",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0057",
+            "term": "thermometer",
+            "currentMeaningVi": "nhiệt kế",
+            "currentIpa": "/θərˈmɑːmɪtər/",
+            "currentExamples": [
+                "Use a thermometer to measure your body temperature.",
+                "The thermometer reads 38 degrees Celsius."
+            ],
+            "review": {
+                "canonicalTerm": "thermometer",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a device used to measure temperature",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0058",
+            "term": "injection",
+            "currentMeaningVi": "mũi tiêm",
+            "currentIpa": "/ɪnˈdʒekʃn/",
+            "currentExamples": [
+                "The nurse gave him a pain-relieving injection.",
+                "Some vaccines are given by injection."
+            ],
+            "review": {
+                "canonicalTerm": "injection",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the act of putting medicine into the body with a needle",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0059",
+            "term": "vaccine",
+            "currentMeaningVi": "vắc-xin",
+            "currentIpa": "/vækˈsiːn/",
+            "currentExamples": [
+                "Vaccines protect us against dangerous diseases.",
+                "Get your annual flu vaccine early."
+            ],
+            "review": {
+                "canonicalTerm": "vaccine",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a substance that helps the immune system protect against a disease",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0060",
+            "term": "vaccinate",
+            "currentMeaningVi": "tiêm vắc-xin",
+            "currentIpa": "/ˈvæksɪneɪt/",
+            "currentExamples": [
+                "It is important to vaccinate children on time.",
+                "She was vaccinated against measles."
+            ],
+            "review": {
+                "canonicalTerm": "vaccinate",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "verb",
+                "definitionEn": "to give someone a vaccine",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0061",
+            "term": "side effect",
+            "currentMeaningVi": "tác dụng phụ",
+            "currentIpa": "/ˈsaɪd ɪfekt/",
+            "currentExamples": [
+                "Drowsiness is a common side effect of this drug.",
+                "Read the label to check for potential side effects."
+            ],
+            "review": {
+                "canonicalTerm": "side effect",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "an unintended effect of a medicine or treatment",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0062",
+            "term": "dose",
+            "currentMeaningVi": "liều lượng thuốc",
+            "currentIpa": "/doʊs/",
+            "currentExamples": [
+                "Never exceed the recommended dose.",
+                "Take a single dose of medicine before bed."
+            ],
+            "review": {
+                "canonicalTerm": "dose",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a measured amount of medicine taken at one time",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0063",
+            "term": "dosage",
+            "currentMeaningVi": "liều dùng",
+            "currentIpa": "/ˈdoʊsɪdʒ/",
+            "currentExamples": [
+                "Follow the doctor's instructions for the correct dosage.",
+                "Children require a smaller dosage than adults."
+            ],
+            "review": {
+                "canonicalTerm": "dosage",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the amount and schedule of medicine that should be taken",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0064",
+            "term": "pharmacy",
+            "currentMeaningVi": "hiệu thuốc",
+            "currentIpa": "/ˈfɑːrməsi/",
+            "currentExamples": [
+                "I bought this cough syrup at the pharmacy.",
+                "Where is the nearest 24-hour pharmacy?"
+            ],
+            "review": {
+                "canonicalTerm": "pharmacy",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a place where medicines are prepared and sold",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0065",
+            "term": "pharmacist",
+            "currentMeaningVi": "dược sĩ",
+            "currentIpa": "/ˈfɑːrməsɪst/",
+            "currentExamples": [
+                "The pharmacist explained how to take the pills.",
+                "Ask the pharmacist for non-prescription advice."
+            ],
+            "review": {
+                "canonicalTerm": "pharmacist",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a health professional trained to prepare and provide medicines",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0066",
+            "term": "hospital",
+            "currentMeaningVi": "bệnh viện",
+            "currentIpa": "/ˈhɑːspɪtl/",
+            "currentExamples": [
+                "He was rushed to the hospital after the accident.",
+                "She works at a children's hospital."
+            ],
+            "review": {
+                "canonicalTerm": "hospital",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a medical institution where sick or injured people receive treatment",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0067",
+            "term": "clinic",
+            "currentMeaningVi": "phòng khám",
+            "currentIpa": "/ˈklɪnɪk/",
+            "currentExamples": [
+                "I made an appointment at the dental clinic.",
+                "The local health clinic is open daily."
+            ],
+            "review": {
+                "canonicalTerm": "clinic",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a medical facility where patients receive examination or treatment",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0068",
+            "term": "doctor",
+            "currentMeaningVi": "bác sĩ",
+            "currentIpa": "/ˈdɑːktər/",
+            "currentExamples": [
+                "Consult a doctor if your symptoms persist.",
+                "The doctor examined the patient carefully."
+            ],
+            "review": {
+                "canonicalTerm": "doctor",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a trained medical professional who diagnoses and treats illness",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0069",
+            "term": "nurse",
+            "currentMeaningVi": "y tá",
+            "currentIpa": "/nɜːrs/",
+            "currentExamples": [
+                "The nurse checked my blood pressure.",
+                "Nurses work long hours to care for patients."
+            ],
+            "review": {
+                "canonicalTerm": "nurse",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a healthcare professional who cares for patients",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0070",
+            "term": "patient",
+            "currentMeaningVi": "bệnh nhân",
+            "currentIpa": "/ˈpeɪʃnt/",
+            "currentExamples": [
+                "The doctor spent thirty minutes with each patient.",
+                "Patients must rest after surgery."
+            ],
+            "review": {
+                "canonicalTerm": "patient",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a person receiving medical care or treatment",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0071",
+            "term": "surgeon",
+            "currentMeaningVi": "bác sĩ phẫu thuật",
+            "currentIpa": "/ˈsɜːrdʒən/",
+            "currentExamples": [
+                "A skilled surgeon performed the heart operation.",
+                "The surgeon answered all our questions."
+            ],
+            "review": {
+                "canonicalTerm": "surgeon",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a doctor who performs operations",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0072",
+            "term": "dentist",
+            "currentMeaningVi": "nha sĩ",
+            "currentIpa": "/ˈdentɪst/",
+            "currentExamples": [
+                "Visit the dentist twice a year for a checkup.",
+                "The dentist cleaned my teeth."
+            ],
+            "review": {
+                "canonicalTerm": "dentist",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a health professional who treats teeth and gums",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0073",
+            "term": "therapist",
+            "currentMeaningVi": "bác sĩ trị liệu",
+            "currentIpa": "/ˈθerəpɪst/",
+            "currentExamples": [
+                "She sees a physical therapist for her knee injury.",
+                "The therapist helped him recover his speech."
+            ],
+            "review": {
+                "canonicalTerm": "therapist",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a professional trained to help treat physical or mental health problems",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0074",
+            "term": "paramedic",
+            "currentMeaningVi": "nhân viên cấp cứu",
+            "currentIpa": "/ˌpærəˈmedɪk/",
+            "currentExamples": [
+                "Paramedics arrived quickly at the scene.",
+                "Paramedics performed CPR on the victim."
+            ],
+            "review": {
+                "canonicalTerm": "paramedic",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a trained emergency medical worker",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0075",
+            "term": "ambulance",
+            "currentMeaningVi": "xe cấp cứu",
+            "currentIpa": "/ˈæmbjələns/",
+            "currentExamples": [
+                "Call an ambulance immediately in an emergency!",
+                "The ambulance siren sounded in the street."
+            ],
+            "review": {
+                "canonicalTerm": "ambulance",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a vehicle used to transport sick or injured people for emergency care",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0076",
+            "term": "emergency room",
+            "currentMeaningVi": "phòng cấp cứu",
+            "currentIpa": "/ɪˈmɜːrdʒənsi ruːm/",
+            "currentExamples": [
+                "He was taken straight to the emergency room.",
+                "The emergency room is busy tonight."
+            ],
+            "review": {
+                "canonicalTerm": "emergency room",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a hospital department that treats urgent and serious medical problems",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0077",
+            "term": "checkup",
+            "currentMeaningVi": "cuộc kiểm tra sức khỏe tổng quát",
+            "currentIpa": "/ˈtʃek ʌp/",
+            "currentExamples": [
+                "I go for a medical checkup every year.",
+                "The doctor gave her a routine checkup."
+            ],
+            "review": {
+                "canonicalTerm": "checkup",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a routine medical examination used to check a person's health",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0078",
+            "term": "diagnosis",
+            "currentMeaningVi": "sự chẩn đoán",
+            "currentIpa": "/ˌdaɪəɡˈnoʊsɪs/",
+            "currentExamples": [
+                "Early diagnosis increases the chances of recovery.",
+                "The doctor confirmed the diagnosis after testing."
+            ],
+            "review": {
+                "canonicalTerm": "diagnosis",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the identification of an illness or medical condition",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0079",
+            "term": "diagnose",
+            "currentMeaningVi": "chẩn đoán",
+            "currentIpa": "/ˌdaɪəɡˈnoʊs/",
+            "currentExamples": [
+                "She was diagnosed with a rare condition.",
+                "Doctors use X-rays to diagnose fractures."
+            ],
+            "review": {
+                "canonicalTerm": "diagnose",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to identify an illness or condition from its signs and symptoms",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0080",
+            "term": "treatment",
+            "currentMeaningVi": "phương pháp điều trị",
+            "currentIpa": "/ˈtriːtmənt/",
+            "currentExamples": [
+                "This disease responds well to medical treatment.",
+                "He receives ongoing treatment for back pain."
+            ],
+            "review": {
+                "canonicalTerm": "treatment",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "medical care given to manage or cure an illness or injury",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0081",
+            "term": "treat",
+            "currentMeaningVi": "điều trị, chữa trị",
+            "currentIpa": "/triːt/",
+            "currentExamples": [
+                "Antibiotics are used to treat bacterial infections.",
+                "Doctors treated his injuries immediately."
+            ],
+            "review": {
+                "canonicalTerm": "treat",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to give medical care for an illness or injury",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0082",
+            "term": "cure",
+            "currentMeaningVi": "chữa khỏi / phương thuốc chữa khỏi",
+            "currentIpa": "/kjʊr/",
+            "currentExamples": [
+                "Scientists are searching for a cure for cancer.",
+                "Rest and liquids help cure a mild cold."
+            ],
+            "review": {
+                "canonicalTerm": "cure",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a treatment or action that ends a disease or restores health",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0083",
+            "term": "heal",
+            "currentMeaningVi": "lành lại (vết thương)",
+            "currentIpa": "/hiːl/",
+            "currentExamples": [
+                "The cut on my arm is starting to heal.",
+                "Proper care helps wounds heal faster."
+            ],
+            "review": {
+                "canonicalTerm": "heal",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to become healthy again after an injury or illness",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0084",
+            "term": "recover",
+            "currentMeaningVi": "hồi phục",
+            "currentIpa": "/rɪˈkʌvər/",
+            "currentExamples": [
+                "It took him two weeks to recover from the flu.",
+                "She is recovering well after the surgery."
+            ],
+            "review": {
+                "canonicalTerm": "recover",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to return to normal health after illness or injury",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0085",
+            "term": "recovery",
+            "currentMeaningVi": "sự hồi phục",
+            "currentIpa": "/rɪˈkʌvəri/",
+            "currentExamples": [
+                "We wish you a speedy recovery!",
+                "Physical therapy aids in motor recovery."
+            ],
+            "review": {
+                "canonicalTerm": "recovery",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the process of becoming healthy again",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0086",
+            "term": "surgery",
+            "currentMeaningVi": "ca phẫu thuật",
+            "currentIpa": "/ˈsɜːrdʒəri/",
+            "currentExamples": [
+                "He underwent knee surgery last Monday.",
+                "The surgery was completely successful."
+            ],
+            "review": {
+                "canonicalTerm": "surgery",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "medical treatment in which doctors operate on the body",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0087",
+            "term": "operation",
+            "currentMeaningVi": "ca mổ, phẫu thuật",
+            "currentIpa": "/ˌɑːpəˈreɪʃn/",
+            "currentExamples": [
+                "The operation lasted four hours.",
+                "She was nervous before her eye operation."
+            ],
+            "review": {
+                "canonicalTerm": "operation",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a surgical procedure performed to treat a medical problem",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0088",
+            "term": "examination",
+            "currentMeaningVi": "sự thăm khám",
+            "currentIpa": "/ɪɡˌzæmɪˈneɪʃn/",
+            "currentExamples": [
+                "A thorough physical examination is required.",
+                "The doctor performed a quick eye examination."
+            ],
+            "review": {
+                "canonicalTerm": "examination",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a medical check of a person's body or condition",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0089",
+            "term": "examine",
+            "currentMeaningVi": "thăm khám, kiểm tra",
+            "currentIpa": "/ɪɡˈzæmɪn/",
+            "currentExamples": [
+                "The physician examined his throat carefully.",
+                "Let the doctor examine your injury."
+            ],
+            "review": {
+                "canonicalTerm": "examine",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to inspect a patient carefully for signs of illness or injury",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0090",
+            "term": "symptom",
+            "currentMeaningVi": "triệu chứng",
+            "currentIpa": "/ˈsɪmptəm/",
+            "currentExamples": [
+                "A high fever is a common symptom of flu.",
+                "Report any new symptoms to your doctor."
+            ],
+            "review": {
+                "canonicalTerm": "symptom",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a physical or mental change that may indicate illness",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0091",
+            "term": "disease",
+            "currentMeaningVi": "bệnh tật",
+            "currentIpa": "/dɪˈziːz/",
+            "currentExamples": [
+                "Vaccines prevent many dangerous diseases.",
+                "Heart disease is a leading health issue."
+            ],
+            "review": {
+                "canonicalTerm": "disease",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a condition that affects the normal functioning of the body or mind",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0092",
+            "term": "illness",
+            "currentMeaningVi": "căn bệnh, sự ốm đau",
+            "currentIpa": "/ˈɪlnəs/",
+            "currentExamples": [
+                "She missed school due to a sudden illness.",
+                "Eating healthy reduces the risk of illness."
+            ],
+            "review": {
+                "canonicalTerm": "illness",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a state of being physically or mentally unwell",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0093",
+            "term": "sick",
+            "currentMeaningVi": "ốm, bệnh",
+            "currentIpa": "/sɪk/",
+            "currentExamples": [
+                "I felt sick and stayed home yesterday.",
+                "Call in sick if you have a fever."
+            ],
+            "review": {
+                "canonicalTerm": "sick",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "ill or not feeling well",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0094",
+            "term": "unwell",
+            "currentMeaningVi": "không khỏe",
+            "currentIpa": "/ʌnˈwel/",
+            "currentExamples": [
+                "She went home early because she felt unwell.",
+                "Please stay in bed if you are unwell."
+            ],
+            "review": {
+                "canonicalTerm": "unwell",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "not feeling healthy",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0095",
+            "term": "healthy",
+            "currentMeaningVi": "khỏe mạnh",
+            "currentIpa": "/ˈhelθi/",
+            "currentExamples": [
+                "Eating fruits keeps your body healthy.",
+                "He maintains a healthy lifestyle."
+            ],
+            "review": {
+                "canonicalTerm": "healthy",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "in good physical or mental condition",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0096",
+            "term": "unhealthy",
+            "currentMeaningVi": "không lành mạnh, không khỏe",
+            "currentIpa": "/ʌnˈhelθi/",
+            "currentExamples": [
+                "Fast food daily is an unhealthy habit.",
+                "Smoking causes severe unhealthy conditions."
+            ],
+            "review": {
+                "canonicalTerm": "unhealthy",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "not good for health or not in good health",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0097",
+            "term": "fit",
+            "currentMeaningVi": "vừa vặn, cân đối, khỏe mạnh",
+            "currentIpa": "/fɪt/",
+            "currentExamples": [
+                "Working out daily keeps him fit.",
+                "She runs to stay physically fit."
+            ],
+            "review": {
+                "canonicalTerm": "fit",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "physically healthy and strong",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0098",
+            "term": "fitness",
+            "currentMeaningVi": "sự rèn luyện thể lực",
+            "currentIpa": "/ˈfɪtnəs/",
+            "currentExamples": [
+                "He joined a gym to improve his fitness.",
+                "Fitness requires consistency and good nutrition."
+            ],
+            "review": {
+                "canonicalTerm": "fitness",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the condition of being physically healthy and strong",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0099",
+            "term": "exercise",
+            "currentMeaningVi": "tập thể dục",
+            "currentIpa": "/ˈeksərsaɪz/",
+            "currentExamples": [
+                "Exercise for 30 minutes every day.",
+                "Regular exercise strengthens your heart."
+            ],
+            "review": {
+                "canonicalTerm": "exercise",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "verb",
+                "definitionEn": "physical activity done to improve health or fitness",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0100",
+            "term": "workout",
+            "currentMeaningVi": "buổi tập luyện",
+            "currentIpa": "/ˈwɜːrkaʊt/",
+            "currentExamples": [
+                "I do a intense cardio workout in the morning.",
+                "Drink water after your workout."
+            ],
+            "review": {
+                "canonicalTerm": "workout",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a period of physical exercise",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0101",
+            "term": "gym",
+            "currentMeaningVi": "phòng tập thể hình",
+            "currentIpa": "/dʒɪm/",
+            "currentExamples": [
+                "He goes to the gym three times a week.",
+                "The gym has modern fitness equipment."
+            ],
+            "review": {
+                "canonicalTerm": "gym",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a place equipped for exercise and physical training",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0102",
+            "term": "jogging",
+            "currentMeaningVi": "chạy bộ thư giãn",
+            "currentIpa": "/ˈdʒɑːɡɪŋ/",
+            "currentExamples": [
+                "I go jogging in the park every morning.",
+                "Jogging is a great way to stay healthy."
+            ],
+            "review": {
+                "canonicalTerm": "jogging",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "running slowly and steadily for exercise",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0103",
+            "term": "running",
+            "currentMeaningVi": "chạy bộ",
+            "currentIpa": "/ˈrʌnɪŋ/",
+            "currentExamples": [
+                "Running helps burn calories fast.",
+                "Wear comfortable shoes for running."
+            ],
+            "review": {
+                "canonicalTerm": "running",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the activity of moving quickly on foot for exercise or sport",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0104",
+            "term": "swimming",
+            "currentMeaningVi": "bơi lội",
+            "currentIpa": "/ˈswɪmɪŋ/",
+            "currentExamples": [
+                "Swimming works out all muscle groups.",
+                "We go swimming in the pool on weekends."
+            ],
+            "review": {
+                "canonicalTerm": "swimming",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the activity of moving through water using the arms and legs",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0105",
+            "term": "cycling",
+            "currentMeaningVi": "đi xe đạp",
+            "currentIpa": "/ˈsaɪklɪŋ/",
+            "currentExamples": [
+                "Cycling builds leg strength effectively.",
+                "She loves cycling around the lake."
+            ],
+            "review": {
+                "canonicalTerm": "cycling",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the activity of riding a bicycle",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0106",
+            "term": "yoga",
+            "currentMeaningVi": "tập yoga",
+            "currentIpa": "/ˈjoʊɡə/",
+            "currentExamples": [
+                "Yoga improves flexibility and reduces stress.",
+                "I attend a yoga class twice a week."
+            ],
+            "review": {
+                "canonicalTerm": "yoga",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a form of exercise using body positions, breathing, and relaxation",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0107",
+            "term": "meditation",
+            "currentMeaningVi": "thiền định",
+            "currentIpa": "/ˌmedɪˈteɪʃn/",
+            "currentExamples": [
+                "Daily meditation calms your mind.",
+                "She practices meditation every evening."
+            ],
+            "review": {
+                "canonicalTerm": "meditation",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the practice of focusing the mind to become calm and aware",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0108",
+            "term": "stretching",
+            "currentMeaningVi": "vươn vai, giãn cơ",
+            "currentIpa": "/ˈstretʃɪŋ/",
+            "currentExamples": [
+                "Do some stretching before running.",
+                "Stretching prevents muscle stiffness."
+            ],
+            "review": {
+                "canonicalTerm": "stretching",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the activity of extending muscles and joints to improve flexibility",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0109",
+            "term": "warm-up",
+            "currentMeaningVi": "khởi động",
+            "currentIpa": "/ˈwɔːrm ʌp/",
+            "currentExamples": [
+                "A proper warm-up prevents athletic injuries.",
+                "Always warm up before lifting weights."
+            ],
+            "review": {
+                "canonicalTerm": "warm-up",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "light activity done before exercise to prepare the body",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0110",
+            "term": "cool-down",
+            "currentMeaningVi": "thả lỏng sau khi tập",
+            "currentIpa": "/ˈkuːl daʊn/",
+            "currentExamples": [
+                "Walk for five minutes as a cool-down.",
+                "Cooling down slowly lowers your heart rate."
+            ],
+            "review": {
+                "canonicalTerm": "cool-down",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "gentle activity done after exercise to help the body return to normal",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0111",
+            "term": "muscle",
+            "currentMeaningVi": "cơ bắp",
+            "currentIpa": "/ˈmʌsl/",
+            "currentExamples": [
+                "Lifting weights builds arm muscles.",
+                "His muscles felt sore after the workout."
+            ],
+            "review": {
+                "canonicalTerm": "muscle",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "body tissue that contracts to produce movement",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0112",
+            "term": "bone",
+            "currentMeaningVi": "xương",
+            "currentIpa": "/boʊn/",
+            "currentExamples": [
+                "Calcium is necessary for strong bones.",
+                "He broke a bone in his arm during the fall."
+            ],
+            "review": {
+                "canonicalTerm": "bone",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "one of the hard structures that form the skeleton",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0113",
+            "term": "joint",
+            "currentMeaningVi": "khớp xương",
+            "currentIpa": "/dʒɔɪnt/",
+            "currentExamples": [
+                "Glucosamine helps relieve joint pain.",
+                "Aging can cause stiff joints."
+            ],
+            "review": {
+                "canonicalTerm": "joint",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a place where two or more bones meet",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0114",
+            "term": "skin",
+            "currentMeaningVi": "làn da",
+            "currentIpa": "/skɪn/",
+            "currentExamples": [
+                "Drink water to keep your skin clear.",
+                "Apply sunscreen to protect your skin."
+            ],
+            "review": {
+                "canonicalTerm": "skin",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the outer covering of the body",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0115",
+            "term": "blood",
+            "currentMeaningVi": "máu",
+            "currentIpa": "/blʌd/",
+            "currentExamples": [
+                "Donate blood to help save lives.",
+                "The nurse drew blood for testing."
+            ],
+            "review": {
+                "canonicalTerm": "blood",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the red liquid that circulates through the body",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0116",
+            "term": "brain",
+            "currentMeaningVi": "bộ não",
+            "currentIpa": "/breɪn/",
+            "currentExamples": [
+                "Sleep is essential for brain health.",
+                "Puzzles keep your brain active."
+            ],
+            "review": {
+                "canonicalTerm": "brain",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the organ in the head that controls thought, movement, and body functions",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0117",
+            "term": "heart",
+            "currentMeaningVi": "trái tim",
+            "currentIpa": "/hɑːrt/",
+            "currentExamples": [
+                "Cardio exercises strengthen your heart.",
+                "A healthy diet protects your heart."
+            ],
+            "review": {
+                "canonicalTerm": "heart",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the organ that pumps blood around the body",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0118",
+            "term": "lung",
+            "currentMeaningVi": "lá phổi",
+            "currentIpa": "/lʌŋ/",
+            "currentExamples": [
+                "Smoking damages your lungs severely.",
+                "Take a deep breath to fill your lungs."
+            ],
+            "review": {
+                "canonicalTerm": "lung",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "one of the organs used for breathing",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0119",
+            "term": "stomach",
+            "currentMeaningVi": "dạ dày, bụng",
+            "currentIpa": "/ˈstʌmək/",
+            "currentExamples": [
+                "An empty stomach can cause discomfort.",
+                "Digestive juices are produced in the stomach."
+            ],
+            "review": {
+                "canonicalTerm": "stomach",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the organ where food begins to be digested",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0120",
+            "term": "liver",
+            "currentMeaningVi": "gan",
+            "currentIpa": "/ˈlɪvər/",
+            "currentExamples": [
+                "The liver filters toxins from your body.",
+                "Excessive alcohol harms the liver."
+            ],
+            "review": {
+                "canonicalTerm": "liver",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a large organ that processes nutrients and removes harmful substances",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0121",
+            "term": "kidney",
+            "currentMeaningVi": "quả thận",
+            "currentIpa": "/ˈkɪdni/",
+            "currentExamples": [
+                "Water is vital for kidney function.",
+                "Kidney stones cause intense pain."
+            ],
+            "review": {
+                "canonicalTerm": "kidney",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "one of two organs that filter waste from the blood and produce urine",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0122",
+            "term": "immune system",
+            "currentMeaningVi": "hệ miễn dịch",
+            "currentIpa": "/ɪˈmjuːn ˈsɪstəm/",
+            "currentExamples": [
+                "Vitamin C boosts your immune system.",
+                "A strong immune system fights off diseases."
+            ],
+            "review": {
+                "canonicalTerm": "immune system",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the body's system for defending against infection and disease",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0123",
+            "term": "immunity",
+            "currentMeaningVi": "khả năng miễn dịch",
+            "currentIpa": "/ɪˈmjuːnəti/",
+            "currentExamples": [
+                "Vaccines help build long-term immunity.",
+                "Lack of sleep weakens your body's immunity."
+            ],
+            "review": {
+                "canonicalTerm": "immunity",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the body's ability to resist a particular infection or disease",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0124",
+            "term": "hygiene",
+            "currentMeaningVi": "vệ sinh cá nhân",
+            "currentIpa": "/ˈhaɪdʒiːn/",
+            "currentExamples": [
+                "Good personal hygiene prevents illness.",
+                "Wash your hands to maintain hygiene."
+            ],
+            "review": {
+                "canonicalTerm": "hygiene",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "practices that keep the body and surroundings clean and healthy",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0125",
+            "term": "sanitizer",
+            "currentMeaningVi": "dung dịch sát khuẩn",
+            "currentIpa": "/ˈsænɪtaɪzər/",
+            "currentExamples": [
+                "Use hand sanitizer when soap isn't available.",
+                "Carry a bottle of sanitizer in your bag."
+            ],
+            "review": {
+                "canonicalTerm": "sanitizer",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a substance used to reduce or kill germs",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0126",
+            "term": "disinfect",
+            "currentMeaningVi": "khử trùng",
+            "currentIpa": "/ˌdɪsɪnˈfekt/",
+            "currentExamples": [
+                "Disinfect surfaces regularly to kill germs.",
+                "Clean and disinfect the wound thoroughly."
+            ],
+            "review": {
+                "canonicalTerm": "disinfect",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to clean something with chemicals that kill harmful microorganisms",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0127",
+            "term": "germ",
+            "currentMeaningVi": "mầm bệnh, vi trùng",
+            "currentIpa": "/dʒɜːrm/",
+            "currentExamples": [
+                "Washing hands removes germs.",
+                "Germs spread easily in crowded spaces."
+            ],
+            "review": {
+                "canonicalTerm": "germ",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a microorganism that can cause disease",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0128",
+            "term": "contagious",
+            "currentMeaningVi": "dễ lây lan",
+            "currentIpa": "/kənˈteɪdʒəs/",
+            "currentExamples": [
+                "The flu is highly contagious.",
+                "Stay home if you have a contagious infection."
+            ],
+            "review": {
+                "canonicalTerm": "contagious",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "able to spread from one person to another",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0129",
+            "term": "quarantine",
+            "currentMeaningVi": "sự cách ly",
+            "currentIpa": "/ˈkwɔːrəntiːn/",
+            "currentExamples": [
+                "Travelers were placed in quarantine.",
+                "Stay in quarantine until you test negative."
+            ],
+            "review": {
+                "canonicalTerm": "quarantine",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "separation of people or animals to prevent the spread of disease",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0130",
+            "term": "outbreak",
+            "currentMeaningVi": "sự bùng phát dịch bệnh",
+            "currentIpa": "/ˈaʊtbreɪk/",
+            "currentExamples": [
+                "An outbreak of measles occurred in the town.",
+                "Authorities contained the disease outbreak."
+            ],
+            "review": {
+                "canonicalTerm": "outbreak",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a sudden increase in cases of a disease in a particular place",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0131",
+            "term": "epidemic",
+            "currentMeaningVi": "bệnh dịch, dịch bệnh",
+            "currentIpa": "/ˌepɪˈdemɪk/",
+            "currentExamples": [
+                "Health workers fought against the epidemic.",
+                "Obesity has reached epidemic levels in some areas."
+            ],
+            "review": {
+                "canonicalTerm": "epidemic",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a disease that spreads quickly among many people in a region",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0132",
+            "term": "pandemic",
+            "currentMeaningVi": "đại dịch toàn cầu",
+            "currentIpa": "/pænˈdemɪk/",
+            "currentExamples": [
+                "The pandemic affected global travel.",
+                "Precautionary measures were taken during the pandemic."
+            ],
+            "review": {
+                "canonicalTerm": "pandemic",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "an epidemic that spreads across many countries or continents",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0133",
+            "term": "mental health",
+            "currentMeaningVi": "sức khỏe tinh thần",
+            "currentIpa": "/ˈmentl helθ/",
+            "currentExamples": [
+                "Take care of your mental health daily.",
+                "Meditation is great for mental health."
+            ],
+            "review": {
+                "canonicalTerm": "mental health",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a person's emotional, psychological, and social well-being",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0134",
+            "term": "stress",
+            "currentMeaningVi": "sự căng thẳng, áp lực",
+            "currentIpa": "/stres/",
+            "currentExamples": [
+                "High stress levels impair sleep quality.",
+                "Find healthy ways to manage stress."
+            ],
+            "review": {
+                "canonicalTerm": "stress",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "mental or emotional pressure caused by difficult demands",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0135",
+            "term": "anxiety",
+            "currentMeaningVi": "sự lo âu, trăn trở",
+            "currentIpa": "/æŋˈzaɪəti/",
+            "currentExamples": [
+                "Deep breathing helps reduce anxiety.",
+                "She experiences social anxiety in large groups."
+            ],
+            "review": {
+                "canonicalTerm": "anxiety",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a feeling of worry, nervousness, or fear",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0136",
+            "term": "depression",
+            "currentMeaningVi": "bệnh trầm cảm",
+            "currentIpa": "/dɪˈpreʃn/",
+            "currentExamples": [
+                "Therapy is effective in treating depression.",
+                "Do not suffer from depression in silence."
+            ],
+            "review": {
+                "canonicalTerm": "depression",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a mental health condition involving persistent sadness and loss of interest",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0137",
+            "term": "well-being",
+            "currentMeaningVi": "trạng thái hạnh phúc và khỏe mạnh",
+            "currentIpa": "/ˌwel ˈbiːɪŋ/",
+            "currentExamples": [
+                "Exercise promotes overall physical well-being.",
+                "A good work-life balance enhances well-being."
+            ],
+            "review": {
+                "canonicalTerm": "well-being",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the state of being healthy, comfortable, and satisfied",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0138",
+            "term": "rest",
+            "currentMeaningVi": "sự nghỉ ngơi",
+            "currentIpa": "/rest/",
+            "currentExamples": [
+                "Get plenty of rest when you feel sick.",
+                "Rest allows your muscles to recover."
+            ],
+            "review": {
+                "canonicalTerm": "rest",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a period of relaxation that allows the body or mind to recover",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0139",
+            "term": "sleep",
+            "currentMeaningVi": "giấc ngủ",
+            "currentIpa": "/sliːp/",
+            "currentExamples": [
+                "Adults need 7 to 8 hours of sleep.",
+                "Good sleep improves focus and mood."
+            ],
+            "review": {
+                "canonicalTerm": "sleep",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the natural state of rest in which the body and mind recover",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0140",
+            "term": "nap",
+            "currentMeaningVi": "giấc ngủ ngắn",
+            "currentIpa": "/næp/",
+            "currentExamples": [
+                "A 20-minute power nap boosts energy.",
+                "He takes a short nap after lunch."
+            ],
+            "review": {
+                "canonicalTerm": "nap",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a short period of sleep, usually during the day",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0141",
+            "term": "diet",
+            "currentMeaningVi": "chế độ ăn kiêng, ăn uống",
+            "currentIpa": "/ˈdaɪət/",
+            "currentExamples": [
+                "Follow a balanced diet for long-term health.",
+                "She went on a low-sugar diet."
+            ],
+            "review": {
+                "canonicalTerm": "diet",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the food and drink a person regularly consumes",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0142",
+            "term": "nutrition",
+            "currentMeaningVi": "dinh dưỡng",
+            "currentIpa": "/nuˈtrɪʃn/",
+            "currentExamples": [
+                "Proper nutrition is key to peak performance.",
+                "Fresh food provides better nutrition than processed snacks."
+            ],
+            "review": {
+                "canonicalTerm": "nutrition",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the process of getting and using nutrients from food",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0143",
+            "term": "calories",
+            "currentMeaningVi": "lượng calo",
+            "currentIpa": "/ˈkæləriz/",
+            "currentExamples": [
+                "Burn calories by going for a walk.",
+                "Check the calories on the food label."
+            ],
+            "review": {
+                "canonicalTerm": "calories",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "units used to measure the energy provided by food",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0144",
+            "term": "supplements",
+            "currentMeaningVi": "thực phẩm bổ sung",
+            "currentIpa": "/ˈsʌplɪmənts/",
+            "currentExamples": [
+                "He takes daily vitamin D supplements.",
+                "Supplements should not replace real meals."
+            ],
+            "review": {
+                "canonicalTerm": "supplements",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "products taken to add nutrients or other substances to the diet",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0145",
+            "term": "detox",
+            "currentMeaningVi": "thải độc cơ thể",
+            "currentIpa": "/ˈdiːtɑːks/",
+            "currentExamples": [
+                "Drinking green tea helps your body detox.",
+                "She started a three-day juice detox."
+            ],
+            "review": {
+                "canonicalTerm": "detox",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a process intended to remove harmful substances from the body",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0146",
+            "term": "stamina",
+            "currentMeaningVi": "sức bền, thể lực",
+            "currentIpa": "/ˈstæmɪnə/",
+            "currentExamples": [
+                "Cardio workouts build physical stamina.",
+                "It takes stamina to run a marathon."
+            ],
+            "review": {
+                "canonicalTerm": "stamina",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the ability to continue physical or mental effort for a long time",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0147",
+            "term": "endurance",
+            "currentMeaningVi": "sự chịu đựng, độ bền",
+            "currentIpa": "/ɪnˈdʊrəns/",
+            "currentExamples": [
+                "Long-distance cycling improves endurance.",
+                "She tested her endurance during the hike."
+            ],
+            "review": {
+                "canonicalTerm": "endurance",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the ability to continue an activity despite tiredness or difficulty",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0148",
+            "term": "strength",
+            "currentMeaningVi": "sức mạnh, sức khỏe",
+            "currentIpa": "/streŋkθ/",
+            "currentExamples": [
+                "Resistance training builds muscle strength.",
+                "Eat protein to regain your strength."
+            ],
+            "review": {
+                "canonicalTerm": "strength",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "physical power or the ability to resist force",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0149",
+            "term": "flexibility",
+            "currentMeaningVi": "sự dẻo dai, linh hoạt",
+            "currentIpa": "/ˌfleksəˈbɪləti/",
+            "currentExamples": [
+                "Yoga enhances body flexibility.",
+                "Stretching daily maintains joint flexibility."
+            ],
+            "review": {
+                "canonicalTerm": "flexibility",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the ability of joints and muscles to move through a wide range",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0150",
+            "term": "balance",
+            "currentMeaningVi": "sự thăng bằng / sự cân bằng",
+            "currentIpa": "/ˈbæləns/",
+            "currentExamples": [
+                "Core exercises improve your balance.",
+                "Maintain a good balance between work and rest."
+            ],
+            "review": {
+                "canonicalTerm": "balance",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the ability to remain steady and not fall",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0151",
+            "term": "posture",
+            "currentMeaningVi": "tư thế (ngồi, đứng)",
+            "currentIpa": "/ˈpɑːstʃər/",
+            "currentExamples": [
+                "Good posture prevents back pain.",
+                "Sit up straight to keep a healthy posture."
+            ],
+            "review": {
+                "canonicalTerm": "posture",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the position in which a person holds the body",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0152",
+            "term": "lifestyle",
+            "currentMeaningVi": "lối sống",
+            "currentIpa": "/ˈlaɪfstaɪl/",
+            "currentExamples": [
+                "Adopt an active and healthy lifestyle.",
+                "A sedentary lifestyle increases disease risks."
+            ],
+            "review": {
+                "canonicalTerm": "lifestyle",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the way a person lives, including habits and daily activities",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0153",
+            "term": "sedentary",
+            "currentMeaningVi": "thụ động, ngồi nhiều",
+            "currentIpa": "/ˈsednteri/",
+            "currentExamples": [
+                "Avoid a sedentary lifestyle by taking walks.",
+                "Desk jobs can lead to a sedentary routine."
+            ],
+            "review": {
+                "canonicalTerm": "sedentary",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "involving a lot of sitting and little physical activity",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0154",
+            "term": "habit",
+            "currentMeaningVi": "thói quen",
+            "currentIpa": "/ˈhæbɪt/",
+            "currentExamples": [
+                "Brossing your teeth twice daily is a good habit.",
+                "Smoking is a harmful habit to quit."
+            ],
+            "review": {
+                "canonicalTerm": "habit",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "something a person does regularly, often automatically",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0155",
+            "term": "quit",
+            "currentMeaningVi": "từ bỏ (thói quen)",
+            "currentIpa": "/kwɪt/",
+            "currentExamples": [
+                "He decided to quit smoking for good.",
+                "Quit eating junk food late at night."
+            ],
+            "review": {
+                "canonicalTerm": "quit",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to stop doing something, especially a habit",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0156",
+            "term": "addiction",
+            "currentMeaningVi": "sự nghiện ngập",
+            "currentIpa": "/əˈdɪkʃn/",
+            "currentExamples": [
+                "Sugar addiction is a common problem.",
+                "He sought help to overcome his alcohol addiction."
+            ],
+            "review": {
+                "canonicalTerm": "addiction",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a strong dependence on a substance or activity that is difficult to stop",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0157",
+            "term": "overcome",
+            "currentMeaningVi": "vượt qua (bệnh tật/khó khăn)",
+            "currentIpa": "/ˌoʊvərˈkʌm/",
+            "currentExamples": [
+                "She overcame her illness through proper care.",
+                "Positive thinking helps overcome stress."
+            ],
+            "review": {
+                "canonicalTerm": "overcome",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to successfully deal with or recover from a problem or illness",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0158",
+            "term": "prevent",
+            "currentMeaningVi": "phòng ngừa, ngăn chặn",
+            "currentIpa": "/prɪˈvent/",
+            "currentExamples": [
+                "Washing hands prevents the spread of germs.",
+                "A good diet helps prevent chronic diseases."
+            ],
+            "review": {
+                "canonicalTerm": "prevent",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to stop something harmful from happening",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0159",
+            "term": "prevention",
+            "currentMeaningVi": "sự phòng bệnh",
+            "currentIpa": "/prɪˈvenʃn/",
+            "currentExamples": [
+                "Prevention is better than cure.",
+                "Health education plays a big role in disease prevention."
+            ],
+            "review": {
+                "canonicalTerm": "prevention",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "action taken to stop disease or injury before it happens",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0160",
+            "term": "protect",
+            "currentMeaningVi": "bảo vệ",
+            "currentIpa": "/prəˈtekt/",
+            "currentExamples": [
+                "Wear a helmet to protect your head.",
+                "Sunscreen protects skin from ultraviolet rays."
+            ],
+            "review": {
+                "canonicalTerm": "protect",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to keep someone or something safe from harm",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0161",
+            "term": "boost",
+            "currentMeaningVi": "tăng cường, đẩy mạnh",
+            "currentIpa": "/buːst/",
+            "currentExamples": [
+                "Citrus fruits boost your energy levels.",
+                "Exercise helps boost your mood."
+            ],
+            "review": {
+                "canonicalTerm": "boost",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to increase or improve something",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0162",
+            "term": "maintain",
+            "currentMeaningVi": "duy trì",
+            "currentIpa": "/meɪnˈteɪn/",
+            "currentExamples": [
+                "Drink water to maintain healthy skin.",
+                "Maintain a steady routine for good sleep."
+            ],
+            "review": {
+                "canonicalTerm": "maintain",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to keep something at the same level or in good condition",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0163",
+            "term": "improve",
+            "currentMeaningVi": "cải thiện",
+            "currentIpa": "/ɪmˈpruːv/",
+            "currentExamples": [
+                "Cardio exercises improve heart function.",
+                "Eat well to improve your health."
+            ],
+            "review": {
+                "canonicalTerm": "improve",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to make or become better",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0164",
+            "term": "reduce",
+            "currentMeaningVi": "giảm bớt",
+            "currentIpa": "/rɪˈduːs/",
+            "currentExamples": [
+                "Reduce your salt intake to lower blood pressure.",
+                "Meditation helps reduce mental stress."
+            ],
+            "review": {
+                "canonicalTerm": "reduce",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to make something smaller, lower, or less severe",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0165",
+            "term": "relieve",
+            "currentMeaningVi": "làm dịu, xoa dịu (cơn đau)",
+            "currentIpa": "/rɪˈliːv/",
+            "currentExamples": [
+                "Take an aspirin to relieve pain.",
+                "A warm bath relieves muscle tension."
+            ],
+            "review": {
+                "canonicalTerm": "relieve",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to reduce pain, discomfort, or another unpleasant symptom",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0166",
+            "term": "prescribe",
+            "currentMeaningVi": "kê đơn thuốc",
+            "currentIpa": "/prɪˈskraɪb/",
+            "currentExamples": [
+                "The doctor prescribed pain medication.",
+                "Only take drugs prescribed by a physician."
+            ],
+            "review": {
+                "canonicalTerm": "prescribe",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to officially order medicine or treatment for a patient",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0167",
+            "term": "consult",
+            "currentMeaningVi": "hỏi ý kiến, tham vấn bác sĩ",
+            "currentIpa": "/kənˈsʌlt/",
+            "currentExamples": [
+                "Consult a doctor before starting a new diet.",
+                "She consulted a specialist regarding her knee."
+            ],
+            "review": {
+                "canonicalTerm": "consult",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to seek professional medical advice",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0168",
+            "term": "incurable",
+            "currentMeaningVi": "không thể chữa khỏi",
+            "currentIpa": "/ɪnˈkjʊrəbl/",
+            "currentExamples": [
+                "Some rare genetic diseases are incurable.",
+                "Medical research aims to treat incurable conditions."
+            ],
+            "review": {
+                "canonicalTerm": "incurable",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "not able to be cured",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0169",
+            "term": "chronic",
+            "currentMeaningVi": "mãn tính",
+            "currentIpa": "/ˈkrɑːnɪk/",
+            "currentExamples": [
+                "He suffers from chronic back pain.",
+                "Diabetes is a common chronic condition."
+            ],
+            "review": {
+                "canonicalTerm": "chronic",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "continuing for a long time or repeatedly returning",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0170",
+            "term": "acute",
+            "currentMeaningVi": "cấp tính, nhức nhối",
+            "currentIpa": "/əˈkjuːt/",
+            "currentExamples": [
+                "He experienced acute pain in his chest.",
+                "An acute infection requires immediate treatment."
+            ],
+            "review": {
+                "canonicalTerm": "acute",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "severe and sudden in onset, usually lasting a short time",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0171",
+            "term": "mild",
+            "currentMeaningVi": "nhẹ (triệu chứng, bệnh)",
+            "currentIpa": "/maɪld/",
+            "currentExamples": [
+                "She has a mild cold and a slight fever.",
+                "The side effects were very mild."
+            ],
+            "review": {
+                "canonicalTerm": "mild",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "not severe or serious",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0172",
+            "term": "severe",
+            "currentMeaningVi": "trầm trọng, nặng",
+            "currentIpa": "/sɪˈvɪr/",
+            "currentExamples": [
+                "He suffered a severe allergic reaction.",
+                "Seek emergency care for severe chest pain."
+            ],
+            "review": {
+                "canonicalTerm": "severe",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "very serious or intense",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0173",
+            "term": "painful",
+            "currentMeaningVi": "đau đớn",
+            "currentIpa": "/ˈpeɪnfl/",
+            "currentExamples": [
+                "Swallowing was extremely painful for her.",
+                "The ankle injury was quite painful."
+            ],
+            "review": {
+                "canonicalTerm": "painful",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "causing physical pain",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0174",
+            "term": "painless",
+            "currentMeaningVi": "không đau",
+            "currentIpa": "/ˈpeɪnləs/",
+            "currentExamples": [
+                "The laser procedure was fast and painless.",
+                "Most routine blood tests are relatively painless."
+            ],
+            "review": {
+                "canonicalTerm": "painless",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "not causing physical pain",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0175",
+            "term": "rash",
+            "currentMeaningVi": "phát ban",
+            "currentIpa": "/ræʃ/",
+            "currentExamples": [
+                "Poison ivy causes a red itchy rash.",
+                "Apply cream to soothe the skin rash."
+            ],
+            "review": {
+                "canonicalTerm": "rash",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "an area of irritated or inflamed skin",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0176",
+            "term": "itchy",
+            "currentMeaningVi": "ngứa ngáy",
+            "currentIpa": "/ˈɪtʃi/",
+            "currentExamples": [
+                "Insect bites leave itchy red spots.",
+                "My eyes get dry and itchy during spring."
+            ],
+            "review": {
+                "canonicalTerm": "itchy",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "causing or feeling an urge to scratch",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0177",
+            "term": "scratch",
+            "currentMeaningVi": "gãi (ngứa)",
+            "currentIpa": "/skrætʃ/",
+            "currentExamples": [
+                "Try not to scratch mosquito bites.",
+                "Scratching your skin can cause an infection."
+            ],
+            "review": {
+                "canonicalTerm": "scratch",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "a small shallow cut or mark on the skin",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0178",
+            "term": "bandage",
+            "currentMeaningVi": "băng bó",
+            "currentIpa": "/ˈbændɪdʒ/",
+            "currentExamples": [
+                "The nurse bandaged his cut leg.",
+                "Keep the injury clean and bandaged."
+            ],
+            "review": {
+                "canonicalTerm": "bandage",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "a strip of material used to cover or support an injury",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0179",
+            "term": "disinfectant",
+            "currentMeaningVi": "chất khử trùng",
+            "currentIpa": "/ˌdɪsɪnˈfektənt/",
+            "currentExamples": [
+                "Clean hospital floors with a strong disinfectant.",
+                "Apply disinfectant before patching a cut."
+            ],
+            "review": {
+                "canonicalTerm": "disinfectant",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a chemical substance used to kill harmful microorganisms on surfaces",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0180",
+            "term": "cotton pad",
+            "currentMeaningVi": "bông tẩy trang, bông y tế",
+            "currentIpa": "/ˈkɑːtn pæd/",
+            "currentExamples": [
+                "Use a soft cotton pad to apply antiseptic.",
+                "Gently clean the skin with a cotton pad."
+            ],
+            "review": {
+                "canonicalTerm": "cotton pad",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a small soft piece of cotton used for cleaning or applying products",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0181",
+            "term": "antiseptic",
+            "currentMeaningVi": "thuốc sát trùng",
+            "currentIpa": "/ˌæntɪˈseptɪk/",
+            "currentExamples": [
+                "Put antiseptic cream on the open cut.",
+                "Antiseptics kill harmful microbes on skin."
+            ],
+            "review": {
+                "canonicalTerm": "antiseptic",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a substance used on skin or wounds to reduce harmful microorganisms",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0182",
+            "term": "wheelchair",
+            "currentMeaningVi": "xe lăn",
+            "currentIpa": "/ˈwiːltʃer/",
+            "currentExamples": [
+                "He used a wheelchair after breaking his leg.",
+                "The clinic provides ramps for wheelchairs."
+            ],
+            "review": {
+                "canonicalTerm": "wheelchair",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a chair with wheels used by a person who has difficulty walking",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0183",
+            "term": "crutches",
+            "currentMeaningVi": "đôi nạng",
+            "currentIpa": "/ˈkrʌtʃɪz/",
+            "currentExamples": [
+                "She walked on crutches for a month.",
+                "Using crutches takes physical effort."
+            ],
+            "review": {
+                "canonicalTerm": "crutches",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "supports used to help a person walk when a leg or foot is injured",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0184",
+            "term": "stretcher",
+            "currentMeaningVi": "cái cáng thương",
+            "currentIpa": "/ˈstretʃər/",
+            "currentExamples": [
+                "Paramedics carried the patient on a stretcher.",
+                "The injured player left on a stretcher."
+            ],
+            "review": {
+                "canonicalTerm": "stretcher",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a portable frame used to carry a sick or injured person",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0185",
+            "term": "X-ray",
+            "currentMeaningVi": "chụp X-quang",
+            "currentIpa": "/ˈeks reɪ/",
+            "currentExamples": [
+                "The doctor ordered an X-ray of his chest.",
+                "X-rays help check for broken bones."
+            ],
+            "review": {
+                "canonicalTerm": "X-ray",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "an image of the inside of the body made using X-rays",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0186",
+            "term": "ultrasound",
+            "currentMeaningVi": "siêu âm",
+            "currentIpa": "/ˈʌltrəsaʊnd/",
+            "currentExamples": [
+                "An ultrasound scan showed a healthy baby.",
+                "The doctor performed an abdominal ultrasound."
+            ],
+            "review": {
+                "canonicalTerm": "ultrasound",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a medical scan that uses sound waves to create images inside the body",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0187",
+            "term": "blood test",
+            "currentMeaningVi": "xét nghiệm máu",
+            "currentIpa": "/blʌd test/",
+            "currentExamples": [
+                "A routine blood test measures cholesterol.",
+                "Fast overnight before your morning blood test."
+            ],
+            "review": {
+                "canonicalTerm": "blood test",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a medical test performed on a sample of blood",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0188",
+            "term": "cholesterol",
+            "currentMeaningVi": "cholesterol (mỡ máu)",
+            "currentIpa": "/kəˈlestərɔːl/",
+            "currentExamples": [
+                "Avoid fried foods to lower bad cholesterol.",
+                "High cholesterol increases heart risks."
+            ],
+            "review": {
+                "canonicalTerm": "cholesterol",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a fatty substance in the blood that the body needs in limited amounts",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0189",
+            "term": "calorie burn",
+            "currentMeaningVi": "sự đốt cháy calo",
+            "currentIpa": "/ˈkæləri bɜːrn/",
+            "currentExamples": [
+                "Running maximizes calorie burn during workouts.",
+                "Track your daily calorie burn with a smartwatch."
+            ],
+            "review": {
+                "canonicalTerm": "calorie burn",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the amount of energy the body uses during activity",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0190",
+            "term": "heart attack",
+            "currentMeaningVi": "cơn đau tim",
+            "currentIpa": "/hɑːrt əˈtæk/",
+            "currentExamples": [
+                "Recognize the early signs of a heart attack.",
+                "Emergency treatment is critical during a heart attack."
+            ],
+            "review": {
+                "canonicalTerm": "heart attack",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a medical emergency caused when blood flow to part of the heart is blocked",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0191",
+            "term": "stroke",
+            "currentMeaningVi": "cơn đột quỵ",
+            "currentIpa": "/stroʊk/",
+            "currentExamples": [
+                "High blood pressure increases the risk of a stroke.",
+                "Act FAST if someone shows signs of a stroke."
+            ],
+            "review": {
+                "canonicalTerm": "stroke",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a medical emergency caused by interrupted blood flow to the brain or bleeding in the brain",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0192",
+            "term": "cancer",
+            "currentMeaningVi": "bệnh ung thư",
+            "currentIpa": "/ˈkænsər/",
+            "currentExamples": [
+                "Early detection helps treat many forms of cancer.",
+                "Avoiding smoking reduces lung cancer risk."
+            ],
+            "review": {
+                "canonicalTerm": "cancer",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a group of diseases involving uncontrolled growth of abnormal cells",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0193",
+            "term": "tumor",
+            "currentMeaningVi": "khối u",
+            "currentIpa": "/ˈtuːmər/",
+            "currentExamples": [
+                "Biopsy results showed the tumor was benign.",
+                "Surgeons removed the small brain tumor."
+            ],
+            "review": {
+                "canonicalTerm": "tumor",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "an abnormal mass of tissue caused by unusual cell growth",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0194",
+            "term": "paralyzed",
+            "currentMeaningVi": "bị liệt",
+            "currentIpa": "/ˈpærəlaɪzd/",
+            "currentExamples": [
+                "His legs were paralyzed after the accident.",
+                "Physical therapy helped the paralyzed muscles move."
+            ],
+            "review": {
+                "canonicalTerm": "paralyzed",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "unable to move part or all of the body",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0195",
+            "term": "numb",
+            "currentMeaningVi": "tê dại, mất cảm giác",
+            "currentIpa": "/nʌm/",
+            "currentExamples": [
+                "My fingers went numb in the freezing cold.",
+                "The dentist made my mouth feel completely numb."
+            ],
+            "review": {
+                "canonicalTerm": "numb",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "unable to feel normal sensation in part of the body",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0196",
+            "term": "tingling",
+            "currentMeaningVi": "cảm giác châm châm, tê tê",
+            "currentIpa": "/ˈtɪŋɡlɪŋ/",
+            "currentExamples": [
+                "He felt a tingling sensation in his foot.",
+                "Poor circulation causes tingling in toes."
+            ],
+            "review": {
+                "canonicalTerm": "tingling",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a slight prickling or pins-and-needles sensation",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0197",
+            "term": "pulse",
+            "currentMeaningVi": "mạch đập",
+            "currentIpa": "/pʌls/",
+            "currentExamples": [
+                "The nurse placed two fingers on his wrist to check his pulse.",
+                "His pulse was fast after sprinting."
+            ],
+            "review": {
+                "canonicalTerm": "pulse",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the regular beat felt in an artery as the heart pumps blood",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0198",
+            "term": "respiration",
+            "currentMeaningVi": "sự hô hấp",
+            "currentIpa": "/ˌrespəˈreɪʃn/",
+            "currentExamples": [
+                "Deep respiration relaxes your nervous system.",
+                "The doctor monitored the patient's respiration rate."
+            ],
+            "review": {
+                "canonicalTerm": "respiration",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the process of breathing in oxygen and breathing out carbon dioxide",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0199",
+            "term": "inhale",
+            "currentMeaningVi": "hít vào",
+            "currentIpa": "/ɪnˈheɪl/",
+            "currentExamples": [
+                "Inhale deeply through your nose.",
+                "Do not inhale toxic chemical fumes."
+            ],
+            "review": {
+                "canonicalTerm": "inhale",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "verb",
+                "definitionEn": "to breathe air into the lungs",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0200",
+            "term": "exhale",
+            "currentMeaningVi": "thở ra",
+            "currentIpa": "/eksˈheɪl/",
+            "currentExamples": [
+                "Exhale slowly through your mouth during yoga.",
+                "Inhale confidence and exhale your stress."
+            ],
+            "review": {
+                "canonicalTerm": "exhale",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "verb",
+                "definitionEn": "to breathe air out of the lungs",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0201",
+            "term": "sweat",
+            "currentMeaningVi": "mồ hôi / đổ mồ hôi",
+            "currentIpa": "/swet/",
+            "currentExamples": [
+                "Sweat cools down your body temperature.",
+                "I sweat a lot during summer workouts."
+            ],
+            "review": {
+                "canonicalTerm": "sweat",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "verb",
+                "definitionEn": "moisture produced by the skin to help cool the body",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0202",
+            "term": "shiver",
+            "currentMeaningVi": "run rẩy (vì lạnh hoặc sốt)",
+            "currentIpa": "/ˈʃɪvər/",
+            "currentExamples": [
+                "He started to shiver in the freezing cold.",
+                "A high fever made her shiver uncontrollably."
+            ],
+            "review": {
+                "canonicalTerm": "shiver",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "verb",
+                "definitionEn": "to shake slightly and uncontrollably because of cold, fear, or illness",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0203",
+            "term": "chills",
+            "currentMeaningVi": "cảm giác ớn lạnh",
+            "currentIpa": "/tʃɪlz/",
+            "currentExamples": [
+                "Fever is often accompanied by body chills.",
+                "Drink warm fluids if you experience chills."
+            ],
+            "review": {
+                "canonicalTerm": "chills",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a feeling of coldness often accompanied by shivering",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0204",
+            "term": "decongestant",
+            "currentMeaningVi": "thuốc thông mũi",
+            "currentIpa": "/ˌdiːkənˈdʒestənt/",
+            "currentExamples": [
+                "Take a decongestant to unblock a nose.",
+                "The nasal decongestant spray brought fast relief."
+            ],
+            "review": {
+                "canonicalTerm": "decongestant",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "medicine used to reduce nasal congestion",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0205",
+            "term": "antacid",
+            "currentMeaningVi": "thuốc trung hòa axit dạ dày",
+            "currentIpa": "/æntˈæsɪd/",
+            "currentExamples": [
+                "An antacid relieves heartburn quickly.",
+                "Chew an antacid tablet after spicy meals."
+            ],
+            "review": {
+                "canonicalTerm": "antacid",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "medicine that reduces or neutralizes stomach acid",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0206",
+            "term": "laxative",
+            "currentMeaningVi": "thuốc nhuận tràng",
+            "currentIpa": "/ˈlæksətɪv/",
+            "currentExamples": [
+                "A mild laxative treats temporary constipation.",
+                "Do not rely on laxatives regularly."
+            ],
+            "review": {
+                "canonicalTerm": "laxative",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "medicine used to help produce a bowel movement",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0207",
+            "term": "sedative",
+            "currentMeaningVi": "thuốc an thần",
+            "currentIpa": "/ˈsedətɪv/",
+            "currentExamples": [
+                "The doctor prescribed a mild sedative for rest.",
+                "Sedatives calm severe anxiety before surgery."
+            ],
+            "review": {
+                "canonicalTerm": "sedative",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "medicine that calms a person or makes them sleepy",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0208",
+            "term": "medicate",
+            "currentMeaningVi": "dùng thuốc điều trị",
+            "currentIpa": "/ˈmedɪkeɪt/",
+            "currentExamples": [
+                "Do not self-medicate without professional advice.",
+                "Patients are medicated according to doctor orders."
+            ],
+            "review": {
+                "canonicalTerm": "medicate",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "verb",
+                "definitionEn": "to treat someone with medicine",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0209",
+            "term": "sanitary",
+            "currentMeaningVi": "sạch sẽ, hợp vệ sinh",
+            "currentIpa": "/ˈsænəteri/",
+            "currentExamples": [
+                "Keep medical tools in sanitary conditions.",
+                "Ensure food preparation is clean and sanitary."
+            ],
+            "review": {
+                "canonicalTerm": "sanitary",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "clean and unlikely to cause disease",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0210",
+            "term": "outpatient",
+            "currentMeaningVi": "bệnh nhân ngoại trú",
+            "currentIpa": "/ˈaʊtpeɪʃnt/",
+            "currentExamples": [
+                "The minor procedure was done on an outpatient basis.",
+                "Outpatients return home on the same day."
+            ],
+            "review": {
+                "canonicalTerm": "outpatient",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a patient who receives medical care without staying overnight in a hospital",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0211",
+            "term": "inpatient",
+            "currentMeaningVi": "bệnh nhân nội trú",
+            "currentIpa": "/ˈɪnpeɪʃnt/",
+            "currentExamples": [
+                "Inpatients stay in the hospital overnight.",
+                "The hospital provides 24-hour care for inpatients."
+            ],
+            "review": {
+                "canonicalTerm": "inpatient",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a patient who stays in a hospital while receiving treatment",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0212",
+            "term": "ward",
+            "currentMeaningVi": "phòng bệnh, khoa bệnh",
+            "currentIpa": "/wɔːrd/",
+            "currentExamples": [
+                "She was transferred to the maternity ward.",
+                "Visitors are allowed in the ward until 8 p.m."
+            ],
+            "review": {
+                "canonicalTerm": "ward",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a section or room in a hospital for a particular group of patients",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0213",
+            "term": "intensive care",
+            "currentMeaningVi": "chăm sóc tích cực (ICU)",
+            "currentIpa": "/ɪnˈtensɪv ker/",
+            "currentExamples": [
+                "The critically ill patient was moved to intensive care.",
+                "Intensive care units monitor patients around the clock."
+            ],
+            "review": {
+                "canonicalTerm": "intensive care",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "special hospital treatment for patients who are seriously ill",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0214",
+            "term": "vital signs",
+            "currentMeaningVi": "chỉ số sinh tồn",
+            "currentIpa": "/ˈvaɪtl saɪnz/",
+            "currentExamples": [
+                "Nurses check vital signs every two hours.",
+                "Body temperature and pulse are key vital signs."
+            ],
+            "review": {
+                "canonicalTerm": "vital signs",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "basic medical measurements such as temperature, pulse, breathing rate, and blood pressure",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0215",
+            "term": "first aid",
+            "currentMeaningVi": "sơ cứu",
+            "currentIpa": "/ˌfɜːrst ˈeɪd/",
+            "currentExamples": [
+                "Learning first aid helps you handle emergencies.",
+                "Administer basic first aid before the ambulance arrives."
+            ],
+            "review": {
+                "canonicalTerm": "first aid",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "immediate basic care given before full medical treatment is available",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0216",
+            "term": "CPR",
+            "currentMeaningVi": "hồi sức tim phổi",
+            "currentIpa": "/ˌsiː piː ˈɑːr/",
+            "currentExamples": [
+                "Perform CPR if the victim stops breathing.",
+                "She took a certified CPR training course."
+            ],
+            "review": {
+                "canonicalTerm": "CPR",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "an emergency procedure using chest compressions and breaths to help restore circulation and breathing",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0217",
+            "term": "life expectancy",
+            "currentMeaningVi": "tuổi thọ trung bình",
+            "currentIpa": "/ˈlaɪf ɪkspektənsi/",
+            "currentExamples": [
+                "Better healthcare increases overall life expectancy.",
+                "Healthy habits contribute to a longer life expectancy."
+            ],
+            "review": {
+                "canonicalTerm": "life expectancy",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the average number of years a person is expected to live",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0218",
+            "term": "burnout",
+            "currentMeaningVi": "sự kiệt sức do làm việc quá độ",
+            "currentIpa": "/ˈbɜːrnaʊt/",
+            "currentExamples": [
+                "Overworking can easily lead to job burnout.",
+                "Take regular vacations to prevent mental burnout."
+            ],
+            "review": {
+                "canonicalTerm": "burnout",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "extreme physical or mental exhaustion caused by prolonged stress",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0219",
+            "term": "hydration",
+            "currentMeaningVi": "sự nạp nước, sự giữ nước",
+            "currentIpa": "/haɪˈdreɪʃn/",
+            "currentExamples": [
+                "Proper hydration improves athletic performance.",
+                "Maintain hydration by drinking water throughout the day."
+            ],
+            "review": {
+                "canonicalTerm": "hydration",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the process or state of having enough water in the body",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0220",
+            "term": "rehab",
+            "currentMeaningVi": "sự cai nghiện / sự phục hồi chức năng",
+            "currentIpa": "/ˈriːhæb/",
+            "currentExamples": [
+                "He spent three months in rehab for alcohol addiction.",
+                "Physical rehab helps patients walk again after stroke."
+            ],
+            "review": {
+                "canonicalTerm": "rehab",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a program or period of treatment that helps a person recover function or overcome dependence",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0221",
+            "term": "rehabilitation",
+            "currentMeaningVi": "quá trình phục hồi chức năng",
+            "currentIpa": "/ˌriːhəˌbɪlɪˈteɪʃn/",
+            "currentExamples": [
+                "Knee surgery is followed by months of rehabilitation.",
+                "Rehabilitation centers assist in sports recovery."
+            ],
+            "review": {
+                "canonicalTerm": "rehabilitation",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the process of helping someone regain health, ability, or independence after illness or injury",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0222",
+            "term": "relapse",
+            "currentMeaningVi": "sự tái phát bệnh",
+            "currentIpa": "/ˈriːlæps/",
+            "currentExamples": [
+                "Take precautions to avoid a disease relapse.",
+                "He suffered a mild relapse after stopping his medication."
+            ],
+            "review": {
+                "canonicalTerm": "relapse",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the return of an illness or harmful condition after improvement",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0223",
+            "term": "remission",
+            "currentMeaningVi": "sự thuyên giảm bệnh",
+            "currentIpa": "/rɪˈmɪʃn/",
+            "currentExamples": [
+                "Her cancer has been in complete remission for three years.",
+                "Doctors aim to put chronic illnesses into remission."
+            ],
+            "review": {
+                "canonicalTerm": "remission",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a period when the signs and symptoms of a disease are reduced or disappear",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0224",
+            "term": "well-nourished",
+            "currentMeaningVi": "được nuôi dưỡng đầy đủ",
+            "currentIpa": "/ˌwel ˈnɜːrɪʃt/",
+            "currentExamples": [
+                "A well-nourished body resists infections effectively.",
+                "Children need nutritious food to stay well-nourished."
+            ],
+            "review": {
+                "canonicalTerm": "well-nourished",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "receiving enough healthy food and nutrients",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0225",
+            "term": "malnutrition",
+            "currentMeaningVi": "sự suy dinh dưỡng",
+            "currentIpa": "/ˌmælnuˈtrɪʃn/",
+            "currentExamples": [
+                "Malnutrition affects millions of children in poor regions.",
+                "Lack of vitamins causes severe malnutrition."
+            ],
+            "review": {
+                "canonicalTerm": "malnutrition",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "poor health caused by not getting the right amount or balance of nutrients",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0226",
+            "term": "deficiency",
+            "currentMeaningVi": "sự thiếu hụt (chất/vitamin)",
+            "currentIpa": "/dɪˈfɪʃnsi/",
+            "currentExamples": [
+                "Iron deficiency causes feeling tired and weak.",
+                "Take supplements to correct a vitamin deficiency."
+            ],
+            "review": {
+                "canonicalTerm": "deficiency",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a lack of something needed for normal health, such as a vitamin or mineral",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0227",
+            "term": "toxic",
+            "currentMeaningVi": "độc hại",
+            "currentIpa": "/ˈtɑːksɪk/",
+            "currentExamples": [
+                "Do not swallow toxic chemical liquids.",
+                "The liver neutralizes toxic substances in food."
+            ],
+            "review": {
+                "canonicalTerm": "toxic",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "poisonous or harmful to the body",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0228",
+            "term": "detoxification",
+            "currentMeaningVi": "quá trình giải độc",
+            "currentIpa": "/diːˌtɑːksɪfɪˈkeɪʃn/",
+            "currentExamples": [
+                "The kidneys play a crucial role in detoxification.",
+                "Natural juices support your body's detoxification."
+            ],
+            "review": {
+                "canonicalTerm": "detoxification",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the process of removing or processing harmful substances from the body",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0229",
+            "term": "saliva",
+            "currentMeaningVi": "nước bọt",
+            "currentIpa": "/səˈlaɪvə/",
+            "currentExamples": [
+                "Saliva helps break down food in your mouth.",
+                "Enzymes in saliva begin digestion."
+            ],
+            "review": {
+                "canonicalTerm": "saliva",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the liquid produced in the mouth that helps with swallowing and digestion",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0230",
+            "term": "perspiration",
+            "currentMeaningVi": "mồ hôi (từ trang trọng)",
+            "currentIpa": "/ˌpɜːrspəˈreɪʃn/",
+            "currentExamples": [
+                "Heavy perspiration occurs during intense exercise.",
+                "Perspiration helps regulate your internal heat."
+            ],
+            "review": {
+                "canonicalTerm": "perspiration",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "sweat produced by the skin",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0231",
+            "term": "tear",
+            "currentMeaningVi": "nước mắt",
+            "currentIpa": "/tɪr/",
+            "currentExamples": [
+                "Tears keep your eyes moist and clean.",
+                "Onion fumes cause tears to stream down your cheeks."
+            ],
+            "review": {
+                "canonicalTerm": "tear",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a drop of salty liquid produced by the eye",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0232",
+            "term": "contagion",
+            "currentMeaningVi": "sự lây bệnh",
+            "currentIpa": "/kənˈteɪdʒən/",
+            "currentExamples": [
+                "Wearing masks reduces the risk of contagion.",
+                "Wash hands to stop the contagion of cold viruses."
+            ],
+            "review": {
+                "canonicalTerm": "contagion",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the spread of disease from one person or organism to another",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-health-0233",
+            "term": "wellness",
+            "currentMeaningVi": "sức khỏe toàn diện",
+            "currentIpa": "/ˈwelnəs/",
+            "currentExamples": [
+                "She attends a weekend wellness retreat.",
+                "Corporate wellness programs encourage healthy living."
+            ],
+            "review": {
+                "canonicalTerm": "wellness",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "an overall state of good physical, mental, and social health",
+                "collocations": [],
+                "tags": ["health"],
+                "approved": true,
+                "notes": ""
+            }
+        }
+    ]
+}

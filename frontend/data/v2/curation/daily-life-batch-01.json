@@ -1,0 +1,517 @@
+{
+    "schemaVersion": 1,
+    "topicId": "daily-life",
+    "source": "data/v2/vocabulary/daily-life.json",
+    "count": 25,
+    "items": [
+        {
+            "id": "vocab-daily-life-0001",
+            "term": "wake up",
+            "currentMeaningVi": "thức dậy",
+            "currentIpa": "/weɪk ʌp/",
+            "currentExamples": [
+                "I wake up at 6 a.m. every morning.",
+                "She wakes up early to prepare breakfast."
+            ],
+            "review": {
+                "cefr": "A1",
+                "partOfSpeech": "phrasal-verb",
+                "definitionEn": "to stop sleeping and become awake",
+                "collocations": ["wake up early", "wake up late"],
+                "tags": ["morning", "routine", "sleep"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-daily-life-0002",
+            "term": "get up",
+            "currentMeaningVi": "ra khỏi giường",
+            "currentIpa": "/ɡet ʌp/",
+            "currentExamples": [
+                "He gets up ten minutes after his alarm rings.",
+                "They get up late on weekends."
+            ],
+            "review": {
+                "cefr": "A1",
+                "partOfSpeech": "phrasal-verb",
+                "definitionEn": "to leave your bed after sleeping",
+                "collocations": ["get up early", "get up late"],
+                "tags": ["morning", "routine", "sleep"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-daily-life-0003",
+            "term": "turn off",
+            "currentMeaningVi": "tắt",
+            "currentIpa": "/tɜːrn ɔːf/",
+            "currentExamples": [
+                "Please turn off the alarm.",
+                "He turned off the light before going to sleep."
+            ],
+            "review": {
+                "cefr": "A1",
+                "partOfSpeech": "phrasal-verb",
+                "definitionEn": "to stop a machine, light, or device from working",
+                "collocations": [
+                    "turn off the light",
+                    "turn off the alarm",
+                    "turn off the TV"
+                ],
+                "tags": ["routine", "home", "device"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-daily-life-0004",
+            "term": "brush teeth",
+            "currentMeaningVi": "đánh răng",
+            "currentIpa": "/brʌʃ tiːθ/",
+            "currentExamples": [
+                "You should brush your teeth twice a day.",
+                "He is brushing his teeth in the bathroom."
+            ],
+            "review": {
+                "cefr": "A1",
+                "partOfSpeech": "phrase",
+                "definitionEn": "to clean your teeth with a toothbrush",
+                "collocations": ["brush your teeth", "brush teeth twice a day"],
+                "tags": ["morning", "hygiene", "routine"],
+                "approved": true,
+                "notes": "Preferred natural form: brush your teeth."
+            }
+        },
+        {
+            "id": "vocab-daily-life-0005",
+            "term": "wash face",
+            "currentMeaningVi": "rửa mặt",
+            "currentIpa": "/wɑːʃ feɪs/",
+            "currentExamples": [
+                "I wash my face with cold water to wake up.",
+                "She washes her face every morning."
+            ],
+            "review": {
+                "cefr": "A1",
+                "partOfSpeech": "phrase",
+                "definitionEn": "to clean your face with water",
+                "collocations": ["wash your face", "wash your face with water"],
+                "tags": ["morning", "hygiene", "routine"],
+                "approved": true,
+                "notes": "Preferred natural form: wash your face."
+            }
+        },
+        {
+            "id": "vocab-daily-life-0006",
+            "term": "take a shower",
+            "currentMeaningVi": "tắm vòi hoa sen",
+            "currentIpa": "/teɪk ə ˈʃaʊər/",
+            "currentExamples": [
+                "I take a shower before going to work.",
+                "He takes a warm shower every evening."
+            ],
+            "review": {
+                "cefr": "A1",
+                "partOfSpeech": "phrase",
+                "definitionEn": "to wash your body under a shower",
+                "collocations": ["take a quick shower", "take a warm shower"],
+                "tags": ["hygiene", "bathroom", "routine"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-daily-life-0007",
+            "term": "take a bath",
+            "currentMeaningVi": "tắm bồn",
+            "currentIpa": "/teɪk ə bæθ/",
+            "currentExamples": [
+                "She likes to take a bath to relax.",
+                "The child took a bath before bedtime."
+            ],
+            "review": {
+                "cefr": "A1",
+                "partOfSpeech": "phrase",
+                "definitionEn": "to wash or relax in a bath",
+                "collocations": ["take a hot bath", "take a relaxing bath"],
+                "tags": ["hygiene", "bathroom", "routine"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-daily-life-0008",
+            "term": "comb hair",
+            "currentMeaningVi": "chải tóc",
+            "currentIpa": "/koʊm her/",
+            "currentExamples": [
+                "She combs her hair in front of the mirror.",
+                "He quickly combed his hair before leaving."
+            ],
+            "review": {
+                "cefr": "A2",
+                "partOfSpeech": "phrase",
+                "definitionEn": "to make your hair neat using a comb",
+                "collocations": ["comb your hair"],
+                "tags": ["grooming", "hygiene", "routine"],
+                "approved": true,
+                "notes": "Preferred natural form: comb your hair."
+            }
+        },
+        {
+            "id": "vocab-daily-life-0009",
+            "term": "shave",
+            "currentMeaningVi": "cạo râu",
+            "currentIpa": "/ʃeɪv/",
+            "currentExamples": [
+                "My father shaves every morning.",
+                "He shaved his beard yesterday."
+            ],
+            "review": {
+                "cefr": "A2",
+                "partOfSpeech": "verb",
+                "definitionEn": "to remove hair from your face or body",
+                "collocations": ["shave your face", "shave every morning"],
+                "tags": ["grooming", "hygiene", "routine"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-daily-life-0010",
+            "term": "get dressed",
+            "currentMeaningVi": "mặc quần áo",
+            "currentIpa": "/ɡet drest/",
+            "currentExamples": [
+                "Get dressed quickly or we will be late.",
+                "She gets dressed after taking a shower."
+            ],
+            "review": {
+                "cefr": "A1",
+                "partOfSpeech": "phrase",
+                "definitionEn": "to put on your clothes",
+                "collocations": ["get dressed quickly", "get dressed for work"],
+                "tags": ["clothes", "morning", "routine"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-daily-life-0011",
+            "term": "make the bed",
+            "currentMeaningVi": "dọn dẹp giường ngủ",
+            "currentIpa": "/meɪk ðə bed/",
+            "currentExamples": [
+                "I always make my bed right after getting up.",
+                "She forgot to make the bed this morning."
+            ],
+            "review": {
+                "cefr": "A1",
+                "partOfSpeech": "phrase",
+                "definitionEn": "to arrange the sheets and covers on your bed neatly",
+                "collocations": ["make your bed", "make the bed every morning"],
+                "tags": ["bedroom", "housework", "routine"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-daily-life-0012",
+            "term": "cook breakfast",
+            "currentMeaningVi": "nấu bữa sáng",
+            "currentIpa": "/kʊk ˈbrekfəst/",
+            "currentExamples": [
+                "My mom cooks breakfast for the whole family.",
+                "I am cooking breakfast in the kitchen."
+            ],
+            "review": {
+                "cefr": "A1",
+                "partOfSpeech": "phrase",
+                "definitionEn": "to prepare breakfast by cooking food",
+                "collocations": [
+                    "cook breakfast for someone",
+                    "cook breakfast at home"
+                ],
+                "tags": ["food", "morning", "routine"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-daily-life-0013",
+            "term": "have breakfast",
+            "currentMeaningVi": "ăn sáng",
+            "currentIpa": "/hæv ˈbrekfəst/",
+            "currentExamples": [
+                "We usually have breakfast at 7 a.m.",
+                "He had breakfast in a hurry today."
+            ],
+            "review": {
+                "cefr": "A1",
+                "partOfSpeech": "phrase",
+                "definitionEn": "to eat the first meal of the day",
+                "collocations": [
+                    "have breakfast at home",
+                    "have breakfast together"
+                ],
+                "tags": ["food", "morning", "routine"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-daily-life-0014",
+            "term": "drink coffee",
+            "currentMeaningVi": "uống cà phê",
+            "currentIpa": "/drɪŋk ˈkɑːfi/",
+            "currentExamples": [
+                "She drinks coffee to stay awake.",
+                "I prefer to drink coffee without sugar."
+            ],
+            "review": {
+                "cefr": "A1",
+                "partOfSpeech": "phrase",
+                "definitionEn": "to have coffee as a drink",
+                "collocations": [
+                    "drink coffee in the morning",
+                    "drink black coffee"
+                ],
+                "tags": ["drink", "morning", "routine"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-daily-life-0015",
+            "term": "drink tea",
+            "currentMeaningVi": "uống trà",
+            "currentIpa": "/drɪŋk tiː/",
+            "currentExamples": [
+                "My grandmother drinks tea every afternoon.",
+                "Would you like to drink tea with me?"
+            ],
+            "review": {
+                "cefr": "A1",
+                "partOfSpeech": "phrase",
+                "definitionEn": "to have tea as a drink",
+                "collocations": ["drink tea in the morning", "drink hot tea"],
+                "tags": ["drink", "routine"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-daily-life-0016",
+            "term": "read the news",
+            "currentMeaningVi": "đọc tin tức",
+            "currentIpa": "/riːd ðə nuːz/",
+            "currentExamples": [
+                "He reads the news on his phone during breakfast.",
+                "I read the news every morning."
+            ],
+            "review": {
+                "cefr": "A2",
+                "partOfSpeech": "phrase",
+                "definitionEn": "to read reports about recent events",
+                "collocations": [
+                    "read the news online",
+                    "read the latest news"
+                ],
+                "tags": ["media", "information", "routine"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-daily-life-0017",
+            "term": "pack bag",
+            "currentMeaningVi": "chuẩn bị/đóng gói ba lô, túi xách",
+            "currentIpa": "/pæk bæɡ/",
+            "currentExamples": [
+                "She packs her bag for school the night before.",
+                "I am packing my bag for work."
+            ],
+            "review": {
+                "cefr": "A2",
+                "partOfSpeech": "phrase",
+                "definitionEn": "to put the things you need into a bag",
+                "collocations": ["pack your bag", "pack a school bag"],
+                "tags": ["preparation", "school", "work"],
+                "approved": true,
+                "notes": "Preferred natural form: pack your bag."
+            }
+        },
+        {
+            "id": "vocab-daily-life-0018",
+            "term": "leave home",
+            "currentMeaningVi": "rời khỏi nhà",
+            "currentIpa": "/liːv hoʊm/",
+            "currentExamples": [
+                "I leave home at 7:30 a.m. to go to work.",
+                "He leaves home early to avoid traffic."
+            ],
+            "review": {
+                "cefr": "A1",
+                "partOfSpeech": "phrase",
+                "definitionEn": "to go out from your home to another place",
+                "collocations": ["leave home early", "leave home for work"],
+                "tags": ["morning", "travel", "routine"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-daily-life-0019",
+            "term": "lock the door",
+            "currentMeaningVi": "khóa cửa",
+            "currentIpa": "/lɑːk ðə dɔːr/",
+            "currentExamples": [
+                "Don't forget to lock the door before leaving.",
+                "She locked the door securely."
+            ],
+            "review": {
+                "cefr": "A2",
+                "partOfSpeech": "phrase",
+                "definitionEn": "to secure a door with a key or lock",
+                "collocations": [
+                    "lock the front door",
+                    "lock the door before leaving"
+                ],
+                "tags": ["home", "security", "routine"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-daily-life-0020",
+            "term": "catch the bus",
+            "currentMeaningVi": "bắt xe buýt",
+            "currentIpa": "/kætʃ ðə bʌs/",
+            "currentExamples": [
+                "I have to run to catch the bus.",
+                "She catches the bus to work every day."
+            ],
+            "review": {
+                "cefr": "A2",
+                "partOfSpeech": "phrase",
+                "definitionEn": "to get on a bus in time to travel somewhere",
+                "collocations": ["catch the bus to work", "catch the last bus"],
+                "tags": ["transport", "commute", "routine"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-daily-life-0021",
+            "term": "drive to work",
+            "currentMeaningVi": "lái xe đi làm",
+            "currentIpa": "/draɪv tuː wɜːrk/",
+            "currentExamples": [
+                "He drives to work when it rains.",
+                "I drive to work every weekday."
+            ],
+            "review": {
+                "cefr": "A2",
+                "partOfSpeech": "phrase",
+                "definitionEn": "to travel to your workplace by driving",
+                "collocations": [
+                    "drive to work every day",
+                    "drive to work in the morning"
+                ],
+                "tags": ["transport", "commute", "work"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-daily-life-0022",
+            "term": "walk to school",
+            "currentMeaningVi": "đi bộ đến trường",
+            "currentIpa": "/wɔːk tuː skuːl/",
+            "currentExamples": [
+                "The children walk to school together.",
+                "I used to walk to school when I was young."
+            ],
+            "review": {
+                "cefr": "A1",
+                "partOfSpeech": "phrase",
+                "definitionEn": "to go to school on foot",
+                "collocations": [
+                    "walk to school every day",
+                    "walk to school together"
+                ],
+                "tags": ["transport", "school", "routine"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-daily-life-0023",
+            "term": "ride a bicycle",
+            "currentMeaningVi": "đi xe đạp",
+            "currentIpa": "/raɪd ə ˈbaɪsɪkl/",
+            "currentExamples": [
+                "He rides a bicycle to the market.",
+                "She likes riding a bicycle in the afternoon."
+            ],
+            "review": {
+                "cefr": "A1",
+                "partOfSpeech": "phrase",
+                "definitionEn": "to travel on a bicycle",
+                "collocations": [
+                    "ride a bicycle to school",
+                    "ride a bicycle to work"
+                ],
+                "tags": ["transport", "bicycle", "routine"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-daily-life-0024",
+            "term": "traffic jam",
+            "currentMeaningVi": "ùn tắc giao thông",
+            "currentIpa": "/ˈtræfɪk dʒæm/",
+            "currentExamples": [
+                "I was stuck in a traffic jam for an hour.",
+                "There is a huge traffic jam on the main road."
+            ],
+            "review": {
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a situation where many vehicles cannot move or move very slowly",
+                "collocations": [
+                    "heavy traffic jam",
+                    "be stuck in a traffic jam"
+                ],
+                "tags": ["transport", "traffic", "commute"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-daily-life-0025",
+            "term": "arrive at work",
+            "currentMeaningVi": "đến nơi làm việc",
+            "currentIpa": "/əˈraɪv æt wɜːrk/",
+            "currentExamples": [
+                "I usually arrive at work at 8 a.m.",
+                "She arrived at work on time today."
+            ],
+            "review": {
+                "cefr": "A2",
+                "partOfSpeech": "phrase",
+                "definitionEn": "to reach your workplace",
+                "collocations": [
+                    "arrive at work early",
+                    "arrive at work on time"
+                ],
+                "tags": ["work", "commute", "routine"],
+                "approved": true,
+                "notes": ""
+            }
+        }
+    ]
+}

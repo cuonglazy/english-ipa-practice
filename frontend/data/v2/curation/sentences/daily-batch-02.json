@@ -1,0 +1,748 @@
+{
+  "schemaVersion": 1,
+  "contentType": "sentence-curation",
+  "topicId": "daily",
+  "source": "data/v2/sentences/daily.json",
+  "count": 25,
+  "items": [
+    {
+      "id": "sentence-daily-0026",
+      "currentText": "My nephew is learning how to ride a bike.",
+      "currentMeaningVi": "Cháu trai của tôi đang học tập đi xe đạp.",
+      "currentIpa": "/maɪ ˈnevjuː ɪz ˈlɜːnɪŋ haʊ tuː raɪd ə baɪk/",
+      "currentStructure": "Subject + be + verb-ing + clause",
+      "currentExamples": [
+        "Her niece is learning how to swim.",
+        "My son learned how to ride a bike last year."
+      ],
+      "review": {
+        "text": "My nephew is learning how to ride a bike.",
+        "meaningVi": "Cháu trai của tôi đang học cách đi xe đạp.",
+        "ipa": "/maɪ ˈnevjuː ɪz ˈlɜːnɪŋ haʊ tuː raɪd ə baɪk/",
+        "structure": "Subject + be + verb-ing + clause",
+        "examples": [
+          "Her niece is learning how to swim.",
+          "My son learned how to ride a bike last year."
+        ],
+        "cefr": "A2",
+        "tags": [
+          "daily-life",
+          "family",
+          "learning-skills"
+        ],
+        "approved": true,
+        "notes": "Improved the Vietnamese meaning for naturalness."
+      }
+    },
+    {
+      "id": "sentence-daily-0027",
+      "currentText": "I have to work overtime tonight to finish this.",
+      "currentMeaningVi": "Tối nay tôi phải làm thêm giờ để hoàn thành việc này.",
+      "currentIpa": "/aɪ hæv tuː wɜːk ˈəʊvətaɪm təˈnaɪt tuː ˈfɪnɪʃ ðɪs/",
+      "currentStructure": "Subject + have to + verb + adverb + to-infinitive",
+      "currentExamples": [
+        "He has to work overtime this weekend.",
+        "She rarely works overtime on Fridays."
+      ],
+      "review": {
+        "text": "I have to work overtime tonight to finish this.",
+        "meaningVi": "Tối nay tôi phải làm thêm giờ để hoàn thành việc này.",
+        "ipa": "/aɪ hæv tuː wɜːk ˈəʊvətaɪm təˈnaɪt tuː ˈfɪnɪʃ ðɪs/",
+        "structure": "Subject + have to + verb + adverb + to-infinitive",
+        "examples": [
+          "He has to work overtime this weekend.",
+          "She rarely works overtime on Fridays."
+        ],
+        "cefr": "B1",
+        "tags": [
+          "daily-life",
+          "jobs",
+          "workplace",
+          "obligation"
+        ],
+        "approved": true,
+        "notes": "Kept as-is; 'work overtime' and purpose infinitive make it suitable for B1."
+      }
+    },
+    {
+      "id": "sentence-daily-0028",
+      "currentText": "Our teacher explained the lesson very clearly.",
+      "currentMeaningVi": "Giáo viên của chúng tôi giải thích bài học rất rõ ràng.",
+      "currentIpa": "/aʊər ˈtiːtʃər ɪkˈspleɪnd ðə ˈlesn ˈveri ˈklɪəli/",
+      "currentStructure": "Subject + verb-past + object + adverb",
+      "currentExamples": [
+        "The professor explained the grammar rules clearly.",
+        "She explains complex topics very well."
+      ],
+      "review": {
+        "text": "Our teacher explained the lesson very clearly.",
+        "meaningVi": "Giáo viên của chúng tôi giải thích bài học rất rõ ràng.",
+        "ipa": "/aʊər ˈtiːtʃər ɪkˈspleɪnd ðə ˈlesn ˈveri ˈklɪəli/",
+        "structure": "Subject + verb-past + object + adverb",
+        "examples": [
+          "The professor explained the grammar rules clearly.",
+          "She explains complex topics very well."
+        ],
+        "cefr": "A2",
+        "tags": [
+          "daily-life",
+          "education",
+          "past-simple"
+        ],
+        "approved": true,
+        "notes": "Kept as-is."
+      }
+    },
+    {
+      "id": "sentence-daily-0029",
+      "currentText": "Is there any discount on this jacket?",
+      "currentMeaningVi": "Chiếc áo khoác này có được giảm giá không?",
+      "currentIpa": "/ɪz ðeər ˈeni ˈdɪskaʊnt ɒn ðɪs ˈdʒækɪt/",
+      "currentStructure": "Is + there + noun phrase + prepositional phrase",
+      "currentExamples": [
+        "Is there any discount for students?",
+        "We offer a ten percent discount today."
+      ],
+      "review": {
+        "text": "Is there any discount on this jacket?",
+        "meaningVi": "Chiếc áo khoác này có được giảm giá không?",
+        "ipa": "/ɪz ðeər ˈeni ˈdɪskaʊnt ɒn ðɪs ˈdʒækɪt/",
+        "structure": "Is + there + noun phrase + prepositional phrase",
+        "examples": [
+          "Is there any discount for students?",
+          "We offer a ten percent discount today."
+        ],
+        "cefr": "A2",
+        "tags": [
+          "daily-life",
+          "shopping",
+          "discounts"
+        ],
+        "approved": true,
+        "notes": "Kept as-is."
+      }
+    },
+    {
+      "id": "sentence-daily-0030",
+      "currentText": "This soup tastes a bit too salty.",
+      "currentMeaningVi": "Món súp này có vị hơi mặn một chút.",
+      "currentIpa": "/ðɪs suːp teɪsts ə bɪt tuː ˈsɔːlti/",
+      "currentStructure": "Subject + linking verb + adjective phrase",
+      "currentExamples": [
+        "The dish tastes sweet and sour.",
+        "This sauce tastes delicious."
+      ],
+      "review": {
+        "text": "This soup tastes a bit too salty.",
+        "meaningVi": "Món súp này có vị hơi mặn một chút.",
+        "ipa": "/ðɪs suːp teɪsts ə bɪt tuː ˈsɔːlti/",
+        "structure": "Subject + linking verb + adjective phrase",
+        "examples": [
+          "The dish tastes sweet and sour.",
+          "This sauce tastes delicious."
+        ],
+        "cefr": "A2",
+        "tags": [
+          "daily-life",
+          "food",
+          "describing-food"
+        ],
+        "approved": true,
+        "notes": "Kept as-is."
+      }
+    },
+    {
+      "id": "sentence-daily-0031",
+      "currentText": "I brush my teeth twice a day.",
+      "currentMeaningVi": "Tôi đánh răng hai lần một ngày.",
+      "currentIpa": "/aɪ brʌʃ maɪ tiːθ twaɪs ə deɪ/",
+      "currentStructure": "Subject + verb + object + frequency expression",
+      "currentExamples": [
+        "She brushes her teeth after every meal.",
+        "Children should brush their teeth twice daily."
+      ],
+      "review": {
+        "text": "I brush my teeth twice a day.",
+        "meaningVi": "Tôi đánh răng hai lần một ngày.",
+        "ipa": "/aɪ brʌʃ maɪ tiːθ twaɪs ə deɪ/",
+        "structure": "Subject + verb + object + frequency expression",
+        "examples": [
+          "She brushes her teeth after every meal.",
+          "Children should brush their teeth twice daily."
+        ],
+        "cefr": "A1",
+        "tags": [
+          "daily-life",
+          "routines",
+          "personal-care"
+        ],
+        "approved": true,
+        "notes": "Kept as-is."
+      }
+    },
+    {
+      "id": "sentence-daily-0032",
+      "currentText": "What are your plans for this weekend?",
+      "currentMeaningVi": "Kế hoạch của bạn cho cuối tuần này là gì?",
+      "currentIpa": "/wɒt ɑːr jɔːr plænz fɔːr ðɪs ˌwiːkˈend/",
+      "currentStructure": "What + be + possessive noun + prepositional phrase",
+      "currentExamples": [
+        "I plan to visit my hometown this weekend.",
+        "What are your plans for tonight?"
+      ],
+      "review": {
+        "text": "What are your plans for this weekend?",
+        "meaningVi": "Kế hoạch của bạn cho cuối tuần này là gì?",
+        "ipa": "/wɒt ɑːr jɔːr plænz fɔːr ðɪs ˌwiːkˈend/",
+        "structure": "What + be + possessive noun + prepositional phrase",
+        "examples": [
+          "I plan to visit my hometown this weekend.",
+          "What are your plans for tonight?"
+        ],
+        "cefr": "A2",
+        "tags": [
+          "daily-life",
+          "plans",
+          "weekend"
+        ],
+        "approved": true,
+        "notes": "Kept as-is."
+      }
+    },
+    {
+      "id": "sentence-daily-0033",
+      "currentText": "My mother cooks delicious meals for our family.",
+      "currentMeaningVi": "Mẹ tôi nấu những bữa ăn rất ngon cho gia đình.",
+      "currentIpa": "/maɪ ˈmʌðər kʊks dɪˈlɪʃəs miːlz fɔːr aʊər ˈfæməli/",
+      "currentStructure": "Subject + verb-s + object + prepositional phrase",
+      "currentExamples": [
+        "His father cooks dinner on Sundays.",
+        "She loves cooking meals for her kids."
+      ],
+      "review": {
+        "text": "My mother cooks delicious meals for our family.",
+        "meaningVi": "Mẹ tôi nấu những bữa ăn rất ngon cho gia đình.",
+        "ipa": "/maɪ ˈmʌðər kʊks dɪˈlɪʃəs miːlz fɔːr aʊər ˈfæməli/",
+        "structure": "Subject + verb-s + object + prepositional phrase",
+        "examples": [
+          "His father cooks dinner on Sundays.",
+          "She loves cooking meals for her kids."
+        ],
+        "cefr": "A1",
+        "tags": [
+          "daily-life",
+          "family",
+          "food"
+        ],
+        "approved": true,
+        "notes": "Kept as-is."
+      }
+    },
+    {
+      "id": "sentence-daily-0034",
+      "currentText": "I submitted my job application yesterday morning.",
+      "currentMeaningVi": "Tôi đã nộp đơn xin việc vào sáng qua.",
+      "currentIpa": "/aɪ səbˈmɪtɪd maɪ dʒɒb ˌæplɪˈkeɪʃn ˈjestədeɪ ˈmɔːnɪŋ/",
+      "currentStructure": "Subject + verb-past + object + time expression",
+      "currentExamples": [
+        "She submitted her application online.",
+        "Have you submitted your resume yet?"
+      ],
+      "review": {
+        "text": "I submitted my job application yesterday morning.",
+        "meaningVi": "Tôi đã nộp đơn xin việc vào sáng qua.",
+        "ipa": "/aɪ səbˈmɪtɪd maɪ dʒɒb ˌæplɪˈkeɪʃn ˈjestədeɪ ˈmɔːnɪŋ/",
+        "structure": "Subject + verb-past + object + time expression",
+        "examples": [
+          "She submitted her application online.",
+          "Have you submitted your resume yet?"
+        ],
+        "cefr": "B1",
+        "tags": [
+          "daily-life",
+          "jobs",
+          "applications",
+          "past-simple"
+        ],
+        "approved": true,
+        "notes": "Kept as-is; job-application vocabulary is appropriate for B1."
+      }
+    },
+    {
+      "id": "sentence-daily-0035",
+      "currentText": "We passed the final exam with high scores.",
+      "currentMeaningVi": "Chúng tôi đã vượt qua kỳ thi học kỳ với điểm số cao.",
+      "currentIpa": "/wiː pɑːst ðə ˈfaɪnl ɪɡˈzæm wɪð haɪ skɔːz/",
+      "currentStructure": "Subject + verb-past + object + prepositional phrase",
+      "currentExamples": [
+        "He passed the driving test yesterday.",
+        "She worked hard to pass the exam."
+      ],
+      "review": {
+        "text": "We passed the final exam with high scores.",
+        "meaningVi": "Chúng tôi đã vượt qua kỳ thi cuối kỳ với điểm số cao.",
+        "ipa": "/wiː pɑːst ðə ˈfaɪnl ɪɡˈzæm wɪð haɪ skɔːz/",
+        "structure": "Subject + past simple + object + prepositional phrase",
+        "examples": [
+          "He passed the driving test yesterday.",
+          "She worked hard to pass the exam."
+        ],
+        "cefr": "A2",
+        "tags": [
+          "daily-life",
+          "education",
+          "exams",
+          "past-simple"
+        ],
+        "approved": true,
+        "notes": "Corrected Vietnamese meaning: 'final exam' = 'kỳ thi cuối kỳ', not 'kỳ thi học kỳ'."
+      }
+    },
+    {
+      "id": "sentence-daily-0036",
+      "currentText": "Where is the fitting room in this store?",
+      "currentMeaningVi": "Phòng thử đồ trong cửa hàng này ở đâu?",
+      "currentIpa": "/wer ɪz ðə ˈfɪtɪŋ ruːm ɪn ðɪs stɔːr/",
+      "currentStructure": "Where + be + noun phrase + prepositional phrase",
+      "currentExamples": [
+        "The fitting room is over there on the right.",
+        "Can I try this on in the fitting room?"
+      ],
+      "review": {
+        "text": "Where is the fitting room in this store?",
+        "meaningVi": "Phòng thử đồ trong cửa hàng này ở đâu?",
+        "ipa": "/wer ɪz ðə ˈfɪtɪŋ ruːm ɪn ðɪs stɔːr/",
+        "structure": "Where + be + noun phrase + prepositional phrase",
+        "examples": [
+          "The fitting room is over there on the right.",
+          "Can I try this on in the fitting room?"
+        ],
+        "cefr": "A2",
+        "tags": [
+          "daily-life",
+          "shopping",
+          "clothes"
+        ],
+        "approved": true,
+        "notes": "Kept as-is."
+      }
+    },
+    {
+      "id": "sentence-daily-0037",
+      "currentText": "Could I get a glass of tap water, please?",
+      "currentMeaningVi": "Cho tôi xin một cốc nước lọc được không?",
+      "currentIpa": "/kʊd aɪ ɡet ə ɡlɑːs əv tæp ˈwɔːtər, pliːz/",
+      "currentStructure": "Modal + subject + verb + object",
+      "currentExamples": [
+        "Could I get a glass of iced water, please?",
+        "Here is your glass of water."
+      ],
+      "review": {
+        "text": "Could I get a glass of tap water, please?",
+        "meaningVi": "Cho tôi xin một cốc nước lọc được không?",
+        "ipa": "/kʊd aɪ ɡet ə ɡlɑːs əv tæp ˈwɔːtər, pliːz/",
+        "structure": "Modal + subject + verb + object",
+        "examples": [
+          "Could I get a glass of iced water, please?",
+          "Here is your glass of water."
+        ],
+        "cefr": "A2",
+        "tags": [
+          "daily-life",
+          "food",
+          "restaurant",
+          "polite-requests"
+        ],
+        "approved": true,
+        "notes": "Kept as-is."
+      }
+    },
+    {
+      "id": "sentence-daily-0038",
+      "currentText": "I wash the dishes after finishing dinner.",
+      "currentMeaningVi": "Tôi rửa bát sau khi ăn tối xong.",
+      "currentIpa": "/aɪ wɒʃ ðə dɪʃɪz ˈɑːftər ˈfɪnɪʃɪŋ ˈdɪnər/",
+      "currentStructure": "Subject + verb + object + prepositional phrase",
+      "currentExamples": [
+        "He washes the dishes every night.",
+        "She helped me wash the dishes."
+      ],
+      "review": {
+        "text": "I wash the dishes after dinner.",
+        "meaningVi": "Tôi rửa bát sau bữa tối.",
+        "ipa": "/aɪ wɒʃ ðə ˈdɪʃɪz ˈɑːftə ˈdɪnə/",
+        "structure": "Subject + verb + object + time expression",
+        "examples": [
+          "He washes the dishes every night.",
+          "She helped me wash the dishes."
+        ],
+        "cefr": "A1",
+        "tags": [
+          "daily-life",
+          "housework",
+          "routines"
+        ],
+        "approved": true,
+        "notes": "Simplified 'after finishing dinner' to the more natural everyday phrase 'after dinner'."
+      }
+    },
+    {
+      "id": "sentence-daily-0039",
+      "currentText": "Catch you later! Take good care of yourself.",
+      "currentMeaningVi": "Gặp lại bạn sau nhé! Giữ gìn sức khỏe nhé.",
+      "currentIpa": "/kætʃ juː ˈleɪtər, teɪk ɡʊd keər əv jɔːˈself/",
+      "currentStructure": "Conversational farewell phrases",
+      "currentExamples": [
+        "Catch you later! Have a safe flight.",
+        "Take care of yourself, see you soon!"
+      ],
+      "review": {
+        "text": "Catch you later! Take good care of yourself.",
+        "meaningVi": "Gặp lại bạn sau nhé! Giữ gìn sức khỏe nhé.",
+        "ipa": "/kætʃ juː ˈleɪtər, teɪk ɡʊd keər əv jɔːˈself/",
+        "structure": "Conversational farewell phrases",
+        "examples": [
+          "Catch you later! Have a safe flight.",
+          "Take care of yourself, see you soon!"
+        ],
+        "cefr": "A2",
+        "tags": [
+          "daily-life",
+          "farewells",
+          "well-wishes"
+        ],
+        "approved": true,
+        "notes": "Kept as-is."
+      }
+    },
+    {
+      "id": "sentence-daily-0040",
+      "currentText": "My grandfather loves working in his garden.",
+      "currentMeaningVi": "Ông tôi rất thích làm việc trong khu vườn của mình.",
+      "currentIpa": "/maɪ ˈɡrænfɑːðər lʌvz ˈwɜːkɪŋ ɪn hɪz ˈɡɑːdn/",
+      "currentStructure": "Subject + verb-s + gerund + prepositional phrase",
+      "currentExamples": [
+        "My grandmother loves growing fresh vegetables.",
+        "He spends hours working in the garden."
+      ],
+      "review": {
+        "text": "My grandfather loves working in his garden.",
+        "meaningVi": "Ông tôi rất thích làm việc trong khu vườn của mình.",
+        "ipa": "/maɪ ˈɡrænfɑːðər lʌvz ˈwɜːkɪŋ ɪn hɪz ˈɡɑːdn/",
+        "structure": "Subject + verb-s + gerund + prepositional phrase",
+        "examples": [
+          "My grandmother loves growing fresh vegetables.",
+          "He spends hours working in the garden."
+        ],
+        "cefr": "A2",
+        "tags": [
+          "daily-life",
+          "family",
+          "hobbies",
+          "gardening"
+        ],
+        "approved": true,
+        "notes": "Kept as-is."
+      }
+    },
+    {
+      "id": "sentence-daily-0041",
+      "currentText": "I got a pay raise at work this month.",
+      "currentMeaningVi": "Tháng này tôi được tăng lương ở công ty.",
+      "currentIpa": "/aɪ ɡɒt ə peɪ reɪz æt wɜːk ðɪs mʌnθ/",
+      "currentStructure": "Subject + verb-past + object + time expression",
+      "currentExamples": [
+        "She got a promotion and a pay raise.",
+        "Hard work will lead to a pay raise."
+      ],
+      "review": {
+        "text": "I got a pay raise at work this month.",
+        "meaningVi": "Tháng này tôi được tăng lương ở công ty.",
+        "ipa": "/aɪ ɡɒt ə peɪ reɪz æt wɜːk ðɪs mʌnθ/",
+        "structure": "Subject + verb-past + object + time expression",
+        "examples": [
+          "She got a promotion and a pay raise.",
+          "Hard work will lead to a pay raise."
+        ],
+        "cefr": "B1",
+        "tags": [
+          "daily-life",
+          "jobs",
+          "workplace",
+          "salary"
+        ],
+        "approved": true,
+        "notes": "Kept as-is; 'pay raise' is useful B1 workplace vocabulary."
+      }
+    },
+    {
+      "id": "sentence-daily-0042",
+      "currentText": "The school library has a lot of useful books.",
+      "currentMeaningVi": "Thư viện trường học có rất nhiều sách hữu ích.",
+      "currentIpa": "/ðə skuːl ˈlaɪbrəri hæz ə lɒt əv ˈjuːsfl bʊks/",
+      "currentStructure": "Subject + verb + object",
+      "currentExamples": [
+        "The university library opens at 8 a.m.",
+        "I borrow books from the library every week."
+      ],
+      "review": {
+        "text": "The school library has a lot of useful books.",
+        "meaningVi": "Thư viện trường học có rất nhiều sách hữu ích.",
+        "ipa": "/ðə skuːl ˈlaɪbrəri hæz ə lɒt əv ˈjuːsfl bʊks/",
+        "structure": "Subject + verb + object",
+        "examples": [
+          "The university library opens at 8 a.m.",
+          "I borrow books from the library every week."
+        ],
+        "cefr": "A2",
+        "tags": [
+          "daily-life",
+          "education",
+          "library"
+        ],
+        "approved": true,
+        "notes": "Kept as-is."
+      }
+    },
+    {
+      "id": "sentence-daily-0043",
+      "currentText": "Do you have this shirt in a smaller size?",
+      "currentMeaningVi": "Bạn có chiếc áo sơ mi này kích cỡ nhỏ hơn không?",
+      "currentIpa": "/duː juː hæv ðɪs ʃɜːt ɪn ə ˈsmɔːlər saɪz/",
+      "currentStructure": "Auxiliary + subject + verb + object + prepositional phrase",
+      "currentExamples": [
+        "Do you have these shoes in size 8?",
+        "We have this shirt in medium and large."
+      ],
+      "review": {
+        "text": "Do you have this shirt in a smaller size?",
+        "meaningVi": "Bạn có chiếc áo sơ mi này kích cỡ nhỏ hơn không?",
+        "ipa": "/duː juː hæv ðɪs ʃɜːt ɪn ə ˈsmɔːlər saɪz/",
+        "structure": "Auxiliary + subject + verb + object + prepositional phrase",
+        "examples": [
+          "Do you have these shoes in size 8?",
+          "We have this shirt in medium and large."
+        ],
+        "cefr": "A2",
+        "tags": [
+          "daily-life",
+          "shopping",
+          "clothes",
+          "sizes"
+        ],
+        "approved": true,
+        "notes": "Kept as-is."
+      }
+    },
+    {
+      "id": "sentence-daily-0044",
+      "currentText": "This steak is cooked to perfection.",
+      "currentMeaningVi": "Miếng bò bít tết này được nấu hoàn hảo.",
+      "currentIpa": "/ðɪs steɪk ɪz kʊkt tuː pəˈfekʃn/",
+      "currentStructure": "Subject + be + verb-participle + prepositional phrase",
+      "currentExamples": [
+        "I like my steak medium rare.",
+        "The meat was cooked very well."
+      ],
+      "review": {
+        "text": "This steak is cooked to perfection.",
+        "meaningVi": "Miếng bò bít tết này được nấu hoàn hảo.",
+        "ipa": "/ðɪs steɪk ɪz kʊkt tuː pəˈfekʃn/",
+        "structure": "Subject + be + verb-participle + prepositional phrase",
+        "examples": [
+          "I like my steak medium rare.",
+          "The meat was cooked very well."
+        ],
+        "cefr": "B1",
+        "tags": [
+          "daily-life",
+          "food",
+          "restaurant",
+          "describing-food"
+        ],
+        "approved": true,
+        "notes": "Kept as-is; the expression 'to perfection' is appropriate for B1."
+      }
+    },
+    {
+      "id": "sentence-daily-0045",
+      "currentText": "I iron my clothes on Sunday evening.",
+      "currentMeaningVi": "Tôi là quần áo vào tối Chủ Nhật.",
+      "currentIpa": "/aɪ ˈaɪən maɪ kləʊðz ɒn ˈsʌndeɪ ˈiːvnɪŋ/",
+      "currentStructure": "Subject + verb + object + time expression",
+      "currentExamples": [
+        "She irons her shirt before going to work.",
+        "He hates ironing his clothes."
+      ],
+      "review": {
+        "text": "I iron my clothes on Sunday evening.",
+        "meaningVi": "Tôi là quần áo vào tối Chủ Nhật.",
+        "ipa": "/aɪ ˈaɪən maɪ kləʊðz ɒn ˈsʌndeɪ ˈiːvnɪŋ/",
+        "structure": "Subject + verb + object + time expression",
+        "examples": [
+          "She irons her shirt before going to work.",
+          "He hates ironing his clothes."
+        ],
+        "cefr": "A2",
+        "tags": [
+          "daily-life",
+          "housework",
+          "clothes",
+          "routines"
+        ],
+        "approved": true,
+        "notes": "Kept as-is."
+      }
+    },
+    {
+      "id": "sentence-daily-0046",
+      "currentText": "How was your day at work today?",
+      "currentMeaningVi": "Hôm nay ngày làm việc của bạn thế nào?",
+      "currentIpa": "/haʊ wɒz jɔːr deɪ æt wɜːk təˈdeɪ/",
+      "currentStructure": "How + be-past + possessive noun phrase",
+      "currentExamples": [
+        "My day was quite busy but good.",
+        "How was your first day at school?"
+      ],
+      "review": {
+        "text": "How was your day at work today?",
+        "meaningVi": "Hôm nay ngày làm việc của bạn thế nào?",
+        "ipa": "/haʊ wɒz jɔːr deɪ æt wɜːk təˈdeɪ/",
+        "structure": "How + be-past + possessive noun phrase",
+        "examples": [
+          "My day was quite busy but good.",
+          "How was your first day at school?"
+        ],
+        "cefr": "A2",
+        "tags": [
+          "daily-life",
+          "jobs",
+          "small-talk",
+          "past-simple"
+        ],
+        "approved": true,
+        "notes": "Kept as-is."
+      }
+    },
+    {
+      "id": "sentence-daily-0047",
+      "currentText": "My parents live in a quiet countryside village.",
+      "currentMeaningVi": "Bố mẹ tôi sống ở một ngôi làng quê yên bình.",
+      "currentIpa": "/maɪ ˈpeərənts lɪv ɪn ə ˈkwaɪət ˈkʌntrisaɪd ˈvɪlɪdʒ/",
+      "currentStructure": "Subject + verb + prepositional phrase",
+      "currentExamples": [
+        "They moved to a quiet village last year.",
+        "I love visiting my parents in the countryside."
+      ],
+      "review": {
+        "text": "My parents live in a quiet village in the countryside.",
+        "meaningVi": "Bố mẹ tôi sống ở một ngôi làng yên bình ở vùng quê.",
+        "ipa": "/maɪ ˈpeərənts lɪv ɪn ə ˈkwaɪət ˈvɪlɪdʒ ɪn ðə ˈkʌntrisaɪd/",
+        "structure": "Subject + verb + prepositional phrase + prepositional phrase",
+        "examples": [
+          "They moved to a quiet village last year.",
+          "I love visiting my parents in the countryside."
+        ],
+        "cefr": "A2",
+        "tags": [
+          "daily-life",
+          "family",
+          "home",
+          "countryside"
+        ],
+        "approved": true,
+        "notes": "Changed 'a quiet countryside village' to the more natural phrase 'a quiet village in the countryside'."
+      }
+    },
+    {
+      "id": "sentence-daily-0048",
+      "currentText": "I sent an email to the client this morning.",
+      "currentMeaningVi": "Tôi đã gửi email cho khách hàng vào sáng nay.",
+      "currentIpa": "/aɪ sent æn ˈiːmeɪl tuː ðə ˈklaɪənt ðɪs ˈmɔːnɪŋ/",
+      "currentStructure": "Subject + verb-past + object + prepositional phrase + time expression",
+      "currentExamples": [
+        "She sent an email regarding the project.",
+        "Did you receive the email I sent?"
+      ],
+      "review": {
+        "text": "I sent an email to the client this morning.",
+        "meaningVi": "Tôi đã gửi email cho khách hàng vào sáng nay.",
+        "ipa": "/aɪ sent æn ˈiːmeɪl tuː ðə ˈklaɪənt ðɪs ˈmɔːnɪŋ/",
+        "structure": "Subject + verb-past + object + prepositional phrase + time expression",
+        "examples": [
+          "She sent an email regarding the project.",
+          "Did you receive the email I sent?"
+        ],
+        "cefr": "B1",
+        "tags": [
+          "daily-life",
+          "jobs",
+          "email",
+          "workplace"
+        ],
+        "approved": true,
+        "notes": "Kept as-is; workplace vocabulary such as 'client' is suitable for B1."
+      }
+    },
+    {
+      "id": "sentence-daily-0049",
+      "currentText": "Students must wear uniforms from Monday to Friday.",
+      "currentMeaningVi": "Học sinh phải mặc đồng phục từ thứ Hai đến thứ Sáu.",
+      "currentIpa": "/ˈstjuːdnts mʌst weər ˈjuːnɪfɔːmz frəm ˈmʌndeɪ tuː ˈfraɪdeɪ/",
+      "currentStructure": "Subject + modal + verb + object + time expression",
+      "currentExamples": [
+        "High school students wear uniforms every day.",
+        "We do not need to wear uniforms on Fridays."
+      ],
+      "review": {
+        "text": "Students must wear uniforms from Monday to Friday.",
+        "meaningVi": "Học sinh phải mặc đồng phục từ thứ Hai đến thứ Sáu.",
+        "ipa": "/ˈstjuːdnts mʌst weər ˈjuːnɪfɔːmz frəm ˈmʌndeɪ tuː ˈfraɪdeɪ/",
+        "structure": "Subject + modal + verb + object + time expression",
+        "examples": [
+          "High school students wear uniforms every day.",
+          "We do not need to wear uniforms on Fridays."
+        ],
+        "cefr": "A2",
+        "tags": [
+          "daily-life",
+          "education",
+          "school",
+          "rules"
+        ],
+        "approved": true,
+        "notes": "Kept as-is."
+      }
+    },
+    {
+      "id": "sentence-daily-0050",
+      "currentText": "I bought these fresh fruits from the local market.",
+      "currentMeaningVi": "Tôi đã mua những trái cây tươi này từ chợ địa phương.",
+      "currentIpa": "/aɪ bɔːt ðiːz freʃ fruːts frəm ðə ˈləʊkl ˈmɑːkɪt/",
+      "currentStructure": "Subject + verb-past + object + prepositional phrase",
+      "currentExamples": [
+        "She buys fresh vegetables at the market every morning.",
+        "The local market sells organic products."
+      ],
+      "review": {
+        "text": "I bought some fresh fruit at the local market.",
+        "meaningVi": "Tôi đã mua một ít trái cây tươi ở chợ địa phương.",
+        "ipa": "/aɪ bɔːt sʌm freʃ fruːt æt ðə ˈləʊkl ˈmɑːkɪt/",
+        "structure": "Subject + past simple + object + prepositional phrase",
+        "examples": [
+          "She buys fresh vegetables at the market every morning.",
+          "The local market sells organic products."
+        ],
+        "cefr": "A2",
+        "tags": [
+          "daily-life",
+          "shopping",
+          "food",
+          "past-simple"
+        ],
+        "approved": true,
+        "notes": "Changed 'these fresh fruits from the local market' to the more natural uncountable use 'some fresh fruit at the local market'."
+      }
+    }
+  ]
+}

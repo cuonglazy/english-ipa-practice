@@ -1,0 +1,5816 @@
+{
+  "schemaVersion": 2,
+  "contentType": "vocabulary",
+  "topicId": "travel",
+  "items": [
+    {
+      "id": "vocab-travel-0001",
+      "type": "vocabulary",
+      "term": "travel",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "đi du lịch",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈtrævl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0001-ex-01",
+          "text": "I love to travel during summer vacation."
+        },
+        {
+          "id": "vocab-travel-0001-ex-02",
+          "text": "She travels for work every month."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "the activity of going from one place to another, especially over a distance",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0002",
+      "type": "vocabulary",
+      "term": "trip",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "chuyến đi",
+      "pronunciations": {
+        "default": {
+          "ipa": "/trɪp/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0002-ex-01",
+          "text": "We took a road trip to the mountains."
+        },
+        {
+          "id": "vocab-travel-0002-ex-02",
+          "text": "Have a safe trip back home!"
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a journey to a place and back, usually for a particular purpose or a short period",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0003",
+      "type": "vocabulary",
+      "term": "journey",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "hành trình",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈdʒɜːrni/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0003-ex-01",
+          "text": "The train journey took five hours."
+        },
+        {
+          "id": "vocab-travel-0003-ex-02",
+          "text": "Enjoy every moment of your journey."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "the act of traveling from one place to another, especially over a long distance",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0004",
+      "type": "vocabulary",
+      "term": "tour",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "chuyến tham quan",
+      "pronunciations": {
+        "default": {
+          "ipa": "/tʊr/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0004-ex-01",
+          "text": "We booked a guided tour of the city."
+        },
+        {
+          "id": "vocab-travel-0004-ex-02",
+          "text": "They went on a boat tour around the island."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a journey in which several places are visited for pleasure or education",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0005",
+      "type": "vocabulary",
+      "term": "tourism",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "ngành du lịch",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈtʊrɪzəm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0005-ex-01",
+          "text": "Tourism is vital for the local economy."
+        },
+        {
+          "id": "vocab-travel-0005-ex-02",
+          "text": "The island relies heavily on eco-tourism."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "the business and activity of people traveling for pleasure",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0006",
+      "type": "vocabulary",
+      "term": "tourist",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "khách du lịch",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈtʊrɪst/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0006-ex-01",
+          "text": "The museum was crowded with tourists."
+        },
+        {
+          "id": "vocab-travel-0006-ex-02",
+          "text": "Many tourists visit the beach in summer."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a person who visits a place for pleasure",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0007",
+      "type": "vocabulary",
+      "term": "passenger",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "hành khách",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈpæsɪndʒər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0007-ex-01",
+          "text": "All passengers must fasten their seatbelts."
+        },
+        {
+          "id": "vocab-travel-0007-ex-02",
+          "text": "The bus carries forty passengers."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a person traveling in a vehicle who is not driving or operating it",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0008",
+      "type": "vocabulary",
+      "term": "destination",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "điểm đến",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌdestɪˈneɪʃn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0008-ex-01",
+          "text": "Paris is a popular travel destination."
+        },
+        {
+          "id": "vocab-travel-0008-ex-02",
+          "text": "We reached our destination before sunset."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "the place to which someone is traveling",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0009",
+      "type": "vocabulary",
+      "term": "itinerary",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "lịch trình chuyến đi",
+      "pronunciations": {
+        "default": {
+          "ipa": "/aɪˈtɪnəreri/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0009-ex-01",
+          "text": "Check the itinerary for tomorrow's sightseeing."
+        },
+        {
+          "id": "vocab-travel-0009-ex-02",
+          "text": "She planned a detailed seven-day itinerary."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a plan showing the places and schedule of a trip",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0010",
+      "type": "vocabulary",
+      "term": "luggage",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "hành lý",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈlʌɡɪdʒ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0010-ex-01",
+          "text": "Don't leave your luggage unattended."
+        },
+        {
+          "id": "vocab-travel-0010-ex-02",
+          "text": "He carried two pieces of heavy luggage."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "bags and cases used to carry belongings while traveling",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0011",
+      "type": "vocabulary",
+      "term": "baggage",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "hành lý",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈbæɡɪdʒ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0011-ex-01",
+          "text": "Collect your baggage at carousel three."
+        },
+        {
+          "id": "vocab-travel-0011-ex-02",
+          "text": "They lost my checked baggage at the airport."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "bags and belongings carried by a traveler",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0012",
+      "type": "vocabulary",
+      "term": "suitcase",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "va-li",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈsuːtkeɪs/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0012-ex-01",
+          "text": "I packed my clothes into a small suitcase."
+        },
+        {
+          "id": "vocab-travel-0012-ex-02",
+          "text": "Her suitcase was over the weight limit."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a rectangular case with a handle used for carrying clothes while traveling",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0013",
+      "type": "vocabulary",
+      "term": "backpack",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "ba-lô",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈbækpæk/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0013-ex-01",
+          "text": "He travels light with just a single backpack."
+        },
+        {
+          "id": "vocab-travel-0013-ex-02",
+          "text": "Keep your water bottle in your backpack."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a bag carried on the back with shoulder straps",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0014",
+      "type": "vocabulary",
+      "term": "backpacking",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "du lịch ba-lô",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈbækpækɪŋ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0014-ex-01",
+          "text": "Backpacking is popular among young travelers."
+        },
+        {
+          "id": "vocab-travel-0014-ex-02",
+          "text": "They went backpacking across Europe."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "traveling with belongings carried in a backpack, often independently and on a budget",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0015",
+      "type": "vocabulary",
+      "term": "passport",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "hộ chiếu",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈpæspɔːrt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0015-ex-01",
+          "text": "Make sure your passport is valid for six months."
+        },
+        {
+          "id": "vocab-travel-0015-ex-02",
+          "text": "Show your passport at immigration control."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "an official document used to prove identity and nationality when traveling internationally",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0016",
+      "type": "vocabulary",
+      "term": "visa",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "thị thực, visa",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈviːzə/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0016-ex-01",
+          "text": "I need to apply for a tourist visa."
+        },
+        {
+          "id": "vocab-travel-0016-ex-02",
+          "text": "She received her entry visa yesterday."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "official permission allowing someone to enter, stay in, or travel through a country",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0017",
+      "type": "vocabulary",
+      "term": "ticket",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "vé",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈtɪkɪt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0017-ex-01",
+          "text": "I bought a round-trip train ticket."
+        },
+        {
+          "id": "vocab-travel-0017-ex-02",
+          "text": "Show your ticket to the inspector."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a document or digital record that gives the right to travel or enter somewhere",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0018",
+      "type": "vocabulary",
+      "term": "boarding pass",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "thẻ lên máy bay",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈbɔːrdɪŋ pæs/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0018-ex-01",
+          "text": "Print your boarding pass at the kiosk."
+        },
+        {
+          "id": "vocab-travel-0018-ex-02",
+          "text": "Keep your boarding pass and ID handy."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a document that allows a passenger to board a flight",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0019",
+      "type": "vocabulary",
+      "term": "airport",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "sân bay",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈerpɔːrt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0019-ex-01",
+          "text": "Arrive at the airport two hours early."
+        },
+        {
+          "id": "vocab-travel-0019-ex-02",
+          "text": "We took a taxi directly to the airport."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a place where aircraft take off, land, and passengers begin or end flights",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0020",
+      "type": "vocabulary",
+      "term": "airline",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "hãng hàng không",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈerlaɪn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0020-ex-01",
+          "text": "Which airline are you flying with?"
+        },
+        {
+          "id": "vocab-travel-0020-ex-02",
+          "text": "The airline offers free snacks on board."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a company that transports passengers or goods by aircraft",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0021",
+      "type": "vocabulary",
+      "term": "flight",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "chuyến bay",
+      "pronunciations": {
+        "default": {
+          "ipa": "/flaɪt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0021-ex-01",
+          "text": "Our flight was delayed by two hours."
+        },
+        {
+          "id": "vocab-travel-0021-ex-02",
+          "text": "I fell asleep during the long flight."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a journey made by aircraft",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0022",
+      "type": "vocabulary",
+      "term": "terminal",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "nhà ga sân bay",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈtɜːrmɪnl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0022-ex-01",
+          "text": "International flights depart from terminal two."
+        },
+        {
+          "id": "vocab-travel-0022-ex-02",
+          "text": "Follow the signs to the arrival terminal."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a building at an airport or transport center where passengers arrive, depart, or transfer",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0023",
+      "type": "vocabulary",
+      "term": "gate",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "cổng lên máy bay",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ɡeɪt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0023-ex-01",
+          "text": "Boarding starts at gate fifteen."
+        },
+        {
+          "id": "vocab-travel-0023-ex-02",
+          "text": "Please proceed to your gate immediately."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "the area at an airport where passengers board a particular flight",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0024",
+      "type": "vocabulary",
+      "term": "check-in",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "làm thủ tục đăng ký",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈtʃek ɪn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0024-ex-01",
+          "text": "You can check in online 24 hours before flight."
+        },
+        {
+          "id": "vocab-travel-0024-ex-02",
+          "text": "The check-in desk closes forty minutes prior to departure."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "the process of registering for a flight or hotel stay",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0025",
+      "type": "vocabulary",
+      "term": "check-out",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "làm thủ tục trả phòng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈtʃek aʊt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0025-ex-01",
+          "text": "Check-out time is before 11 a.m."
+        },
+        {
+          "id": "vocab-travel-0025-ex-02",
+          "text": "Leave your room key at reception upon check-out."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "the process of leaving a hotel and settling any final charges",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0026",
+      "type": "vocabulary",
+      "term": "security check",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "kiểm tra an ninh",
+      "pronunciations": {
+        "default": {
+          "ipa": "/səˈkjʊrəti tʃek/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0026-ex-01",
+          "text": "Take off your jacket for the security check."
+        },
+        {
+          "id": "vocab-travel-0026-ex-02",
+          "text": "Liquids must be scanned at security check."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "an inspection of passengers and belongings for safety before travel",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0027",
+      "type": "vocabulary",
+      "term": "customs",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "hải quan",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈkʌstəmz/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0027-ex-01",
+          "text": "You must declare goods at customs."
+        },
+        {
+          "id": "vocab-travel-0027-ex-02",
+          "text": "Officers checked my bags at customs."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "the government service that checks goods entering or leaving a country",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0028",
+      "type": "vocabulary",
+      "term": "immigration",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "sự nhập cảnh, phòng quản lý xuất nhập cảnh",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌɪmɪˈɡreɪʃn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0028-ex-01",
+          "text": "There was a long line at immigration."
+        },
+        {
+          "id": "vocab-travel-0028-ex-02",
+          "text": "The officer stamped my passport at immigration."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "the official process of checking people entering or leaving a country",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0029",
+      "type": "vocabulary",
+      "term": "duty-free",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "adjective",
+      "meaningVi": "miễn thuế",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌduːti ˈfriː/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0029-ex-01",
+          "text": "She bought perfume at the duty-free shop."
+        },
+        {
+          "id": "vocab-travel-0029-ex-02",
+          "text": "Duty-free items are available for international travelers."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "sold without certain local taxes, especially at airports",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0030",
+      "type": "vocabulary",
+      "term": "departure",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "sự khởi hành, giờ đi",
+      "pronunciations": {
+        "default": {
+          "ipa": "/dɪˈpɑːrtʃər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0030-ex-01",
+          "text": "Check the departure board for gate changes."
+        },
+        {
+          "id": "vocab-travel-0030-ex-02",
+          "text": "Our departure time is scheduled for 8 a.m."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "the act or time of leaving a place",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0031",
+      "type": "vocabulary",
+      "term": "arrival",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "sự đến nơi, giờ đến",
+      "pronunciations": {
+        "default": {
+          "ipa": "/əˈraɪvl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0031-ex-01",
+          "text": "The estimated time of arrival is 5 p.m."
+        },
+        {
+          "id": "vocab-travel-0031-ex-02",
+          "text": "Meet your driver in the arrival hall."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "the act or time of reaching a destination",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0032",
+      "type": "vocabulary",
+      "term": "take off",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "phrasal-verb",
+      "meaningVi": "cất cánh",
+      "pronunciations": {
+        "default": {
+          "ipa": "/teɪk ɔːf/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0032-ex-01",
+          "text": "The plane will take off in ten minutes."
+        },
+        {
+          "id": "vocab-travel-0032-ex-02",
+          "text": "Turn off your phone when the plane takes off."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "to leave the ground and begin flying",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0033",
+      "type": "vocabulary",
+      "term": "land",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "hạ cánh",
+      "pronunciations": {
+        "default": {
+          "ipa": "/lænd/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0033-ex-01",
+          "text": "The aircraft landed safely despite heavy rain."
+        },
+        {
+          "id": "vocab-travel-0033-ex-02",
+          "text": "Remain seated until the plane lands."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "to come down from the air and reach the ground",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0034",
+      "type": "vocabulary",
+      "term": "layover",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "thời gian quá cảnh, trạm dừng nghỉ",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈleɪoʊvər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0034-ex-01",
+          "text": "We had a three-hour layover in Tokyo."
+        },
+        {
+          "id": "vocab-travel-0034-ex-02",
+          "text": "I rested at the lounge during the layover."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a short waiting period between parts of a journey, especially between flights",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0035",
+      "type": "vocabulary",
+      "term": "transfer",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "chuyển tiếp (chuyến bay/xe)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈtrænsfɜːr/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0035-ex-01",
+          "text": "Transfer to line two at the central station."
+        },
+        {
+          "id": "vocab-travel-0035-ex-02",
+          "text": "The hotel provides free airport transfers."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "to change from one vehicle, route, or flight to another during a journey",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0036",
+      "type": "vocabulary",
+      "term": "direct flight",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "chuyến bay thẳng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/dəˈrekt flaɪt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0036-ex-01",
+          "text": "I booked a direct flight to save time."
+        },
+        {
+          "id": "vocab-travel-0036-ex-02",
+          "text": "Direct flights are usually more expensive."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a flight that travels to a destination without requiring passengers to change planes",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0037",
+      "type": "vocabulary",
+      "term": "connecting flight",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "chuyến bay chuyển tiếp",
+      "pronunciations": {
+        "default": {
+          "ipa": "/kəˈnektɪŋ flaɪt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0037-ex-01",
+          "text": "We almost missed our connecting flight."
+        },
+        {
+          "id": "vocab-travel-0037-ex-02",
+          "text": "Your luggage goes straight to the connecting flight."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a flight taken after another flight as part of the same journey",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0038",
+      "type": "vocabulary",
+      "term": "seatbelt",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "dây an toàn",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈsiːtbelt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0038-ex-01",
+          "text": "Keep your seatbelt fastened during turbulence."
+        },
+        {
+          "id": "vocab-travel-0038-ex-02",
+          "text": "Unbuckle your seatbelt after the light turns off."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a safety strap worn across the body in a vehicle or aircraft",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0039",
+      "type": "vocabulary",
+      "term": "window seat",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "chỗ ngồi cạnh cửa sổ",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈwɪndoʊ siːt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0039-ex-01",
+          "text": "I prefer a window seat to enjoy the view."
+        },
+        {
+          "id": "vocab-travel-0039-ex-02",
+          "text": "She booked a window seat for the flight."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a seat next to a window on a plane, train, or other vehicle",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0040",
+      "type": "vocabulary",
+      "term": "aisle seat",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "chỗ ngồi cạnh lối đi",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈaɪl siːt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0040-ex-01",
+          "text": "An aisle seat makes it easy to walk around."
+        },
+        {
+          "id": "vocab-travel-0040-ex-02",
+          "text": "He requested an aisle seat near the front."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a seat next to the passage between rows on a plane or other vehicle",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0041",
+      "type": "vocabulary",
+      "term": "overhead bin",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "ngăn hành lý trên cao",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈoʊvərhed bɪn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0041-ex-01",
+          "text": "Place your carry-on bag in the overhead bin."
+        },
+        {
+          "id": "vocab-travel-0041-ex-02",
+          "text": "The overhead bin is completely full."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a storage compartment above passenger seats on an aircraft",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0042",
+      "type": "vocabulary",
+      "term": "carry-on",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "hành lý xách tay",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈkæri ɑːn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0042-ex-01",
+          "text": "Each passenger is allowed one carry-on item."
+        },
+        {
+          "id": "vocab-travel-0042-ex-02",
+          "text": "Pack essential medicines in your carry-on."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a small bag that a passenger is allowed to take into an aircraft cabin",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0043",
+      "type": "vocabulary",
+      "term": "checked baggage",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "hành lý ký gửi",
+      "pronunciations": {
+        "default": {
+          "ipa": "/tʃekt ˈbæɡɪdʒ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0043-ex-01",
+          "text": "Your checked baggage will be weighed at check-in."
+        },
+        {
+          "id": "vocab-travel-0043-ex-02",
+          "text": "Avoid packing valuables in checked baggage."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "luggage handed to an airline to be carried in the aircraft’s baggage area",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0044",
+      "type": "vocabulary",
+      "term": "excess baggage",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "hành lý quá cước",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ɪkˈses ˈbæɡɪdʒ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0044-ex-01",
+          "text": "You must pay extra for excess baggage."
+        },
+        {
+          "id": "vocab-travel-0044-ex-02",
+          "text": "Pack less to avoid excess baggage fees."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "luggage that is heavier or more numerous than the amount included in a ticket",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0045",
+      "type": "vocabulary",
+      "term": "hotel",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "khách sạn",
+      "pronunciations": {
+        "default": {
+          "ipa": "/hoʊˈtel/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0045-ex-01",
+          "text": "We stayed at a cozy beachfront hotel."
+        },
+        {
+          "id": "vocab-travel-0045-ex-02",
+          "text": "The hotel provides free breakfast daily."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a business that provides rooms and services for travelers to stay overnight",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0046",
+      "type": "vocabulary",
+      "term": "resort",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "khu nghỉ dưỡng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/rɪˈzɔːrt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0046-ex-01",
+          "text": "They spent their honeymoon at a luxury resort."
+        },
+        {
+          "id": "vocab-travel-0046-ex-02",
+          "text": "The resort has three swimming pools."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a place that provides accommodation and recreational facilities for vacationers",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0047",
+      "type": "vocabulary",
+      "term": "hostel",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "nhà trọ du lịch, ktx du lịch",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈhɑːstl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0047-ex-01",
+          "text": "Hostels are great for budget travelers."
+        },
+        {
+          "id": "vocab-travel-0047-ex-02",
+          "text": "She shared a dorm room in a hostel."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "low-cost accommodation where guests often share rooms and facilities",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0048",
+      "type": "vocabulary",
+      "term": "homestay",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "hình thức ở nhà dân",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈhoʊmsteɪ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0048-ex-01",
+          "text": "Staying at a homestay offers a local culture experience."
+        },
+        {
+          "id": "vocab-travel-0048-ex-02",
+          "text": "We booked a homestay in the countryside."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "an arrangement in which a traveler stays in a local person’s home",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0049",
+      "type": "vocabulary",
+      "term": "motel",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "khách sạn dọc đường (cho người đi xe)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/moʊˈtel/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0049-ex-01",
+          "text": "We stopped at a roadside motel for the night."
+        },
+        {
+          "id": "vocab-travel-0049-ex-02",
+          "text": "The motel had free parking in front."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a roadside hotel designed especially for people traveling by car",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0050",
+      "type": "vocabulary",
+      "term": "reception",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "quầy lễ tân",
+      "pronunciations": {
+        "default": {
+          "ipa": "/rɪˈsepʃn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0050-ex-01",
+          "text": "Ask the staff at reception for extra towels."
+        },
+        {
+          "id": "vocab-travel-0050-ex-02",
+          "text": "The reception desk is open 24 hours."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "the front desk area of a hotel where guests are welcomed and assisted",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0051",
+      "type": "vocabulary",
+      "term": "receptionist",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "nhân viên lễ tân",
+      "pronunciations": {
+        "default": {
+          "ipa": "/rɪˈsepʃənɪst/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0051-ex-01",
+          "text": "The receptionist handed us the room key."
+        },
+        {
+          "id": "vocab-travel-0051-ex-02",
+          "text": "She works as a night receptionist."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a person who welcomes guests and handles front-desk tasks",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0052",
+      "type": "vocabulary",
+      "term": "reservation",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "sự đặt chỗ trước",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌrezərˈveɪʃn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0052-ex-01",
+          "text": "I have a hotel reservation under the name Smith."
+        },
+        {
+          "id": "vocab-travel-0052-ex-02",
+          "text": "Confirm your room reservation online."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "an arrangement made in advance to keep a room, seat, or service available",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0053",
+      "type": "vocabulary",
+      "term": "book",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "đặt (vé, phòng)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/bʊk/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0053-ex-01",
+          "text": "Book your hotel early to get discount rates."
+        },
+        {
+          "id": "vocab-travel-0053-ex-02",
+          "text": "I booked a table by the window."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "to reserve a room, ticket, table, or service in advance",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0054",
+      "type": "vocabulary",
+      "term": "cancel",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "hủy bỏ",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈkænsl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0054-ex-01",
+          "text": "You can cancel your booking for free within 24 hours."
+        },
+        {
+          "id": "vocab-travel-0054-ex-02",
+          "text": "Bad weather forced them to cancel the flight."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "to decide that a planned booking, journey, or event will not happen",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0055",
+      "type": "vocabulary",
+      "term": "single room",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "phòng đơn",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈsɪŋɡl ruːm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0055-ex-01",
+          "text": "I reserved a quiet single room for my business trip."
+        },
+        {
+          "id": "vocab-travel-0055-ex-02",
+          "text": "Single rooms are equipped with one small bed."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a hotel room intended for one person",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0056",
+      "type": "vocabulary",
+      "term": "double room",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "phòng đôi (một giường lớn)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈdʌbl ruːm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0056-ex-01",
+          "text": "The double room features a king-size bed."
+        },
+        {
+          "id": "vocab-travel-0056-ex-02",
+          "text": "They booked a double room with an ocean view."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a hotel room for two people, usually with one large bed",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0057",
+      "type": "vocabulary",
+      "term": "twin room",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "phòng hai giường đơn",
+      "pronunciations": {
+        "default": {
+          "ipa": "/twɪn ruːm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0057-ex-01",
+          "text": "We chose a twin room for two friends travelling together."
+        },
+        {
+          "id": "vocab-travel-0057-ex-02",
+          "text": "Twin rooms come with two separate single beds."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a hotel room with two separate beds",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0058",
+      "type": "vocabulary",
+      "term": "suite",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "phòng thượng hạng, suite",
+      "pronunciations": {
+        "default": {
+          "ipa": "/swiːt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0058-ex-01",
+          "text": "The honeymoon suite has a balcony Jacuzzi."
+        },
+        {
+          "id": "vocab-travel-0058-ex-02",
+          "text": "They upgraded us to a spacious executive suite."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a set of connected hotel rooms offering more space and facilities",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0059",
+      "type": "vocabulary",
+      "term": "amenity",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "tiện nghi (khách sạn, nơi ở)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/əˈmenəti/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0059-ex-01",
+          "text": "Hotel amenities include Wi-Fi and a fitness center."
+        },
+        {
+          "id": "vocab-travel-0059-ex-02",
+          "text": "The room offers basic bathroom amenities."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a useful or attractive facility or service provided for guests",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0060",
+      "type": "vocabulary",
+      "term": "room service",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "dịch vụ phục vụ tại phòng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ruːm ˈsɜːrvɪs/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0060-ex-01",
+          "text": "We ordered late-night snacks through room service."
+        },
+        {
+          "id": "vocab-travel-0060-ex-02",
+          "text": "Room service is available until midnight."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a hotel service that delivers food, drinks, or other items to a guest’s room",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0061",
+      "type": "vocabulary",
+      "term": "housekeeping",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "dịch vụ dọn phòng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈhaʊskiːpɪŋ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0061-ex-01",
+          "text": "Housekeeping cleans the rooms every morning."
+        },
+        {
+          "id": "vocab-travel-0061-ex-02",
+          "text": "Call housekeeping if you need extra pillows."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "the hotel service responsible for cleaning and maintaining guest rooms",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0062",
+      "type": "vocabulary",
+      "term": "key card",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "thẻ chìa khóa mở phòng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/kiː kɑːrd/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0062-ex-01",
+          "text": "Tap your key card on the door handle."
+        },
+        {
+          "id": "vocab-travel-0062-ex-02",
+          "text": "Don't lose your hotel key card."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a plastic or digital card used to unlock a hotel room",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0063",
+      "type": "vocabulary",
+      "term": "lobby",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "sảnh chờ",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈlɑːbi/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0063-ex-01",
+          "text": "Meet me in the hotel lobby at 8 a.m."
+        },
+        {
+          "id": "vocab-travel-0063-ex-02",
+          "text": "The lobby was decorated with fresh flowers."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "the main entrance area inside a hotel or large building",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0064",
+      "type": "vocabulary",
+      "term": "transportation",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "phương tiện giao thông, sự vận chuyển",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌtrænspərˈteɪʃn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0064-ex-01",
+          "text": "Public transportation in this city is fast and cheap."
+        },
+        {
+          "id": "vocab-travel-0064-ex-02",
+          "text": "We arranged private transportation to the hotel."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "the system or means used to move people or goods from one place to another",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0065",
+      "type": "vocabulary",
+      "term": "bus",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "xe buýt",
+      "pronunciations": {
+        "default": {
+          "ipa": "/bʌs/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0065-ex-01",
+          "text": "Catch the city bus at the central terminal."
+        },
+        {
+          "id": "vocab-travel-0065-ex-02",
+          "text": "The tour bus leaves early in the morning."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a large road vehicle that carries many passengers",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0066",
+      "type": "vocabulary",
+      "term": "train",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "tàu hỏa",
+      "pronunciations": {
+        "default": {
+          "ipa": "/treɪn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0066-ex-01",
+          "text": "Taking the train is a scenic way to travel."
+        },
+        {
+          "id": "vocab-travel-0066-ex-02",
+          "text": "The express train arrives in two hours."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a set of connected railway vehicles used to carry passengers or goods",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0067",
+      "type": "vocabulary",
+      "term": "subway",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "tàu điện ngầm",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈsʌbweɪ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0067-ex-01",
+          "text": "The subway is the fastest way to travel during rush hour."
+        },
+        {
+          "id": "vocab-travel-0067-ex-02",
+          "text": "Buy a subway token at the station entrance."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "an underground urban railway system",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0068",
+      "type": "vocabulary",
+      "term": "metro",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "hệ thống tàu điện ngầm",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈmetroʊ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0068-ex-01",
+          "text": "Paris has an extensive metro network."
+        },
+        {
+          "id": "vocab-travel-0068-ex-02",
+          "text": "Take the metro to reach the historical museum."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "an urban rapid-transit railway system",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0069",
+      "type": "vocabulary",
+      "term": "taxi",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "xe taxi",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈtæksi/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0069-ex-01",
+          "text": "Hail a taxi outside the station."
+        },
+        {
+          "id": "vocab-travel-0069-ex-02",
+          "text": "The taxi driver knew a shortcut to the hotel."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a car with a driver that passengers pay to take them to a destination",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0070",
+      "type": "vocabulary",
+      "term": "cab",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "xe taxi (từ ngắn gọn)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/kæb/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0070-ex-01",
+          "text": "Let's call a cab to get home."
+        },
+        {
+          "id": "vocab-travel-0070-ex-02",
+          "text": "He jumped into a cab and left."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "another word for a taxi",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0071",
+      "type": "vocabulary",
+      "term": "ferry",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "phà, tàu chở khách ngắn",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈferi/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0071-ex-01",
+          "text": "Take the passenger ferry across the harbor."
+        },
+        {
+          "id": "vocab-travel-0071-ex-02",
+          "text": "The ferry operates every half hour."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a boat that regularly carries people or vehicles across water",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0072",
+      "type": "vocabulary",
+      "term": "cruise",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "chuyến du thuyền",
+      "pronunciations": {
+        "default": {
+          "ipa": "/kruːz/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0072-ex-01",
+          "text": "They went on a luxury Caribbean cruise."
+        },
+        {
+          "id": "vocab-travel-0072-ex-02",
+          "text": "Enjoy dinner on a river cruise boat."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a vacation journey on a ship that visits several places",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0073",
+      "type": "vocabulary",
+      "term": "rental car",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "xe ô tô thuê",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈrentl kɑːr/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0073-ex-01",
+          "text": "We picked up our rental car at the airport."
+        },
+        {
+          "id": "vocab-travel-0073-ex-02",
+          "text": "Driving a rental car gives you freedom to explore."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a car hired for temporary use",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0074",
+      "type": "vocabulary",
+      "term": "scooter",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "xe tay ga, xe scooter",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈskuːtər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0074-ex-01",
+          "text": "Renting a scooter is popular on tourist islands."
+        },
+        {
+          "id": "vocab-travel-0074-ex-02",
+          "text": "Always wear a helmet when riding a scooter."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a small two-wheeled vehicle used for personal transport",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0075",
+      "type": "vocabulary",
+      "term": "bicycle",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "xe đạp",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈbaɪsɪkl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0075-ex-01",
+          "text": "Exploring small villages by bicycle is fun."
+        },
+        {
+          "id": "vocab-travel-0075-ex-02",
+          "text": "You can rent bicycles near the beach park."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a two-wheeled vehicle moved by pedaling",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0076",
+      "type": "vocabulary",
+      "term": "fare",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "tiền xe, giá vé",
+      "pronunciations": {
+        "default": {
+          "ipa": "/fer/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0076-ex-01",
+          "text": "Pay the bus fare when you step inside."
+        },
+        {
+          "id": "vocab-travel-0076-ex-02",
+          "text": "Taxi fares increase late at night."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "the money paid for a journey on public transport",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0077",
+      "type": "vocabulary",
+      "term": "route",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "tuyến đường, lộ trình",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ruːt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0077-ex-01",
+          "text": "Choose a scenic driving route along the coast."
+        },
+        {
+          "id": "vocab-travel-0077-ex-02",
+          "text": "This bus route connects the airport to downtown."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "the way or path followed from one place to another",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0078",
+      "type": "vocabulary",
+      "term": "schedule",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "lịch trình, thời gian biểu",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈskedʒuːl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0078-ex-01",
+          "text": "Check the train schedule before heading out."
+        },
+        {
+          "id": "vocab-travel-0078-ex-02",
+          "text": "The ferry operates on a strict schedule."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a plan showing the times when transport services or activities happen",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0079",
+      "type": "vocabulary",
+      "term": "delay",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "sự trì hoãn, hoãn lại",
+      "pronunciations": {
+        "default": {
+          "ipa": "/dɪˈleɪ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0079-ex-01",
+          "text": "Flight delays were caused by heavy fog."
+        },
+        {
+          "id": "vocab-travel-0079-ex-02",
+          "text": "Sorry for the temporary delay."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a period of waiting caused when something happens later than planned",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0080",
+      "type": "vocabulary",
+      "term": "on time",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "phrase",
+      "meaningVi": "đúng giờ",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ɑːn taɪm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0080-ex-01",
+          "text": "The flight landed right on time."
+        },
+        {
+          "id": "vocab-travel-0080-ex-02",
+          "text": "Ensure you arrive at the station on time."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "at the planned or expected time",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0081",
+      "type": "vocabulary",
+      "term": "direction",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "hướng đi, sự chỉ đường",
+      "pronunciations": {
+        "default": {
+          "ipa": "/dəˈrekʃn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0081-ex-01",
+          "text": "Ask a local resident for directions."
+        },
+        {
+          "id": "vocab-travel-0081-ex-02",
+          "text": "You are driving in the wrong direction."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "the course or way in which someone should travel",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0082",
+      "type": "vocabulary",
+      "term": "map",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "bản đồ",
+      "pronunciations": {
+        "default": {
+          "ipa": "/mæp/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0082-ex-01",
+          "text": "Use an offline digital map when traveling abroad."
+        },
+        {
+          "id": "vocab-travel-0082-ex-02",
+          "text": "He unfolded a paper city map."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a drawing or digital representation showing the location of places and features",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0083",
+      "type": "vocabulary",
+      "term": "gps",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "hệ thống định vị toàn cầu GPS",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌdʒiː piː ˈes/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0083-ex-01",
+          "text": "Set your destination on the GPS device."
+        },
+        {
+          "id": "vocab-travel-0083-ex-02",
+          "text": "GPS navigation makes driving in new cities easy."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a satellite-based system used to determine location and provide navigation",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0084",
+      "type": "vocabulary",
+      "term": "guidebook",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "sách hướng dẫn du lịch",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈɡaɪdbʊk/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0084-ex-01",
+          "text": "Read the travel guidebook for top local spots."
+        },
+        {
+          "id": "vocab-travel-0084-ex-02",
+          "text": "The guidebook listed great traditional restaurants."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a book containing information and advice about places for travelers",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0085",
+      "type": "vocabulary",
+      "term": "tour guide",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "hướng dẫn viên du lịch",
+      "pronunciations": {
+        "default": {
+          "ipa": "/tʊr ɡaɪd/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0085-ex-01",
+          "text": "The tour guide explained historical facts clearly."
+        },
+        {
+          "id": "vocab-travel-0085-ex-02",
+          "text": "She works as a licensed tour guide."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a person who shows visitors around a place and explains its features",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0086",
+      "type": "vocabulary",
+      "term": "sightseeing",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "sự ngắm cảnh, tham quan",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈsaɪtsiːɪŋ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0086-ex-01",
+          "text": "We spent the morning sightseeing in the old town."
+        },
+        {
+          "id": "vocab-travel-0086-ex-02",
+          "text": "Double-decker buses are ideal for sightseeing."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "visiting interesting places and attractions, especially while traveling",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0087",
+      "type": "vocabulary",
+      "term": "attraction",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "điểm thu hút khách du lịch",
+      "pronunciations": {
+        "default": {
+          "ipa": "/əˈtrækʃn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0087-ex-01",
+          "text": "The Eiffel Tower is a famous landmark attraction."
+        },
+        {
+          "id": "vocab-travel-0087-ex-02",
+          "text": "The city has many historical attractions."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a place or activity that draws visitors because it is interesting or enjoyable",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0088",
+      "type": "vocabulary",
+      "term": "landmark",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "địa danh nổi tiếng, mốc lịch sử",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈlændmɑːrk/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0088-ex-01",
+          "text": "This ancient church is an iconic city landmark."
+        },
+        {
+          "id": "vocab-travel-0088-ex-02",
+          "text": "We visited key historical landmarks on the tour."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a well-known building, natural feature, or place that helps identify a location",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0089",
+      "type": "vocabulary",
+      "term": "souvenir",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "quà lưu niệm",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌsuːvəˈnɪr/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0089-ex-01",
+          "text": "I bought a handcrafted magnet as a souvenir."
+        },
+        {
+          "id": "vocab-travel-0089-ex-02",
+          "text": "Souvenir shops line the main walking street."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "an object kept or bought as a reminder of a place or experience",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0090",
+      "type": "vocabulary",
+      "term": "monument",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "đài tưởng niệm, di tích",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈmɑːnjumənt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0090-ex-01",
+          "text": "Flowers were placed at the historical monument."
+        },
+        {
+          "id": "vocab-travel-0090-ex-02",
+          "text": "The stone monument honors national heroes."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a structure built to honor a person, event, or historical memory",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0091",
+      "type": "vocabulary",
+      "term": "museum",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "bảo tàng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/mjuˈziːəm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0091-ex-01",
+          "text": "The art museum displays paintings by famous masters."
+        },
+        {
+          "id": "vocab-travel-0091-ex-02",
+          "text": "Entry to the national museum is free on Sundays."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a place that collects, preserves, and displays objects of cultural, artistic, or scientific interest",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0092",
+      "type": "vocabulary",
+      "term": "excursion",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "chuyến tham quan dã ngoại",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ɪkˈskɜːrʒn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0092-ex-01",
+          "text": "They booked a day excursion to the countryside."
+        },
+        {
+          "id": "vocab-travel-0092-ex-02",
+          "text": "The cruise includes inland excursions at each port."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a short trip made for pleasure, education, or a particular activity",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0093",
+      "type": "vocabulary",
+      "term": "expedition",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "cuộc thám hiểm",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌekspəˈdɪʃn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0093-ex-01",
+          "text": "Explorers set off on an Arctic expedition."
+        },
+        {
+          "id": "vocab-travel-0093-ex-02",
+          "text": "The mountain expedition required specialized gear."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "an organized journey made for exploration, research, or a challenging purpose",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0094",
+      "type": "vocabulary",
+      "term": "adventure",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "cuộc phiêu lưu",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ədˈventʃər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0094-ex-01",
+          "text": "Hiking through the jungle was a thrilling adventure."
+        },
+        {
+          "id": "vocab-travel-0094-ex-02",
+          "text": "She loves outdoor sports full of adventure."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "an exciting or unusual experience, often involving travel or risk",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0095",
+      "type": "vocabulary",
+      "term": "country",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "quốc gia, đất nước",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈkʌntri/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0095-ex-01",
+          "text": "How many foreign countries have you visited?"
+        },
+        {
+          "id": "vocab-travel-0095-ex-02",
+          "text": "Japan is a beautiful country to travel across."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a nation with its own government and territory",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0096",
+      "type": "vocabulary",
+      "term": "abroad",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "adverb",
+      "meaningVi": "ở/đi nước ngoài",
+      "pronunciations": {
+        "default": {
+          "ipa": "/əˈbrɔːd/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0096-ex-01",
+          "text": "I plan to study and work abroad next year."
+        },
+        {
+          "id": "vocab-travel-0096-ex-02",
+          "text": "Travelling abroad broadens your worldview."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "in or to a foreign country",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0097",
+      "type": "vocabulary",
+      "term": "overseas",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "adverb",
+      "meaningVi": "ở hải ngoại, nước ngoài",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌoʊvərˈsiːz/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0097-ex-01",
+          "text": "They booked an overseas trip for their anniversary."
+        },
+        {
+          "id": "vocab-travel-0097-ex-02",
+          "text": "She has lived overseas for three years."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "in or to a country across the sea, especially a foreign country",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0098",
+      "type": "vocabulary",
+      "term": "border",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "biên giới",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈbɔːrdər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0098-ex-01",
+          "text": "Show your travel documents at the country border."
+        },
+        {
+          "id": "vocab-travel-0098-ex-02",
+          "text": "We crossed the border into Canada by car."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "the official line separating two countries or regions",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0099",
+      "type": "vocabulary",
+      "term": "currency",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "tiền tệ",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈkɜːrənsi/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0099-ex-01",
+          "text": "The local currency in Japan is the Yen."
+        },
+        {
+          "id": "vocab-travel-0099-ex-02",
+          "text": "Check the exchange rate before converting currency."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "the system of money used in a particular country",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0100",
+      "type": "vocabulary",
+      "term": "exchange rate",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "tỷ giá hối đoái",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ɪksˈtʃeɪndʒ reɪt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0100-ex-01",
+          "text": "The bank offers favorable currency exchange rates."
+        },
+        {
+          "id": "vocab-travel-0100-ex-02",
+          "text": "Exchange rates fluctuate daily."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "the value of one currency compared with another",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0101",
+      "type": "vocabulary",
+      "term": "cash",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "tiền mặt",
+      "pronunciations": {
+        "default": {
+          "ipa": "/kæʃ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0101-ex-01",
+          "text": "Carry some cash for small street purchases."
+        },
+        {
+          "id": "vocab-travel-0101-ex-02",
+          "text": "Some local markets accept cash only."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "money in the form of coins and banknotes",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0102",
+      "type": "vocabulary",
+      "term": "credit card",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "thẻ tín dụng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈkredɪt kɑːrd/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0102-ex-01",
+          "text": "Most hotels accept major international credit cards."
+        },
+        {
+          "id": "vocab-travel-0102-ex-02",
+          "text": "Pay for your flight with a credit card online."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a card used to pay for goods or services using credit",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0103",
+      "type": "vocabulary",
+      "term": "atm",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "máy rút tiền tự động ATM",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌeɪ tiː ˈem/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0103-ex-01",
+          "text": "I withdrew cash from an ATM near the station."
+        },
+        {
+          "id": "vocab-travel-0103-ex-02",
+          "text": "ATMs are widely available in cities."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a machine that allows customers to withdraw cash and perform basic banking tasks",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0104",
+      "type": "vocabulary",
+      "term": "insurance",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "bảo hiểm",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ɪnˈʃʊrəns/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0104-ex-01",
+          "text": "Travel insurance covers medical emergencies abroad."
+        },
+        {
+          "id": "vocab-travel-0104-ex-02",
+          "text": "Never travel internationally without health insurance."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "financial protection against specified losses, accidents, or problems",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0105",
+      "type": "vocabulary",
+      "term": "vaccination",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "sự tiêm chủng vắc-xin",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌvæksɪˈneɪʃn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0105-ex-01",
+          "text": "Some countries require specific travel vaccinations."
+        },
+        {
+          "id": "vocab-travel-0105-ex-02",
+          "text": "Keep your yellow fever vaccination certificate ready."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "the act of receiving a vaccine to protect against disease",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0106",
+      "type": "vocabulary",
+      "term": "jet lag",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "cảm giác mệt mỏi do lệch múi giờ",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈdʒet læɡ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0106-ex-01",
+          "text": "I suffered from jet lag after the twelve-hour flight."
+        },
+        {
+          "id": "vocab-travel-0106-ex-02",
+          "text": "Drinking water helps ease jet lag symptoms."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "tiredness and disrupted sleep caused by traveling quickly across several time zones",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0107",
+      "type": "vocabulary",
+      "term": "time zone",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "múi giờ",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈtaɪm zoʊn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0107-ex-01",
+          "text": "London is in a different time zone from New York."
+        },
+        {
+          "id": "vocab-travel-0107-ex-02",
+          "text": "Adjust your watch to the local time zone upon landing."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a region that uses the same standard time",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0108",
+      "type": "vocabulary",
+      "term": "explore",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "khám phá",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ɪkˈsplɔːr/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0108-ex-01",
+          "text": "We love exploring hidden alleys in old cities."
+        },
+        {
+          "id": "vocab-travel-0108-ex-02",
+          "text": "Spend the afternoon exploring local markets."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "to travel around a place in order to learn about or discover it",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0109",
+      "type": "vocabulary",
+      "term": "discover",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "phát hiện, phát kiến",
+      "pronunciations": {
+        "default": {
+          "ipa": "/dɪˈskʌvər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0109-ex-01",
+          "text": "Discover new cultures and traditional food."
+        },
+        {
+          "id": "vocab-travel-0109-ex-02",
+          "text": "They discovered a quiet scenic beach."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "to find or learn about something for the first time",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0110",
+      "type": "vocabulary",
+      "term": "lost",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "adjective",
+      "meaningVi": "bị lạc",
+      "pronunciations": {
+        "default": {
+          "ipa": "/lɔːst/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0110-ex-01",
+          "text": "We got lost in the narrow winding streets."
+        },
+        {
+          "id": "vocab-travel-0110-ex-02",
+          "text": "Use a GPS map if you get lost."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "unable to find the correct way or know your location",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0111",
+      "type": "vocabulary",
+      "term": "ask for directions",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "phrase",
+      "meaningVi": "hỏi đường",
+      "pronunciations": {
+        "default": {
+          "ipa": "/æsk fɔːr dəˈrekʃnz/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0111-ex-01",
+          "text": "Don't hesitate to ask for directions from locals."
+        },
+        {
+          "id": "vocab-travel-0111-ex-02",
+          "text": "She stopped at a shop to ask for directions."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "to request information about how to reach a place",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0112",
+      "type": "vocabulary",
+      "term": "pack",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "đóng gói hành lý",
+      "pronunciations": {
+        "default": {
+          "ipa": "/pæk/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0112-ex-01",
+          "text": "Pack light clothes for tropical warm weather."
+        },
+        {
+          "id": "vocab-travel-0112-ex-02",
+          "text": "I packed my bags the night before the trip."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "to put clothes and other belongings into a bag or case for travel",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0113",
+      "type": "vocabulary",
+      "term": "unpack",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "mở hành lý",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌʌnˈpæk/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0113-ex-01",
+          "text": "Unpack your belongings as soon as you reach the room."
+        },
+        {
+          "id": "vocab-travel-0113-ex-02",
+          "text": "He unpacked his suitcase and hung his shirts."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "to remove belongings from luggage after traveling",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0114",
+      "type": "vocabulary",
+      "term": "relax",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "thư giãn",
+      "pronunciations": {
+        "default": {
+          "ipa": "/rɪˈlæks/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0114-ex-01",
+          "text": "Relax on the beach with a cold drink."
+        },
+        {
+          "id": "vocab-travel-0114-ex-02",
+          "text": "Vacations are meant for you to rest and relax."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "to rest and become less tense",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0115",
+      "type": "vocabulary",
+      "term": "sunbathe",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "tắm nắng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈsʌnbeɪð/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0115-ex-01",
+          "text": "Many tourists love to sunbathe on sandy beaches."
+        },
+        {
+          "id": "vocab-travel-0115-ex-02",
+          "text": "Apply sunscreen before you sunbathe."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "to sit or lie in the sun, especially to make the skin darker",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0116",
+      "type": "vocabulary",
+      "term": "sunscreen",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "kem chống nắng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈsʌnskriːn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0116-ex-01",
+          "text": "Reapply sunscreen every two hours outdoors."
+        },
+        {
+          "id": "vocab-travel-0116-ex-02",
+          "text": "Sunscreen protects your skin from sunburn."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a product applied to the skin to protect it from ultraviolet sunlight",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0117",
+      "type": "vocabulary",
+      "term": "sunburn",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "cháy nắng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈsʌnbɜːrn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0117-ex-01",
+          "text": "Wear a wide hat to prevent severe sunburn."
+        },
+        {
+          "id": "vocab-travel-0117-ex-02",
+          "text": "Aloe vera gel soothes painful sunburn."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "red and painful skin caused by too much exposure to sunlight",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0118",
+      "type": "vocabulary",
+      "term": "sunglasses",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "kính râm",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈsʌnɡlæsɪz/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0118-ex-01",
+          "text": "Put on your sunglasses on bright sunny days."
+        },
+        {
+          "id": "vocab-travel-0118-ex-02",
+          "text": "She bought new polarized sunglasses for the trip."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "dark glasses worn to protect the eyes from bright sunlight",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0119",
+      "type": "vocabulary",
+      "term": "scenery",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "phong cảnh",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈsiːnəri/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0119-ex-01",
+          "text": "The mountain scenery was breathtaking and beautiful."
+        },
+        {
+          "id": "vocab-travel-0119-ex-02",
+          "text": "Enjoy the passing coastal scenery from the train."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "the natural or built features of a place considered as a view",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0120",
+      "type": "vocabulary",
+      "term": "view",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "tầm nhìn, khung cảnh",
+      "pronunciations": {
+        "default": {
+          "ipa": "/vjuː/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0120-ex-01",
+          "text": "Our hotel room has a magnificent ocean view."
+        },
+        {
+          "id": "vocab-travel-0120-ex-02",
+          "text": "Climb to the rooftop for a panoramic city view."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "what can be seen from a particular place, especially an attractive scene",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0121",
+      "type": "vocabulary",
+      "term": "breathtaking",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "adjective",
+      "meaningVi": "đẹp ngoạn mục, ngoạn mục",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈbreθteɪkɪŋ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0121-ex-01",
+          "text": "The waterfall created a breathtaking sight."
+        },
+        {
+          "id": "vocab-travel-0121-ex-02",
+          "text": "Enjoy breathtaking sunsets from the cliff."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "extremely impressive, beautiful, or exciting",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0122",
+      "type": "vocabulary",
+      "term": "picturesque",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "adjective",
+      "meaningVi": "đẹp như trong tranh",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌpɪktʃəˈresk/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0122-ex-01",
+          "text": "They stayed in a picturesque mountain village."
+        },
+        {
+          "id": "vocab-travel-0122-ex-02",
+          "text": "The town features picturesque stone bridges."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "attractive in a way that looks suitable for a picture",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0123",
+      "type": "vocabulary",
+      "term": "crowded",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "adjective",
+      "meaningVi": "đông đúc",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈkraʊdɪd/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0123-ex-01",
+          "text": "Popular tourist spots get very crowded in peak season."
+        },
+        {
+          "id": "vocab-travel-0123-ex-02",
+          "text": "The street market was loud and crowded."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "full of many people in a limited space",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0124",
+      "type": "vocabulary",
+      "term": "quiet",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "adjective",
+      "meaningVi": "yên tĩnh",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈkwaɪət/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0124-ex-01",
+          "text": "We preferred a quiet beach away from city noise."
+        },
+        {
+          "id": "vocab-travel-0124-ex-02",
+          "text": "The hotel is located in a quiet residential area."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "making little noise or having little activity",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0125",
+      "type": "vocabulary",
+      "term": "peaceful",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "adjective",
+      "meaningVi": "thanh bình, hòa bình",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈpiːsfl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0125-ex-01",
+          "text": "Walking in the rural countryside felt peaceful."
+        },
+        {
+          "id": "vocab-travel-0125-ex-02",
+          "text": "Enjoy a peaceful morning by the lake."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "calm, quiet, and free from disturbance",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0126",
+      "type": "vocabulary",
+      "term": "exotic",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "adjective",
+      "meaningVi": "độc đáo, từ nước ngoài xa xôi",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ɪɡˈzɑːtɪk/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0126-ex-01",
+          "text": "They loved trying exotic tropical fruits."
+        },
+        {
+          "id": "vocab-travel-0126-ex-02",
+          "text": "The market sold exotic spices and fabrics."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "unusual and interesting because it comes from a distant place or culture",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0127",
+      "type": "vocabulary",
+      "term": "local",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "adjective",
+      "meaningVi": "địa phương",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈloʊkl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0127-ex-01",
+          "text": "Try eating at local food stalls for authentic taste."
+        },
+        {
+          "id": "vocab-travel-0127-ex-02",
+          "text": "Local residents were helpful and friendly."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "relating to a particular nearby area or the people who live there",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0128",
+      "type": "vocabulary",
+      "term": "native",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "adjective",
+      "meaningVi": "bản địa, bản xứ",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈneɪtɪv/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0128-ex-01",
+          "text": "Learn basic phrases in the native language."
+        },
+        {
+          "id": "vocab-travel-0128-ex-02",
+          "text": "The guide is a native of the island."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "connected with the place where a person was born or where something naturally originates",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0129",
+      "type": "vocabulary",
+      "term": "culture",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "văn hóa",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈkʌltʃər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0129-ex-01",
+          "text": "Experiencing different cultures expands your mind."
+        },
+        {
+          "id": "vocab-travel-0129-ex-02",
+          "text": "Respect local customs and culture when traveling."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "the beliefs, customs, arts, and ways of life of a group or society",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0130",
+      "type": "vocabulary",
+      "term": "custom",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "phong tục tập quán",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈkʌstəm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0130-ex-01",
+          "text": "Remove your shoes inside houses according to local custom."
+        },
+        {
+          "id": "vocab-travel-0130-ex-02",
+          "text": "Every country has unique wedding customs."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a traditional and widely accepted way of behaving in a particular society",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0131",
+      "type": "vocabulary",
+      "term": "hospitality",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "lòng hiếu khách",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌhɑːspɪˈtæləti/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0131-ex-01",
+          "text": "We were touched by the warm hospitality of the locals."
+        },
+        {
+          "id": "vocab-travel-0131-ex-02",
+          "text": "The hotel is renowned for excellent service and hospitality."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "friendly and generous treatment of guests or visitors",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0132",
+      "type": "vocabulary",
+      "term": "peak season",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "mùa cao điểm du lịch",
+      "pronunciations": {
+        "default": {
+          "ipa": "/piːk ˈsiːzn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0132-ex-01",
+          "text": "Prices for flights double during peak season."
+        },
+        {
+          "id": "vocab-travel-0132-ex-02",
+          "text": "Book months in advance if traveling in peak season."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "the busiest period of the year for travel to a destination",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0133",
+      "type": "vocabulary",
+      "term": "off-peak season",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "mùa thấp điểm du lịch",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌɔːf ˈpiːk ˈsiːzn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0133-ex-01",
+          "text": "Off-peak season offers cheaper rates and fewer crowds."
+        },
+        {
+          "id": "vocab-travel-0133-ex-02",
+          "text": "We prefer traveling during off-peak season."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a less busy travel period when demand and prices are often lower",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0134",
+      "type": "vocabulary",
+      "term": "budget",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "ngân sách",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈbʌdʒɪt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0134-ex-01",
+          "text": "Set a realistic daily budget for your trip."
+        },
+        {
+          "id": "vocab-travel-0134-ex-02",
+          "text": "They chose budget accommodation to save money."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a plan for how much money can be spent on a trip or activity",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0135",
+      "type": "vocabulary",
+      "term": "affordable",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "adjective",
+      "meaningVi": "giá cả phải chăng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/əˈfɔːrdəbl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0135-ex-01",
+          "text": "The hotel offers clean and affordable rooms."
+        },
+        {
+          "id": "vocab-travel-0135-ex-02",
+          "text": "Public buses are an affordable travel option."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "not too expensive for someone to pay for",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0136",
+      "type": "vocabulary",
+      "term": "expensive",
+      "cefr": "A1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "adjective",
+      "meaningVi": "đắt đỏ",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ɪkˈspensɪv/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0136-ex-01",
+          "text": "Taxi fares from the airport were quite expensive."
+        },
+        {
+          "id": "vocab-travel-0136-ex-02",
+          "text": "Dining at luxury restaurants can be expensive."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "costing a lot of money",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0137",
+      "type": "vocabulary",
+      "term": "luxury",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "sang trọng, xa xỉ",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈlʌkʃəri/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0137-ex-01",
+          "text": "They stayed at a five-star luxury hotel."
+        },
+        {
+          "id": "vocab-travel-0137-ex-02",
+          "text": "Enjoy luxury amenities like private infinity pools."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a high level of comfort, quality, and expensive service",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0138",
+      "type": "vocabulary",
+      "term": "cruise ship",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "tàu du lịch hạng sang",
+      "pronunciations": {
+        "default": {
+          "ipa": "/kruːz ʃɪp/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0138-ex-01",
+          "text": "The cruise ship docked at the tropical harbor."
+        },
+        {
+          "id": "vocab-travel-0138-ex-02",
+          "text": "A cruise ship features pools, theaters, and restaurants."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a large passenger ship used for vacation cruises",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0139",
+      "type": "vocabulary",
+      "term": "harbor",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "bến cảng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈhɑːrbər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0139-ex-01",
+          "text": "Fishing boats anchored safely in the harbor."
+        },
+        {
+          "id": "vocab-travel-0139-ex-02",
+          "text": "Enjoy seafood dinners overlooking the harbor."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a protected area of water where ships can shelter or dock",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0140",
+      "type": "vocabulary",
+      "term": "port",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "cảng biển",
+      "pronunciations": {
+        "default": {
+          "ipa": "/pɔːrt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0140-ex-01",
+          "text": "The ferry departed from the main sea port."
+        },
+        {
+          "id": "vocab-travel-0140-ex-02",
+          "text": "Goods arrive daily at the busy container port."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a place on a coast where ships load, unload, and receive passengers",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0141",
+      "type": "vocabulary",
+      "term": "station",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "nhà ga (tàu, xe)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈsteɪʃn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0141-ex-01",
+          "text": "Meet me outside the central train station."
+        },
+        {
+          "id": "vocab-travel-0141-ex-02",
+          "text": "The bus station is located downtown."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a place where trains, buses, or other public transport stop for passengers",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0142",
+      "type": "vocabulary",
+      "term": "platform",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "sân ga, thềm ga",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈplætfɔːrm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0142-ex-01",
+          "text": "The train to London arrives at platform four."
+        },
+        {
+          "id": "vocab-travel-0142-ex-02",
+          "text": "Wait behind the yellow line on the platform."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a raised area at a station where passengers wait for trains",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0143",
+      "type": "vocabulary",
+      "term": "stopover",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "điểm dừng chân qua đêm trên đường",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈstɑːpoʊvər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0143-ex-01",
+          "text": "We enjoyed a one-night stopover in Singapore."
+        },
+        {
+          "id": "vocab-travel-0143-ex-02",
+          "text": "A stopover allows you to explore an extra city."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a short stay in a place while traveling to another destination",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0144",
+      "type": "vocabulary",
+      "term": "commute",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "đi lại hàng ngày (đi làm/đi học)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/kəˈmjuːt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0144-ex-01",
+          "text": "He commutes to work by train every morning."
+        },
+        {
+          "id": "vocab-travel-0144-ex-02",
+          "text": "My daily commute takes forty minutes."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "to travel regularly between home and work or school",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0145",
+      "type": "vocabulary",
+      "term": "passenger seat",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "ghế hành khách (trong xe)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈpæsɪndʒər siːt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0145-ex-01",
+          "text": "She sat in the front passenger seat."
+        },
+        {
+          "id": "vocab-travel-0145-ex-02",
+          "text": "Adjust the passenger seat for comfort."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a seat in a vehicle intended for someone other than the driver",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0146",
+      "type": "vocabulary",
+      "term": "driver's license",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "bằng lái xe",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈdraɪvərz ˈlaɪsns/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0146-ex-01",
+          "text": "Carry an international driver's license to rent a car."
+        },
+        {
+          "id": "vocab-travel-0146-ex-02",
+          "text": "Show your driver's license at the rental desk."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "an official document giving a person legal permission to drive",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0147",
+      "type": "vocabulary",
+      "term": "highway",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "đường cao tốc",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈhaɪweɪ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0147-ex-01",
+          "text": "Drive carefully on the rainy highway."
+        },
+        {
+          "id": "vocab-travel-0147-ex-02",
+          "text": "The highway connects two major metropolitan cities."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a major road designed for fast travel over long distances",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0148",
+      "type": "vocabulary",
+      "term": "scenic route",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "tuyến đường có cảnh đẹp",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈsiːnɪk ruːt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0148-ex-01",
+          "text": "We took the scenic route through mountain passes."
+        },
+        {
+          "id": "vocab-travel-0148-ex-02",
+          "text": "The scenic route takes longer but offers great views."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a route chosen because it offers attractive views",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0149",
+      "type": "vocabulary",
+      "term": "road trip",
+      "cefr": "B1",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "chuyến du lịch đường bộ bằng ô tô",
+      "pronunciations": {
+        "default": {
+          "ipa": "/roʊd trɪp/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0149-ex-01",
+          "text": "We packed snacks and music for our weekend road trip."
+        },
+        {
+          "id": "vocab-travel-0149-ex-02",
+          "text": "A cross-country road trip is an unforgettable experience."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a long journey made by car, often for pleasure",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0150",
+      "type": "vocabulary",
+      "term": "hitchhike",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "đi nhờ xe",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈhɪtʃhaɪk/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0150-ex-01",
+          "text": "They managed to hitchhike across the island."
+        },
+        {
+          "id": "vocab-travel-0150-ex-02",
+          "text": "Hitchhiking requires safety precautions."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "to travel by getting free rides from passing vehicles",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0151",
+      "type": "vocabulary",
+      "term": "wander",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "đi lang thang, tản bộ",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈwɑːndər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0151-ex-01",
+          "text": "I love to wander through old European markets."
+        },
+        {
+          "id": "vocab-travel-0151-ex-02",
+          "text": "They wandered around the city streets all afternoon."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "to walk or travel without a fixed route or clear destination",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0152",
+      "type": "vocabulary",
+      "term": "roam",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "đi rong chơi, du ngoạn",
+      "pronunciations": {
+        "default": {
+          "ipa": "/roʊm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0152-ex-01",
+          "text": "Wild horses roam freely in the valley."
+        },
+        {
+          "id": "vocab-travel-0152-ex-02",
+          "text": "We spent days roaming through historic ruins."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "to move or travel around freely without a fixed route",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0153",
+      "type": "vocabulary",
+      "term": "set off",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "phrasal-verb",
+      "meaningVi": "khởi hành lên đường",
+      "pronunciations": {
+        "default": {
+          "ipa": "/set ɔːf/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0153-ex-01",
+          "text": "We set off early at dawn to avoid traffic."
+        },
+        {
+          "id": "vocab-travel-0153-ex-02",
+          "text": "They set off on a journey around the world."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "to begin a journey",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0154",
+      "type": "vocabulary",
+      "term": "check out of",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "phrasal-verb",
+      "meaningVi": "trả phòng (khách sạn)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/tʃek aʊt əv/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0154-ex-01",
+          "text": "We checked out of the hotel at 10 a.m."
+        },
+        {
+          "id": "vocab-travel-0154-ex-02",
+          "text": "Remember to check out of your room before noon."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "to formally leave a hotel after a stay",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0155",
+      "type": "vocabulary",
+      "term": "getaway",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "kỳ nghỉ ngắn, chuyến trốn khỏi công việc",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈɡetəweɪ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0155-ex-01",
+          "text": "A beach resort is perfect for a weekend getaway."
+        },
+        {
+          "id": "vocab-travel-0155-ex-02",
+          "text": "They planned a quick mountain getaway."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a short vacation or trip taken to relax or escape routine",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0156",
+      "type": "vocabulary",
+      "term": "staycation",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "kỳ nghỉ tại chỗ (nghỉ tại nhà/thành phố mình)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/steɪˈkeɪʃn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0156-ex-01",
+          "text": "We enjoyed a relaxing staycation at a local hotel."
+        },
+        {
+          "id": "vocab-travel-0156-ex-02",
+          "text": "A staycation saves travel time and flight expenses."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a vacation spent at home or near home rather than traveling far",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-travel-0157",
+      "type": "vocabulary",
+      "term": "safe travels",
+      "cefr": "B2",
+      "topicIds": [
+        "travel"
+      ],
+      "partOfSpeech": "phrase",
+      "meaningVi": "chúc chuyến đi an toàn",
+      "pronunciations": {
+        "default": {
+          "ipa": "/seɪf ˈtrævlz/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-travel-0157-ex-01",
+          "text": "Safe travels on your flight to London!"
+        },
+        {
+          "id": "vocab-travel-0157-ex-02",
+          "text": "We wished them safe travels before they left."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/travel.json"
+      },
+      "definitionEn": "a friendly expression used to wish someone a safe journey",
+      "alternativeForms": []
+    }
+  ]
+}

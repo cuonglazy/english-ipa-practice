@@ -1,0 +1,734 @@
+{
+  "schemaVersion": 1,
+  "contentType": "sentence-curation",
+  "topicId": "daily",
+  "source": "data/v2/sentences/daily.json",
+  "count": 25,
+  "items": [
+    {
+      "id": "sentence-daily-0001",
+      "currentText": "Good morning, how are you doing today?",
+      "currentMeaningVi": "Chào buổi sáng, hôm nay bạn thế nào?",
+      "currentIpa": "/ɡʊd ˈmɔːnɪŋ, haʊ ɑːr juː ˈduːɪŋ təˈdeɪ/",
+      "currentStructure": "Greeting + question",
+      "currentExamples": [
+        "Good morning, I am doing well, thank you.",
+        "Good morning, how was your weekend?"
+      ],
+      "review": {
+        "text": "Good morning, how are you doing today?",
+        "meaningVi": "Chào buổi sáng, hôm nay bạn thế nào?",
+        "ipa": "/ɡʊd ˈmɔːnɪŋ, haʊ ɑːr juː ˈduːɪŋ təˈdeɪ/",
+        "structure": "Greeting + question",
+        "examples": [
+          "Good morning, I am doing well, thank you.",
+          "Good morning, how was your weekend?"
+        ],
+        "cefr": "A1",
+        "tags": [
+          "daily-life",
+          "greetings",
+          "small-talk"
+        ],
+        "approved": true,
+        "notes": "Natural everyday greeting; kept as-is."
+      }
+    },
+    {
+      "id": "sentence-daily-0002",
+      "currentText": "Nice to meet you for the first time.",
+      "currentMeaningVi": "Rất vui được gặp bạn lần đầu tiên.",
+      "currentIpa": "/naɪs tuː miːt juː fɔːr ðə fɜːst taɪm/",
+      "currentStructure": "Adjective + to-infinitive + prepositional phrase",
+      "currentExamples": [
+        "It is very nice to meet you too.",
+        "Nice to meet you, hope to see you again soon."
+      ],
+      "review": {
+        "text": "Nice to meet you.",
+        "meaningVi": "Rất vui được gặp bạn.",
+        "ipa": "/naɪs tuː miːt juː/",
+        "structure": "Greeting phrase",
+        "examples": [
+          "It is very nice to meet you too.",
+          "Nice to meet you. I hope to see you again soon."
+        ],
+        "cefr": "A1",
+        "tags": [
+          "daily-life",
+          "greetings",
+          "introductions"
+        ],
+        "approved": true,
+        "notes": "Removed the redundant phrase 'for the first time' for a more natural greeting."
+      }
+    },
+    {
+      "id": "sentence-daily-0003",
+      "currentText": "How is your family doing these days?",
+      "currentMeaningVi": "Dạo này gia đình bạn thế nào rồi?",
+      "currentIpa": "/haʊ ɪz jɔːr ˈfæməli ˈduːɪŋ ðiːz deɪz/",
+      "currentStructure": "How + be + possessive noun + verb-ing + time expression",
+      "currentExamples": [
+        "My family is doing great, thanks for asking.",
+        "How are your parents doing these days?"
+      ],
+      "review": {
+        "text": "How is your family doing these days?",
+        "meaningVi": "Dạo này gia đình bạn thế nào rồi?",
+        "ipa": "/haʊ ɪz jɔːr ˈfæməli ˈduːɪŋ ðiːz deɪz/",
+        "structure": "How + be + possessive noun + verb-ing + time expression",
+        "examples": [
+          "My family is doing great, thanks for asking.",
+          "How are your parents doing these days?"
+        ],
+        "cefr": "A2",
+        "tags": [
+          "daily-life",
+          "family",
+          "small-talk"
+        ],
+        "approved": true,
+        "notes": "Kept as-is; useful small-talk pattern."
+      }
+    },
+    {
+      "id": "sentence-daily-0004",
+      "currentText": "I live with my parents and two younger brothers.",
+      "currentMeaningVi": "Tôi sống cùng bố mẹ và hai em trai.",
+      "currentIpa": "/aɪ lɪv wɪð maɪ ˈpeərənts ænd tuː ˈjʌŋɡər ˈbrʌðəz/",
+      "currentStructure": "Subject + verb + prepositional phrase",
+      "currentExamples": [
+        "She lives with her grandmother in the city.",
+        "They live with their children in a small house."
+      ],
+      "review": {
+        "text": "I live with my parents and two younger brothers.",
+        "meaningVi": "Tôi sống cùng bố mẹ và hai em trai.",
+        "ipa": "/aɪ lɪv wɪð maɪ ˈpeərənts ænd tuː ˈjʌŋɡər ˈbrʌðəz/",
+        "structure": "Subject + verb + prepositional phrase",
+        "examples": [
+          "She lives with her grandmother in the city.",
+          "They live with their children in a small house."
+        ],
+        "cefr": "A1",
+        "tags": [
+          "daily-life",
+          "family",
+          "home"
+        ],
+        "approved": true,
+        "notes": "Kept as-is."
+      }
+    },
+    {
+      "id": "sentence-daily-0005",
+      "currentText": "Where do you work at the moment?",
+      "currentMeaningVi": "Hiện tại bạn đang làm việc ở đâu?",
+      "currentIpa": "/wer duː juː wɜːk æt ðə ˈməʊmənt/",
+      "currentStructure": "Where + do + subject + verb + prepositional phrase",
+      "currentExamples": [
+        "I work at an IT company in town.",
+        "Where does she work at the moment?"
+      ],
+      "review": {
+        "text": "Where do you work at the moment?",
+        "meaningVi": "Hiện tại bạn đang làm việc ở đâu?",
+        "ipa": "/wer duː juː wɜːk æt ðə ˈməʊmənt/",
+        "structure": "Where + do + subject + verb + prepositional phrase",
+        "examples": [
+          "I work at an IT company in town.",
+          "Where does she work at the moment?"
+        ],
+        "cefr": "A2",
+        "tags": [
+          "daily-life",
+          "jobs",
+          "wh-question"
+        ],
+        "approved": true,
+        "notes": "Kept as-is."
+      }
+    },
+    {
+      "id": "sentence-daily-0006",
+      "currentText": "What is your main job responsibility?",
+      "currentMeaningVi": "Trách nhiệm công việc chính của bạn là gì?",
+      "currentIpa": "/wɒt ɪz jɔːr meɪn dʒɒb rɪˌspɒnsəˈbɪləti/",
+      "currentStructure": "What + be + possessive noun phrase",
+      "currentExamples": [
+        "My main responsibility is managing the design team.",
+        "What is his daily role in the office?"
+      ],
+      "review": {
+        "text": "What is your main job responsibility?",
+        "meaningVi": "Trách nhiệm công việc chính của bạn là gì?",
+        "ipa": "/wɒt ɪz jɔːr meɪn dʒɒb rɪˌspɒnsəˈbɪləti/",
+        "structure": "What + be + possessive noun phrase",
+        "examples": [
+          "My main responsibility is managing the design team.",
+          "What is his daily role in the office?"
+        ],
+        "cefr": "B1",
+        "tags": [
+          "daily-life",
+          "jobs",
+          "workplace"
+        ],
+        "approved": true,
+        "notes": "Kept as-is; workplace vocabulary raises the level."
+      }
+    },
+    {
+      "id": "sentence-daily-0007",
+      "currentText": "I am studying computer science at university.",
+      "currentMeaningVi": "Tôi đang học ngành khoa học máy tính tại trường đại học.",
+      "currentIpa": "/aɪ æm ˈstʌdɪɪŋ kəmˈpjuːtər ˈsaɪəns æt ˌjuːnɪˈvɜːsəti/",
+      "currentStructure": "Subject + be + verb-ing + object + prepositional phrase",
+      "currentExamples": [
+        "She is studying business management this semester.",
+        "They are studying English literature together."
+      ],
+      "review": {
+        "text": "I am studying computer science at university.",
+        "meaningVi": "Tôi đang học ngành khoa học máy tính tại trường đại học.",
+        "ipa": "/aɪ æm ˈstʌdɪɪŋ kəmˈpjuːtər ˈsaɪəns æt ˌjuːnɪˈvɜːsəti/",
+        "structure": "Subject + be + verb-ing + object + prepositional phrase",
+        "examples": [
+          "She is studying business management this semester.",
+          "They are studying English literature together."
+        ],
+        "cefr": "A2",
+        "tags": [
+          "daily-life",
+          "education",
+          "present-continuous"
+        ],
+        "approved": true,
+        "notes": "Kept as-is."
+      }
+    },
+    {
+      "id": "sentence-daily-0008",
+      "currentText": "How much does this pair of shoes cost?",
+      "currentMeaningVi": "Đôi giày này giá bao nhiêu?",
+      "currentIpa": "/haʊ mʌtʃ dʌz ðɪs peər əv ʃuːz kɒst/",
+      "currentStructure": "How much + does + noun phrase + verb",
+      "currentExamples": [
+        "How much does this winter coat cost?",
+        "How much do these trousers cost?"
+      ],
+      "review": {
+        "text": "How much does this pair of shoes cost?",
+        "meaningVi": "Đôi giày này giá bao nhiêu?",
+        "ipa": "/haʊ mʌtʃ dʌz ðɪs peər əv ʃuːz kɒst/",
+        "structure": "How much + does + noun phrase + verb",
+        "examples": [
+          "How much does this winter coat cost?",
+          "How much do these trousers cost?"
+        ],
+        "cefr": "A2",
+        "tags": [
+          "daily-life",
+          "shopping",
+          "prices"
+        ],
+        "approved": true,
+        "notes": "Kept as-is."
+      }
+    },
+    {
+      "id": "sentence-daily-0009",
+      "currentText": "Can I have the menu, please?",
+      "currentMeaningVi": "Cho tôi xem thực đơn được không?",
+      "currentIpa": "/kæn aɪ hæv ðə ˈmenjuː, pliːz/",
+      "currentStructure": "Modal + subject + verb + object",
+      "currentExamples": [
+        "Can I have a cup of coffee, please?",
+        "Can we have the bill, please?"
+      ],
+      "review": {
+        "text": "Can I have the menu, please?",
+        "meaningVi": "Cho tôi xem thực đơn được không?",
+        "ipa": "/kæn aɪ hæv ðə ˈmenjuː, pliːz/",
+        "structure": "Modal + subject + verb + object",
+        "examples": [
+          "Can I have a cup of coffee, please?",
+          "Can we have the bill, please?"
+        ],
+        "cefr": "A1",
+        "tags": [
+          "daily-life",
+          "food",
+          "restaurant"
+        ],
+        "approved": true,
+        "notes": "Kept as-is."
+      }
+    },
+    {
+      "id": "sentence-daily-0010",
+      "currentText": "I usually drink green tea after lunch.",
+      "currentMeaningVi": "Tôi thường uống trà xanh sau bữa trưa.",
+      "currentIpa": "/aɪ ˈjuːʒuəli drɪŋk ɡriːn tiː ˈɑːftər lʌntʃ/",
+      "currentStructure": "Subject + adverb + verb + object + prepositional phrase",
+      "currentExamples": [
+        "She usually drinks warm water in the morning.",
+        "They usually drink coffee before work."
+      ],
+      "review": {
+        "text": "I usually drink green tea after lunch.",
+        "meaningVi": "Tôi thường uống trà xanh sau bữa trưa.",
+        "ipa": "/aɪ ˈjuːʒuəli drɪŋk ɡriːn tiː ˈɑːftər lʌntʃ/",
+        "structure": "Subject + adverb + verb + object + prepositional phrase",
+        "examples": [
+          "She usually drinks warm water in the morning.",
+          "They usually drink coffee before work."
+        ],
+        "cefr": "A1",
+        "tags": [
+          "daily-life",
+          "food",
+          "routines"
+        ],
+        "approved": true,
+        "notes": "Kept as-is."
+      }
+    },
+    {
+      "id": "sentence-daily-0011",
+      "currentText": "Have a great day ahead!",
+      "currentMeaningVi": "Chúc bạn một ngày tuyệt vời nhé!",
+      "currentIpa": "/hæv ə ɡreɪt deɪ əˈhed/",
+      "currentStructure": "Imperative sentence",
+      "currentExamples": [
+        "Have a wonderful weekend ahead!",
+        "Thank you, have a nice day too!"
+      ],
+      "review": {
+        "text": "Have a great day ahead!",
+        "meaningVi": "Chúc bạn một ngày tuyệt vời nhé!",
+        "ipa": "/hæv ə ɡreɪt deɪ əˈhed/",
+        "structure": "Imperative sentence",
+        "examples": [
+          "Have a wonderful weekend ahead!",
+          "Thank you, have a nice day too!"
+        ],
+        "cefr": "A1",
+        "tags": [
+          "daily-life",
+          "farewells",
+          "wishes"
+        ],
+        "approved": true,
+        "notes": "Kept as-is."
+      }
+    },
+    {
+      "id": "sentence-daily-0012",
+      "currentText": "My elder sister got married last month.",
+      "currentMeaningVi": "Chị gái tôi đã kết hôn vào tháng trước.",
+      "currentIpa": "/maɪ ˈeldər ˈsɪstər ɡɒt ˈmærɪd lɑːst mʌnθ/",
+      "currentStructure": "Subject + verb-past + time expression",
+      "currentExamples": [
+        "His cousin got married last weekend.",
+        "They got married two years ago."
+      ],
+      "review": {
+        "text": "My older sister got married last month.",
+        "meaningVi": "Chị gái tôi đã kết hôn vào tháng trước.",
+        "ipa": "/maɪ ˈəʊldə ˈsɪstə ɡɒt ˈmærɪd lɑːst mʌnθ/",
+        "structure": "Subject + past simple + time expression",
+        "examples": [
+          "His cousin got married last weekend.",
+          "They got married two years ago."
+        ],
+        "cefr": "A2",
+        "tags": [
+          "daily-life",
+          "family",
+          "past-simple"
+        ],
+        "approved": true,
+        "notes": "Changed 'elder sister' to the more common everyday phrase 'older sister'."
+      }
+    },
+    {
+      "id": "sentence-daily-0013",
+      "currentText": "I have a meeting with my manager at 2 p.m.",
+      "currentMeaningVi": "Tôi có cuộc họp với sếp vào lúc 2 giờ chiều.",
+      "currentIpa": "/aɪ hæv ə ˈmiːtɪŋ wɪð maɪ ˈmænɪdʒər æt tuː piː em/",
+      "currentStructure": "Subject + verb + object + prepositional phrase",
+      "currentExamples": [
+        "She has a meeting with the clients tomorrow.",
+        "We have a team meeting every Monday morning."
+      ],
+      "review": {
+        "text": "I have a meeting with my manager at 2 p.m.",
+        "meaningVi": "Tôi có cuộc họp với sếp vào lúc 2 giờ chiều.",
+        "ipa": "/aɪ hæv ə ˈmiːtɪŋ wɪð maɪ ˈmænɪdʒər æt tuː piː em/",
+        "structure": "Subject + verb + object + prepositional phrase",
+        "examples": [
+          "She has a meeting with the clients tomorrow.",
+          "We have a team meeting every Monday morning."
+        ],
+        "cefr": "A2",
+        "tags": [
+          "daily-life",
+          "jobs",
+          "meetings"
+        ],
+        "approved": true,
+        "notes": "Kept as-is."
+      }
+    },
+    {
+      "id": "sentence-daily-0014",
+      "currentText": "What grade are you in this school year?",
+      "currentMeaningVi": "Năm học này bạn đang học lớp mấy?",
+      "currentIpa": "/wɒt ɡreɪd ɑːr juː ɪn ðɪs skuːl jɪər/",
+      "currentStructure": "What + noun + be + subject + preposition + noun phrase",
+      "currentExamples": [
+        "My daughter is in grade 5 this year.",
+        "What class are you taking this semester?"
+      ],
+      "review": {
+        "text": "What grade are you in this school year?",
+        "meaningVi": "Năm học này bạn đang học lớp mấy?",
+        "ipa": "/wɒt ɡreɪd ɑːr juː ɪn ðɪs skuːl jɪər/",
+        "structure": "What + noun + be + subject + preposition + noun phrase",
+        "examples": [
+          "My daughter is in grade 5 this year.",
+          "What class are you taking this semester?"
+        ],
+        "cefr": "A2",
+        "tags": [
+          "daily-life",
+          "education",
+          "school"
+        ],
+        "approved": true,
+        "notes": "Kept as-is."
+      }
+    },
+    {
+      "id": "sentence-daily-0015",
+      "currentText": "Excuse me, where can I pay for these items?",
+      "currentMeaningVi": "Xin lỗi, tôi có thể thanh toán những món đồ này ở đâu?",
+      "currentIpa": "/ɪkˈskjuːz miː, wer kæn aɪ peɪ fɔːr ðiːz ˈaɪtəmz/",
+      "currentStructure": "Exclamation + WH-question",
+      "currentExamples": [
+        "Excuse me, where is the cashier counter?",
+        "You can pay for your items at checkout number 3."
+      ],
+      "review": {
+        "text": "Excuse me, where can I pay for these items?",
+        "meaningVi": "Xin lỗi, tôi có thể thanh toán những món đồ này ở đâu?",
+        "ipa": "/ɪkˈskjuːz miː, wer kæn aɪ peɪ fɔːr ðiːz ˈaɪtəmz/",
+        "structure": "Exclamation + WH-question",
+        "examples": [
+          "Excuse me, where is the cashier counter?",
+          "You can pay for your items at checkout number 3."
+        ],
+        "cefr": "A2",
+        "tags": [
+          "daily-life",
+          "shopping",
+          "asking-for-help"
+        ],
+        "approved": true,
+        "notes": "Kept as-is."
+      }
+    },
+    {
+      "id": "sentence-daily-0016",
+      "currentText": "Would you like to order food now?",
+      "currentMeaningVi": "Bạn có muốn gọi đồ ăn ngay bây giờ không?",
+      "currentIpa": "/wʊd juː laɪk tuː ˈɔːdər fuːd naʊ/",
+      "currentStructure": "Would + subject + like + to-infinitive + object",
+      "currentExamples": [
+        "Would you like to order dessert first?",
+        "Yes, we are ready to order now."
+      ],
+      "review": {
+        "text": "Would you like to order food now?",
+        "meaningVi": "Bạn có muốn gọi đồ ăn ngay bây giờ không?",
+        "ipa": "/wʊd juː laɪk tuː ˈɔːdər fuːd naʊ/",
+        "structure": "Would + subject + like + to-infinitive + object",
+        "examples": [
+          "Would you like to order dessert first?",
+          "Yes, we are ready to order now."
+        ],
+        "cefr": "A2",
+        "tags": [
+          "daily-life",
+          "food",
+          "restaurant"
+        ],
+        "approved": true,
+        "notes": "Kept as-is."
+      }
+    },
+    {
+      "id": "sentence-daily-0017",
+      "currentText": "I take a shower every evening before bed.",
+      "currentMeaningVi": "Tôi tắm mỗi buổi tối trước khi đi ngủ.",
+      "currentIpa": "/aɪ teɪk ə ˈʃaʊər ˈevri ˈiːvnɪŋ bɪˈfɔːr bed/",
+      "currentStructure": "Subject + verb + object + time expression",
+      "currentExamples": [
+        "He takes a cold shower every morning.",
+        "She takes a warm bath after work."
+      ],
+      "review": {
+        "text": "I take a shower every evening before bed.",
+        "meaningVi": "Tôi tắm mỗi buổi tối trước khi đi ngủ.",
+        "ipa": "/aɪ teɪk ə ˈʃaʊər ˈevri ˈiːvnɪŋ bɪˈfɔːr bed/",
+        "structure": "Subject + verb + object + time expression",
+        "examples": [
+          "He takes a cold shower every morning.",
+          "She takes a warm bath after work."
+        ],
+        "cefr": "A1",
+        "tags": [
+          "daily-life",
+          "routines",
+          "personal-care"
+        ],
+        "approved": true,
+        "notes": "Kept as-is."
+      }
+    },
+    {
+      "id": "sentence-daily-0018",
+      "currentText": "Long time no see! How have you been?",
+      "currentMeaningVi": "Lâu rồi không gặp! Dạo này bạn thế nào?",
+      "currentIpa": "/lɒŋ taɪm nəʊ siː, haʊ hæv juː biːn/",
+      "currentStructure": "Greeting phrase + Question in present perfect",
+      "currentExamples": [
+        "Long time no see! I have been very busy.",
+        "Long time no see! You look so great!"
+      ],
+      "review": {
+        "text": "Long time no see! How have you been?",
+        "meaningVi": "Lâu rồi không gặp! Dạo này bạn thế nào?",
+        "ipa": "/lɒŋ taɪm nəʊ siː, haʊ hæv juː biːn/",
+        "structure": "Greeting phrase + Question in present perfect",
+        "examples": [
+          "Long time no see! I have been very busy.",
+          "Long time no see! You look so great!"
+        ],
+        "cefr": "B1",
+        "tags": [
+          "daily-life",
+          "greetings",
+          "present-perfect"
+        ],
+        "approved": true,
+        "notes": "Kept as-is; present perfect and idiomatic greeting make it B1."
+      }
+    },
+    {
+      "id": "sentence-daily-0019",
+      "currentText": "My uncle works as an engineer in London.",
+      "currentMeaningVi": "Chú của tôi làm kỹ sư ở Luân Đôn.",
+      "currentIpa": "/maɪ ˈʌŋkl wɜːks æz æn ˌendʒɪˈnɪər ɪn ˈlʌndən/",
+      "currentStructure": "Subject + verb + as + job + prepositional phrase",
+      "currentExamples": [
+        "Her aunt works as a nurse in a city hospital.",
+        "My brother works as an accountant."
+      ],
+      "review": {
+        "text": "My uncle works as an engineer in London.",
+        "meaningVi": "Chú của tôi làm kỹ sư ở Luân Đôn.",
+        "ipa": "/maɪ ˈʌŋkl wɜːks æz æn ˌendʒɪˈnɪər ɪn ˈlʌndən/",
+        "structure": "Subject + verb + as + job + prepositional phrase",
+        "examples": [
+          "Her aunt works as a nurse in a city hospital.",
+          "My brother works as an accountant."
+        ],
+        "cefr": "A2",
+        "tags": [
+          "daily-life",
+          "family",
+          "jobs"
+        ],
+        "approved": true,
+        "notes": "Kept as-is."
+      }
+    },
+    {
+      "id": "sentence-daily-0020",
+      "currentText": "Could you please send me the daily report?",
+      "currentMeaningVi": "Bạn có thể gửi cho tôi báo cáo hàng ngày được không?",
+      "currentIpa": "/kʊd juː pliːz send miː ðə ˈdeɪli rɪˈpɔːt/",
+      "currentStructure": "Modal + subject + adverb + verb + indirect object + direct object",
+      "currentExamples": [
+        "Could you please send me the meeting notes?",
+        "I will send you the report shortly."
+      ],
+      "review": {
+        "text": "Could you please send me the daily report?",
+        "meaningVi": "Bạn có thể gửi cho tôi báo cáo hàng ngày được không?",
+        "ipa": "/kʊd juː pliːz send miː ðə ˈdeɪli rɪˈpɔːt/",
+        "structure": "Modal + subject + adverb + verb + indirect object + direct object",
+        "examples": [
+          "Could you please send me the meeting notes?",
+          "I will send you the report shortly."
+        ],
+        "cefr": "A2",
+        "tags": [
+          "daily-life",
+          "jobs",
+          "requests"
+        ],
+        "approved": true,
+        "notes": "Kept as-is."
+      }
+    },
+    {
+      "id": "sentence-daily-0021",
+      "currentText": "I need to turn in my assignment by Friday.",
+      "currentMeaningVi": "Tôi cần phải nộp bài tập trước thứ Sáu.",
+      "currentIpa": "/aɪ niːd tuː tɜːn ɪn maɪ əˈsaɪnmənt baɪ ˈfraɪdeɪ/",
+      "currentStructure": "Subject + verb + to-infinitive + object + prepositional phrase",
+      "currentExamples": [
+        "She needs to turn in her essay today.",
+        "They turned in their projects on time."
+      ],
+      "review": {
+        "text": "I need to turn in my assignment by Friday.",
+        "meaningVi": "Tôi cần phải nộp bài tập trước thứ Sáu.",
+        "ipa": "/aɪ niːd tuː tɜːn ɪn maɪ əˈsaɪnmənt baɪ ˈfraɪdeɪ/",
+        "structure": "Subject + verb + to-infinitive + object + prepositional phrase",
+        "examples": [
+          "She needs to turn in her essay today.",
+          "They turned in their projects on time."
+        ],
+        "cefr": "B1",
+        "tags": [
+          "daily-life",
+          "education",
+          "phrasal-verbs"
+        ],
+        "approved": true,
+        "notes": "Kept as-is; 'turn in' is a useful B1 phrasal verb."
+      }
+    },
+    {
+      "id": "sentence-daily-0022",
+      "currentText": "Do you accept credit card payments here?",
+      "currentMeaningVi": "Ở đây có nhận thanh toán bằng thẻ tín dụng không?",
+      "currentIpa": "/duː juː əkˈsept ˈkredɪt kɑːd ˈpeɪmənts hɪər/",
+      "currentStructure": "Auxiliary + subject + verb + object + adverb",
+      "currentExamples": [
+        "Do you accept cash payments?",
+        "We accept all major credit cards."
+      ],
+      "review": {
+        "text": "Do you accept credit card payments here?",
+        "meaningVi": "Ở đây có nhận thanh toán bằng thẻ tín dụng không?",
+        "ipa": "/duː juː əkˈsept ˈkredɪt kɑːd ˈpeɪmənts hɪər/",
+        "structure": "Auxiliary + subject + verb + object + adverb",
+        "examples": [
+          "Do you accept cash payments?",
+          "We accept all major credit cards."
+        ],
+        "cefr": "A2",
+        "tags": [
+          "daily-life",
+          "shopping",
+          "payments"
+        ],
+        "approved": true,
+        "notes": "Kept as-is."
+      }
+    },
+    {
+      "id": "sentence-daily-0023",
+      "currentText": "I would like a table for two, please.",
+      "currentMeaningVi": "Cho tôi đặt một bàn hai người nhé.",
+      "currentIpa": "/aɪ wʊd laɪk ə ˈteɪbl fɔːr tuː, pliːz/",
+      "currentStructure": "Subject + would like + noun phrase",
+      "currentExamples": [
+        "We would like a table near the window.",
+        "I would like a table for four at 7 p.m."
+      ],
+      "review": {
+        "text": "I would like a table for two, please.",
+        "meaningVi": "Cho tôi đặt một bàn hai người nhé.",
+        "ipa": "/aɪ wʊd laɪk ə ˈteɪbl fɔːr tuː, pliːz/",
+        "structure": "Subject + would like + noun phrase",
+        "examples": [
+          "We would like a table near the window.",
+          "I would like a table for four at 7 p.m."
+        ],
+        "cefr": "A1",
+        "tags": [
+          "daily-life",
+          "food",
+          "restaurant"
+        ],
+        "approved": true,
+        "notes": "Kept as-is."
+      }
+    },
+    {
+      "id": "sentence-daily-0024",
+      "currentText": "I go for a short walk after dinner.",
+      "currentMeaningVi": "Tôi đi dạo một đoạn ngắn sau bữa tối.",
+      "currentIpa": "/aɪ ɡəʊ fɔːr ə ʃɔːt wɔːk ˈɑːftər ˈdɪnər/",
+      "currentStructure": "Subject + verb + prepositional phrase",
+      "currentExamples": [
+        "He goes for a run in the morning.",
+        "She goes for a walk in the park."
+      ],
+      "review": {
+        "text": "I go for a short walk after dinner.",
+        "meaningVi": "Tôi đi dạo một đoạn ngắn sau bữa tối.",
+        "ipa": "/aɪ ɡəʊ fɔːr ə ʃɔːt wɔːk ˈɑːftər ˈdɪnər/",
+        "structure": "Subject + verb + prepositional phrase",
+        "examples": [
+          "He goes for a run in the morning.",
+          "She goes for a walk in the park."
+        ],
+        "cefr": "A1",
+        "tags": [
+          "daily-life",
+          "routines",
+          "exercise"
+        ],
+        "approved": true,
+        "notes": "Kept as-is."
+      }
+    },
+    {
+      "id": "sentence-daily-0025",
+      "currentText": "See you tomorrow at the office!",
+      "currentMeaningVi": "Hẹn gặp lại bạn vào ngày mai ở văn phòng nhé!",
+      "currentIpa": "/siː juː təˈmɒrəʊ æt ði ˈɒfɪs/",
+      "currentStructure": "Phrase for farewell",
+      "currentExamples": [
+        "See you tomorrow morning!",
+        "See you later at the cafe!"
+      ],
+      "review": {
+        "text": "See you tomorrow at the office!",
+        "meaningVi": "Hẹn gặp lại bạn vào ngày mai ở văn phòng nhé!",
+        "ipa": "/siː juː təˈmɒrəʊ æt ði ˈɒfɪs/",
+        "structure": "Phrase for farewell",
+        "examples": [
+          "See you tomorrow morning!",
+          "See you later at the cafe!"
+        ],
+        "cefr": "A1",
+        "tags": [
+          "daily-life",
+          "farewells",
+          "workplace"
+        ],
+        "approved": true,
+        "notes": "Kept as-is."
+      }
+    }
+  ]
+}

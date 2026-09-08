@@ -1,0 +1,2108 @@
+{
+    "schemaVersion": 1,
+    "topicId": "jobs",
+    "source": "data/v2/vocabulary/jobs.json",
+    "count": 100,
+    "items": [
+        {
+            "id": "vocab-jobs-0001",
+            "term": "job",
+            "currentMeaningVi": "công việc, nghề nghiệp",
+            "currentIpa": "/dʒɑːb/",
+            "currentExamples": [
+                "He is looking for a new job in the city.",
+                "She loves her job as a graphic designer."
+            ],
+            "review": {
+                "canonicalTerm": "job",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "regular paid work that a person does",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0002",
+            "term": "career",
+            "currentMeaningVi": "sự nghiệp",
+            "currentIpa": "/kəˈrɪr/",
+            "currentExamples": [
+                "He wants to build a successful career in finance.",
+                "She made a major career change at thirty."
+            ],
+            "review": {
+                "canonicalTerm": "career",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the series of jobs and professional experiences a person has over time",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0003",
+            "term": "occupation",
+            "currentMeaningVi": "nghề nghiệp (dùng trong hồ sơ)",
+            "currentIpa": "/ˌɑːkjuˈpeɪʃn/",
+            "currentExamples": [
+                "Please state your occupation on the form.",
+                "Teaching is a rewarding occupation."
+            ],
+            "review": {
+                "canonicalTerm": "occupation",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a person's job or type of work",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0004",
+            "term": "profession",
+            "currentMeaningVi": "nghề chuyên môn",
+            "currentIpa": "/prəˈfeʃn/",
+            "currentExamples": [
+                "Law and medicine are respected professions.",
+                "He is an accountant by profession."
+            ],
+            "review": {
+                "canonicalTerm": "profession",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a type of work requiring specialized education, training, or skill",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0005",
+            "term": "employment",
+            "currentMeaningVi": "việc làm, sự thuê lao động",
+            "currentIpa": "/ɪmˈplɔɪmənt/",
+            "currentExamples": [
+                "Finding full-time employment can be difficult.",
+                "The contract offers steady employment."
+            ],
+            "review": {
+                "canonicalTerm": "employment",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "paid work or the state of having a job",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0006",
+            "term": "unemployed",
+            "currentMeaningVi": "thất nghiệp",
+            "currentIpa": "/ˌʌnɪmˈplɔɪd/",
+            "currentExamples": [
+                "He has been unemployed for three months.",
+                "The government provides benefits for the unemployed."
+            ],
+            "review": {
+                "canonicalTerm": "unemployed",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "not currently having a paid job",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0007",
+            "term": "employer",
+            "currentMeaningVi": "người sử dụng lao động, chủ",
+            "currentIpa": "/ɪmˈplɔɪər/",
+            "currentExamples": [
+                "Her employer offers flexible working hours.",
+                "Good employers value their staff."
+            ],
+            "review": {
+                "canonicalTerm": "employer",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a person or organization that hires and pays workers",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0008",
+            "term": "employee",
+            "currentMeaningVi": "nhân viên, người làm thuê",
+            "currentIpa": "/ɪmˈplɔɪiː/",
+            "currentExamples": [
+                "The company has over five hundred employees.",
+                "Every employee receives health insurance."
+            ],
+            "review": {
+                "canonicalTerm": "employee",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a person who works for an employer in return for pay",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0009",
+            "term": "colleague",
+            "currentMeaningVi": "đồng nghiệp",
+            "currentIpa": "/ˈkɑːliːɡ/",
+            "currentExamples": [
+                "I went to lunch with my colleagues.",
+                "She gets along well with her office colleagues."
+            ],
+            "review": {
+                "canonicalTerm": "colleague",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a person you work with, especially in the same organization or profession",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0010",
+            "term": "coworker",
+            "currentMeaningVi": "đồng nghiệp",
+            "currentIpa": "/ˈkoʊwɜːrkər/",
+            "currentExamples": [
+                "My coworker helped me finish the project.",
+                "We hosted a party for our retiring coworker."
+            ],
+            "review": {
+                "canonicalTerm": "coworker",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a person who works with you",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0011",
+            "term": "boss",
+            "currentMeaningVi": "sếp, cấp trên",
+            "currentIpa": "/bɑːs/",
+            "currentExamples": [
+                "My boss approved my leave request.",
+                "She discussed the new policy with her boss."
+            ],
+            "review": {
+                "canonicalTerm": "boss",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the person in charge of you at work",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0012",
+            "term": "manager",
+            "currentMeaningVi": "quản lý",
+            "currentIpa": "/ˈmænɪdʒər/",
+            "currentExamples": [
+                "The store manager handled the customer complaint.",
+                "He was promoted to sales manager."
+            ],
+            "review": {
+                "canonicalTerm": "manager",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a person responsible for controlling a team, department, or organization",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0013",
+            "term": "supervisor",
+            "currentMeaningVi": "người giám sát",
+            "currentIpa": "/ˈsuːpərvaɪzər/",
+            "currentExamples": [
+                "Report any equipment issues to your supervisor.",
+                "The supervisor assigned tasks to the team."
+            ],
+            "review": {
+                "canonicalTerm": "supervisor",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a person who oversees the work of other employees",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0014",
+            "term": "executive",
+            "currentMeaningVi": "chuyên viên cao cấp, người điều hành",
+            "currentIpa": "/ɪɡˈzekjətɪv/",
+            "currentExamples": [
+                "She is a senior marketing executive.",
+                "Executives met to discuss company strategy."
+            ],
+            "review": {
+                "canonicalTerm": "executive",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a senior manager with important decision-making responsibilities",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0015",
+            "term": "director",
+            "currentMeaningVi": "giám đốc",
+            "currentIpa": "/dəˈrektər/",
+            "currentExamples": [
+                "The managing director made the final decision.",
+                "She was appointed director of human resources."
+            ],
+            "review": {
+                "canonicalTerm": "director",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a senior person responsible for managing an organization or major department",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0016",
+            "term": "staff",
+            "currentMeaningVi": "đội ngũ nhân viên",
+            "currentIpa": "/stæf/",
+            "currentExamples": [
+                "The hotel staff were friendly and helpful.",
+                "We need to hire additional kitchen staff."
+            ],
+            "review": {
+                "canonicalTerm": "staff",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the group of people who work for an organization",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0017",
+            "term": "team",
+            "currentMeaningVi": "đội, nhóm làm việc",
+            "currentIpa": "/tiːm/",
+            "currentExamples": [
+                "Our team completed the design ahead of time.",
+                "Effective communication builds a strong team."
+            ],
+            "review": {
+                "canonicalTerm": "team",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a group of people who work together toward a shared goal",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0018",
+            "term": "client",
+            "currentMeaningVi": "khách hàng (của dịch vụ)",
+            "currentIpa": "/ˈklaɪənt/",
+            "currentExamples": [
+                "We have a meeting with an important client tomorrow.",
+                "She prepared a presentation for the client."
+            ],
+            "review": {
+                "canonicalTerm": "client",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a person or organization receiving professional services",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0019",
+            "term": "customer",
+            "currentMeaningVi": "khách hàng (mua sắm)",
+            "currentIpa": "/ˈkʌstəmər/",
+            "currentExamples": [
+                "The cashier greeted every customer with a smile.",
+                "Customer satisfaction is our top priority."
+            ],
+            "review": {
+                "canonicalTerm": "customer",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a person or organization that buys goods or services",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0020",
+            "term": "interview",
+            "currentMeaningVi": "buổi phỏng vấn",
+            "currentIpa": "/ˈɪntərvjuː/",
+            "currentExamples": [
+                "He has a job interview on Tuesday morning.",
+                "Wear formal clothes for your interview."
+            ],
+            "review": {
+                "canonicalTerm": "interview",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a formal meeting in which an employer asks a job applicant questions",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0021",
+            "term": "interviewer",
+            "currentMeaningVi": "người phỏng vấn",
+            "currentIpa": "/ˈɪntərvjuːər/",
+            "currentExamples": [
+                "The interviewer asked about my work experience.",
+                "Answer the interviewer clearly and confidently."
+            ],
+            "review": {
+                "canonicalTerm": "interviewer",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a person who asks questions during an interview",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0022",
+            "term": "applicant",
+            "currentMeaningVi": "ứng viên, người nộp đơn",
+            "currentIpa": "/ˈæplɪkənt/",
+            "currentExamples": [
+                "There were over fifty applicants for the position.",
+                "The successful applicant will start next month."
+            ],
+            "review": {
+                "canonicalTerm": "applicant",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a person who formally applies for a job",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0023",
+            "term": "candidate",
+            "currentMeaningVi": "ứng viên sáng giá",
+            "currentIpa": "/ˈkændɪdeɪt/",
+            "currentExamples": [
+                "She is a strong candidate for the job.",
+                "We interviewed three potential candidates today."
+            ],
+            "review": {
+                "canonicalTerm": "candidate",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a person being considered for a job or position",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0024",
+            "term": "resume",
+            "currentMeaningVi": "sơ yếu lý lịch, CV",
+            "currentIpa": "/ˈrezəmeɪ/",
+            "currentExamples": [
+                "Update your resume before applying for jobs.",
+                "He sent his resume to five tech companies."
+            ],
+            "review": {
+                "canonicalTerm": "resume",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a document summarizing a person's education, skills, and work experience",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0025",
+            "term": "cv",
+            "currentMeaningVi": "sơ yếu lý lịch (CV)",
+            "currentIpa": "/ˌsiː ˈviː/",
+            "currentExamples": [
+                "Attach your CV to the application email.",
+                "Her CV highlights ten years of experience."
+            ],
+            "review": {
+                "canonicalTerm": "cv",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a document giving detailed information about a person's education and professional experience",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0026",
+            "term": "cover letter",
+            "currentMeaningVi": "thư xin việc",
+            "currentIpa": "/ˈkʌvər ˈletər/",
+            "currentExamples": [
+                "Write a compelling cover letter for your application.",
+                "The cover letter explains why you want the job."
+            ],
+            "review": {
+                "canonicalTerm": "cover letter",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a letter sent with a job application explaining interest and suitability",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0027",
+            "term": "apply for",
+            "currentMeaningVi": "nộp đơn xin (việc làm)",
+            "currentIpa": "/əˈplaɪ fɔːr/",
+            "currentExamples": [
+                "I decided to apply for the manager position.",
+                "She applied for a job at the hospital."
+            ],
+            "review": {
+                "canonicalTerm": "apply for",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "phrasal-verb",
+                "definitionEn": "to formally request to be considered for a job or position",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0028",
+            "term": "hire",
+            "currentMeaningVi": "tuyển dụng, thuê",
+            "currentIpa": "/ˈhaɪər/",
+            "currentExamples": [
+                "The company plans to hire ten new engineers.",
+                "They hired her right after the interview."
+            ],
+            "review": {
+                "canonicalTerm": "hire",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to give someone a job in return for pay",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0029",
+            "term": "recruit",
+            "currentMeaningVi": "chiêu mộ, tuyển quân",
+            "currentIpa": "/rɪˈkruːt/",
+            "currentExamples": [
+                "We are recruiting new talent for our sales team.",
+                "The firm recruits graduates from local universities."
+            ],
+            "review": {
+                "canonicalTerm": "recruit",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to find and attract people to join an organization",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0030",
+            "term": "fire",
+            "currentMeaningVi": "sa thải",
+            "currentIpa": "/ˈfaɪər/",
+            "currentExamples": [
+                "He was fired for coming late repeatedly.",
+                "It is painful for a manager to fire someone."
+            ],
+            "review": {
+                "canonicalTerm": "fire",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to force an employee to leave a job",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0031",
+            "term": "dismiss",
+            "currentMeaningVi": "cho nghỉ việc, sa thải",
+            "currentIpa": "/dɪsˈmɪs/",
+            "currentExamples": [
+                "The worker was dismissed due to poor performance.",
+                "You cannot dismiss employees without valid reasons."
+            ],
+            "review": {
+                "canonicalTerm": "dismiss",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to officially remove someone from a job",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0032",
+            "term": "resign",
+            "currentMeaningVi": "từ chức, xin nghỉ việc",
+            "currentIpa": "/rɪˈzaɪn/",
+            "currentExamples": [
+                "He resigned from his post to start a business.",
+                "She submitted a letter to resign officially."
+            ],
+            "review": {
+                "canonicalTerm": "resign",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to formally leave a job or position by choice",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0033",
+            "term": "quit",
+            "currentMeaningVi": "bỏ việc",
+            "currentIpa": "/kwɪt/",
+            "currentExamples": [
+                "She decided to quit her job and travel.",
+                "He quit because of the toxic work environment."
+            ],
+            "review": {
+                "canonicalTerm": "quit",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to stop working at a job by choice",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0034",
+            "term": "retire",
+            "currentMeaningVi": "nghỉ hưu",
+            "currentIpa": "/rɪˈtaɪər/",
+            "currentExamples": [
+                "My father plans to retire at sixty-five.",
+                "She retired after working thirty years at the bank."
+            ],
+            "review": {
+                "canonicalTerm": "retire",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to permanently stop working, usually because of age",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0035",
+            "term": "salary",
+            "currentMeaningVi": "mức lương (hàng tháng/năm)",
+            "currentIpa": "/ˈsæləri/",
+            "currentExamples": [
+                "They offered him a competitive annual salary.",
+                "Salaries are paid on the last day of the month."
+            ],
+            "review": {
+                "canonicalTerm": "salary",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a fixed amount of money paid regularly for professional work",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0036",
+            "term": "wage",
+            "currentMeaningVi": "tiền công (hàng giờ/tuần)",
+            "currentIpa": "/weɪdʒ/",
+            "currentExamples": [
+                "Workers are demanding a higher minimum wage.",
+                "He earns an hourly wage of fifteen dollars."
+            ],
+            "review": {
+                "canonicalTerm": "wage",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "money paid for work, often calculated by the hour or week",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0037",
+            "term": "income",
+            "currentMeaningVi": "thu nhập",
+            "currentIpa": "/ˈɪnkʌm/",
+            "currentExamples": [
+                "She supplements her income with freelance work.",
+                "His monthly income covers all household expenses."
+            ],
+            "review": {
+                "canonicalTerm": "income",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "money received from work, business, or other sources",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0038",
+            "term": "bonus",
+            "currentMeaningVi": "tiền thưởng",
+            "currentIpa": "/ˈboʊnəs/",
+            "currentExamples": [
+                "Employees received an end-of-year bonus.",
+                "You get a performance bonus if targets are met."
+            ],
+            "review": {
+                "canonicalTerm": "bonus",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "extra money paid in addition to normal salary or wages",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0039",
+            "term": "pay raise",
+            "currentMeaningVi": "sự tăng lương",
+            "currentIpa": "/peɪ reɪz/",
+            "currentExamples": [
+                "He asked his boss for a pay raise.",
+                "Hard work was rewarded with a generous pay raise."
+            ],
+            "review": {
+                "canonicalTerm": "pay raise",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "an increase in the amount of money an employee is paid",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0040",
+            "term": "promotion",
+            "currentMeaningVi": "sự thăng chức",
+            "currentIpa": "/prəˈmoʊʃn/",
+            "currentExamples": [
+                "Congratulations on your recent promotion!",
+                "She earned a promotion to senior engineer."
+            ],
+            "review": {
+                "canonicalTerm": "promotion",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a move to a higher job or rank with more responsibility",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0041",
+            "term": "demotion",
+            "currentMeaningVi": "sự giáng chức",
+            "currentIpa": "/diːˈmoʊʃn/",
+            "currentExamples": [
+                "Repeated errors resulted in his demotion.",
+                "He faced demotion after breaking company policy."
+            ],
+            "review": {
+                "canonicalTerm": "demotion",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a move to a lower job or rank",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0042",
+            "term": "pension",
+            "currentMeaningVi": "lương hưu",
+            "currentIpa": "/ˈpenʃn/",
+            "currentExamples": [
+                "Retirees receive a monthly state pension.",
+                "He lives comfortably on his company pension."
+            ],
+            "review": {
+                "canonicalTerm": "pension",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "regular income paid after a person retires",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0043",
+            "term": "benefit",
+            "currentMeaningVi": "phúc lợi công việc",
+            "currentIpa": "/ˈbenɪfɪt/",
+            "currentExamples": [
+                "The job comes with good medical benefits.",
+                "Employees enjoy benefits like paid time off."
+            ],
+            "review": {
+                "canonicalTerm": "benefit",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "an extra form of compensation or support provided by an employer",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0044",
+            "term": "perk",
+            "currentMeaningVi": "đặc quyền, đãi ngộ thêm",
+            "currentIpa": "/pɜːrk/",
+            "currentExamples": [
+                "Free coffee is one of the office perks.",
+                "Company cars are a nice job perk."
+            ],
+            "review": {
+                "canonicalTerm": "perk",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "an extra advantage or benefit that comes with a job",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0045",
+            "term": "workplace",
+            "currentMeaningVi": "nơi làm việc",
+            "currentIpa": "/ˈwɜːrkpleɪs/",
+            "currentExamples": [
+                "We strive to maintain a safe workplace.",
+                "Diversity enriches the modern workplace."
+            ],
+            "review": {
+                "canonicalTerm": "workplace",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the place where people do their jobs",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0046",
+            "term": "office",
+            "currentMeaningVi": "văn phòng",
+            "currentIpa": "/ˈɑːfɪs/",
+            "currentExamples": [
+                "Our office is located in the city center.",
+                "He arrived at the office early this morning."
+            ],
+            "review": {
+                "canonicalTerm": "office",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a room or building where administrative or professional work is done",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0047",
+            "term": "headquarters",
+            "currentMeaningVi": "trụ sở chính",
+            "currentIpa": "/ˈhedkwɔːrtərz/",
+            "currentExamples": [
+                "The firm's headquarters are in London.",
+                "He was transferred to the company headquarters."
+            ],
+            "review": {
+                "canonicalTerm": "headquarters",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the main office or center of an organization",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0048",
+            "term": "branch",
+            "currentMeaningVi": "chi nhánh",
+            "currentIpa": "/bræntʃ/",
+            "currentExamples": [
+                "The bank opened a new branch downtown.",
+                "She manages the local company branch."
+            ],
+            "review": {
+                "canonicalTerm": "branch",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a local office or division of a larger organization",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0049",
+            "term": "department",
+            "currentMeaningVi": "phòng ban",
+            "currentIpa": "/dɪˈpɑːrtmənt/",
+            "currentExamples": [
+                "She works in the accounting department.",
+                "Which department handles customer service?"
+            ],
+            "review": {
+                "canonicalTerm": "department",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a section of an organization responsible for a particular type of work",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0050",
+            "term": "human resources",
+            "currentMeaningVi": "phòng nhân sự (HR)",
+            "currentIpa": "/ˌhjuːmən ˈriːsɔːrsɪz/",
+            "currentExamples": [
+                "Submit your paperwork to human resources.",
+                "Human resources conducts all job interviews."
+            ],
+            "review": {
+                "canonicalTerm": "human resources",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the department that manages employees, hiring, policies, and workplace support",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0051",
+            "term": "accounting",
+            "currentMeaningVi": "phòng kế toán / ngành kế toán",
+            "currentIpa": "/əˈkaʊntɪŋ/",
+            "currentExamples": [
+                "The accounting team manages annual budgets.",
+                "He studied accounting in college."
+            ],
+            "review": {
+                "canonicalTerm": "accounting",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the work or department responsible for financial records and accounts",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0052",
+            "term": "marketing",
+            "currentMeaningVi": "phòng tiếp thị / ngành marketing",
+            "currentIpa": "/ˈmɑːrkɪtɪŋ/",
+            "currentExamples": [
+                "Marketing campaigns boost brand awareness.",
+                "She joined the digital marketing division."
+            ],
+            "review": {
+                "canonicalTerm": "marketing",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the activity or department involved in promoting and selling products or services",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0053",
+            "term": "sales",
+            "currentMeaningVi": "bộ phận bán hàng",
+            "currentIpa": "/seɪlz/",
+            "currentExamples": [
+                "He works as a sales representative.",
+                "Sales increased by twenty percent this quarter."
+            ],
+            "review": {
+                "canonicalTerm": "sales",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the activity or department responsible for selling products or services",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0054",
+            "term": "reception",
+            "currentMeaningVi": "quầy lễ tân",
+            "currentIpa": "/rɪˈsepʃn/",
+            "currentExamples": [
+                "Please sign in at reception upon arrival.",
+                "The reception desk is on the ground floor."
+            ],
+            "review": {
+                "canonicalTerm": "reception",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the front area where visitors are welcomed and directed",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0055",
+            "term": "cubicle",
+            "currentMeaningVi": "góc làm việc chia ô",
+            "currentIpa": "/ˈkjuːbɪkl/",
+            "currentExamples": [
+                "He decorated his office cubicle with family photos.",
+                "She sits in a cubicle near the window."
+            ],
+            "review": {
+                "canonicalTerm": "cubicle",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a small partly enclosed workspace in an office",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0056",
+            "term": "meeting room",
+            "currentMeaningVi": "phòng họp",
+            "currentIpa": "/ˈmiːtɪŋ ruːm/",
+            "currentExamples": [
+                "The conference is held in meeting room B.",
+                "Reserve the meeting room for two hours."
+            ],
+            "review": {
+                "canonicalTerm": "meeting room",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a room used for meetings and discussions",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0057",
+            "term": "full-time",
+            "currentMeaningVi": "toàn thời gian",
+            "currentIpa": "/ˌfʊl ˈtaɪm/",
+            "currentExamples": [
+                "She got a full-time job after graduating.",
+                "Full-time workers work forty hours a week."
+            ],
+            "review": {
+                "canonicalTerm": "full-time",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "working the standard number of hours for a normal job",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0058",
+            "term": "part-time",
+            "currentMeaningVi": "bán thời gian",
+            "currentIpa": "/ˌpɑːrt ˈtaɪm/",
+            "currentExamples": [
+                "Students often work part-time in cafes.",
+                "He has a part-time job on weekends."
+            ],
+            "review": {
+                "canonicalTerm": "part-time",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "working fewer hours than a full-time job",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0059",
+            "term": "overtime",
+            "currentMeaningVi": "giờ làm thêm",
+            "currentIpa": "/ˈoʊvərtaɪm/",
+            "currentExamples": [
+                "She worked overtime to finish the urgent report.",
+                "Overtime pay is higher than standard rate."
+            ],
+            "review": {
+                "canonicalTerm": "overtime",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "time worked beyond normal working hours",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0060",
+            "term": "shift",
+            "currentMeaningVi": "ca làm việc",
+            "currentIpa": "/ʃɪft/",
+            "currentExamples": [
+                "The nurse works the night shift this week.",
+                "My morning shift starts at seven o'clock."
+            ],
+            "review": {
+                "canonicalTerm": "shift",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a scheduled period of time during which a person works",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0061",
+            "term": "flexible hours",
+            "currentMeaningVi": "giờ làm việc linh hoạt",
+            "currentIpa": "/ˈfleksəbl ˈaʊərz/",
+            "currentExamples": [
+                "Parents appreciate having flexible hours.",
+                "Flexible hours improve work-life balance."
+            ],
+            "review": {
+                "canonicalTerm": "flexible hours",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a work arrangement allowing employees some choice over starting and finishing times",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0062",
+            "term": "workload",
+            "currentMeaningVi": "khối lượng công việc",
+            "currentIpa": "/ˈwɜːrkloʊd/",
+            "currentExamples": [
+                "My workload has been heavy this week.",
+                "Share the workload evenly among team members."
+            ],
+            "review": {
+                "canonicalTerm": "workload",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the amount of work a person is expected to complete",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0063",
+            "term": "deadline",
+            "currentMeaningVi": "hạn chót",
+            "currentIpa": "/ˈdedlaɪn/",
+            "currentExamples": [
+                "We must complete the task before the deadline.",
+                "She worked late to meet the project deadline."
+            ],
+            "review": {
+                "canonicalTerm": "deadline",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the latest time or date by which something must be completed",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0064",
+            "term": "schedule",
+            "currentMeaningVi": "lịch trình, tiến độ",
+            "currentIpa": "/ˈskedʒuːl/",
+            "currentExamples": [
+                "The project is running ahead of schedule.",
+                "Check your work schedule for next week."
+            ],
+            "review": {
+                "canonicalTerm": "schedule",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a plan showing when work, meetings, or tasks will happen",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0065",
+            "term": "task",
+            "currentMeaningVi": "nhiệm vụ, công tác",
+            "currentIpa": "/tæsk/",
+            "currentExamples": [
+                "Focus on completing one task at a time.",
+                "The manager assigned daily tasks to everyone."
+            ],
+            "review": {
+                "canonicalTerm": "task",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a specific piece of work that must be completed",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0066",
+            "term": "duty",
+            "currentMeaningVi": "bổn phận, trách nhiệm",
+            "currentIpa": "/ˈduːti/",
+            "currentExamples": [
+                "Her primary duty is managing customer calls.",
+                "He was on duty during the weekend."
+            ],
+            "review": {
+                "canonicalTerm": "duty",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a responsibility or task that a person is expected to perform",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0067",
+            "term": "responsibility",
+            "currentMeaningVi": "trách nhiệm",
+            "currentIpa": "/rɪˌspɑːnsəˈbɪləti/",
+            "currentExamples": [
+                "Taking on new responsibility helps career growth.",
+                "He accepted responsibility for the error."
+            ],
+            "review": {
+                "canonicalTerm": "responsibility",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a duty or obligation that a person is expected to manage",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0068",
+            "term": "accomplish",
+            "currentMeaningVi": "hoàn thành, đạt được",
+            "currentIpa": "/əˈkɑːmplɪʃ/",
+            "currentExamples": [
+                "We accomplished all our goals this quarter.",
+                "Plan well to accomplish your daily tasks."
+            ],
+            "review": {
+                "canonicalTerm": "accomplish",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to successfully complete something",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0069",
+            "term": "achieve",
+            "currentMeaningVi": "đạt được (thành tựu)",
+            "currentIpa": "/əˈtʃiːv/",
+            "currentExamples": [
+                "She worked hard to achieve high sales targets.",
+                "Clear strategy helps achieve success."
+            ],
+            "review": {
+                "canonicalTerm": "achieve",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to successfully reach a goal or desired result",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0070",
+            "term": "target",
+            "currentMeaningVi": "mục tiêu",
+            "currentIpa": "/ˈtɑːrɡɪt/",
+            "currentExamples": [
+                "Our team hit the monthly sales target.",
+                "Set realistic targets for your project."
+            ],
+            "review": {
+                "canonicalTerm": "target",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a specific result or level that someone aims to reach",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0071",
+            "term": "goal",
+            "currentMeaningVi": "mục đích, mục tiêu",
+            "currentIpa": "/ɡoʊl/",
+            "currentExamples": [
+                "His ultimate goal is to become CEO.",
+                "Establish clear goals for your career."
+            ],
+            "review": {
+                "canonicalTerm": "goal",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "something a person or organization aims to achieve",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0072",
+            "term": "strategy",
+            "currentMeaningVi": "chiến lược",
+            "currentIpa": "/ˈstrætədʒi/",
+            "currentExamples": [
+                "They developed a new marketing strategy.",
+                "Effective strategy leads to long-term growth."
+            ],
+            "review": {
+                "canonicalTerm": "strategy",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a plan designed to achieve a particular goal",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0073",
+            "term": "project",
+            "currentMeaningVi": "dự án",
+            "currentIpa": "/ˈprɑːdʒekt/",
+            "currentExamples": [
+                "I am leading a new software project.",
+                "The project requires collaboration from all teams."
+            ],
+            "review": {
+                "canonicalTerm": "project",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a planned piece of work with a specific purpose and time frame",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0074",
+            "term": "report",
+            "currentMeaningVi": "báo cáo",
+            "currentIpa": "/rɪˈpɔːrt/",
+            "currentExamples": [
+                "Submit the financial report by Friday.",
+                "She prepared a comprehensive survey report."
+            ],
+            "review": {
+                "canonicalTerm": "report",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a written or spoken account that presents information or findings",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0075",
+            "term": "presentation",
+            "currentMeaningVi": "bài thuyết trình",
+            "currentIpa": "/ˌpriːzenˈteɪʃn/",
+            "currentExamples": [
+                "His slide presentation impressed the board.",
+                "Practice before giving a formal presentation."
+            ],
+            "review": {
+                "canonicalTerm": "presentation",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a formal talk used to explain information or ideas to an audience",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0076",
+            "term": "proposal",
+            "currentMeaningVi": "bản đề xuất, đề án",
+            "currentIpa": "/prəˈpoʊzl/",
+            "currentExamples": [
+                "The manager reviewed the business proposal.",
+                "We submitted a proposal for the contract."
+            ],
+            "review": {
+                "canonicalTerm": "proposal",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a formal plan or suggestion put forward for consideration",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0077",
+            "term": "contract",
+            "currentMeaningVi": "hợp đồng",
+            "currentIpa": "/ˈkɑːntrækt/",
+            "currentExamples": [
+                "Read all terms carefully before signing the contract.",
+                "They signed a two-year service contract."
+            ],
+            "review": {
+                "canonicalTerm": "contract",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a legally binding agreement between people or organizations",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0078",
+            "term": "deal",
+            "currentMeaningVi": "giao dịch, thỏa thuận",
+            "currentIpa": "/diːl/",
+            "currentExamples": [
+                "The sales team closed a major deal today.",
+                "We made a deal with a new supplier."
+            ],
+            "review": {
+                "canonicalTerm": "deal",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "an agreement or business arrangement between parties",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0079",
+            "term": "negotiate",
+            "currentMeaningVi": "đàm phán, thương lượng",
+            "currentIpa": "/nɪˈɡoʊʃieɪt/",
+            "currentExamples": [
+                "She managed to negotiate a better salary.",
+                "Both companies met to negotiate the terms."
+            ],
+            "review": {
+                "canonicalTerm": "negotiate",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to discuss terms in order to reach an agreement",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0080",
+            "term": "collaboration",
+            "currentMeaningVi": "sự hợp tác",
+            "currentIpa": "/kəˌlæbəˈreɪʃn/",
+            "currentExamples": [
+                "Team collaboration leads to creative solutions.",
+                "The project was a successful collaboration."
+            ],
+            "review": {
+                "canonicalTerm": "collaboration",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the act of working together to achieve a shared result",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0081",
+            "term": "skill",
+            "currentMeaningVi": "kỹ năng",
+            "currentIpa": "/skɪl/",
+            "currentExamples": [
+                "Communication is an essential workplace skill.",
+                "He gained technical skills through practice."
+            ],
+            "review": {
+                "canonicalTerm": "skill",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "an ability developed through training, practice, or experience",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0082",
+            "term": "experience",
+            "currentMeaningVi": "kinh nghiệm",
+            "currentIpa": "/ɪkˈspɪriəns/",
+            "currentExamples": [
+                "She has five years of accounting experience.",
+                "Practical experience is valued by employers."
+            ],
+            "review": {
+                "canonicalTerm": "experience",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "knowledge or ability gained through doing work or activities",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0083",
+            "term": "qualification",
+            "currentMeaningVi": "bằng cấp, trình độ chuyên môn",
+            "currentIpa": "/ˌkwɑːlɪfɪˈkeɪʃn/",
+            "currentExamples": [
+                "He holds formal qualifications in engineering.",
+                "Check the job requirements for required qualifications."
+            ],
+            "review": {
+                "canonicalTerm": "qualification",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "an official achievement, skill, or credential showing suitability for a job",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0084",
+            "term": "expertise",
+            "currentMeaningVi": "kiến thức chuyên sâu",
+            "currentIpa": "/ˌekspɜːrˈtiːz/",
+            "currentExamples": [
+                "She brings deep expertise in digital marketing.",
+                "We consulted an expert for technical expertise."
+            ],
+            "review": {
+                "canonicalTerm": "expertise",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "high-level knowledge or skill in a particular area",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0085",
+            "term": "competent",
+            "currentMeaningVi": "có năng lực, thạo việc",
+            "currentIpa": "/ˈkɑːmpɪtənt/",
+            "currentExamples": [
+                "He is a highly competent software developer.",
+                "The team needs competent leaders for growth."
+            ],
+            "review": {
+                "canonicalTerm": "competent",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "having enough ability or skill to do a job successfully",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0086",
+            "term": "efficient",
+            "currentMeaningVi": "có hiệu suất cao, hiệu quả",
+            "currentIpa": "/ɪˈfɪʃnt/",
+            "currentExamples": [
+                "She found an efficient way to organize files.",
+                "Efficient workers complete tasks quickly."
+            ],
+            "review": {
+                "canonicalTerm": "efficient",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "working well without wasting time, effort, or resources",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0087",
+            "term": "productive",
+            "currentMeaningVi": "năng suất",
+            "currentIpa": "/prəˈdʌktɪv/",
+            "currentExamples": [
+                "I had a very productive morning today.",
+                "Eliminate distractions to stay productive."
+            ],
+            "review": {
+                "canonicalTerm": "productive",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "producing a good amount of useful work or results",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0088",
+            "term": "punctual",
+            "currentMeaningVi": "đúng giờ",
+            "currentIpa": "/ˈpʌŋktʃuəl/",
+            "currentExamples": [
+                "Being punctual shows respect for others.",
+                "She is always punctual for office meetings."
+            ],
+            "review": {
+                "canonicalTerm": "punctual",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "arriving or completing things at the expected time",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0089",
+            "term": "reliable",
+            "currentMeaningVi": "đáng tin cậy",
+            "currentIpa": "/rɪˈlaɪəbl/",
+            "currentExamples": [
+                "He is a reliable employee who never misses deadlines.",
+                "We need a reliable assistant in the department."
+            ],
+            "review": {
+                "canonicalTerm": "reliable",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "able to be trusted to work well and consistently",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0090",
+            "term": "freelance",
+            "currentMeaningVi": "làm nghề tự do",
+            "currentIpa": "/ˈfriːlæns/",
+            "currentExamples": [
+                "She works freelance as a graphic designer.",
+                "Freelance writers enjoy flexible schedules."
+            ],
+            "review": {
+                "canonicalTerm": "freelance",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "working independently for different clients rather than one employer",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0091",
+            "term": "remote work",
+            "currentMeaningVi": "làm việc từ xa",
+            "currentIpa": "/rɪˈmoʊt wɜːrk/",
+            "currentExamples": [
+                "Remote work allows employees to work from home.",
+                "Many tech companies adopt remote work policies."
+            ],
+            "review": {
+                "canonicalTerm": "remote work",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "work performed away from a central office, usually using digital communication",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0092",
+            "term": "telecommute",
+            "currentMeaningVi": "làm việc qua mạng / từ xa",
+            "currentIpa": "/ˈtelikəmjuːt/",
+            "currentExamples": [
+                "He telecommutes three days a week.",
+                "Telecommuting saves time on daily travel."
+            ],
+            "review": {
+                "canonicalTerm": "telecommute",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "verb",
+                "definitionEn": "to work from home or another location using telecommunications",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0093",
+            "term": "internship",
+            "currentMeaningVi": "kỳ thực tập",
+            "currentIpa": "/ˈɪntɜːrnʃɪp/",
+            "currentExamples": [
+                "She secured a summer internship at a law firm.",
+                "Internships provide valuable real-world experience."
+            ],
+            "review": {
+                "canonicalTerm": "internship",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a temporary period of work experience for learning and career development",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0094",
+            "term": "intern",
+            "currentMeaningVi": "thực tập sinh",
+            "currentIpa": "/ˈɪntɜːrn/",
+            "currentExamples": [
+                "The new intern shadowed the senior developer.",
+                "We hired two interns for the summer project."
+            ],
+            "review": {
+                "canonicalTerm": "intern",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a person doing an internship",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0095",
+            "term": "apprentice",
+            "currentMeaningVi": "người học nghề",
+            "currentIpa": "/əˈprentɪs/",
+            "currentExamples": [
+                "He works as an apprentice electrician.",
+                "The master craftsman guided his apprentice."
+            ],
+            "review": {
+                "canonicalTerm": "apprentice",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a person learning a skilled job through practical work and training",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0096",
+            "term": "occupation hazard",
+            "currentMeaningVi": "nguy hiểm nghề nghiệp",
+            "currentIpa": "/ˌɑːkjuˈpeɪʃn ˈhæzərd/",
+            "currentExamples": [
+                "Construction workers face occupational hazards.",
+                "Safety gear reduces occupational hazards."
+            ],
+            "review": {
+                "canonicalTerm": "occupation hazard",
+                "alternativeForms": [],
+                "cefr": null,
+                "partOfSpeech": null,
+                "definitionEn": "",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": false,
+                "notes": "Deferred to final canonical cleanup queue."
+            }
+        },
+        {
+            "id": "vocab-jobs-0097",
+            "term": "entrepreneur",
+            "currentMeaningVi": "nhà khởi nghiệp, doanh nhân",
+            "currentIpa": "/ˌɑːntrəprəˈnɜːr/",
+            "currentExamples": [
+                "The young entrepreneur launched a tech startup.",
+                "Successful entrepreneurs take calculated risks."
+            ],
+            "review": {
+                "canonicalTerm": "entrepreneur",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a person who starts and runs a business, taking financial risk",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0098",
+            "term": "business",
+            "currentMeaningVi": "doanh nghiệp, công việc kinh doanh",
+            "currentIpa": "/ˈbɪznəs/",
+            "currentExamples": [
+                "They run a small family business.",
+                "Online business grew rapidly this year."
+            ],
+            "review": {
+                "canonicalTerm": "business",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "an organization or activity that provides goods or services for money",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0099",
+            "term": "startup",
+            "currentMeaningVi": "công ty khởi nghiệp",
+            "currentIpa": "/ˈstɑːrtʌp/",
+            "currentExamples": [
+                "The AI startup secured new investment funding.",
+                "Working at a startup is fast-paced."
+            ],
+            "review": {
+                "canonicalTerm": "startup",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a newly created company designed to develop and grow a business",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-jobs-0100",
+            "term": "corporate",
+            "currentMeaningVi": "thuộc về tập đoàn, doanh nghiệp",
+            "currentIpa": "/ˈkɔːrpərət/",
+            "currentExamples": [
+                "He prefers a stable corporate environment.",
+                "Corporate culture affects worker morale."
+            ],
+            "review": {
+                "canonicalTerm": "corporate",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "related to a large company or business organization",
+                "collocations": [],
+                "tags": ["jobs"],
+                "approved": true,
+                "notes": ""
+            }
+        }
+    ]
+}

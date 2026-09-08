@@ -1,0 +1,6201 @@
+{
+  "schemaVersion": 2,
+  "contentType": "vocabulary",
+  "topicId": "technology",
+  "items": [
+    {
+      "id": "vocab-technology-0001",
+      "type": "vocabulary",
+      "term": "technology",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "công nghệ",
+      "pronunciations": {
+        "default": {
+          "ipa": "/tekˈnɑːlədʒi/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0001-ex-01",
+          "text": "Modern technology makes communication much easier."
+        },
+        {
+          "id": "vocab-technology-0001-ex-02",
+          "text": "She works in the technology sector."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "the use of scientific knowledge, tools, and systems to solve problems or perform tasks",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0002",
+      "type": "vocabulary",
+      "term": "computer",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "máy tính",
+      "pronunciations": {
+        "default": {
+          "ipa": "/kəmˈpjuːtər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0002-ex-01",
+          "text": "I use my computer for work every day."
+        },
+        {
+          "id": "vocab-technology-0002-ex-02",
+          "text": "Turn off your computer before leaving the office."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "an electronic machine that processes and stores data",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0003",
+      "type": "vocabulary",
+      "term": "laptop",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "máy tính xách tay",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈlæptɑːp/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0003-ex-01",
+          "text": "She bought a lightweight laptop for college."
+        },
+        {
+          "id": "vocab-technology-0003-ex-02",
+          "text": "My laptop battery lasts for eight hours."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a portable computer with a built-in screen and keyboard",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0004",
+      "type": "vocabulary",
+      "term": "desktop",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "máy tính để bàn",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈdesktɑːp/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0004-ex-01",
+          "text": "A desktop computer is ideal for heavy gaming."
+        },
+        {
+          "id": "vocab-technology-0004-ex-02",
+          "text": "He set up his new desktop on the table."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a computer designed to stay on a desk rather than be carried",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0005",
+      "type": "vocabulary",
+      "term": "smartphone",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "điện thoại thông minh",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈsmɑːrtfoʊn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0005-ex-01",
+          "text": "Smartphones have become an essential part of daily life."
+        },
+        {
+          "id": "vocab-technology-0005-ex-02",
+          "text": "She checked her smartphone for new messages."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a mobile phone with advanced computing and internet functions",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0006",
+      "type": "vocabulary",
+      "term": "tablet",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "máy tính bảng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈtæblət/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0006-ex-01",
+          "text": "He reads digital books on his tablet."
+        },
+        {
+          "id": "vocab-technology-0006-ex-02",
+          "text": "The teacher uses a tablet to show diagrams."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a thin portable touchscreen computer",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0007",
+      "type": "vocabulary",
+      "term": "screen",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "màn hình",
+      "pronunciations": {
+        "default": {
+          "ipa": "/skriːn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0007-ex-01",
+          "text": "Don't stare at the screen for too long."
+        },
+        {
+          "id": "vocab-technology-0007-ex-02",
+          "text": "The smartphone features a touch screen."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "the flat surface on a device where images and information are displayed",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0008",
+      "type": "vocabulary",
+      "term": "monitor",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "màn hình máy tính",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈmɑːnɪtər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0008-ex-01",
+          "text": "He connected two monitors to his workstation."
+        },
+        {
+          "id": "vocab-technology-0008-ex-02",
+          "text": "Adjust the brightness of your monitor."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a screen used to display output from a computer",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0009",
+      "type": "vocabulary",
+      "term": "keyboard",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "bàn phím",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈkiːbɔːrd/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0009-ex-01",
+          "text": "I need a quiet keyboard for night typing."
+        },
+        {
+          "id": "vocab-technology-0009-ex-02",
+          "text": "Clean your keyboard regularly to remove dust."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a set of keys used to type information into a computer",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0010",
+      "type": "vocabulary",
+      "term": "mouse",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "con chuột máy tính",
+      "pronunciations": {
+        "default": {
+          "ipa": "/maʊs/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0010-ex-01",
+          "text": "Wireless mice are very convenient to use."
+        },
+        {
+          "id": "vocab-technology-0010-ex-02",
+          "text": "Click the left button on your mouse."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a handheld pointing device used to control a cursor on a computer",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0011",
+      "type": "vocabulary",
+      "term": "touchpad",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "bàn di chuột",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈtʌtʃpæd/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0011-ex-01",
+          "text": "Swipe two fingers on the touchpad to scroll."
+        },
+        {
+          "id": "vocab-technology-0011-ex-02",
+          "text": "The laptop touchpad is very responsive."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a touch-sensitive surface used to control a cursor, especially on a laptop",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0012",
+      "type": "vocabulary",
+      "term": "printer",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "máy in",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈprɪntər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0012-ex-01",
+          "text": "Connect the printer to the wireless network."
+        },
+        {
+          "id": "vocab-technology-0012-ex-02",
+          "text": "The printer is out of paper."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a machine that produces text or images on paper",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0013",
+      "type": "vocabulary",
+      "term": "scanner",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "máy quét, máy scan",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈskænər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0013-ex-01",
+          "text": "Use the scanner to digitize old documents."
+        },
+        {
+          "id": "vocab-technology-0013-ex-02",
+          "text": "Place the paper face down on the scanner."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a device that converts paper documents or images into digital form",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0014",
+      "type": "vocabulary",
+      "term": "speaker",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "loa",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈspiːkər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0014-ex-01",
+          "text": "He bought Bluetooth speakers for the party."
+        },
+        {
+          "id": "vocab-technology-0014-ex-02",
+          "text": "Turn up the speaker volume slightly."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a device that produces sound from an electronic signal",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0015",
+      "type": "vocabulary",
+      "term": "headphones",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "tai nghe chụp tai",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈhedfoʊnz/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0015-ex-01",
+          "text": "Noise-canceling headphones are great for travel."
+        },
+        {
+          "id": "vocab-technology-0015-ex-02",
+          "text": "Put on your headphones to listen to music."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a pair of small speakers worn over or on the ears",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0016",
+      "type": "vocabulary",
+      "term": "earbuds",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "tai nghe nhét tai",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈɪrbʌdz/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0016-ex-01",
+          "text": "Wireless earbuds fit comfortably in your ears."
+        },
+        {
+          "id": "vocab-technology-0016-ex-02",
+          "text": "She lost one of her wireless earbuds."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "small earphones worn inside or just outside the ears",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0017",
+      "type": "vocabulary",
+      "term": "microphone",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "mic, micro",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈmaɪkrəfoʊn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0017-ex-01",
+          "text": "Mute your microphone when you are not speaking."
+        },
+        {
+          "id": "vocab-technology-0017-ex-02",
+          "text": "The streamer uses a high-quality microphone."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a device that converts sound into an electrical or digital signal",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0018",
+      "type": "vocabulary",
+      "term": "webcam",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "camera máy tính",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈwebkæm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0018-ex-01",
+          "text": "Turn on your webcam during the online meeting."
+        },
+        {
+          "id": "vocab-technology-0018-ex-02",
+          "text": "The webcam records in high definition."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a small camera used to send video through a computer or the internet",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0019",
+      "type": "vocabulary",
+      "term": "charger",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "cục sạc, dây sạc",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈtʃɑːrdʒər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0019-ex-01",
+          "text": "Can I borrow your phone charger?"
+        },
+        {
+          "id": "vocab-technology-0019-ex-02",
+          "text": "Always unplug the charger after use."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a device used to supply power to a battery",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0020",
+      "type": "vocabulary",
+      "term": "battery",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "pin",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈbætəri/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0020-ex-01",
+          "text": "My phone battery is running low."
+        },
+        {
+          "id": "vocab-technology-0020-ex-02",
+          "text": "Fast charging extends battery life quickly."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a device that stores energy and supplies electrical power",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0021",
+      "type": "vocabulary",
+      "term": "cable",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "dây cáp",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈkeɪbl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0021-ex-01",
+          "text": "Use a USB cable to transfer files."
+        },
+        {
+          "id": "vocab-technology-0021-ex-02",
+          "text": "Keep your cables organized to avoid tangles."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a wire or group of wires used to carry power or data",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0022",
+      "type": "vocabulary",
+      "term": "usb drive",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "ổ cứng USB, thẻ nhớ USB",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌjuː es ˈbiː draɪv/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0022-ex-01",
+          "text": "Save your presentation on a USB drive."
+        },
+        {
+          "id": "vocab-technology-0022-ex-02",
+          "text": "Plug the USB drive into the port."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a small portable storage device that connects through a USB port",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0023",
+      "type": "vocabulary",
+      "term": "hard drive",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "ổ cứng máy tính",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈhɑːrd draɪv/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0023-ex-01",
+          "text": "Back up your files to an external hard drive."
+        },
+        {
+          "id": "vocab-technology-0023-ex-02",
+          "text": "The hard drive has one terabyte of storage."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a device used to store large amounts of digital data",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0024",
+      "type": "vocabulary",
+      "term": "ssd",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "ổ cứng thể rắn (SSD)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌes es ˈdiː/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0024-ex-01",
+          "text": "An SSD makes your laptop boot much faster."
+        },
+        {
+          "id": "vocab-technology-0024-ex-02",
+          "text": "Replacing an old HDD with an SSD improves speed."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a solid-state storage device that uses flash memory and has no moving parts",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0025",
+      "type": "vocabulary",
+      "term": "memory",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "bộ nhớ",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈmeməri/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0025-ex-01",
+          "text": "High RAM memory allows better multitasking."
+        },
+        {
+          "id": "vocab-technology-0025-ex-02",
+          "text": "This application takes up too much memory."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "the electronic storage used by a computer to hold data and instructions",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0026",
+      "type": "vocabulary",
+      "term": "processor",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "bộ xử lý (CPU)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈprɑːsesər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0026-ex-01",
+          "text": "A fast processor improves overall computer speed."
+        },
+        {
+          "id": "vocab-technology-0026-ex-02",
+          "text": "Intel and AMD manufacture computer processors."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "the main electronic component that performs calculations and executes instructions",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0027",
+      "type": "vocabulary",
+      "term": "hardware",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "phần cứng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈhɑːrdwer/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0027-ex-01",
+          "text": "Upgrading computer hardware boosts performance."
+        },
+        {
+          "id": "vocab-technology-0027-ex-02",
+          "text": "Hardware includes physical parts like monitors and keyboards."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "the physical parts of a computer or electronic system",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0028",
+      "type": "vocabulary",
+      "term": "software",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "phần mềm",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈsɔːftwer/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0028-ex-01",
+          "text": "Install the latest software update today."
+        },
+        {
+          "id": "vocab-technology-0028-ex-02",
+          "text": "Anti-virus software protects your machine."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "programs and instructions used by a computer",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0029",
+      "type": "vocabulary",
+      "term": "application",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "ứng dụng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌæplɪˈkeɪʃn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0029-ex-01",
+          "text": "Download the official application from the store."
+        },
+        {
+          "id": "vocab-technology-0029-ex-02",
+          "text": "This web application works smoothly on mobile."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a software program designed to perform a particular task",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0030",
+      "type": "vocabulary",
+      "term": "app",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "ứng dụng (viết tắt)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/æp/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0030-ex-01",
+          "text": "I use a fitness app to track my steps."
+        },
+        {
+          "id": "vocab-technology-0030-ex-02",
+          "text": "Update your apps to fix security bugs."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "an application, especially one designed for a phone or tablet",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0031",
+      "type": "vocabulary",
+      "term": "operating system",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "hệ điều hành",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈɑːpəreɪtɪŋ ˈsɪstəm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0031-ex-01",
+          "text": "Windows and macOS are major operating systems."
+        },
+        {
+          "id": "vocab-technology-0031-ex-02",
+          "text": "Restart your device to apply operating system updates."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "the main software that manages a computer or device and runs applications",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0032",
+      "type": "vocabulary",
+      "term": "program",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "chương trình máy tính",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈproʊɡræm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0032-ex-01",
+          "text": "Close background programs to free up resources."
+        },
+        {
+          "id": "vocab-technology-0032-ex-02",
+          "text": "He wrote a simple program to automate tasks."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a set of coded instructions that tells a computer what to do",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0033",
+      "type": "vocabulary",
+      "term": "internet",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "mạng internet",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈɪntərnet/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0033-ex-01",
+          "text": "The internet connects millions of devices globally."
+        },
+        {
+          "id": "vocab-technology-0033-ex-02",
+          "text": "I searched for the solution on the internet."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "the global network connecting computers and devices around the world",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0034",
+      "type": "vocabulary",
+      "term": "wi-fi",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "mạng không dây, Wi-Fi",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈwaɪ faɪ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0034-ex-01",
+          "text": "Is there free Wi-Fi available here?"
+        },
+        {
+          "id": "vocab-technology-0034-ex-02",
+          "text": "Connect your device to the home Wi-Fi network."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "wireless technology used to connect devices to a local network and the internet",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0035",
+      "type": "vocabulary",
+      "term": "network",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "mạng lưới, kết nối mạng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈnetwɜːrk/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0035-ex-01",
+          "text": "The office network is currently offline."
+        },
+        {
+          "id": "vocab-technology-0035-ex-02",
+          "text": "A secure network prevents unauthorized access."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a group of connected computers or devices that can communicate and share resources",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0036",
+      "type": "vocabulary",
+      "term": "router",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "bộ phát Wi-Fi, cục router",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈraʊtər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0036-ex-01",
+          "text": "Restart the router if connection speeds drop."
+        },
+        {
+          "id": "vocab-technology-0036-ex-02",
+          "text": "Place the router in a central location."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a device that directs data between networks and connects devices to the internet",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0037",
+      "type": "vocabulary",
+      "term": "bandwidth",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "băng thông",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈbændwɪdtθ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0037-ex-01",
+          "text": "Streaming 4K video consumes high bandwidth."
+        },
+        {
+          "id": "vocab-technology-0037-ex-02",
+          "text": "We upgraded our plan for unlimited bandwidth."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "the amount of data that can be transmitted over a connection in a given time",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0038",
+      "type": "vocabulary",
+      "term": "connection",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "sự kết nối",
+      "pronunciations": {
+        "default": {
+          "ipa": "/kəˈnekʃn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0038-ex-01",
+          "text": "My internet connection is very stable today."
+        },
+        {
+          "id": "vocab-technology-0038-ex-02",
+          "text": "Check your network settings if connection fails."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a link between devices, systems, or a device and a network",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0039",
+      "type": "vocabulary",
+      "term": "online",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "adjective",
+      "meaningVi": "trực tuyến",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌɑːnˈlaɪn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0039-ex-01",
+          "text": "She prefers shopping online for convenience."
+        },
+        {
+          "id": "vocab-technology-0039-ex-02",
+          "text": "Are you online right now?"
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "connected to or available through the internet",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0040",
+      "type": "vocabulary",
+      "term": "offline",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "adjective",
+      "meaningVi": "ngoại tuyến, không có mạng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌɑːfˈlaɪn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0040-ex-01",
+          "text": "You can read saved articles offline."
+        },
+        {
+          "id": "vocab-technology-0040-ex-02",
+          "text": "The server went offline for maintenance."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "not connected to the internet or a network",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0041",
+      "type": "vocabulary",
+      "term": "website",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "trang web",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈwebsaɪt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0041-ex-01",
+          "text": "Visit our official website for more info."
+        },
+        {
+          "id": "vocab-technology-0041-ex-02",
+          "text": "The company redesigned its corporate website."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a collection of related web pages available under one domain",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0042",
+      "type": "vocabulary",
+      "term": "webpage",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "trang mạng (thuộc website)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈwebpeɪdʒ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0042-ex-01",
+          "text": "Bookmark this webpage for quick reference."
+        },
+        {
+          "id": "vocab-technology-0042-ex-02",
+          "text": "The webpage loaded in less than a second."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a single document or page viewed on the web",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0043",
+      "type": "vocabulary",
+      "term": "browser",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "trình duyệt web",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈbraʊzər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0043-ex-01",
+          "text": "Chrome and Firefox are popular web browsers."
+        },
+        {
+          "id": "vocab-technology-0043-ex-02",
+          "text": "Clear your browser cache regularly."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "software used to access and view websites",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0044",
+      "type": "vocabulary",
+      "term": "search engine",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "công cụ tìm kiếm",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈsɜːrtʃ ˈendʒɪn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0044-ex-01",
+          "text": "Google is the most widely used search engine."
+        },
+        {
+          "id": "vocab-technology-0044-ex-02",
+          "text": "Type your keywords into the search engine."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "an online service used to find information on the web",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0045",
+      "type": "vocabulary",
+      "term": "url",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "địa chỉ trang web (URL)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌjuː ɑːr ˈel/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0045-ex-01",
+          "text": "Paste the URL into your browser address bar."
+        },
+        {
+          "id": "vocab-technology-0045-ex-02",
+          "text": "Double-check the URL to avoid phishing sites."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "the web address of a page or online resource",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0046",
+      "type": "vocabulary",
+      "term": "link",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "đường dẫn, liên kết",
+      "pronunciations": {
+        "default": {
+          "ipa": "/lɪŋk/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0046-ex-01",
+          "text": "Click the link to access the survey."
+        },
+        {
+          "id": "vocab-technology-0046-ex-02",
+          "text": "I emailed you the direct link."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a clickable connection that takes a user to another page or resource",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0047",
+      "type": "vocabulary",
+      "term": "download",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "tải về",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌdaʊnˈloʊd/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0047-ex-01",
+          "text": "You can download the file for free."
+        },
+        {
+          "id": "vocab-technology-0047-ex-02",
+          "text": "The download finished in three minutes."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to copy data or a file from a remote system to your device",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0048",
+      "type": "vocabulary",
+      "term": "upload",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "tải lên",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌʌpˈloʊd/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0048-ex-01",
+          "text": "Upload your photo to complete your profile."
+        },
+        {
+          "id": "vocab-technology-0048-ex-02",
+          "text": "Fast upload speeds are needed for video calls."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to send data or a file from your device to a remote system",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0049",
+      "type": "vocabulary",
+      "term": "stream",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "phát trực tuyến, xem trực tuyến",
+      "pronunciations": {
+        "default": {
+          "ipa": "/striːm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0049-ex-01",
+          "text": "We stream movies on weekend evenings."
+        },
+        {
+          "id": "vocab-technology-0049-ex-02",
+          "text": "Gamers stream their matches live online."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to play or send audio or video over the internet without downloading the whole file first",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0050",
+      "type": "vocabulary",
+      "term": "account",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "tài khoản",
+      "pronunciations": {
+        "default": {
+          "ipa": "/əˈkaʊnt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0050-ex-01",
+          "text": "Create an account to start using the service."
+        },
+        {
+          "id": "vocab-technology-0050-ex-02",
+          "text": "Log out of your account on public computers."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a registered identity that lets a user access a service or system",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0051",
+      "type": "vocabulary",
+      "term": "username",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "tên người dùng, tên đăng nhập",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈjuːzərneɪm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0051-ex-01",
+          "text": "Enter your registered username and password."
+        },
+        {
+          "id": "vocab-technology-0051-ex-02",
+          "text": "That username is already taken by someone else."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a name used to identify a user account",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0052",
+      "type": "vocabulary",
+      "term": "password",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "mật khẩu",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈpæswɜːrd/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0052-ex-01",
+          "text": "Use a strong password with numbers and symbols."
+        },
+        {
+          "id": "vocab-technology-0052-ex-02",
+          "text": "Never share your password with anyone."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a secret set of characters used to verify access to an account or system",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0053",
+      "type": "vocabulary",
+      "term": "log in",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "phrasal-verb",
+      "meaningVi": "đăng nhập",
+      "pronunciations": {
+        "default": {
+          "ipa": "/lɔːɡ ɪn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0053-ex-01",
+          "text": "Log in to access your private Dashboard."
+        },
+        {
+          "id": "vocab-technology-0053-ex-02",
+          "text": "You need to log in first."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to enter credentials in order to access an account or system",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0054",
+      "type": "vocabulary",
+      "term": "log out",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "phrasal-verb",
+      "meaningVi": "đăng xuất",
+      "pronunciations": {
+        "default": {
+          "ipa": "/lɔːɡ aʊt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0054-ex-01",
+          "text": "Always log out when using a shared terminal."
+        },
+        {
+          "id": "vocab-technology-0054-ex-02",
+          "text": "She logged out after finishing her work."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to end a signed-in session on an account or system",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0055",
+      "type": "vocabulary",
+      "term": "sign up",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "phrasal-verb",
+      "meaningVi": "đăng ký",
+      "pronunciations": {
+        "default": {
+          "ipa": "/saɪn ʌp/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0055-ex-01",
+          "text": "Sign up for our newsletter to get updates."
+        },
+        {
+          "id": "vocab-technology-0055-ex-02",
+          "text": "It takes only one minute to sign up."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to register for an account, service, or website",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0056",
+      "type": "vocabulary",
+      "term": "profile",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "hồ sơ cá nhân",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈproʊfaɪl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0056-ex-01",
+          "text": "Update your profile picture regularly."
+        },
+        {
+          "id": "vocab-technology-0056-ex-02",
+          "text": "Your profile contains contact details."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a page or record containing information about a user",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0057",
+      "type": "vocabulary",
+      "term": "privacy",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "quyền riêng tư",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈpraɪvəsi/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0057-ex-01",
+          "text": "Adjust your privacy settings on social media."
+        },
+        {
+          "id": "vocab-technology-0057-ex-02",
+          "text": "Protecting user privacy is essential."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "control over personal information and who can access it",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0058",
+      "type": "vocabulary",
+      "term": "security",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "sự bảo mật",
+      "pronunciations": {
+        "default": {
+          "ipa": "/səˈkjʊrəti/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0058-ex-01",
+          "text": "Enable two-factor authentication for extra security."
+        },
+        {
+          "id": "vocab-technology-0058-ex-02",
+          "text": "Cyber security is a growing concern."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "protection of data, devices, and systems from unauthorized access or harm",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0059",
+      "type": "vocabulary",
+      "term": "data",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "dữ liệu",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈdeɪtə/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0059-ex-01",
+          "text": "The app encrypts all personal data."
+        },
+        {
+          "id": "vocab-technology-0059-ex-02",
+          "text": "Save your data before turning off the system."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "information stored or processed by a computer",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0060",
+      "type": "vocabulary",
+      "term": "database",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "cơ sở dữ liệu",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈdeɪtəbeɪs/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0060-ex-01",
+          "text": "Customer details are stored in a secure database."
+        },
+        {
+          "id": "vocab-technology-0060-ex-02",
+          "text": "Query the database to retrieve sales reports."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "an organized collection of data that can be stored, searched, and updated",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0061",
+      "type": "vocabulary",
+      "term": "file",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "tệp, file",
+      "pronunciations": {
+        "default": {
+          "ipa": "/faɪl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0061-ex-01",
+          "text": "Attach the PDF file to your email."
+        },
+        {
+          "id": "vocab-technology-0061-ex-02",
+          "text": "Organize your files into folders."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a named collection of digital information stored on a device",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0062",
+      "type": "vocabulary",
+      "term": "folder",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "thư mục",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈfoʊldər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0062-ex-01",
+          "text": "Create a new folder on your desktop."
+        },
+        {
+          "id": "vocab-technology-0062-ex-02",
+          "text": "Move old documents into the archive folder."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a digital container used to organize files",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0063",
+      "type": "vocabulary",
+      "term": "cloud",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "lưu trữ đám mây",
+      "pronunciations": {
+        "default": {
+          "ipa": "/klaʊd/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0063-ex-01",
+          "text": "Photos automatically sync to the cloud."
+        },
+        {
+          "id": "vocab-technology-0063-ex-02",
+          "text": "Cloud storage allows access from anywhere."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "remote internet-based servers used to store data or run services",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0064",
+      "type": "vocabulary",
+      "term": "backup",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "sao lưu",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈbækʌp/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0064-ex-01",
+          "text": "Make a weekly backup of important files."
+        },
+        {
+          "id": "vocab-technology-0064-ex-02",
+          "text": "Cloud backups keep your data safe."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a copy of data kept so it can be restored if the original is lost",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0065",
+      "type": "vocabulary",
+      "term": "restore",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "phục hồi",
+      "pronunciations": {
+        "default": {
+          "ipa": "/rɪˈstɔːr/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0065-ex-01",
+          "text": "Restore your files from the recent backup."
+        },
+        {
+          "id": "vocab-technology-0065-ex-02",
+          "text": "The system restored factory default settings."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to return data or a system to an earlier saved state",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0066",
+      "type": "vocabulary",
+      "term": "delete",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "xóa",
+      "pronunciations": {
+        "default": {
+          "ipa": "/dɪˈliːt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0066-ex-01",
+          "text": "Delete unwanted emails to save space."
+        },
+        {
+          "id": "vocab-technology-0066-ex-02",
+          "text": "Be careful not to delete important files."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to remove data, a file, or other digital content",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0067",
+      "type": "vocabulary",
+      "term": "save",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "lưu lại",
+      "pronunciations": {
+        "default": {
+          "ipa": "/seɪv/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0067-ex-01",
+          "text": "Press Ctrl+S to save your work frequently."
+        },
+        {
+          "id": "vocab-technology-0067-ex-02",
+          "text": "Did you save the changes to the document?"
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to store changes or data so they can be used later",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0068",
+      "type": "vocabulary",
+      "term": "edit",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "chỉnh sửa",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈedɪt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0068-ex-01",
+          "text": "Edit the text before sending the final draft."
+        },
+        {
+          "id": "vocab-technology-0068-ex-02",
+          "text": "Use photo software to edit image colors."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to change digital text, images, code, or other content",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0069",
+      "type": "vocabulary",
+      "term": "copy",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "sao chép",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈkɑːpi/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0069-ex-01",
+          "text": "Copy the text and paste it here."
+        },
+        {
+          "id": "vocab-technology-0069-ex-02",
+          "text": "Make a copy of the contract for your records."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to make a duplicate of selected digital content",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0070",
+      "type": "vocabulary",
+      "term": "paste",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "dán",
+      "pronunciations": {
+        "default": {
+          "ipa": "/peɪst/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0070-ex-01",
+          "text": "Paste the copied URL into the browser."
+        },
+        {
+          "id": "vocab-technology-0070-ex-02",
+          "text": "Select text, copy, and paste it below."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to insert copied or cut content into a new location",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0071",
+      "type": "vocabulary",
+      "term": "cut",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "cắt",
+      "pronunciations": {
+        "default": {
+          "ipa": "/kʌt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0071-ex-01",
+          "text": "Cut the paragraph and move it to chapter two."
+        },
+        {
+          "id": "vocab-technology-0071-ex-02",
+          "text": "Use the cut shortcut to relocate text."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to remove selected content while placing it in temporary storage for moving",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0072",
+      "type": "vocabulary",
+      "term": "undo",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "hoàn tác, quay lại bước trước",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ʌnˈduː/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0072-ex-01",
+          "text": "Press Ctrl+Z to undo your last action."
+        },
+        {
+          "id": "vocab-technology-0072-ex-02",
+          "text": "You can undo mistake edits easily."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to reverse the most recent action",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0073",
+      "type": "vocabulary",
+      "term": "redo",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "làm lại bước vừa hoàn tác",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌriːˈduː/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0073-ex-01",
+          "text": "Click redo if you undid a change by mistake."
+        },
+        {
+          "id": "vocab-technology-0073-ex-02",
+          "text": "Redo brings back the reverted action."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to perform again an action that was undone",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0074",
+      "type": "vocabulary",
+      "term": "click",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "nhấp chuột",
+      "pronunciations": {
+        "default": {
+          "ipa": "/klɪk/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0074-ex-01",
+          "text": "Click the icon to open the application."
+        },
+        {
+          "id": "vocab-technology-0074-ex-02",
+          "text": "Double-click on the folder to view contents."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to press and release a mouse button to select or activate something",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0075",
+      "type": "vocabulary",
+      "term": "scroll",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "cuộn (màn hình)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/skroʊl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0075-ex-01",
+          "text": "Scroll down to read the full article."
+        },
+        {
+          "id": "vocab-technology-0075-ex-02",
+          "text": "Use the mouse wheel to scroll smoothly."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to move through content on a screen vertically or horizontally",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0076",
+      "type": "vocabulary",
+      "term": "swipe",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "vuốt (màn hình cảm ứng)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/swaɪp/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0076-ex-01",
+          "text": "Swipe left to see the next photo."
+        },
+        {
+          "id": "vocab-technology-0076-ex-02",
+          "text": "Swipe down to refresh the page."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to move a finger across a touchscreen",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0077",
+      "type": "vocabulary",
+      "term": "drag",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "kéo (đối tượng)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/dræɡ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0077-ex-01",
+          "text": "Drag the file into the recycle bin."
+        },
+        {
+          "id": "vocab-technology-0077-ex-02",
+          "text": "Drag and drop icons to rearrange your desktop."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to move an item on a screen while holding it selected",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0078",
+      "type": "vocabulary",
+      "term": "tap",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "chạm nhẹ (màn hình)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/tæp/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0078-ex-01",
+          "text": "Tap the screen to wake up the tablet."
+        },
+        {
+          "id": "vocab-technology-0078-ex-02",
+          "text": "Tap the button to confirm your payment."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to touch a touchscreen briefly to select or activate something",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0079",
+      "type": "vocabulary",
+      "term": "search",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "tìm kiếm",
+      "pronunciations": {
+        "default": {
+          "ipa": "/sɜːrtʃ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0079-ex-01",
+          "text": "Search for relevant articles online."
+        },
+        {
+          "id": "vocab-technology-0079-ex-02",
+          "text": "Enter your query in the search bar."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to look for information, files, or content using a system or service",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0080",
+      "type": "vocabulary",
+      "term": "install",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "cài đặt",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ɪnˈstɔːl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0080-ex-01",
+          "text": "Install the software by following on-screen prompts."
+        },
+        {
+          "id": "vocab-technology-0080-ex-02",
+          "text": "It takes two minutes to install the update."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to put software onto a device so it can be used",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0081",
+      "type": "vocabulary",
+      "term": "uninstall",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "gỡ cài đặt",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌʌnɪnˈstɔːl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0081-ex-01",
+          "text": "Uninstall unused apps to clear space."
+        },
+        {
+          "id": "vocab-technology-0081-ex-02",
+          "text": "Go to settings to uninstall the driver."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to remove installed software from a device",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0082",
+      "type": "vocabulary",
+      "term": "update",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "cập nhật",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌʌpˈdeɪt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0082-ex-01",
+          "text": "Update your browser for better performance."
+        },
+        {
+          "id": "vocab-technology-0082-ex-02",
+          "text": "The latest update includes security patches."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to make software or data more current, often by installing a newer version",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0083",
+      "type": "vocabulary",
+      "term": "upgrade",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "nâng cấp",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌʌpˈɡreɪd/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0083-ex-01",
+          "text": "Upgrade your RAM to run heavy applications."
+        },
+        {
+          "id": "vocab-technology-0083-ex-02",
+          "text": "We upgraded our internet subscription plan."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to replace or improve a system, device, or software with a better version",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0084",
+      "type": "vocabulary",
+      "term": "restart",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "khởi động lại",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌriːˈstɑːrt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0084-ex-01",
+          "text": "Restart your computer after installing updates."
+        },
+        {
+          "id": "vocab-technology-0084-ex-02",
+          "text": "A simple restart often fixes temporary glitches."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to stop and start a device or program again",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0085",
+      "type": "vocabulary",
+      "term": "reboot",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "khởi động lại hệ thống",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌriːˈbuːt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0085-ex-01",
+          "text": "Reboot the server to apply network settings."
+        },
+        {
+          "id": "vocab-technology-0085-ex-02",
+          "text": "The router needs a reboot."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to restart a computer or electronic device",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0086",
+      "type": "vocabulary",
+      "term": "bug",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "lỗi phần mềm",
+      "pronunciations": {
+        "default": {
+          "ipa": "/bʌɡ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0086-ex-01",
+          "text": "Developers fixed the bug in the recent patch."
+        },
+        {
+          "id": "vocab-technology-0086-ex-02",
+          "text": "A minor software bug caused the crash."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "an error or flaw in software or code",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0087",
+      "type": "vocabulary",
+      "term": "glitch",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "sự cố nhỏ, trặc kỹ thuật",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ɡlɪtʃ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0087-ex-01",
+          "text": "A temporary display glitch made the screen flicker."
+        },
+        {
+          "id": "vocab-technology-0087-ex-02",
+          "text": "The stream paused briefly due to a technical glitch."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a small temporary technical problem or error",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0088",
+      "type": "vocabulary",
+      "term": "crash",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "treo máy, sập ứng dụng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/kræʃ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0088-ex-01",
+          "text": "The application crashed when I tried saving."
+        },
+        {
+          "id": "vocab-technology-0088-ex-02",
+          "text": "System crashes can result in unsaved data loss."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a sudden failure that causes a program or system to stop working",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0089",
+      "type": "vocabulary",
+      "term": "freeze",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "đơ màn hình",
+      "pronunciations": {
+        "default": {
+          "ipa": "/friːz/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0089-ex-01",
+          "text": "If the screen freezes, press Ctrl+Alt+Delete."
+        },
+        {
+          "id": "vocab-technology-0089-ex-02",
+          "text": "My laptop freezes when opening too many tabs."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to stop responding to user input while still appearing on screen",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0090",
+      "type": "vocabulary",
+      "term": "virus",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "vi-rút máy tính",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈvaɪrəs/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0090-ex-01",
+          "text": "Run a scan to detect computer viruses."
+        },
+        {
+          "id": "vocab-technology-0090-ex-02",
+          "text": "Never click suspicious attachments to avoid viruses."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "malicious software designed to spread and damage or disrupt systems",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0091",
+      "type": "vocabulary",
+      "term": "malware",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "mã độc",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈmælwer/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0091-ex-01",
+          "text": "Antivirus tools protect your system against malware."
+        },
+        {
+          "id": "vocab-technology-0091-ex-02",
+          "text": "Malware can compromise sensitive financial information."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "software designed to damage, disrupt, or gain unauthorized access to systems",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0092",
+      "type": "vocabulary",
+      "term": "phishing",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "lừa đảo qua mạng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈfɪʃɪŋ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0092-ex-01",
+          "text": "Beware of phishing emails asking for credit details."
+        },
+        {
+          "id": "vocab-technology-0092-ex-02",
+          "text": "Phishing scams disguise as official bank notices."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a scam that tries to steal sensitive information by pretending to be trustworthy",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0093",
+      "type": "vocabulary",
+      "term": "hacker",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "tin tặc",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈhækər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0093-ex-01",
+          "text": "Hackers attempted to breach the corporate database."
+        },
+        {
+          "id": "vocab-technology-0093-ex-02",
+          "text": "Ethical hackers help companies strengthen security."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a person who uses technical skills to access or manipulate computer systems",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0094",
+      "type": "vocabulary",
+      "term": "hack",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "thâm nhập trái phép, hack",
+      "pronunciations": {
+        "default": {
+          "ipa": "/hæk/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0094-ex-01",
+          "text": "His social media account was hacked yesterday."
+        },
+        {
+          "id": "vocab-technology-0094-ex-02",
+          "text": "Strong authentication makes systems hard to hack."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to gain unauthorized access to a computer system or account",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0095",
+      "type": "vocabulary",
+      "term": "firewall",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "tường lửa",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈfaɪərwɔːl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0095-ex-01",
+          "text": "The firewall blocks unauthorized network traffic."
+        },
+        {
+          "id": "vocab-technology-0095-ex-02",
+          "text": "Keep your firewall enabled at all times."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a security system that controls network traffic according to rules",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0096",
+      "type": "vocabulary",
+      "term": "encryption",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "sự mã hóa",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ɪnˈkrɪpʃn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0096-ex-01",
+          "text": "Data encryption keeps online transactions safe."
+        },
+        {
+          "id": "vocab-technology-0096-ex-02",
+          "text": "End-to-end encryption protects messaging privacy."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "the process of converting data into a coded form to protect it from unauthorized access",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0097",
+      "type": "vocabulary",
+      "term": "artificial intelligence",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "trí tuệ nhân tạo",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌɑːrtɪˈfɪʃl ɪnˈtelɪdʒəns/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0097-ex-01",
+          "text": "Artificial intelligence powers modern search tools."
+        },
+        {
+          "id": "vocab-technology-0097-ex-02",
+          "text": "Healthcare uses artificial intelligence for diagnosis."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "technology that enables machines to perform tasks that normally require human intelligence",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0098",
+      "type": "vocabulary",
+      "term": "ai",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "trí tuệ nhân tạo (viết tắt)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌeɪ ˈaɪ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0098-ex-01",
+          "text": "AI tools generate natural language responses."
+        },
+        {
+          "id": "vocab-technology-0098-ex-02",
+          "text": "AI is transforming tech industries rapidly."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "an abbreviation for artificial intelligence",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0099",
+      "type": "vocabulary",
+      "term": "machine learning",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "học máy",
+      "pronunciations": {
+        "default": {
+          "ipa": "/məˈʃiːn ˈlɜːrnɪŋ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0099-ex-01",
+          "text": "Machine learning models improve with more data."
+        },
+        {
+          "id": "vocab-technology-0099-ex-02",
+          "text": "Recommendation systems rely on machine learning."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a type of artificial intelligence in which systems learn patterns from data",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0100",
+      "type": "vocabulary",
+      "term": "algorithm",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "thuật toán",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈælɡərɪðəm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0100-ex-01",
+          "text": "Social media feeds use algorithms to rank content."
+        },
+        {
+          "id": "vocab-technology-0100-ex-02",
+          "text": "The algorithm processes search queries fast."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a defined set of steps used to solve a problem or perform a computation",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0101",
+      "type": "vocabulary",
+      "term": "automation",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "sự tự động hóa",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌɔːtəˈmeɪʃn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0101-ex-01",
+          "text": "Workplace automation saves time on repetitive tasks."
+        },
+        {
+          "id": "vocab-technology-0101-ex-02",
+          "text": "Robotic automation increases factory efficiency."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "the use of technology to perform tasks with little or no human action",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0102",
+      "type": "vocabulary",
+      "term": "robot",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "rô-bốt",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈroʊbɑːt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0102-ex-01",
+          "text": "Industrial robots assemble car parts accurately."
+        },
+        {
+          "id": "vocab-technology-0102-ex-02",
+          "text": "Vacuum robots clean living room floors automatically."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a programmable machine that can perform physical tasks automatically",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0103",
+      "type": "vocabulary",
+      "term": "robotics",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "ngành khoa học rô-bốt",
+      "pronunciations": {
+        "default": {
+          "ipa": "/roʊˈbɑːtɪks/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0103-ex-01",
+          "text": "She studies robotics and automated systems."
+        },
+        {
+          "id": "vocab-technology-0103-ex-02",
+          "text": "Robotics plays a huge role in space exploration."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "the field concerned with designing, building, and using robots",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0104",
+      "type": "vocabulary",
+      "term": "virtual reality",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "thực tế ảo (VR)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈvɜːrtʃuəl riˈæləti/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0104-ex-01",
+          "text": "Virtual reality headsets create immersive gaming."
+        },
+        {
+          "id": "vocab-technology-0104-ex-02",
+          "text": "Medical students train using virtual reality simulations."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "computer-generated environments that users can experience as if they were real",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0105",
+      "type": "vocabulary",
+      "term": "augmented reality",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "thực tế tăng cường (AR)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ɔːɡˈmentɪd riˈæləti/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0105-ex-01",
+          "text": "Augmented reality overlays digital graphics on real screens."
+        },
+        {
+          "id": "vocab-technology-0105-ex-02",
+          "text": "AR shopping apps let you preview furniture at home."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "technology that adds digital information or images to a view of the real world",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0106",
+      "type": "vocabulary",
+      "term": "digital",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "adjective",
+      "meaningVi": "kỹ thuật số",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈdɪdʒɪtl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0106-ex-01",
+          "text": "Digital cameras store images electronically."
+        },
+        {
+          "id": "vocab-technology-0106-ex-02",
+          "text": "We live in a fast-paced digital era."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "using or relating to electronic data and computer technology",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0107",
+      "type": "vocabulary",
+      "term": "cyber",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "adjective",
+      "meaningVi": "thuộc về mạng/không gian mạng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈsaɪbər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0107-ex-01",
+          "text": "Companies invest heavily in cyber security."
+        },
+        {
+          "id": "vocab-technology-0107-ex-02",
+          "text": "Cyber threats evolve constantly."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "relating to computers, networks, or the internet",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0108",
+      "type": "vocabulary",
+      "term": "cyberspace",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "không gian mạng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈsaɪbərspeɪs/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0108-ex-01",
+          "text": "Information circulates rapidly in cyberspace."
+        },
+        {
+          "id": "vocab-technology-0108-ex-02",
+          "text": "Laws exist to maintain order in cyberspace."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "the online environment formed by connected computer networks",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0109",
+      "type": "vocabulary",
+      "term": "device",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "thiết bị",
+      "pronunciations": {
+        "default": {
+          "ipa": "/dɪˈvaɪs/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0109-ex-01",
+          "text": "Disconnect all electronics before storm season."
+        },
+        {
+          "id": "vocab-technology-0109-ex-02",
+          "text": "Smart home devices automate lighting."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a piece of electronic equipment designed for a particular purpose",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0110",
+      "type": "vocabulary",
+      "term": "gadget",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "dụng cụ/thiết bị điện tử nhỏ",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈɡædʒɪt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0110-ex-01",
+          "text": "He loves buying the latest kitchen gadgets."
+        },
+        {
+          "id": "vocab-technology-0110-ex-02",
+          "text": "Smartwatches are useful fitness gadgets."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a small useful electronic or mechanical device",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0111",
+      "type": "vocabulary",
+      "term": "smart home",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "nhà thông minh",
+      "pronunciations": {
+        "default": {
+          "ipa": "/smɑːrt hoʊm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0111-ex-01",
+          "text": "Smart home tech controls thermostats via phone."
+        },
+        {
+          "id": "vocab-technology-0111-ex-02",
+          "text": "Voice assistants help manage smart home devices."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a home with connected devices that can be monitored or controlled automatically or remotely",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0112",
+      "type": "vocabulary",
+      "term": "smartwatch",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "đồng hồ thông minh",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈsmɑːrtwɑːtʃ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0112-ex-01",
+          "text": "Her smartwatch tracks heart rate and daily steps."
+        },
+        {
+          "id": "vocab-technology-0112-ex-02",
+          "text": "You can read text notifications on your smartwatch."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a digital wristwatch with computing and communication features",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0113",
+      "type": "vocabulary",
+      "term": "bluetooth",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "kết nối Bluetooth",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈbluːtuːθ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0113-ex-01",
+          "text": "Pair your wireless headphones via Bluetooth."
+        },
+        {
+          "id": "vocab-technology-0113-ex-02",
+          "text": "Turn on Bluetooth to transfer files locally."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a short-range wireless technology used to connect devices",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0114",
+      "type": "vocabulary",
+      "term": "notification",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "thông báo",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌnoʊtɪfɪˈkeɪʃn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0114-ex-01",
+          "text": "I turned off push notifications during work hours."
+        },
+        {
+          "id": "vocab-technology-0114-ex-02",
+          "text": "Check your phone for unread notifications."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a message or alert from an app, device, or system",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0115",
+      "type": "vocabulary",
+      "term": "message",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "tin nhắn",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈmesɪdʒ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0115-ex-01",
+          "text": "Send me a message when you arrive."
+        },
+        {
+          "id": "vocab-technology-0115-ex-02",
+          "text": "He replied to my text message instantly."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a piece of information sent electronically from one person or system to another",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0116",
+      "type": "vocabulary",
+      "term": "text",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "nhắn tin",
+      "pronunciations": {
+        "default": {
+          "ipa": "/tekst/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0116-ex-01",
+          "text": "Text me the address so I can navigate."
+        },
+        {
+          "id": "vocab-technology-0116-ex-02",
+          "text": "I'll text you as soon as the meeting ends."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to send a written message using a phone or messaging service",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0117",
+      "type": "vocabulary",
+      "term": "email",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "thư điện tử, email",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈiːmeɪl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0117-ex-01",
+          "text": "Check your inbox for the confirmation email."
+        },
+        {
+          "id": "vocab-technology-0117-ex-02",
+          "text": "She sent an email to customer support."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "an electronic message sent over the internet",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0118",
+      "type": "vocabulary",
+      "term": "inbox",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "hộp thư đến",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈɪnbɑːks/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0118-ex-01",
+          "text": "My email inbox is full of unread messages."
+        },
+        {
+          "id": "vocab-technology-0118-ex-02",
+          "text": "Check your inbox for activation details."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "the place in an email or messaging service where received messages are stored",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0119",
+      "type": "vocabulary",
+      "term": "spam",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "thư rác",
+      "pronunciations": {
+        "default": {
+          "ipa": "/spæm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0119-ex-01",
+          "text": "Check your spam folder if email hasn't arrived."
+        },
+        {
+          "id": "vocab-technology-0119-ex-02",
+          "text": "Filters block promotional spam automatically."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "unwanted or irrelevant electronic messages sent in large numbers",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0120",
+      "type": "vocabulary",
+      "term": "social media",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "mạng xã hội",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈsoʊʃl ˈmiːdiə/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0120-ex-01",
+          "text": "She shares travel photos on social media."
+        },
+        {
+          "id": "vocab-technology-0120-ex-02",
+          "text": "Social media connects people across continents."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "websites and apps where users create, share, and interact with content",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0121",
+      "type": "vocabulary",
+      "term": "feed",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "bảng tin (mạng xã hội)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/fiːd/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0121-ex-01",
+          "text": "Scroll down your news feed for updates."
+        },
+        {
+          "id": "vocab-technology-0121-ex-02",
+          "text": "Algorithms organize posts on your main feed."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a continuously updated list of posts or content shown in an app or website",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0122",
+      "type": "vocabulary",
+      "term": "post",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "bài đăng / đăng bài",
+      "pronunciations": {
+        "default": {
+          "ipa": "/poʊst/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0122-ex-01",
+          "text": "He published a new post on his tech blog."
+        },
+        {
+          "id": "vocab-technology-0122-ex-02",
+          "text": "Think carefully before you post online."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "content published on a website, blog, or social media service",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0123",
+      "type": "vocabulary",
+      "term": "comment",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "bình luận",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈkɑːment/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0123-ex-01",
+          "text": "Leave a comment below the video."
+        },
+        {
+          "id": "vocab-technology-0123-ex-02",
+          "text": "She replied to every user comment."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a written response or remark posted online",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0124",
+      "type": "vocabulary",
+      "term": "share",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "chia sẻ",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ʃer/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0124-ex-01",
+          "text": "Share this article with your colleagues."
+        },
+        {
+          "id": "vocab-technology-0124-ex-02",
+          "text": "Click the button to share the post."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to send or make digital content available to other people",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0125",
+      "type": "vocabulary",
+      "term": "like",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "thích (lượt thích)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/laɪk/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0125-ex-01",
+          "text": "Her photo received hundreds of likes."
+        },
+        {
+          "id": "vocab-technology-0125-ex-02",
+          "text": "Hit the like button if you enjoyed the video."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "an online reaction showing approval or enjoyment of content",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0126",
+      "type": "vocabulary",
+      "term": "follow",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "theo dõi",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈfɑːloʊ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0126-ex-01",
+          "text": "Follow our page for daily tech tips."
+        },
+        {
+          "id": "vocab-technology-0126-ex-02",
+          "text": "Millions of users follow the account."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to subscribe to updates from a person, page, or account on a platform",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0127",
+      "type": "vocabulary",
+      "term": "follower",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "người theo dõi",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈfɑːloʊər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0127-ex-01",
+          "text": "The channel gained 10,000 followers this month."
+        },
+        {
+          "id": "vocab-technology-0127-ex-02",
+          "text": "Influencers engage regularly with their followers."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a person or account that follows another account online",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0128",
+      "type": "vocabulary",
+      "term": "subscriber",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "người đăng ký kênh",
+      "pronunciations": {
+        "default": {
+          "ipa": "/səbˈskraɪbər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0128-ex-01",
+          "text": "Subscribers receive exclusive content weekly."
+        },
+        {
+          "id": "vocab-technology-0128-ex-02",
+          "text": "The YouTube channel hit one million subscribers."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a person or account registered to receive content or a service",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0129",
+      "type": "vocabulary",
+      "term": "subscribe",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "đăng ký kênh/dịch vụ",
+      "pronunciations": {
+        "default": {
+          "ipa": "/səbˈskraɪb/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0129-ex-01",
+          "text": "Subscribe to our podcast on Spotify."
+        },
+        {
+          "id": "vocab-technology-0129-ex-02",
+          "text": "Click subscribe to get notified of new uploads."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to sign up to receive content, updates, or access to a service",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0130",
+      "type": "vocabulary",
+      "term": "channel",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "kênh truyền thông",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈtʃænl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0130-ex-01",
+          "text": "He launched an educational tech channel."
+        },
+        {
+          "id": "vocab-technology-0130-ex-02",
+          "text": "Switch to the news channel for live updates."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "an account or space used to publish a series of videos, messages, or other content",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0131",
+      "type": "vocabulary",
+      "term": "video call",
+      "cefr": "A1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "cuộc gọi video",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈvɪdioʊ kɔːl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0131-ex-01",
+          "text": "We had a family video call on Sunday."
+        },
+        {
+          "id": "vocab-technology-0131-ex-02",
+          "text": "The team joined a video call to discuss plans."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a live conversation over the internet in which participants can see and hear each other",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0132",
+      "type": "vocabulary",
+      "term": "e-commerce",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "thương mại điện tử",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈiː kɑːmɜːrs/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0132-ex-01",
+          "text": "E-commerce sales spike during holiday seasons."
+        },
+        {
+          "id": "vocab-technology-0132-ex-02",
+          "text": "She manages an online e-commerce storefront."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "the buying and selling of goods or services over the internet",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0133",
+      "type": "vocabulary",
+      "term": "digital payment",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "thanh toán kỹ thuật số",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈdɪdʒɪtl ˈpeɪmənt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0133-ex-01",
+          "text": "Digital payments are fast and secure."
+        },
+        {
+          "id": "vocab-technology-0133-ex-02",
+          "text": "Scan the QR code to complete digital payment."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a payment made electronically rather than with physical cash",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0134",
+      "type": "vocabulary",
+      "term": "qr code",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "mã QR",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌkjuː ˈɑːr koʊd/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0134-ex-01",
+          "text": "Scan the QR code to view the menu."
+        },
+        {
+          "id": "vocab-technology-0134-ex-02",
+          "text": "Each ticket displays a unique QR code."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a square machine-readable code that can store a link or other information",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0135",
+      "type": "vocabulary",
+      "term": "developer",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "lập trình viên, người phát triển",
+      "pronunciations": {
+        "default": {
+          "ipa": "/dɪˈveləpər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0135-ex-01",
+          "text": "He works as a senior software developer."
+        },
+        {
+          "id": "vocab-technology-0135-ex-02",
+          "text": "Developers fixed bugs in the latest patch."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a person who creates software, applications, or digital systems",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0136",
+      "type": "vocabulary",
+      "term": "programmer",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "lập trình viên",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈproʊɡræmər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0136-ex-01",
+          "text": "The programmer wrote clean, efficient code."
+        },
+        {
+          "id": "vocab-technology-0136-ex-02",
+          "text": "She trained as a python programmer."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a person who writes and maintains computer programs",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0137",
+      "type": "vocabulary",
+      "term": "coder",
+      "cefr": "B1",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "người viết mã, coder",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈkoʊdər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0137-ex-01",
+          "text": "Coders build websites and applications."
+        },
+        {
+          "id": "vocab-technology-0137-ex-02",
+          "text": "He joined a coding bootcamp to become a coder."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a person who writes computer code",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0138",
+      "type": "vocabulary",
+      "term": "code",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "mã lập trình / viết mã",
+      "pronunciations": {
+        "default": {
+          "ipa": "/koʊd/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0138-ex-01",
+          "text": "Review the source code for logical errors."
+        },
+        {
+          "id": "vocab-technology-0138-ex-02",
+          "text": "She learned how to code in HTML and CSS."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "instructions written in a programming language for a computer to execute",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0139",
+      "type": "vocabulary",
+      "term": "programming language",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "ngôn ngữ lập trình",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈproʊɡræmɪŋ ˈlæŋɡwɪdʒ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0139-ex-01",
+          "text": "Python is a popular programming language."
+        },
+        {
+          "id": "vocab-technology-0139-ex-02",
+          "text": "Which programming language should beginners learn first?"
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a formal language used to write instructions for computers",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0140",
+      "type": "vocabulary",
+      "term": "syntax",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "cú pháp lập trình",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈsɪntæks/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0140-ex-01",
+          "text": "Check your code syntax for missing brackets."
+        },
+        {
+          "id": "vocab-technology-0140-ex-02",
+          "text": "Correct syntax is necessary for execution."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "the rules that define how code must be written in a programming language",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0141",
+      "type": "vocabulary",
+      "term": "debug",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "sửa lỗi lập trình",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌdiːˈbʌɡ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0141-ex-01",
+          "text": "Developers debug code to resolve crashes."
+        },
+        {
+          "id": "vocab-technology-0141-ex-02",
+          "text": "Use debugging tools to inspect variables."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to find and fix errors in software or code",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0142",
+      "type": "vocabulary",
+      "term": "interface",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "giao diện",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈɪntərfeɪs/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0142-ex-01",
+          "text": "The user interface is simple and clean."
+        },
+        {
+          "id": "vocab-technology-0142-ex-02",
+          "text": "Good interface design improves user experience."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "the part of a system through which a user or another system interacts with it",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0143",
+      "type": "vocabulary",
+      "term": "ui",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "giao diện người dùng (UI)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌjuː ˈaɪ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0143-ex-01",
+          "text": "UI designers focus on visual layouts."
+        },
+        {
+          "id": "vocab-technology-0143-ex-02",
+          "text": "The app features an intuitive UI."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "an abbreviation for user interface, the visible controls and layout through which a user interacts with software",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0144",
+      "type": "vocabulary",
+      "term": "ux",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "trải nghiệm người dùng (UX)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌjuː ˈeks/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0144-ex-01",
+          "text": "Good UX makes navigation smooth and effortless."
+        },
+        {
+          "id": "vocab-technology-0144-ex-02",
+          "text": "UX research gathers feedback from real testers."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "an abbreviation for user experience, the overall experience a person has while using a product or service",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0145",
+      "type": "vocabulary",
+      "term": "compatibility",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "tính tương thích",
+      "pronunciations": {
+        "default": {
+          "ipa": "/kəmˌpætəˈbɪləti/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0145-ex-01",
+          "text": "Check software compatibility before installing."
+        },
+        {
+          "id": "vocab-technology-0145-ex-02",
+          "text": "This app maintains cross-platform compatibility."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "the ability of devices, software, or systems to work correctly together",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0146",
+      "type": "vocabulary",
+      "term": "sync",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "verb",
+      "meaningVi": "đồng bộ hóa",
+      "pronunciations": {
+        "default": {
+          "ipa": "/sɪŋk/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0146-ex-01",
+          "text": "Sync your calendar across all mobile devices."
+        },
+        {
+          "id": "vocab-technology-0146-ex-02",
+          "text": "Data syncs automatically when online."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "to keep the same data updated across two or more devices or systems",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0147",
+      "type": "vocabulary",
+      "term": "latency",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "độ trễ mạng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈleɪtənsi/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0147-ex-01",
+          "text": "Low latency is essential for online multiplayer games."
+        },
+        {
+          "id": "vocab-technology-0147-ex-02",
+          "text": "High latency causes video lagging during streams."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "the delay between sending a request or signal and receiving a response",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0148",
+      "type": "vocabulary",
+      "term": "lag",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "sự giật lag, trễ",
+      "pronunciations": {
+        "default": {
+          "ipa": "/læɡ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0148-ex-01",
+          "text": "Close background apps to reduce game lag."
+        },
+        {
+          "id": "vocab-technology-0148-ex-02",
+          "text": "The video stream experienced noticeable lag."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a noticeable delay between an action and the system’s response",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0149",
+      "type": "vocabulary",
+      "term": "ping",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "tốc độ phản hồi mạng (ping)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/pɪŋ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0149-ex-01",
+          "text": "A lower ping value ensures smoother gameplay."
+        },
+        {
+          "id": "vocab-technology-0149-ex-02",
+          "text": "My ping dropped after switching to fiber optic."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a measure or test of how long network data takes to travel to a destination and back",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0150",
+      "type": "vocabulary",
+      "term": "server",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "máy chủ",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈsɜːrvər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0150-ex-01",
+          "text": "The game server undergoes weekly maintenance."
+        },
+        {
+          "id": "vocab-technology-0150-ex-02",
+          "text": "Data is hosted on cloud servers."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a computer or program that provides data or services to other computers",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0151",
+      "type": "vocabulary",
+      "term": "domain",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "tên miền website",
+      "pronunciations": {
+        "default": {
+          "ipa": "/doʊˈmeɪn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0151-ex-01",
+          "text": "Register a custom domain name for your business."
+        },
+        {
+          "id": "vocab-technology-0151-ex-02",
+          "text": "The domain renewal is due next month."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "the unique name used to identify a website on the internet",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0152",
+      "type": "vocabulary",
+      "term": "hosting",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "dịch vụ lưu trữ web (hosting)",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈhoʊstɪŋ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0152-ex-01",
+          "text": "Choose a reliable web hosting provider."
+        },
+        {
+          "id": "vocab-technology-0152-ex-02",
+          "text": "Cloud hosting guarantees high website uptime."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "the service of storing a website or application on servers so it can be accessed online",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0153",
+      "type": "vocabulary",
+      "term": "tech-savvy",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "adjective",
+      "meaningVi": "am hiểu công nghệ",
+      "pronunciations": {
+        "default": {
+          "ipa": "/tek ˈsævi/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0153-ex-01",
+          "text": "Younger generations are generally tech-savvy."
+        },
+        {
+          "id": "vocab-technology-0153-ex-02",
+          "text": "She is tech-savvy and fixes office IT issues."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "skilled and confident in using modern technology",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0154",
+      "type": "vocabulary",
+      "term": "obsolete",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "adjective",
+      "meaningVi": "lỗi thời, lạc hậu",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌɑːbsəˈliːt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0154-ex-01",
+          "text": "Floppy disks are completely obsolete today."
+        },
+        {
+          "id": "vocab-technology-0154-ex-02",
+          "text": "Rapid advances make old electronics obsolete fast."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "no longer useful or current because newer technology has replaced it",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0155",
+      "type": "vocabulary",
+      "term": "cutting-edge",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "adjective",
+      "meaningVi": "tiên tiến, mới nhất",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌkʌtɪŋ ˈedʒ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0155-ex-01",
+          "text": "The lab utilizes cutting-edge medical technology."
+        },
+        {
+          "id": "vocab-technology-0155-ex-02",
+          "text": "They research cutting-edge AI developments."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "using the newest and most advanced technology or ideas",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0156",
+      "type": "vocabulary",
+      "term": "state-of-the-art",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "adjective",
+      "meaningVi": "hiện đại nhất",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌsteɪt əv ðə ˈɑːrt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0156-ex-01",
+          "text": "The facility is equipped with state-of-the-art tech."
+        },
+        {
+          "id": "vocab-technology-0156-ex-02",
+          "text": "This studio uses state-of-the-art recording gear."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "using the most modern and advanced technology currently available",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0157",
+      "type": "vocabulary",
+      "term": "user-friendly",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "adjective",
+      "meaningVi": "dễ sử dụng",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌjuːzər ˈfrendli/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0157-ex-01",
+          "text": "The app interface is intuitive and user-friendly."
+        },
+        {
+          "id": "vocab-technology-0157-ex-02",
+          "text": "Designing user-friendly products increases adoption."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "easy for people to understand and use",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0158",
+      "type": "vocabulary",
+      "term": "portable",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "adjective",
+      "meaningVi": "máy/thiết bị có thể mang theo",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈpɔːrtəbl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0158-ex-01",
+          "text": "A portable power bank keeps phones charged outdoors."
+        },
+        {
+          "id": "vocab-technology-0158-ex-02",
+          "text": "Laptops are convenient portable computers."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "easy to carry or move from one place to another",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0159",
+      "type": "vocabulary",
+      "term": "wireless",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "adjective",
+      "meaningVi": "không dây",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈwaɪərləs/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0159-ex-01",
+          "text": "Wireless charging pads simplify battery top-ups."
+        },
+        {
+          "id": "vocab-technology-0159-ex-02",
+          "text": "I upgraded to a wireless keyboard."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "using radio or other signals instead of physical cables",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0160",
+      "type": "vocabulary",
+      "term": "rechargeable",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "adjective",
+      "meaningVi": "có thể sạc lại",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌriːˈtʃɑːrdʒəbl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0160-ex-01",
+          "text": "Use rechargeable batteries to reduce electronic waste."
+        },
+        {
+          "id": "vocab-technology-0160-ex-02",
+          "text": "The mouse features a built-in rechargeable battery."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "able to have its battery charged and used again",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0161",
+      "type": "vocabulary",
+      "term": "high-tech",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "adjective",
+      "meaningVi": "công nghệ cao",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌhaɪ ˈtek/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0161-ex-01",
+          "text": "The city built a new high-tech innovation park."
+        },
+        {
+          "id": "vocab-technology-0161-ex-02",
+          "text": "High-tech devices streamline office operations."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "using very advanced technology",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0162",
+      "type": "vocabulary",
+      "term": "innovative",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "adjective",
+      "meaningVi": "có tính đổi mới, sáng tạo",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˈɪnəveɪtɪv/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0162-ex-01",
+          "text": "Startups introduce innovative solutions to markets."
+        },
+        {
+          "id": "vocab-technology-0162-ex-02",
+          "text": "Her team developed an innovative mobile feature."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "introducing new ideas, methods, or technology",
+      "alternativeForms": []
+    },
+    {
+      "id": "vocab-technology-0163",
+      "type": "vocabulary",
+      "term": "innovation",
+      "cefr": "B2",
+      "topicIds": [
+        "technology"
+      ],
+      "partOfSpeech": "noun",
+      "meaningVi": "sự đổi mới công nghệ",
+      "pronunciations": {
+        "default": {
+          "ipa": "/ˌɪnəˈveɪʃn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "vocab-technology-0163-ex-01",
+          "text": "Technological innovation drives economic growth."
+        },
+        {
+          "id": "vocab-technology-0163-ex-02",
+          "text": "The company encourages innovation among engineers."
+        }
+      ],
+      "collocations": [],
+      "tags": [
+        "technology",
+        "digital"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/vocabulary/technology.json"
+      },
+      "definitionEn": "a new idea, method, or technology, or the process of creating one",
+      "alternativeForms": []
+    }
+  ]
+}

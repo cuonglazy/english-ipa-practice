@@ -74,7 +74,7 @@ export function QuizStudio() {
     const picked: TaggedItem[] = [];
     const offsets = new Map<string, number>();
     for (let index = 0; index < questionCount; index += 1) { const pool = pools[index % pools.length]; const offset = offsets.get(pool.topic) ?? 0; picked.push({ item: pool.items[offset % pool.items.length], topic: pool.topic }); offsets.set(pool.topic, offset + 1); }
-    return picked.map(({ item, topic: itemTopic }, index) => { const answer = answerFor(item, skill); const distractors = shuffle(allItems.map(({ item: candidate }) => answerFor(candidate, skill)).filter((candidate) => candidate !== answer)).slice(0, 3); return { id: `${Date.now()}-${index}-${Math.random().toString(36).slice(2, 6)}`, prompt: promptFor(item, skill), answer, ipa: item.ipa, meaning: item.meaning, topic: itemTopic, choices: questionType === "multiple-choice" ? shuffle([answer, ...distractors]) : undefined }; });
+    return picked.map(({ item, topic: itemTopic }, index) => { const answer = answerFor(item, skill); const distractors = shuffle(allItems.map(({ item: candidate }) => answerFor(candidate, skill)).filter((candidate) => candidate !== answer)).slice(0, 3); return { id: `${Date.now()}-${index}-${Math.random().toString(36).slice(2, 6)}`, prompt: promptFor(item, skill), answer, ipa: item.ipa, meaning: item.meaning, topic: itemTopic, sourceItemId: item.id, choices: questionType === "multiple-choice" ? shuffle([answer, ...distractors]) : undefined }; });
   }
 
   async function createDraft() {

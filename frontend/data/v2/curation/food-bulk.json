@@ -1,0 +1,4775 @@
+{
+    "schemaVersion": 1,
+    "topicId": "food",
+    "source": "data/v2/vocabulary/food.json",
+    "count": 227,
+    "items": [
+        {
+            "id": "vocab-food-0001",
+            "term": "ingredient",
+            "currentMeaningVi": "thành phần, nguyên liệu",
+            "currentIpa": "/ɪnˈɡriːdiənt/",
+            "currentExamples": [
+                "Fresh tomatoes are the main ingredient in this sauce.",
+                "Check the list of ingredients before buying."
+            ],
+            "review": {
+                "canonicalTerm": "ingredient",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "one of the foods or substances used to make a particular dish",
+                "collocations": [],
+                "tags": ["food", "cooking"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0002",
+            "term": "recipe",
+            "currentMeaningVi": "công thức nấu ăn",
+            "currentIpa": "/ˈresəpi/",
+            "currentExamples": [
+                "My grandmother gave me this cake recipe.",
+                "Follow the recipe step by step for the best result."
+            ],
+            "review": {
+                "canonicalTerm": "recipe",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a set of instructions for preparing and cooking a particular food or dish",
+                "collocations": [],
+                "tags": ["food", "cooking"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0003",
+            "term": "cook",
+            "currentMeaningVi": "nấu ăn",
+            "currentIpa": "/kʊk/",
+            "currentExamples": [
+                "I love to cook dinner for my family.",
+                "She cooks delicious pasta dishes."
+            ],
+            "review": {
+                "canonicalTerm": "cook",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to prepare food by heating it",
+                "collocations": [],
+                "tags": ["food", "cooking"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0004",
+            "term": "bake",
+            "currentMeaningVi": "nướng (bằng lò)",
+            "currentIpa": "/beɪk/",
+            "currentExamples": [
+                "We bake fresh bread every morning.",
+                "She is baking a chocolate cake for his birthday."
+            ],
+            "review": {
+                "canonicalTerm": "bake",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "verb",
+                "definitionEn": "to cook food using dry heat in an oven",
+                "collocations": [],
+                "tags": ["food", "cooking"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0005",
+            "term": "boil",
+            "currentMeaningVi": "đun sôi, luộc",
+            "currentIpa": "/bɔɪl/",
+            "currentExamples": [
+                "Boil the potatoes for fifteen minutes.",
+                "Water boils at 100 degrees Celsius."
+            ],
+            "review": {
+                "canonicalTerm": "boil",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to cook food or heat liquid until it reaches boiling temperature",
+                "collocations": [],
+                "tags": ["food", "cooking"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0006",
+            "term": "fry",
+            "currentMeaningVi": "chián, rán",
+            "currentIpa": "/fraɪ/",
+            "currentExamples": [
+                "Fry the eggs in a little oil.",
+                "I prefer to fry chicken at home."
+            ],
+            "review": {
+                "canonicalTerm": "fry",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to cook food in hot oil or fat",
+                "collocations": [],
+                "tags": ["food", "cooking"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0007",
+            "term": "deep-fry",
+            "currentMeaningVi": "chiên ngập dầu",
+            "currentIpa": "/ˌdiːp ˈfraɪ/",
+            "currentExamples": [
+                "Deep-fry the potatoes until they turn golden.",
+                "Don't deep-fry food too often."
+            ],
+            "review": {
+                "canonicalTerm": "deep-fry",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to cook food by completely covering it in hot oil",
+                "collocations": [],
+                "tags": ["food", "cooking"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0008",
+            "term": "stir-fry",
+            "currentMeaningVi": "xào",
+            "currentIpa": "/ˈstɜːr fraɪ/",
+            "currentExamples": [
+                "Stir-fry the vegetables on high heat.",
+                "We made beef stir-fry for dinner."
+            ],
+            "review": {
+                "canonicalTerm": "stir-fry",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to cook small pieces of food quickly in a little hot oil while stirring",
+                "collocations": [],
+                "tags": ["food", "cooking"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0009",
+            "term": "grill",
+            "currentMeaningVi": "nướng (bằng vỉ/vỉ nướng)",
+            "currentIpa": "/ɡrɪl/",
+            "currentExamples": [
+                "We plan to grill burgers in the backyard.",
+                "Grilled fish is healthier than fried fish."
+            ],
+            "review": {
+                "canonicalTerm": "grill",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "verb",
+                "definitionEn": "to cook food using strong direct heat",
+                "collocations": [],
+                "tags": ["food", "cooking"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0010",
+            "term": "roast",
+            "currentMeaningVi": "quay, nướng (thịt, rau trong lò)",
+            "currentIpa": "/roʊst/",
+            "currentExamples": [
+                "My mother roasts a chicken every Sunday.",
+                "Roast vegetables taste amazing with olive oil."
+            ],
+            "review": {
+                "canonicalTerm": "roast",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "verb",
+                "definitionEn": "to cook food, especially meat or vegetables, with dry heat in an oven",
+                "collocations": [],
+                "tags": ["food", "cooking"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0011",
+            "term": "steam",
+            "currentMeaningVi": "hấp",
+            "currentIpa": "/stiːm/",
+            "currentExamples": [
+                "Steam the broccoli for five minutes.",
+                "Steamed dumplings are a popular breakfast choice."
+            ],
+            "review": {
+                "canonicalTerm": "steam",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "verb",
+                "definitionEn": "to cook food using the hot vapor from boiling water",
+                "collocations": [],
+                "tags": ["food", "cooking"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0012",
+            "term": "simmer",
+            "currentMeaningVi": "ninh, dầm lửa nhỏ",
+            "currentIpa": "/ˈsɪmər/",
+            "currentExamples": [
+                "Let the soup simmer for an hour.",
+                "Simmer the sauce until it becomes thick."
+            ],
+            "review": {
+                "canonicalTerm": "simmer",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to cook liquid or food gently just below boiling point",
+                "collocations": [],
+                "tags": ["food", "cooking"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0013",
+            "term": "chop",
+            "currentMeaningVi": "băm, chặt, thái miếng",
+            "currentIpa": "/tʃɑːp/",
+            "currentExamples": [
+                "Chop the onions finely before frying.",
+                "He chopped some carrots for the stew."
+            ],
+            "review": {
+                "canonicalTerm": "chop",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to cut food into pieces with a knife",
+                "collocations": [],
+                "tags": ["food", "cooking"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0014",
+            "term": "slice",
+            "currentMeaningVi": "cắt lát",
+            "currentIpa": "/slaɪs/",
+            "currentExamples": [
+                "Slice the cucumbers thinly for the salad.",
+                "Would you like another slice of bread?"
+            ],
+            "review": {
+                "canonicalTerm": "slice",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to cut food into thin, flat pieces",
+                "collocations": [],
+                "tags": ["food", "cooking"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0015",
+            "term": "dice",
+            "currentMeaningVi": "cắt hạt lựu",
+            "currentIpa": "/daɪs/",
+            "currentExamples": [
+                "Dice the tomatoes into small cubes.",
+                "She diced the potatoes for the soup."
+            ],
+            "review": {
+                "canonicalTerm": "dice",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "verb",
+                "definitionEn": "to cut food into small cubes",
+                "collocations": [],
+                "tags": ["food", "cooking"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0016",
+            "term": "peel",
+            "currentMeaningVi": "gọt vỏ",
+            "currentIpa": "/piːl/",
+            "currentExamples": [
+                "Peel the apples before making the pie.",
+                "It takes time to peel all these potatoes."
+            ],
+            "review": {
+                "canonicalTerm": "peel",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "verb",
+                "definitionEn": "to remove the outer skin from fruit or vegetables",
+                "collocations": [],
+                "tags": ["food", "cooking"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0017",
+            "term": "grate",
+            "currentMeaningVi": "bào, nạo",
+            "currentIpa": "/ɡreɪt/",
+            "currentExamples": [
+                "Grate some cheese over the pasta.",
+                "She grated fresh carrots into the bowl."
+            ],
+            "review": {
+                "canonicalTerm": "grate",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to rub food against a grater to make small pieces",
+                "collocations": [],
+                "tags": ["food", "cooking"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0018",
+            "term": "mix",
+            "currentMeaningVi": "trộn, hòa lẫn",
+            "currentIpa": "/mɪks/",
+            "currentExamples": [
+                "Mix the flour and sugar together.",
+                "Mix all ingredients well in a large bowl."
+            ],
+            "review": {
+                "canonicalTerm": "mix",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to combine two or more ingredients together",
+                "collocations": [],
+                "tags": ["food", "cooking"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0019",
+            "term": "whisk",
+            "currentMeaningVi": "đánh (trứng, kem)",
+            "currentIpa": "/wɪsk/",
+            "currentExamples": [
+                "Whisk the eggs until they are fluffy.",
+                "Use a fork to whisk the salad dressing."
+            ],
+            "review": {
+                "canonicalTerm": "whisk",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to beat ingredients quickly with a whisk or fork",
+                "collocations": [],
+                "tags": ["food", "cooking"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0020",
+            "term": "pour",
+            "currentMeaningVi": "rót, đổ",
+            "currentIpa": "/pɔːr/",
+            "currentExamples": [
+                "Pour some milk into my coffee, please.",
+                "He poured the boiling water into a mug."
+            ],
+            "review": {
+                "canonicalTerm": "pour",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "verb",
+                "definitionEn": "to make a liquid flow from one container into another",
+                "collocations": [],
+                "tags": ["food", "cooking"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0021",
+            "term": "stir",
+            "currentMeaningVi": "khuấy",
+            "currentIpa": "/stɜːr/",
+            "currentExamples": [
+                "Stir the soup gently so it doesn't burn.",
+                "Stir your tea after adding sugar."
+            ],
+            "review": {
+                "canonicalTerm": "stir",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "verb",
+                "definitionEn": "to move a spoon or other tool around in food or liquid to mix it",
+                "collocations": [],
+                "tags": ["food", "cooking"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0022",
+            "term": "season",
+            "currentMeaningVi": "nêm nếm gia vị",
+            "currentIpa": "/ˈsiːzn/",
+            "currentExamples": [
+                "Season the meat with salt and pepper.",
+                "Make sure to season the dish properly."
+            ],
+            "review": {
+                "canonicalTerm": "season",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to add salt, herbs, spices, or other flavorings to food",
+                "collocations": [],
+                "tags": ["food", "cooking"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0023",
+            "term": "seasoning",
+            "currentMeaningVi": "gia vị nêm nếm",
+            "currentIpa": "/ˈsiːznɪŋ/",
+            "currentExamples": [
+                "Add extra seasoning if needed.",
+                "This dish lacks seasoning."
+            ],
+            "review": {
+                "canonicalTerm": "seasoning",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a substance such as salt, herbs, or spices added to improve the flavor of food",
+                "collocations": [],
+                "tags": ["food", "cooking"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0024",
+            "term": "salt",
+            "currentMeaningVi": "muối",
+            "currentIpa": "/sɔːlt/",
+            "currentExamples": [
+                "Pass me the salt, please.",
+                "Too much salt is bad for your health."
+            ],
+            "review": {
+                "canonicalTerm": "salt",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a white mineral used to add flavor to food",
+                "collocations": [],
+                "tags": ["food", "ingredients"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0025",
+            "term": "pepper",
+            "currentMeaningVi": "tiêu",
+            "currentIpa": "/ˈpepər/",
+            "currentExamples": [
+                "Add a pinch of black pepper.",
+                "Freshly ground pepper tastes best."
+            ],
+            "review": {
+                "canonicalTerm": "pepper",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a spice with a hot or sharp taste used to season food",
+                "collocations": [],
+                "tags": ["food", "ingredients"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0026",
+            "term": "sugar",
+            "currentMeaningVi": "đường",
+            "currentIpa": "/ˈʃʊɡər/",
+            "currentExamples": [
+                "I prefer coffee without sugar.",
+                "Do you put sugar in your lemonade?"
+            ],
+            "review": {
+                "canonicalTerm": "sugar",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a sweet substance used in food and drinks",
+                "collocations": [],
+                "tags": ["food", "ingredients"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0027",
+            "term": "garlic",
+            "currentMeaningVi": "tỏi",
+            "currentIpa": "/ˈɡɑːrlɪk/",
+            "currentExamples": [
+                "Fry the garlic until it smells good.",
+                "Garlic adds great flavor to Asian food."
+            ],
+            "review": {
+                "canonicalTerm": "garlic",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a strongly flavored plant bulb used in cooking",
+                "collocations": [],
+                "tags": ["food", "ingredients"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0028",
+            "term": "ginger",
+            "currentMeaningVi": "gừng",
+            "currentIpa": "/ˈdʒɪndʒər/",
+            "currentExamples": [
+                "Ginger tea helps soothe a sore throat.",
+                "Add grated ginger to the marinades."
+            ],
+            "review": {
+                "canonicalTerm": "ginger",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a spicy root used to flavor food and drinks",
+                "collocations": [],
+                "tags": ["food", "ingredients"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0029",
+            "term": "onion",
+            "currentMeaningVi": "hành tây",
+            "currentIpa": "/ˈʌnjən/",
+            "currentExamples": [
+                "Cutting onions always makes me cry.",
+                "Fry the onion until soft."
+            ],
+            "review": {
+                "canonicalTerm": "onion",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a round vegetable with layers and a strong smell and flavor",
+                "collocations": [],
+                "tags": ["food", "ingredients"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0030",
+            "term": "scallion",
+            "currentMeaningVi": "hành lá",
+            "currentIpa": "/ˈskæliən/",
+            "currentExamples": [
+                "Garnish the soup with fresh scallions.",
+                "Chop the scallions into thin rings."
+            ],
+            "review": {
+                "canonicalTerm": "scallion",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a young onion with a long green stem, also called a green onion",
+                "collocations": [],
+                "tags": ["food", "ingredients"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0031",
+            "term": "oil",
+            "currentMeaningVi": "dầu ăn",
+            "currentIpa": "/ɔɪl/",
+            "currentExamples": [
+                "Heat a tablespoon of vegetable oil in the pan.",
+                "Olive oil is great for salad dressings."
+            ],
+            "review": {
+                "canonicalTerm": "oil",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a liquid fat used for cooking or dressing food",
+                "collocations": [],
+                "tags": ["food", "ingredients"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0032",
+            "term": "butter",
+            "currentMeaningVi": "bơ",
+            "currentIpa": "/ˈbʌtər/",
+            "currentExamples": [
+                "Spread butter on warm toast.",
+                "Melt the butter over low heat."
+            ],
+            "review": {
+                "canonicalTerm": "butter",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a soft yellow food made from cream and used for cooking or spreading",
+                "collocations": [],
+                "tags": ["food", "ingredients"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0033",
+            "term": "flour",
+            "currentMeaningVi": "bột mì",
+            "currentIpa": "/ˈflaʊər/",
+            "currentExamples": [
+                "You need flour and eggs to make bread.",
+                "Sift the flour into the mixing bowl."
+            ],
+            "review": {
+                "canonicalTerm": "flour",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a fine powder made from grain and used for baking and cooking",
+                "collocations": [],
+                "tags": ["food", "ingredients"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0034",
+            "term": "dough",
+            "currentMeaningVi": "bột đã nhào",
+            "currentIpa": "/doʊ/",
+            "currentExamples": [
+                "Knead the dough for ten minutes.",
+                "Let the pizza dough rise in a warm spot."
+            ],
+            "review": {
+                "canonicalTerm": "dough",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a thick mixture of flour and liquid used to make bread or pastry",
+                "collocations": [],
+                "tags": ["food", "ingredients"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0035",
+            "term": "knead",
+            "currentMeaningVi": "nhào bột",
+            "currentIpa": "/niːd/",
+            "currentExamples": [
+                "Knead the dough firmly until smooth.",
+                "She learned how to knead bread dough from her mom."
+            ],
+            "review": {
+                "canonicalTerm": "knead",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to press and fold dough repeatedly with your hands",
+                "collocations": [],
+                "tags": ["food", "ingredients"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0036",
+            "term": "sauce",
+            "currentMeaningVi": "nước sốt",
+            "currentIpa": "/sɔːs/",
+            "currentExamples": [
+                "This tomato sauce goes well with spaghetti.",
+                "Pour the cream sauce over the fish."
+            ],
+            "review": {
+                "canonicalTerm": "sauce",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a liquid or semi-liquid food served with other food to add flavor",
+                "collocations": [],
+                "tags": ["food", "ingredients"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0037",
+            "term": "soy sauce",
+            "currentMeaningVi": "xì dầu, nước tương",
+            "currentIpa": "/ˌsɔɪ ˈsɔːs/",
+            "currentExamples": [
+                "Dip the sushi into soy sauce.",
+                "Add a splash of soy sauce to the stir-fry."
+            ],
+            "review": {
+                "canonicalTerm": "soy sauce",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a salty dark sauce made from fermented soybeans",
+                "collocations": [],
+                "tags": ["food", "ingredients"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0038",
+            "term": "fish sauce",
+            "currentMeaningVi": "nước mắm",
+            "currentIpa": "/ˈfɪʃ sɔːs/",
+            "currentExamples": [
+                "Fish sauce is essential in Vietnamese cooking.",
+                "Mix fish sauce with sugar and lime for dipping."
+            ],
+            "review": {
+                "canonicalTerm": "fish sauce",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a salty liquid seasoning made from fermented fish",
+                "collocations": [],
+                "tags": ["food", "ingredients"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0039",
+            "term": "chili sauce",
+            "currentMeaningVi": "tương ớt",
+            "currentIpa": "/ˈtʃɪli sɔːs/",
+            "currentExamples": [
+                "I love eating French fries with chili sauce.",
+                "This chili sauce is extremely spicy."
+            ],
+            "review": {
+                "canonicalTerm": "chili sauce",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a spicy sauce made mainly from chili peppers",
+                "collocations": [],
+                "tags": ["food", "ingredients"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0040",
+            "term": "vinegar",
+            "currentMeaningVi": "giấm",
+            "currentIpa": "/ˈvɪnɪɡər/",
+            "currentExamples": [
+                "Add a spoonful of vinegar to the dressing.",
+                "Rice vinegar gives a sour taste to sushi."
+            ],
+            "review": {
+                "canonicalTerm": "vinegar",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a sour liquid used in cooking, dressings, and pickling",
+                "collocations": [],
+                "tags": ["food", "ingredients"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0041",
+            "term": "herb",
+            "currentMeaningVi": "thảo mộc, rau thơm",
+            "currentIpa": "/ɜːrb/",
+            "currentExamples": [
+                "Fresh herbs give food a nice aroma.",
+                "They grow herbs like basil and mint in their garden."
+            ],
+            "review": {
+                "canonicalTerm": "herb",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a plant whose leaves are used to add flavor to food",
+                "collocations": [],
+                "tags": ["food", "ingredients"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0042",
+            "term": "spice",
+            "currentMeaningVi": "gia vị (dạng khô/hạt)",
+            "currentIpa": "/spaɪs/",
+            "currentExamples": [
+                "Indian food relies on a mix of spices.",
+                "Store your spices in airtight jars."
+            ],
+            "review": {
+                "canonicalTerm": "spice",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a strongly flavored substance from a plant used to season food",
+                "collocations": [],
+                "tags": ["food", "ingredients"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0043",
+            "term": "marinate",
+            "currentMeaningVi": "ướp (thịt/cá)",
+            "currentIpa": "/ˈmærɪneɪt/",
+            "currentExamples": [
+                "Marinate the chicken for at least two hours.",
+                "The meat tastes better when marinated overnight."
+            ],
+            "review": {
+                "canonicalTerm": "marinate",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to leave food in a seasoned liquid before cooking to add flavor or tenderness",
+                "collocations": [],
+                "tags": ["food", "ingredients"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0044",
+            "term": "marinade",
+            "currentMeaningVi": "nước ướp",
+            "currentIpa": "/ˌmærɪˈneɪd/",
+            "currentExamples": [
+                "Pour the sweet marinade over the pork chops.",
+                "Discard any leftover marinade."
+            ],
+            "review": {
+                "canonicalTerm": "marinade",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a seasoned liquid in which food is soaked before cooking",
+                "collocations": [],
+                "tags": ["food", "ingredients"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0045",
+            "term": "tenderize",
+            "currentMeaningVi": "làm mềm thịt",
+            "currentIpa": "/ˈtendəraɪz/",
+            "currentExamples": [
+                "Use a mallet to tenderize the steak.",
+                "Acidic liquids help tenderize meat before cooking."
+            ],
+            "review": {
+                "canonicalTerm": "tenderize",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to make meat softer and easier to chew",
+                "collocations": [],
+                "tags": ["food", "ingredients"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0046",
+            "term": "pan",
+            "currentMeaningVi": "chảo",
+            "currentIpa": "/pæn/",
+            "currentExamples": [
+                "Heat oil in a frying pan over medium heat.",
+                "Clean the non-stick pan carefully."
+            ],
+            "review": {
+                "canonicalTerm": "pan",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a shallow metal cooking container, usually with a handle",
+                "collocations": [],
+                "tags": ["food", "kitchen"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0047",
+            "term": "pot",
+            "currentMeaningVi": "nồi",
+            "currentIpa": "/pɑːt/",
+            "currentExamples": [
+                "Put the vegetables into a large pot of water.",
+                "Cover the pot and let it simmer."
+            ],
+            "review": {
+                "canonicalTerm": "pot",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a deep cooking container, usually with a lid",
+                "collocations": [],
+                "tags": ["food", "kitchen"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0048",
+            "term": "cutting board",
+            "currentMeaningVi": "thớt",
+            "currentIpa": "/ˈkʌtɪŋ bɔːrd/",
+            "currentExamples": [
+                "Wash the cutting board after chopping raw meat.",
+                "Use a wooden cutting board for bread."
+            ],
+            "review": {
+                "canonicalTerm": "cutting board",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a flat board used as a surface for cutting food",
+                "collocations": [],
+                "tags": ["food", "kitchen"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0049",
+            "term": "knife",
+            "currentMeaningVi": "con dao",
+            "currentIpa": "/naɪf/",
+            "currentExamples": [
+                "Use a sharp knife to slice the tomatoes.",
+                "Be careful when handling a chef's knife."
+            ],
+            "review": {
+                "canonicalTerm": "knife",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a cutting tool with a sharp blade and handle",
+                "collocations": [],
+                "tags": ["food", "kitchen"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0050",
+            "term": "spoon",
+            "currentMeaningVi": "thìa, muỗng",
+            "currentIpa": "/spuːn/",
+            "currentExamples": [
+                "Eat your soup with a spoon.",
+                "Add two spoons of sugar to the bowl."
+            ],
+            "review": {
+                "canonicalTerm": "spoon",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "an eating or cooking tool with a small rounded bowl on a handle",
+                "collocations": [],
+                "tags": ["food", "kitchen"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0051",
+            "term": "fork",
+            "currentMeaningVi": "dĩa, nĩa",
+            "currentIpa": "/fɔːrk/",
+            "currentExamples": [
+                "He eats pasta using a fork.",
+                "Set the table with knives and forks."
+            ],
+            "review": {
+                "canonicalTerm": "fork",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "an eating tool with several pointed prongs",
+                "collocations": [],
+                "tags": ["food", "kitchen"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0052",
+            "term": "chopsticks",
+            "currentMeaningVi": "đôi đũa",
+            "currentIpa": "/ˈtʃɑːpstɪks/",
+            "currentExamples": [
+                "Can you use chopsticks comfortably?",
+                "Pass me those wooden chopsticks, please."
+            ],
+            "review": {
+                "canonicalTerm": "chopsticks",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a pair of thin sticks used for eating food",
+                "collocations": [],
+                "tags": ["food", "kitchen"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0053",
+            "term": "bowl",
+            "currentMeaningVi": "bát, tô",
+            "currentIpa": "/boʊl/",
+            "currentExamples": [
+                "She ordered a large bowl of noodle soup.",
+                "Pour cereal into a small bowl."
+            ],
+            "review": {
+                "canonicalTerm": "bowl",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a deep round dish used for food or liquids",
+                "collocations": [],
+                "tags": ["food", "kitchen"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0054",
+            "term": "plate",
+            "currentMeaningVi": "đĩa",
+            "currentIpa": "/pleɪt/",
+            "currentExamples": [
+                "Put the cooked steak on a dinner plate.",
+                "Pass the warm plates around."
+            ],
+            "review": {
+                "canonicalTerm": "plate",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a flat dish used for serving or eating food",
+                "collocations": [],
+                "tags": ["food", "kitchen"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0055",
+            "term": "oven",
+            "currentMeaningVi": "lò nướng",
+            "currentIpa": "/ˈʌvn/",
+            "currentExamples": [
+                "Preheat the oven to 180 degrees.",
+                "Bake the pizza in the oven for 15 minutes."
+            ],
+            "review": {
+                "canonicalTerm": "oven",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "an enclosed appliance used for baking or roasting food",
+                "collocations": [],
+                "tags": ["food", "kitchen"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0056",
+            "term": "stove",
+            "currentMeaningVi": "bếp nấu (bếp gas, bếp điện)",
+            "currentIpa": "/stoʊv/",
+            "currentExamples": [
+                "Turn off the stove after cooking.",
+                "She left a pot boiling on the stove."
+            ],
+            "review": {
+                "canonicalTerm": "stove",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "an appliance with burners or heating surfaces used for cooking",
+                "collocations": [],
+                "tags": ["food", "kitchen"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0057",
+            "term": "microwave",
+            "currentMeaningVi": "lò vi sóng",
+            "currentIpa": "/ˈmaɪkroʊweɪv/",
+            "currentExamples": [
+                "Heat up the food in the microwave for two minutes.",
+                "Do not put metal inside the microwave."
+            ],
+            "review": {
+                "canonicalTerm": "microwave",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "an appliance that heats or cooks food quickly using microwaves",
+                "collocations": [],
+                "tags": ["food", "kitchen"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0058",
+            "term": "refrigerator",
+            "currentMeaningVi": "tủ lạnh",
+            "currentIpa": "/rɪˈfrɪdʒəreɪtər/",
+            "currentExamples": [
+                "Keep fresh milk in the refrigerator.",
+                "Clean out the refrigerator every week."
+            ],
+            "review": {
+                "canonicalTerm": "refrigerator",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a large appliance that keeps food and drinks cold",
+                "collocations": [],
+                "tags": ["food", "kitchen"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0059",
+            "term": "freezer",
+            "currentMeaningVi": "ngăn đá, tủ đông",
+            "currentIpa": "/ˈfriːzər/",
+            "currentExamples": [
+                "Put the ice cream back in the freezer.",
+                "Store frozen meat in the freezer."
+            ],
+            "review": {
+                "canonicalTerm": "freezer",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "an appliance or compartment that keeps food frozen",
+                "collocations": [],
+                "tags": ["food", "kitchen"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0060",
+            "term": "taste",
+            "currentMeaningVi": "mùi vị, nếm thử",
+            "currentIpa": "/teɪst/",
+            "currentExamples": [
+                "Taste the soup to check if it needs more salt.",
+                "This fresh juice has a wonderful taste."
+            ],
+            "review": {
+                "canonicalTerm": "taste",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the flavor of food or drink, or the ability to notice that flavor",
+                "collocations": [],
+                "tags": ["food", "taste-texture"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0061",
+            "term": "tasty",
+            "currentMeaningVi": "ngon miệng",
+            "currentIpa": "/ˈteɪsti/",
+            "currentExamples": [
+                "The grilled pork was really tasty.",
+                "They served a tasty snack at the party."
+            ],
+            "review": {
+                "canonicalTerm": "tasty",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "having a pleasant flavor",
+                "collocations": [],
+                "tags": ["food", "taste-texture"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0062",
+            "term": "delicious",
+            "currentMeaningVi": "thơm ngon",
+            "currentIpa": "/dɪˈlɪʃəs/",
+            "currentExamples": [
+                "Thank you for such a delicious meal.",
+                "That bakery makes delicious chocolate pastries."
+            ],
+            "review": {
+                "canonicalTerm": "delicious",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "having a very pleasant taste",
+                "collocations": [],
+                "tags": ["food", "taste-texture"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0063",
+            "term": "yummy",
+            "currentMeaningVi": "ngon (thân mật)",
+            "currentIpa": "/ˈjʌmi/",
+            "currentExamples": [
+                "Kids love eating yummy ice cream.",
+                "This homemade cake looks so yummy!"
+            ],
+            "review": {
+                "canonicalTerm": "yummy",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "informally, very pleasant to eat or taste",
+                "collocations": [],
+                "tags": ["food", "taste-texture"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0064",
+            "term": "sweet",
+            "currentMeaningVi": "ngọt",
+            "currentIpa": "/swiːt/",
+            "currentExamples": [
+                "Ripe mangoes are very sweet.",
+                "I don't like drinks that are too sweet."
+            ],
+            "review": {
+                "canonicalTerm": "sweet",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "having a taste like sugar or honey",
+                "collocations": [],
+                "tags": ["food", "taste-texture"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0065",
+            "term": "sour",
+            "currentMeaningVi": "chua",
+            "currentIpa": "/ˈsaʊər/",
+            "currentExamples": [
+                "Lemons have a sharp sour taste.",
+                "This green apple is slightly sour."
+            ],
+            "review": {
+                "canonicalTerm": "sour",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "having a sharp acidic taste like lemon",
+                "collocations": [],
+                "tags": ["food", "taste-texture"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0066",
+            "term": "salty",
+            "currentMeaningVi": "mặn",
+            "currentIpa": "/ˈsɔːlti/",
+            "currentExamples": [
+                "The potato chips are way too salty.",
+                "If the soup is salty, add a bit of water."
+            ],
+            "review": {
+                "canonicalTerm": "salty",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "tasting strongly of salt",
+                "collocations": [],
+                "tags": ["food", "taste-texture"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0067",
+            "term": "bitter",
+            "currentMeaningVi": "đắng",
+            "currentIpa": "/ˈbɪtər/",
+            "currentExamples": [
+                "Black coffee without sugar is bitter.",
+                "Dark chocolate has a rich, bitter flavor."
+            ],
+            "review": {
+                "canonicalTerm": "bitter",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "having a sharp, often unpleasant taste that is not sweet",
+                "collocations": [],
+                "tags": ["food", "taste-texture"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0068",
+            "term": "spicy",
+            "currentMeaningVi": "cay",
+            "currentIpa": "/ˈspaɪsi/",
+            "currentExamples": [
+                "Thai food is famous for being spicy.",
+                "Can you eat spicy food?"
+            ],
+            "review": {
+                "canonicalTerm": "spicy",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "having a strong hot flavor from spices or chili",
+                "collocations": [],
+                "tags": ["food", "taste-texture"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0069",
+            "term": "hot",
+            "currentMeaningVi": "nóng / cay",
+            "currentIpa": "/hɑːt/",
+            "currentExamples": [
+                "Be careful, the soup is extremely hot.",
+                "These red peppers are very hot."
+            ],
+            "review": {
+                "canonicalTerm": "hot",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "having a strong burning taste from chili or spices",
+                "collocations": [],
+                "tags": ["food", "taste-texture"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0070",
+            "term": "mild",
+            "currentMeaningVi": "nhẹ, không cay",
+            "currentIpa": "/maɪld/",
+            "currentExamples": [
+                "I prefer a mild curry over a spicy one.",
+                "This salsa has a mild, fresh taste."
+            ],
+            "review": {
+                "canonicalTerm": "mild",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "not strong, hot, or spicy in flavor",
+                "collocations": [],
+                "tags": ["food", "taste-texture"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0071",
+            "term": "bland",
+            "currentMeaningVi": "nhạt nhẽo, không có vị",
+            "currentIpa": "/blænd/",
+            "currentExamples": [
+                "Without salt, boiled rice tastes bland.",
+                "The chicken broth was a bit bland."
+            ],
+            "review": {
+                "canonicalTerm": "bland",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "having little flavor or taste",
+                "collocations": [],
+                "tags": ["food", "taste-texture"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0072",
+            "term": "savory",
+            "currentMeaningVi": "đậm đà, có vị mặn thơm",
+            "currentIpa": "/ˈseɪvəri/",
+            "currentExamples": [
+                "I enjoy savory snacks like roasted nuts.",
+                "Pies can be sweet or savory."
+            ],
+            "review": {
+                "canonicalTerm": "savory",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "salty or spicy rather than sweet",
+                "collocations": [],
+                "tags": ["food", "taste-texture"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0073",
+            "term": "crispy",
+            "currentMeaningVi": "giòn",
+            "currentIpa": "/ˈkrɪspi/",
+            "currentExamples": [
+                "I love crispy fried chicken.",
+                "The bacon was cooked until crisp and crispy."
+            ],
+            "review": {
+                "canonicalTerm": "crispy",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "firm, dry, and easily broken with a pleasant crunch",
+                "collocations": [],
+                "tags": ["food", "taste-texture"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0074",
+            "term": "crunchy",
+            "currentMeaningVi": "giòn rụm (khi nhai)",
+            "currentIpa": "/ˈkrʌntʃi/",
+            "currentExamples": [
+                "Fresh carrots make a crunchy snack.",
+                "I like crunchy peanut butter better."
+            ],
+            "review": {
+                "canonicalTerm": "crunchy",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "hard enough to make a crisp sound when bitten",
+                "collocations": [],
+                "tags": ["food", "taste-texture"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0075",
+            "term": "tender",
+            "currentMeaningVi": "mềm (thịt)",
+            "currentIpa": "/ˈtendər/",
+            "currentExamples": [
+                "The slow-cooked beef was so tender.",
+                "Grill the meat until it is juicy and tender."
+            ],
+            "review": {
+                "canonicalTerm": "tender",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "soft and easy to cut or chew",
+                "collocations": [],
+                "tags": ["food", "taste-texture"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0076",
+            "term": "tough",
+            "currentMeaningVi": "dai (thịt khó nhai)",
+            "currentIpa": "/tʌf/",
+            "currentExamples": [
+                "Overcooked steak becomes tough to chew.",
+                "This meat is too tough to cut easily."
+            ],
+            "review": {
+                "canonicalTerm": "tough",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "difficult to cut or chew",
+                "collocations": [],
+                "tags": ["food", "taste-texture"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0077",
+            "term": "juicy",
+            "currentMeaningVi": "mọng nước",
+            "currentIpa": "/ˈdʒuːsi/",
+            "currentExamples": [
+                "Watermelons are sweet and juicy.",
+                "The burger patty was thick and juicy."
+            ],
+            "review": {
+                "canonicalTerm": "juicy",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "containing a lot of juice",
+                "collocations": [],
+                "tags": ["food", "taste-texture"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0078",
+            "term": "creamy",
+            "currentMeaningVi": "béo ngậy, mịn như kem",
+            "currentIpa": "/ˈkriːmi/",
+            "currentExamples": [
+                "This mushroom soup is soft and creamy.",
+                "Avocados have a naturally creamy texture."
+            ],
+            "review": {
+                "canonicalTerm": "creamy",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "smooth, thick, and rich like cream",
+                "collocations": [],
+                "tags": ["food", "taste-texture"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0079",
+            "term": "greasy",
+            "currentMeaningVi": "đầy dầu mỡ",
+            "currentIpa": "/ˈɡriːsi/",
+            "currentExamples": [
+                "Fast food can often be greasy.",
+                "Wipe your greasy fingers with a napkin."
+            ],
+            "review": {
+                "canonicalTerm": "greasy",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "containing or covered with too much oil or fat",
+                "collocations": [],
+                "tags": ["food", "taste-texture"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0080",
+            "term": "oily",
+            "currentMeaningVi": "nhiều dầu",
+            "currentIpa": "/ˈɔɪli/",
+            "currentExamples": [
+                "The fried noodles were a little too oily.",
+                "Drain oily food on paper towels."
+            ],
+            "review": {
+                "canonicalTerm": "oily",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "containing, covered with, or tasting of oil",
+                "collocations": [],
+                "tags": ["food", "taste-texture"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0081",
+            "term": "fresh",
+            "currentMeaningVi": "tươi ngon",
+            "currentIpa": "/freʃ/",
+            "currentExamples": [
+                "We buy fresh vegetables from the farm.",
+                "Drink a glass of fresh orange juice."
+            ],
+            "review": {
+                "canonicalTerm": "fresh",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "recently produced or prepared and still in good condition",
+                "collocations": [],
+                "tags": ["food", "taste-texture"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0082",
+            "term": "stale",
+            "currentMeaningVi": "ôi, thiu, cũ (bánh mì, bánh quy)",
+            "currentIpa": "/steɪl/",
+            "currentExamples": [
+                "Don't eat that bread, it's stale.",
+                "Leave the crackers out and they go stale."
+            ],
+            "review": {
+                "canonicalTerm": "stale",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "no longer fresh, especially because it has been kept too long",
+                "collocations": [],
+                "tags": ["food", "taste-texture"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0083",
+            "term": "rotten",
+            "currentMeaningVi": "thối rữa, hỏng",
+            "currentIpa": "/ˈrɑːtn/",
+            "currentExamples": [
+                "Throw away those rotten bananas.",
+                "The apple smelled rotten."
+            ],
+            "review": {
+                "canonicalTerm": "rotten",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "decayed and no longer safe or pleasant to eat",
+                "collocations": [],
+                "tags": ["food", "taste-texture"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0084",
+            "term": "raw",
+            "currentMeaningVi": "sống, chưa nấu chín",
+            "currentIpa": "/rɔː/",
+            "currentExamples": [
+                "Sushi is made with raw fish.",
+                "Do not mix raw meat with cooked food."
+            ],
+            "review": {
+                "canonicalTerm": "raw",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "not cooked",
+                "collocations": [],
+                "tags": ["food", "taste-texture"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0085",
+            "term": "cooked",
+            "currentMeaningVi": "đã nấu chín",
+            "currentIpa": "/kʊkt/",
+            "currentExamples": [
+                "Ensure the chicken is fully cooked.",
+                "Cooked vegetables retain great flavor."
+            ],
+            "review": {
+                "canonicalTerm": "cooked",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "prepared by heating until ready to eat",
+                "collocations": [],
+                "tags": ["food", "taste-texture"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0086",
+            "term": "burnt",
+            "currentMeaningVi": "bị cháy",
+            "currentIpa": "/bɜːrnt/",
+            "currentExamples": [
+                "The toast turned out completely burnt.",
+                "Scrape off the burnt parts of the cake."
+            ],
+            "review": {
+                "canonicalTerm": "burnt",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "damaged by too much heat or cooking",
+                "collocations": [],
+                "tags": ["food", "taste-texture"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0087",
+            "term": "breakfast",
+            "currentMeaningVi": "bữa sáng",
+            "currentIpa": "/ˈbrekfəst/",
+            "currentExamples": [
+                "I eat eggs and toast for breakfast.",
+                "Don't skip breakfast in the morning."
+            ],
+            "review": {
+                "canonicalTerm": "breakfast",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the first meal of the day, usually eaten in the morning",
+                "collocations": [],
+                "tags": ["food", "meals-drinks"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0088",
+            "term": "lunch",
+            "currentMeaningVi": "bữa trưa",
+            "currentIpa": "/lʌntʃ/",
+            "currentExamples": [
+                "Let's meet for lunch at noon.",
+                "She packed a salad for lunch."
+            ],
+            "review": {
+                "canonicalTerm": "lunch",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a meal eaten around the middle of the day",
+                "collocations": [],
+                "tags": ["food", "meals-drinks"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0089",
+            "term": "dinner",
+            "currentMeaningVi": "bữa tối",
+            "currentIpa": "/ˈdɪnər/",
+            "currentExamples": [
+                "What are we having for dinner tonight?",
+                "We had a nice family dinner together."
+            ],
+            "review": {
+                "canonicalTerm": "dinner",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the main meal of the day, often eaten in the evening",
+                "collocations": [],
+                "tags": ["food", "meals-drinks"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0090",
+            "term": "supper",
+            "currentMeaningVi": "bữa ăn nhẹ buổi tối",
+            "currentIpa": "/ˈsʌpər/",
+            "currentExamples": [
+                "They sat down for a light supper.",
+                "We usually have supper around 9 p.m."
+            ],
+            "review": {
+                "canonicalTerm": "supper",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "an evening meal, especially a light or informal one",
+                "collocations": [],
+                "tags": ["food", "meals-drinks"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0091",
+            "term": "snack",
+            "currentMeaningVi": "đồ ăn nhẹ, món ăn vặt",
+            "currentIpa": "/snæk/",
+            "currentExamples": [
+                "Nuts make a healthy afternoon snack.",
+                "I grabbed a quick snack between meetings."
+            ],
+            "review": {
+                "canonicalTerm": "snack",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a small amount of food eaten between regular meals",
+                "collocations": [],
+                "tags": ["food", "meals-drinks"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0092",
+            "term": "appetizer",
+            "currentMeaningVi": "món khai vị",
+            "currentIpa": "/ˈæpɪtaɪzər/",
+            "currentExamples": [
+                "We ordered spring rolls as an appetizer.",
+                "Soup can be served as a warm appetizer."
+            ],
+            "review": {
+                "canonicalTerm": "appetizer",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a small dish eaten before the main course",
+                "collocations": [],
+                "tags": ["food", "meals-drinks"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0093",
+            "term": "starter",
+            "currentMeaningVi": "món khởi đầu, món khai vị",
+            "currentIpa": "/ˈstɑːrtər/",
+            "currentExamples": [
+                "I'll have garlic bread as a starter.",
+                "What starters do you recommend?"
+            ],
+            "review": {
+                "canonicalTerm": "starter",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a small first course eaten before the main course",
+                "collocations": [],
+                "tags": ["food", "meals-drinks"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0094",
+            "term": "main course",
+            "currentMeaningVi": "món chính",
+            "currentIpa": "/ˌmeɪn ˈkɔːrs/",
+            "currentExamples": [
+                "For the main course, I ordered grilled steak.",
+                "The main course arrived twenty minutes later."
+            ],
+            "review": {
+                "canonicalTerm": "main course",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the largest or most important dish in a meal",
+                "collocations": [],
+                "tags": ["food", "meals-drinks"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0095",
+            "term": "dessert",
+            "currentMeaningVi": "món tráng miệng",
+            "currentIpa": "/dɪˈzɜːrt/",
+            "currentExamples": [
+                "Is anyone interested in ordering dessert?",
+                "Ice cream is my favorite dessert."
+            ],
+            "review": {
+                "canonicalTerm": "dessert",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "sweet food eaten at the end of a meal",
+                "collocations": [],
+                "tags": ["food", "meals-drinks"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0096",
+            "term": "beverage",
+            "currentMeaningVi": "đồ uống, thức uống",
+            "currentIpa": "/ˈbevərɪdʒ/",
+            "currentExamples": [
+                "Cold beverages are available at the bar.",
+                "Water is the most refreshing beverage."
+            ],
+            "review": {
+                "canonicalTerm": "beverage",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a drink of any kind",
+                "collocations": [],
+                "tags": ["food", "meals-drinks"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0097",
+            "term": "drink",
+            "currentMeaningVi": "đồ uống / uống",
+            "currentIpa": "/drɪŋk/",
+            "currentExamples": [
+                "Drink plenty of water on hot days.",
+                "Would you like something to drink?"
+            ],
+            "review": {
+                "canonicalTerm": "drink",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a liquid that people consume",
+                "collocations": [],
+                "tags": ["food", "meals-drinks"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0098",
+            "term": "water",
+            "currentMeaningVi": "nước",
+            "currentIpa": "/ˈwɔːtər/",
+            "currentExamples": [
+                "Always carry a bottle of water.",
+                "Could I get a glass of tap water?"
+            ],
+            "review": {
+                "canonicalTerm": "water",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a clear liquid that people and animals drink and that is essential for life",
+                "collocations": [],
+                "tags": ["food", "meals-drinks"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0099",
+            "term": "tea",
+            "currentMeaningVi": "trà",
+            "currentIpa": "/tiː/",
+            "currentExamples": [
+                "I love drinking hot tea in the morning.",
+                "Would you like herbal tea or black tea?"
+            ],
+            "review": {
+                "canonicalTerm": "tea",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a drink made by soaking tea leaves in hot water",
+                "collocations": [],
+                "tags": ["food", "meals-drinks"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0100",
+            "term": "coffee",
+            "currentMeaningVi": "cà phê",
+            "currentIpa": "/ˈkɑːfi/",
+            "currentExamples": [
+                "He drinks two cups of coffee every day.",
+                "Freshly brewed coffee smells amazing."
+            ],
+            "review": {
+                "canonicalTerm": "coffee",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a drink made from roasted and ground coffee beans",
+                "collocations": [],
+                "tags": ["food", "meals-drinks"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0101",
+            "term": "milk",
+            "currentMeaningVi": "sữa",
+            "currentIpa": "/mɪlk/",
+            "currentExamples": [
+                "Children should drink milk for strong bones.",
+                "Do you take milk in your tea?"
+            ],
+            "review": {
+                "canonicalTerm": "milk",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a white liquid produced by mammals and commonly consumed as food",
+                "collocations": [],
+                "tags": ["food", "meals-drinks"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0102",
+            "term": "juice",
+            "currentMeaningVi": "nước ép",
+            "currentIpa": "/dʒuːs/",
+            "currentExamples": [
+                "Fresh orange juice is rich in vitamin C.",
+                "She ordered a glass of apple juice."
+            ],
+            "review": {
+                "canonicalTerm": "juice",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a drink made from the liquid of fruit or vegetables",
+                "collocations": [],
+                "tags": ["food", "meals-drinks"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0103",
+            "term": "soda",
+            "currentMeaningVi": "nước ngọt có ga",
+            "currentIpa": "/ˈsoʊdə/",
+            "currentExamples": [
+                "Drinking too much soda is bad for teeth.",
+                "Can I get a can of cold soda?"
+            ],
+            "review": {
+                "canonicalTerm": "soda",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a sweet carbonated soft drink",
+                "collocations": [],
+                "tags": ["food", "meals-drinks"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0104",
+            "term": "smoothie",
+            "currentMeaningVi": "sinh tố",
+            "currentIpa": "/ˈsmuːði/",
+            "currentExamples": [
+                "A strawberry smoothie makes a healthy drink.",
+                "She blended banana and spinach into a smoothie."
+            ],
+            "review": {
+                "canonicalTerm": "smoothie",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a thick drink made by blending fruit or vegetables, often with milk or yogurt",
+                "collocations": [],
+                "tags": ["food", "meals-drinks"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0105",
+            "term": "beer",
+            "currentMeaningVi": "bia",
+            "currentIpa": "/bɪr/",
+            "currentExamples": [
+                "They ordered cold beer at the pub.",
+                "He likes drinking beer while watching football."
+            ],
+            "review": {
+                "canonicalTerm": "beer",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "an alcoholic drink usually made from malted grain and hops",
+                "collocations": [],
+                "tags": ["food", "meals-drinks"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0106",
+            "term": "wine",
+            "currentMeaningVi": "rượu vang",
+            "currentIpa": "/waɪn/",
+            "currentExamples": [
+                "Red wine pairs well with steak.",
+                "We opened a bottle of white wine."
+            ],
+            "review": {
+                "canonicalTerm": "wine",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "an alcoholic drink made by fermenting grapes or other fruit",
+                "collocations": [],
+                "tags": ["food", "meals-drinks"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0107",
+            "term": "cocktail",
+            "currentMeaningVi": "rượu cocktail",
+            "currentIpa": "/ˈkɑːkteɪl/",
+            "currentExamples": [
+                "She ordered a fruity cocktail at the beach bar.",
+                "The bartender prepared a fresh cocktail."
+            ],
+            "review": {
+                "canonicalTerm": "cocktail",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a mixed drink, often containing alcohol",
+                "collocations": [],
+                "tags": ["food", "meals-drinks"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0108",
+            "term": "iced tea",
+            "currentMeaningVi": "trà đá",
+            "currentIpa": "/ˌaɪst ˈtiː/",
+            "currentExamples": [
+                "Iced tea is perfect on a hot summer day.",
+                "Add lemon slices to your iced tea."
+            ],
+            "review": {
+                "canonicalTerm": "iced tea",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "tea served cold, usually with ice",
+                "collocations": [],
+                "tags": ["food", "meals-drinks"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0109",
+            "term": "lemonade",
+            "currentMeaningVi": "nước chanh",
+            "currentIpa": "/ˌleməˈneɪd/",
+            "currentExamples": [
+                "Freshly squeezed lemonade is sweet and sour.",
+                "Kids sold lemonade on the sidewalk."
+            ],
+            "review": {
+                "canonicalTerm": "lemonade",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a drink made with lemon juice, water, and usually sugar",
+                "collocations": [],
+                "tags": ["food", "meals-drinks"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0110",
+            "term": "restaurant",
+            "currentMeaningVi": "nhà hàng",
+            "currentIpa": "/ˈrestrɑːnt/",
+            "currentExamples": [
+                "We ate at an Italian restaurant yesterday.",
+                "This restaurant has great customer reviews."
+            ],
+            "review": {
+                "canonicalTerm": "restaurant",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a place where meals are prepared and served to customers",
+                "collocations": [],
+                "tags": ["food", "restaurant"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0111",
+            "term": "cafe",
+            "currentMeaningVi": "quán cà phê",
+            "currentIpa": "/kæˈfeɪ/",
+            "currentExamples": [
+                "Let's meet at the corner cafe.",
+                "The cafe serves fresh pastries and espresso."
+            ],
+            "review": {
+                "canonicalTerm": "cafe",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a small restaurant serving drinks and light meals",
+                "collocations": [],
+                "tags": ["food", "restaurant"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0112",
+            "term": "bakery",
+            "currentMeaningVi": "tiệm bánh",
+            "currentIpa": "/ˈbeɪkəri/",
+            "currentExamples": [
+                "The local bakery smells like fresh bread.",
+                "She bought croissants from the bakery."
+            ],
+            "review": {
+                "canonicalTerm": "bakery",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a shop or place where bread, cakes, and other baked goods are made or sold",
+                "collocations": [],
+                "tags": ["food", "restaurant"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0113",
+            "term": "fast food",
+            "currentMeaningVi": "đồ ăn nhanh",
+            "currentIpa": "/ˌfæst ˈfuːd/",
+            "currentExamples": [
+                "Try not to eat fast food every week.",
+                "Burgers and fries are classic fast food."
+            ],
+            "review": {
+                "canonicalTerm": "fast food",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "food prepared and served quickly, often at a counter or for takeaway",
+                "collocations": [],
+                "tags": ["food", "restaurant"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0114",
+            "term": "menu",
+            "currentMeaningVi": "thực đơn",
+            "currentIpa": "/ˈmenjuː/",
+            "currentExamples": [
+                "Could we see the menu, please?",
+                "The dessert menu has many options."
+            ],
+            "review": {
+                "canonicalTerm": "menu",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a list of food and drinks available at a restaurant",
+                "collocations": [],
+                "tags": ["food", "restaurant"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0115",
+            "term": "order",
+            "currentMeaningVi": "đặt món / đơn hàng",
+            "currentIpa": "/ˈɔːrdər/",
+            "currentExamples": [
+                "Are you ready to order your meal?",
+                "The waiter took our order quickly."
+            ],
+            "review": {
+                "canonicalTerm": "order",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to ask for food or drink to be prepared or served",
+                "collocations": [],
+                "tags": ["food", "restaurant"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0116",
+            "term": "waiter",
+            "currentMeaningVi": "bồi bàn nam",
+            "currentIpa": "/ˈweɪtər/",
+            "currentExamples": [
+                "The waiter brought us extra napkins.",
+                "Call the waiter to ask for the bill."
+            ],
+            "review": {
+                "canonicalTerm": "waiter",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a man whose job is to serve customers in a restaurant",
+                "collocations": [],
+                "tags": ["food", "restaurant"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0117",
+            "term": "waitress",
+            "currentMeaningVi": "bồi bàn nữ",
+            "currentIpa": "/ˈweɪtrəs/",
+            "currentExamples": [
+                "Our waitress was friendly and attentive.",
+                "The waitress recommended the fish dish."
+            ],
+            "review": {
+                "canonicalTerm": "waitress",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a woman whose job is to serve customers in a restaurant",
+                "collocations": [],
+                "tags": ["food", "restaurant"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0118",
+            "term": "chef",
+            "currentMeaningVi": "đầu bếp trưởng",
+            "currentIpa": "/ʃef/",
+            "currentExamples": [
+                "The chef prepared a special tasting menu.",
+                "He works as a chef in a five-star hotel."
+            ],
+            "review": {
+                "canonicalTerm": "chef",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a professional cook, especially the person in charge of a kitchen",
+                "collocations": [],
+                "tags": ["food", "restaurant"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0119",
+            "term": "bill",
+            "currentMeaningVi": "hóa đơn",
+            "currentIpa": "/bɪl/",
+            "currentExamples": [
+                "Can we have the bill, please?",
+                "Check the bill to make sure it's correct."
+            ],
+            "review": {
+                "canonicalTerm": "bill",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a statement showing how much must be paid for a meal or service",
+                "collocations": [],
+                "tags": ["food", "restaurant"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0120",
+            "term": "tip",
+            "currentMeaningVi": "tiền bồi dưỡng, tiền tip",
+            "currentIpa": "/tɪp/",
+            "currentExamples": [
+                "Leave a tip for good service.",
+                "We left a generous tip on the table."
+            ],
+            "review": {
+                "canonicalTerm": "tip",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "extra money given to someone for good service",
+                "collocations": [],
+                "tags": ["food", "restaurant"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0121",
+            "term": "reservation",
+            "currentMeaningVi": "sự đặt bàn / đặt chỗ trước",
+            "currentIpa": "/ˌrezərˈveɪʃn/",
+            "currentExamples": [
+                "I made a reservation for two at 7 p.m.",
+                "Do you have a reservation under this name?"
+            ],
+            "review": {
+                "canonicalTerm": "reservation",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "an arrangement to keep a table or place available for someone",
+                "collocations": [],
+                "tags": ["food", "restaurant"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0122",
+            "term": "book a table",
+            "currentMeaningVi": "đặt bàn trước",
+            "currentIpa": "/bʊk ə ˈteɪbl/",
+            "currentExamples": [
+                "It's better to book a table for Friday night.",
+                "She called the restaurant to book a table."
+            ],
+            "review": {
+                "canonicalTerm": "book a table",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "phrase",
+                "definitionEn": "to reserve a table at a restaurant for a particular time",
+                "collocations": [],
+                "tags": ["food", "restaurant"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0123",
+            "term": "buffet",
+            "currentMeaningVi": "tiệc ăn tự chọn, buffet",
+            "currentIpa": "/bəˈfeɪ/",
+            "currentExamples": [
+                "The hotel offers a breakfast buffet.",
+                "We ate so much food at the seafood buffet."
+            ],
+            "review": {
+                "canonicalTerm": "buffet",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a meal where people serve themselves from a selection of dishes",
+                "collocations": [],
+                "tags": ["food", "restaurant"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0124",
+            "term": "takeout",
+            "currentMeaningVi": "đồ ăn mang về",
+            "currentIpa": "/ˈteɪkaʊt/",
+            "currentExamples": [
+                "Let's get takeout Chinese food tonight.",
+                "The restaurant offers free delivery for takeout."
+            ],
+            "review": {
+                "canonicalTerm": "takeout",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "food bought from a restaurant to be eaten somewhere else",
+                "collocations": [],
+                "tags": ["food", "restaurant"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0125",
+            "term": "takeaway",
+            "currentMeaningVi": "món ăn mua mang đi",
+            "currentIpa": "/ˈteɪkəweɪ/",
+            "currentExamples": [
+                "I grabbed a coffee takeaway on my way to work.",
+                "Do you want to eat in or get takeaway?"
+            ],
+            "review": {
+                "canonicalTerm": "takeaway",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "food bought from a restaurant to be eaten somewhere else",
+                "collocations": [],
+                "tags": ["food", "restaurant"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0126",
+            "term": "eat in",
+            "currentMeaningVi": "ăn tại quán",
+            "currentIpa": "/iːt ɪn/",
+            "currentExamples": [
+                "Would you like to eat in or take it away?",
+                "We decided to eat in because it was raining."
+            ],
+            "review": {
+                "canonicalTerm": "eat in",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "phrase",
+                "definitionEn": "to eat food at the restaurant or place where it was bought",
+                "collocations": [],
+                "tags": ["food", "restaurant"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0127",
+            "term": "dine",
+            "currentMeaningVi": "ăn tối (trang trọng)",
+            "currentIpa": "/daɪn/",
+            "currentExamples": [
+                "They dined at a luxury restaurant near the river.",
+                "We plan to dine together this evening."
+            ],
+            "review": {
+                "canonicalTerm": "dine",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to eat dinner or another formal meal",
+                "collocations": [],
+                "tags": ["food", "restaurant"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0128",
+            "term": "dish",
+            "currentMeaningVi": "món ăn / cái đĩa",
+            "currentIpa": "/dɪʃ/",
+            "currentExamples": [
+                "Pho is a famous Vietnamese dish.",
+                "Wash the dirty dishes after dinner."
+            ],
+            "review": {
+                "canonicalTerm": "dish",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "food prepared in a particular way as part of a meal",
+                "collocations": [],
+                "tags": ["food", "restaurant"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0129",
+            "term": "cuisine",
+            "currentMeaningVi": "ẩm thực",
+            "currentIpa": "/kwɪˈziːn/",
+            "currentExamples": [
+                "Italian cuisine is famous for pasta and pizza.",
+                "I love exploring foreign cuisine when traveling."
+            ],
+            "review": {
+                "canonicalTerm": "cuisine",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a style of cooking associated with a country, region, or culture",
+                "collocations": [],
+                "tags": ["food", "restaurant"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0130",
+            "term": "specialty",
+            "currentMeaningVi": "món đặc sản",
+            "currentIpa": "/ˈspeʃəlti/",
+            "currentExamples": [
+                "Grilled pork noodle is a regional specialty.",
+                "What is the house specialty here?"
+            ],
+            "review": {
+                "canonicalTerm": "specialty",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a food or dish for which a place or cook is especially known",
+                "collocations": [],
+                "tags": ["food", "restaurant"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0131",
+            "term": "seafood",
+            "currentMeaningVi": "hải sản",
+            "currentIpa": "/ˈsiːfuːd/",
+            "currentExamples": [
+                "This coastal town is great for fresh seafood.",
+                "She ordered a platter of mixed seafood."
+            ],
+            "review": {
+                "canonicalTerm": "seafood",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "fish and shellfish eaten as food",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0132",
+            "term": "meat",
+            "currentMeaningVi": "thịt",
+            "currentIpa": "/miːt/",
+            "currentExamples": [
+                "He cut down on red meat for health reasons.",
+                "Make sure the meat is thoroughly cooked."
+            ],
+            "review": {
+                "canonicalTerm": "meat",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the flesh of animals eaten as food",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0133",
+            "term": "beef",
+            "currentMeaningVi": "thịt bò",
+            "currentIpa": "/biːf/",
+            "currentExamples": [
+                "We ordered beef noodle soup for breakfast.",
+                "Beef steak tastes best cooked medium."
+            ],
+            "review": {
+                "canonicalTerm": "beef",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "meat from cattle",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0134",
+            "term": "pork",
+            "currentMeaningVi": "thịt lợn, thịt heo",
+            "currentIpa": "/pɔːrk/",
+            "currentExamples": [
+                "Pork chops are popular for dinner.",
+                "Season the pork with garlic and pepper."
+            ],
+            "review": {
+                "canonicalTerm": "pork",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "meat from pigs",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0135",
+            "term": "chicken",
+            "currentMeaningVi": "thịt gà",
+            "currentIpa": "/ˈtʃɪkɪn/",
+            "currentExamples": [
+                "Fried chicken is a favorite food for kids.",
+                "We had roast chicken and rice."
+            ],
+            "review": {
+                "canonicalTerm": "chicken",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the meat of a chicken, or the bird itself",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0136",
+            "term": "lamb",
+            "currentMeaningVi": "thịt cừu",
+            "currentIpa": "/læm/",
+            "currentExamples": [
+                "Roast lamb is served with mint sauce.",
+                "The lamb chops were cooked perfectly."
+            ],
+            "review": {
+                "canonicalTerm": "lamb",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "meat from a young sheep",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0137",
+            "term": "duck",
+            "currentMeaningVi": "thịt vịt",
+            "currentIpa": "/dʌk/",
+            "currentExamples": [
+                "Peking duck is a world-renowned dish.",
+                "We ordered roasted duck for dinner."
+            ],
+            "review": {
+                "canonicalTerm": "duck",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the meat of a duck, or the bird itself",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0138",
+            "term": "fish",
+            "currentMeaningVi": "cá",
+            "currentIpa": "/fɪʃ/",
+            "currentExamples": [
+                "Eating fish twice a week is healthy.",
+                "Grill the fish with lemon and herbs."
+            ],
+            "review": {
+                "canonicalTerm": "fish",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "an animal that lives in water and is commonly eaten as food",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0139",
+            "term": "shrimp",
+            "currentMeaningVi": "tôm",
+            "currentIpa": "/ʃrɪmp/",
+            "currentExamples": [
+                "Stir-fry the shrimp with garlic and butter.",
+                "Fresh shrimp turn pink when cooked."
+            ],
+            "review": {
+                "canonicalTerm": "shrimp",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a small shellfish with a curved body, commonly eaten as seafood",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0140",
+            "term": "crab",
+            "currentMeaningVi": "cua",
+            "currentIpa": "/kræb/",
+            "currentExamples": [
+                "Steamed crab is sweet and tasty.",
+                "Use a nutcracker to crack open crab legs."
+            ],
+            "review": {
+                "canonicalTerm": "crab",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a shellfish with a broad body, hard shell, and claws",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0141",
+            "term": "squid",
+            "currentMeaningVi": "mực",
+            "currentIpa": "/skwɪd/",
+            "currentExamples": [
+                "Fried squid rings are popular appetizers.",
+                "Grilled squid tastes amazing with chili sauce."
+            ],
+            "review": {
+                "canonicalTerm": "squid",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a sea animal with a long body and tentacles, eaten as seafood",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0142",
+            "term": "lobster",
+            "currentMeaningVi": "tôm hùm",
+            "currentIpa": "/ˈlɑːbstər/",
+            "currentExamples": [
+                "Lobster is often considered a luxury food.",
+                "They served steamed lobster with melted butter."
+            ],
+            "review": {
+                "canonicalTerm": "lobster",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a large shellfish with a hard shell and large claws",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0143",
+            "term": "clam",
+            "currentMeaningVi": "ngao, nghêu",
+            "currentIpa": "/klæm/",
+            "currentExamples": [
+                "Clam chowder is a classic thick soup.",
+                "Steam the clams until they pop open."
+            ],
+            "review": {
+                "canonicalTerm": "clam",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a shellfish with two shells joined together",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0144",
+            "term": "oyster",
+            "currentMeaningVi": "hàu",
+            "currentIpa": "/ˈɔɪstər/",
+            "currentExamples": [
+                "Some people eat oysters raw with lemon juice.",
+                "Grilled oysters with scallion oil smell great."
+            ],
+            "review": {
+                "canonicalTerm": "oyster",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a shellfish with a rough shell, often eaten raw or cooked",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0145",
+            "term": "vegetable",
+            "currentMeaningVi": "rau củ",
+            "currentIpa": "/ˈvedʒtəbl/",
+            "currentExamples": [
+                "Eat plenty of fresh vegetables every day.",
+                "Green vegetables are packed with vitamins."
+            ],
+            "review": {
+                "canonicalTerm": "vegetable",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a plant or part of a plant eaten as food, usually in savory dishes",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0146",
+            "term": "fruit",
+            "currentMeaningVi": "trái cây, hoa quả",
+            "currentIpa": "/fruːt/",
+            "currentExamples": [
+                "Fresh fruit makes a wonderful dessert.",
+                "Bananas and apples are common fruits."
+            ],
+            "review": {
+                "canonicalTerm": "fruit",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the edible part of a plant that usually contains seeds and is often sweet",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0147",
+            "term": "salad",
+            "currentMeaningVi": "món xà lách, nộm",
+            "currentIpa": "/ˈsæləd/",
+            "currentExamples": [
+                "I ordered a fresh green salad as a side.",
+                "Mix olive oil and lemon for salad dressing."
+            ],
+            "review": {
+                "canonicalTerm": "salad",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a cold dish of mixed vegetables or other ingredients, often with dressing",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0148",
+            "term": "soup",
+            "currentMeaningVi": "món súp, canh",
+            "currentIpa": "/suːp/",
+            "currentExamples": [
+                "Hot soup feels nice on a cold day.",
+                "This vegetable soup is full of flavor."
+            ],
+            "review": {
+                "canonicalTerm": "soup",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a liquid food made by cooking meat, vegetables, or other ingredients in water or stock",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0149",
+            "term": "bread",
+            "currentMeaningVi": "bánh mì",
+            "currentIpa": "/bred/",
+            "currentExamples": [
+                "Buy a loaf of fresh bread from the store.",
+                "Toast the bread before making a sandwich."
+            ],
+            "review": {
+                "canonicalTerm": "bread",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a baked food made mainly from flour, water, and yeast",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0150",
+            "term": "toast",
+            "currentMeaningVi": "bánh mì nướng",
+            "currentIpa": "/toʊst/",
+            "currentExamples": [
+                "I eat toast with butter and jam.",
+                "Toast two slices of white bread."
+            ],
+            "review": {
+                "canonicalTerm": "toast",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "bread that has been browned by heat",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0151",
+            "term": "sandwich",
+            "currentMeaningVi": "bánh mì kẹp",
+            "currentIpa": "/ˈsænwɪtʃ/",
+            "currentExamples": [
+                "She made a ham and cheese sandwich.",
+                "Pack a sandwich for your afternoon lunch."
+            ],
+            "review": {
+                "canonicalTerm": "sandwich",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "food made by placing a filling between slices of bread",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0152",
+            "term": "burger",
+            "currentMeaningVi": "bánh burger",
+            "currentIpa": "/ˈbɜːrɡər/",
+            "currentExamples": [
+                "He ordered a cheeseburger and french fries.",
+                "Homemade burgers taste much better."
+            ],
+            "review": {
+                "canonicalTerm": "burger",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a round patty, often of meat, served in a bun",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0153",
+            "term": "pizza",
+            "currentMeaningVi": "bánh pizza",
+            "currentIpa": "/ˈpiːtsə/",
+            "currentExamples": [
+                "Let's order a large pepperoni pizza.",
+                "Thin crust pizza is very crispy."
+            ],
+            "review": {
+                "canonicalTerm": "pizza",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a baked flatbread topped with sauce, cheese, and other ingredients",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0154",
+            "term": "pasta",
+            "currentMeaningVi": "mì Ý, nui",
+            "currentIpa": "/ˈpɑːstə/",
+            "currentExamples": [
+                "Boil the pasta until it is al dente.",
+                "Italian pasta comes in many different shapes."
+            ],
+            "review": {
+                "canonicalTerm": "pasta",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "food made from flour and water and shaped into forms such as spaghetti or macaroni",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0155",
+            "term": "noodle",
+            "currentMeaningVi": "mì, bún, phở",
+            "currentIpa": "/ˈnuːdl/",
+            "currentExamples": [
+                "Instant noodles are quick and easy to prepare.",
+                "Vietnamese noodle soup is famous worldwide."
+            ],
+            "review": {
+                "canonicalTerm": "noodle",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a long thin strip of dough cooked in water or soup",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0156",
+            "term": "rice",
+            "currentMeaningVi": "cơm, gạo",
+            "currentIpa": "/raɪs/",
+            "currentExamples": [
+                "Steamed rice is eaten with almost every meal in Asia.",
+                "Fried rice with vegetables tastes delicious."
+            ],
+            "review": {
+                "canonicalTerm": "rice",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "small grains from a cereal plant, cooked and eaten as a staple food",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0157",
+            "term": "porridge",
+            "currentMeaningVi": "cháo",
+            "currentIpa": "/ˈpɔːrɪdʒ/",
+            "currentExamples": [
+                "Hot porridge is comforting when you're sick.",
+                "She made chicken porridge for breakfast."
+            ],
+            "review": {
+                "canonicalTerm": "porridge",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a soft hot food made by boiling grains in water or milk",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0158",
+            "term": "egg",
+            "currentMeaningVi": "quả trứng",
+            "currentIpa": "/eɡ/",
+            "currentExamples": [
+                "I had two boiled eggs this morning.",
+                "Whisk eggs before frying an omelet."
+            ],
+            "review": {
+                "canonicalTerm": "egg",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "an oval food produced by birds, especially chickens",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0159",
+            "term": "cheese",
+            "currentMeaningVi": "phô mai",
+            "currentIpa": "/tʃiːz/",
+            "currentExamples": [
+                "Melted cheese makes pizza taste great.",
+                "Add a slice of cheese to your burger."
+            ],
+            "review": {
+                "canonicalTerm": "cheese",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a food made from milk that is pressed or aged into a solid form",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0160",
+            "term": "yogurt",
+            "currentMeaningVi": "sữa chua",
+            "currentIpa": "/ˈjoʊɡərt/",
+            "currentExamples": [
+                "Greek yogurt with honey is a healthy snack.",
+                "Store the yogurt inside the fridge."
+            ],
+            "review": {
+                "canonicalTerm": "yogurt",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a thick slightly sour food made from fermented milk",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0161",
+            "term": "cream",
+            "currentMeaningVi": "kem tươi, váng sữa",
+            "currentIpa": "/kriːm/",
+            "currentExamples": [
+                "Add whipped cream on top of hot chocolate.",
+                "Cream makes pasta sauces rich and smooth."
+            ],
+            "review": {
+                "canonicalTerm": "cream",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the thick fatty part of milk used in cooking and desserts",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0162",
+            "term": "ice cream",
+            "currentMeaningVi": "kem",
+            "currentIpa": "/ˌaɪs ˈkriːm/",
+            "currentExamples": [
+                "Vanilla is my favorite ice cream flavor.",
+                "Eat ice cream before it melts in the sun."
+            ],
+            "review": {
+                "canonicalTerm": "ice cream",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a sweet frozen food made mainly from milk or cream",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0163",
+            "term": "cake",
+            "currentMeaningVi": "bánh ngọt",
+            "currentIpa": "/keɪk/",
+            "currentExamples": [
+                "She baked a strawberry birthday cake.",
+                "Cut the cake into eight equal slices."
+            ],
+            "review": {
+                "canonicalTerm": "cake",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a sweet baked food made from flour, sugar, eggs, and other ingredients",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0164",
+            "term": "cookie",
+            "currentMeaningVi": "bánh quy",
+            "currentIpa": "/ˈkʊki/",
+            "currentExamples": [
+                "Chocolate chip cookies taste great with milk.",
+                "Bake the cookies for ten minutes."
+            ],
+            "review": {
+                "canonicalTerm": "cookie",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a small sweet baked food that is usually crisp or soft",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0165",
+            "term": "pie",
+            "currentMeaningVi": "bánh pie (bánh nướng có nhân)",
+            "currentIpa": "/paɪ/",
+            "currentExamples": [
+                "Warm apple pie served with vanilla ice cream.",
+                "She made a savory chicken pie."
+            ],
+            "review": {
+                "canonicalTerm": "pie",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a baked dish with a pastry crust and a sweet or savory filling",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0166",
+            "term": "candy",
+            "currentMeaningVi": "kẹo",
+            "currentIpa": "/ˈkændi/",
+            "currentExamples": [
+                "Too much candy can cause tooth decay.",
+                "Kids got lots of candy on Halloween."
+            ],
+            "review": {
+                "canonicalTerm": "candy",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a sweet food made mainly from sugar",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0167",
+            "term": "chocolate",
+            "currentMeaningVi": "sô-cô-la",
+            "currentIpa": "/ˈtʃɑːklət/",
+            "currentExamples": [
+                "Dark chocolate is less sweet than milk chocolate.",
+                "He gave her a box of chocolates."
+            ],
+            "review": {
+                "canonicalTerm": "chocolate",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a sweet or bitter food made from cacao beans",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0168",
+            "term": "pancake",
+            "currentMeaningVi": "bánh kếp",
+            "currentIpa": "/ˈpænkeɪk/",
+            "currentExamples": [
+                "We eat pancakes with maple syrup for breakfast.",
+                "Flip the pancake when bubbles appear."
+            ],
+            "review": {
+                "canonicalTerm": "pancake",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a thin flat cake cooked in a pan",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0169",
+            "term": "waffle",
+            "currentMeaningVi": "bánh waffle (bánh tổ ong)",
+            "currentIpa": "/ˈwɑːfl/",
+            "currentExamples": [
+                "Crispy waffles topped with berries smell delicious.",
+                "Use a waffle maker to cook them evenly."
+            ],
+            "review": {
+                "canonicalTerm": "waffle",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a crisp cake with a patterned surface cooked in a special iron",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0170",
+            "term": "jam",
+            "currentMeaningVi": "mứt",
+            "currentIpa": "/dʒæm/",
+            "currentExamples": [
+                "Spread strawberry jam on toast.",
+                "This homemade jam is delicious."
+            ],
+            "review": {
+                "canonicalTerm": "jam",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a sweet spread made by cooking fruit with sugar",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0171",
+            "term": "honey",
+            "currentMeaningVi": "mật ong",
+            "currentIpa": "/ˈhʌni/",
+            "currentExamples": [
+                "Add a spoonful of honey to your warm tea.",
+                "Natural honey never spoils."
+            ],
+            "review": {
+                "canonicalTerm": "honey",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a sweet thick substance made by bees",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0172",
+            "term": "nut",
+            "currentMeaningVi": "hạt (hạnh nhân, óc chó...)",
+            "currentIpa": "/nʌt/",
+            "currentExamples": [
+                "Roasted nuts make a crunchy, healthy snack.",
+                "Check if anyone has a nut allergy."
+            ],
+            "review": {
+                "canonicalTerm": "nut",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a hard-shelled seed or fruit that is commonly eaten",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0173",
+            "term": "peanut",
+            "currentMeaningVi": "lạc, đậu phộng",
+            "currentIpa": "/ˈpiːnʌt/",
+            "currentExamples": [
+                "I love spreading peanut butter on apples.",
+                "Salted peanuts go well with beer."
+            ],
+            "review": {
+                "canonicalTerm": "peanut",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a small edible seed that grows in pods underground",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0174",
+            "term": "almond",
+            "currentMeaningVi": "hạt hạnh nhân",
+            "currentIpa": "/ˈɑːmənd/",
+            "currentExamples": [
+                "Almond milk is a popular dairy alternative.",
+                "Eat a handful of raw almonds daily."
+            ],
+            "review": {
+                "canonicalTerm": "almond",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "an oval edible nut with a mild flavor",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0175",
+            "term": "cashew",
+            "currentMeaningVi": "hạt điều",
+            "currentIpa": "/ˈkæʃuː/",
+            "currentExamples": [
+                "Roasted cashews taste creamy and rich.",
+                "Add cashews to your chicken stir-fry."
+            ],
+            "review": {
+                "canonicalTerm": "cashew",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a curved edible nut with a mild buttery flavor",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0176",
+            "term": "mushroom",
+            "currentMeaningVi": "nấm",
+            "currentIpa": "/ˈmʌʃruːm/",
+            "currentExamples": [
+                "Sauté mushrooms with garlic and butter.",
+                "Mushroom soup is warm and comforting."
+            ],
+            "review": {
+                "canonicalTerm": "mushroom",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a fungus with a stem and cap, some types of which are eaten",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0177",
+            "term": "corn",
+            "currentMeaningVi": "ngô, bắp",
+            "currentIpa": "/kɔːrn/",
+            "currentExamples": [
+                "Boiled corn on the cob is a sweet summer treat.",
+                "Add sweet corn to your salad."
+            ],
+            "review": {
+                "canonicalTerm": "corn",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a cereal plant with yellow or white kernels eaten as food",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0178",
+            "term": "potato",
+            "currentMeaningVi": "khoai tây",
+            "currentIpa": "/pəˈteɪtoʊ/",
+            "currentExamples": [
+                "Mashed potatoes pair great with steak.",
+                "Bake the whole potato in foil."
+            ],
+            "review": {
+                "canonicalTerm": "potato",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a round underground vegetable rich in starch",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0179",
+            "term": "french fries",
+            "currentMeaningVi": "khoai tây chiên",
+            "currentIpa": "/ˌfrentʃ ˈfraɪz/",
+            "currentExamples": [
+                "Hot french fries served with ketchup.",
+                "I ordered a large portion of french fries."
+            ],
+            "review": {
+                "canonicalTerm": "french fries",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "thin pieces of potato fried in oil",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0180",
+            "term": "tomato",
+            "currentMeaningVi": "cà chua",
+            "currentIpa": "/təˈmeɪtoʊ/",
+            "currentExamples": [
+                "Slice fresh tomatoes for the sandwich.",
+                "Tomatoes are used to make pasta sauce."
+            ],
+            "review": {
+                "canonicalTerm": "tomato",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a soft red fruit commonly used as a vegetable in cooking",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0181",
+            "term": "cucumber",
+            "currentMeaningVi": "dưa chuột, dưa leo",
+            "currentIpa": "/ˈkjuːkʌmbər/",
+            "currentExamples": [
+                "Cucumbers add a fresh crunch to salads.",
+                "Peel the cucumber before slicing."
+            ],
+            "review": {
+                "canonicalTerm": "cucumber",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a long green vegetable with watery flesh, often eaten raw",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0182",
+            "term": "carrot",
+            "currentMeaningVi": "cà rốt",
+            "currentIpa": "/ˈkærət/",
+            "currentExamples": [
+                "Carrots are good for your eyesight.",
+                "Chop carrots into small rounds for soup."
+            ],
+            "review": {
+                "canonicalTerm": "carrot",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a long orange root vegetable",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0183",
+            "term": "lettuce",
+            "currentMeaningVi": "rau xà lách",
+            "currentIpa": "/ˈletɪs/",
+            "currentExamples": [
+                "Wash lettuce leaves before making the salad.",
+                "Put crispy lettuce inside your burger."
+            ],
+            "review": {
+                "canonicalTerm": "lettuce",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a leafy green vegetable often used in salads",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0184",
+            "term": "cabbage",
+            "currentMeaningVi": "bắp cải",
+            "currentIpa": "/ˈkæbɪdʒ/",
+            "currentExamples": [
+                "Shredded cabbage is used to make coleslaw.",
+                "Boiled cabbage has a mild flavor."
+            ],
+            "review": {
+                "canonicalTerm": "cabbage",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a round vegetable with tightly packed leaves",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0185",
+            "term": "spinach",
+            "currentMeaningVi": "rau chân vịt, cải bó xôi",
+            "currentIpa": "/ˈspɪnɪdʒ/",
+            "currentExamples": [
+                "Spinach is rich in iron and nutrients.",
+                "Add fresh spinach to your smoothie."
+            ],
+            "review": {
+                "canonicalTerm": "spinach",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a dark green leafy vegetable",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0186",
+            "term": "broccoli",
+            "currentMeaningVi": "súp lơ xanh, bông cải xanh",
+            "currentIpa": "/ˈbrɑːkəli/",
+            "currentExamples": [
+                "Steamed broccoli makes a healthy side dish.",
+                "Stir-fry broccoli with beef and garlic."
+            ],
+            "review": {
+                "canonicalTerm": "broccoli",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a green vegetable with a thick stem and small flower heads",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0187",
+            "term": "apple",
+            "currentMeaningVi": "quả táo",
+            "currentIpa": "/ˈæpl/",
+            "currentExamples": [
+                "An apple a day keeps the doctor away.",
+                "She ate a sweet red apple."
+            ],
+            "review": {
+                "canonicalTerm": "apple",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a round fruit with firm flesh and usually red, green, or yellow skin",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0188",
+            "term": "banana",
+            "currentMeaningVi": "quả chuối",
+            "currentIpa": "/bəˈnænə/",
+            "currentExamples": [
+                "Bananas are rich in potassium.",
+                "Peel a banana for a quick snack."
+            ],
+            "review": {
+                "canonicalTerm": "banana",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a long curved yellow fruit with soft flesh",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0189",
+            "term": "orange",
+            "currentMeaningVi": "quả cam",
+            "currentIpa": "/ˈɔːrɪndʒ/",
+            "currentExamples": [
+                "Squeeze fresh oranges to make juice.",
+                "This orange is sweet and full of juice."
+            ],
+            "review": {
+                "canonicalTerm": "orange",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a round citrus fruit with orange skin and juicy segments",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0190",
+            "term": "lemon",
+            "currentMeaningVi": "quả chanh vàng",
+            "currentIpa": "/ˈlemən/",
+            "currentExamples": [
+                "Squeeze lemon juice over grilled fish.",
+                "Lemon adds a tart flavor to tea."
+            ],
+            "review": {
+                "canonicalTerm": "lemon",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a yellow citrus fruit with a very sour taste",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0191",
+            "term": "lime",
+            "currentMeaningVi": "quả chanh xanh",
+            "currentIpa": "/laɪm/",
+            "currentExamples": [
+                "Garnish cocktails with a slice of lime.",
+                "Lime juice is essential for dipping sauce."
+            ],
+            "review": {
+                "canonicalTerm": "lime",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a small green citrus fruit with a sour taste",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0192",
+            "term": "strawberry",
+            "currentMeaningVi": "quả dâu tây",
+            "currentIpa": "/ˈstrɔːberi/",
+            "currentExamples": [
+                "Fresh strawberries topped with cream.",
+                "I love strawberry flavored milk."
+            ],
+            "review": {
+                "canonicalTerm": "strawberry",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a small red fruit with seeds on its surface",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0193",
+            "term": "grape",
+            "currentMeaningVi": "quả nho",
+            "currentIpa": "/ɡreɪp/",
+            "currentExamples": [
+                "Wash the grapes before eating.",
+                "Seedless grapes make a convenient snack."
+            ],
+            "review": {
+                "canonicalTerm": "grape",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a small round fruit that grows in bunches",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0194",
+            "term": "watermelon",
+            "currentMeaningVi": "quả dưa hấu",
+            "currentIpa": "/ˈwɔːtərmelən/",
+            "currentExamples": [
+                "Cold watermelon is perfect on hot days.",
+                "Slice the watermelon into triangles."
+            ],
+            "review": {
+                "canonicalTerm": "watermelon",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a large fruit with a green rind and sweet watery flesh",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0195",
+            "term": "pineapple",
+            "currentMeaningVi": "quả dứa, thơm",
+            "currentIpa": "/ˈpaɪnæpl/",
+            "currentExamples": [
+                "Sweet pineapple pairs great with pizza.",
+                "Cut off the rough skin of the pineapple."
+            ],
+            "review": {
+                "canonicalTerm": "pineapple",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a tropical fruit with rough skin and sweet yellow flesh",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0196",
+            "term": "mango",
+            "currentMeaningVi": "quả xoài",
+            "currentIpa": "/ˈmæŋɡoʊ/",
+            "currentExamples": [
+                "Ripe mangoes are sweet and fragrant.",
+                "I love drinking fresh mango smoothies."
+            ],
+            "review": {
+                "canonicalTerm": "mango",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a sweet tropical fruit with yellow or orange flesh",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0197",
+            "term": "peach",
+            "currentMeaningVi": "quả đào",
+            "currentIpa": "/piːtʃ/",
+            "currentExamples": [
+                "Peaches have soft fuzzy skin and sweet flesh.",
+                "I ordered iced peach tea."
+            ],
+            "review": {
+                "canonicalTerm": "peach",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a soft round fruit with fuzzy skin and a stone inside",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0198",
+            "term": "coconut",
+            "currentMeaningVi": "quả dừa",
+            "currentIpa": "/ˈkoʊkənʌt/",
+            "currentExamples": [
+                "Drink fresh coconut water on the beach.",
+                "Coconut milk makes curry thick and rich."
+            ],
+            "review": {
+                "canonicalTerm": "coconut",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a large tropical fruit with a hard shell and white flesh",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0199",
+            "term": "avocado",
+            "currentMeaningVi": "quả bơ",
+            "currentIpa": "/ˌævəˈkɑːdoʊ/",
+            "currentExamples": [
+                "Spread mashed avocado on toasted bread.",
+                "Avocado is full of healthy fats."
+            ],
+            "review": {
+                "canonicalTerm": "avocado",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a green fruit with soft creamy flesh and a large stone",
+                "collocations": [],
+                "tags": ["food", "ingredients-foods"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0200",
+            "term": "hungry",
+            "currentMeaningVi": "đói",
+            "currentIpa": "/ˈhʌŋɡri/",
+            "currentExamples": [
+                "I am so hungry after working all day.",
+                "Let's grab a meal before we get hungry."
+            ],
+            "review": {
+                "canonicalTerm": "hungry",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "wanting or needing food",
+                "collocations": [],
+                "tags": ["food", "nutrition-eating"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0201",
+            "term": "thirsty",
+            "currentMeaningVi": "khát",
+            "currentIpa": "/ˈθɜːrsti/",
+            "currentExamples": [
+                "Drink some water if you feel thirsty.",
+                "Running in the sun made him very thirsty."
+            ],
+            "review": {
+                "canonicalTerm": "thirsty",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "wanting or needing something to drink",
+                "collocations": [],
+                "tags": ["food", "nutrition-eating"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0202",
+            "term": "full",
+            "currentMeaningVi": "no, đầy",
+            "currentIpa": "/fʊl/",
+            "currentExamples": [
+                "I'm completely full and can't eat dessert.",
+                "The restaurant was full of customers."
+            ],
+            "review": {
+                "canonicalTerm": "full",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "having eaten enough food and no longer feeling hungry",
+                "collocations": [],
+                "tags": ["food", "nutrition-eating"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0203",
+            "term": "starving",
+            "currentMeaningVi": "đói cồn cào, đói meo",
+            "currentIpa": "/ˈstɑːrvɪŋ/",
+            "currentExamples": [
+                "What's for dinner? I am starving!",
+                "I missed lunch today so I'm starving."
+            ],
+            "review": {
+                "canonicalTerm": "starving",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "extremely hungry",
+                "collocations": [],
+                "tags": ["food", "nutrition-eating"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0204",
+            "term": "appetite",
+            "currentMeaningVi": "sự ngon miệng, khẩu vị",
+            "currentIpa": "/ˈæpɪtaɪt/",
+            "currentExamples": [
+                "Exercise gives you a good appetite.",
+                "I lost my appetite when I was sick."
+            ],
+            "review": {
+                "canonicalTerm": "appetite",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the desire to eat food",
+                "collocations": [],
+                "tags": ["food", "nutrition-eating"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0205",
+            "term": "digest",
+            "currentMeaningVi": "tiêu hóa",
+            "currentIpa": "/daɪˈdʒest/",
+            "currentExamples": [
+                "Light foods are easier to digest.",
+                "It takes time for the body to digest heavy meals."
+            ],
+            "review": {
+                "canonicalTerm": "digest",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to break down food in the body so nutrients can be absorbed",
+                "collocations": [],
+                "tags": ["food", "nutrition-eating"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0206",
+            "term": "chew",
+            "currentMeaningVi": "nhai",
+            "currentIpa": "/tʃuː/",
+            "currentExamples": [
+                "Chew your food slowly before swallowing.",
+                "The meat was tough and hard to chew."
+            ],
+            "review": {
+                "canonicalTerm": "chew",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to crush food with the teeth before swallowing",
+                "collocations": [],
+                "tags": ["food", "nutrition-eating"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0207",
+            "term": "swallow",
+            "currentMeaningVi": "nuốt",
+            "currentIpa": "/ˈswɑːloʊ/",
+            "currentExamples": [
+                "Take a sip of water to swallow the medicine.",
+                "Don't swallow large pieces of food."
+            ],
+            "review": {
+                "canonicalTerm": "swallow",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "verb",
+                "definitionEn": "to move food or drink from the mouth down the throat",
+                "collocations": [],
+                "tags": ["food", "nutrition-eating"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0208",
+            "term": "bite",
+            "currentMeaningVi": "cắn / miếng ăn",
+            "currentIpa": "/baɪt/",
+            "currentExamples": [
+                "Take a small bite of the cake.",
+                "Be careful not to bite your tongue."
+            ],
+            "review": {
+                "canonicalTerm": "bite",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to cut or grip food with the teeth",
+                "collocations": [],
+                "tags": ["food", "nutrition-eating"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0209",
+            "term": "sip",
+            "currentMeaningVi": "nhấp một ngụm",
+            "currentIpa": "/sɪp/",
+            "currentExamples": [
+                "She took a quiet sip of her hot coffee.",
+                "Sip the tea slowly so you don't burn yourself."
+            ],
+            "review": {
+                "canonicalTerm": "sip",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "verb",
+                "definitionEn": "to drink a small amount slowly",
+                "collocations": [],
+                "tags": ["food", "nutrition-eating"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0210",
+            "term": "gulp",
+            "currentMeaningVi": "uống ừng ực, nuốt ực",
+            "currentIpa": "/ɡʌlp/",
+            "currentExamples": [
+                "He gulped down the whole glass of water.",
+                "Don't gulp your drinks too fast."
+            ],
+            "review": {
+                "canonicalTerm": "gulp",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to swallow food or drink quickly or in large amounts",
+                "collocations": [],
+                "tags": ["food", "nutrition-eating"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0211",
+            "term": "leftovers",
+            "currentMeaningVi": "thức ăn thừa",
+            "currentIpa": "/ˈleftoʊvərz/",
+            "currentExamples": [
+                "We can heat up the leftovers for lunch.",
+                "Put the leftovers into a sealed container."
+            ],
+            "review": {
+                "canonicalTerm": "leftovers",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "food remaining after a meal that can be eaten later",
+                "collocations": [],
+                "tags": ["food", "nutrition-eating"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0212",
+            "term": "diet",
+            "currentMeaningVi": "chế độ ăn uống",
+            "currentIpa": "/ˈdaɪət/",
+            "currentExamples": [
+                "A balanced diet is essential for good health.",
+                "He went on a low-carb diet to lose weight."
+            ],
+            "review": {
+                "canonicalTerm": "diet",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the food and drink a person usually consumes, or a planned way of eating",
+                "collocations": [],
+                "tags": ["food", "nutrition-eating"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0213",
+            "term": "vegetarian",
+            "currentMeaningVi": "người ăn chay / món ăn chay",
+            "currentIpa": "/ˌvedʒəˈteriən/",
+            "currentExamples": [
+                "She has been a vegetarian for five years.",
+                "This cafe has many vegetarian options."
+            ],
+            "review": {
+                "canonicalTerm": "vegetarian",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "a person who does not eat meat, or relating to such a diet",
+                "collocations": [],
+                "tags": ["food", "nutrition-eating"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0214",
+            "term": "vegan",
+            "currentMeaningVi": "người ăn chay thuần (không ăn sản phẩm từ động vật)",
+            "currentIpa": "/ˈviːɡən/",
+            "currentExamples": [
+                "Vegan diets exclude meat, milk, and eggs.",
+                "They ordered a delicious vegan pizza."
+            ],
+            "review": {
+                "canonicalTerm": "vegan",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "a person who avoids all animal products, especially in food, or relating to such a diet",
+                "collocations": [],
+                "tags": ["food", "nutrition-eating"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0215",
+            "term": "calorie",
+            "currentMeaningVi": "calo",
+            "currentIpa": "/ˈkæləri/",
+            "currentExamples": [
+                "Apples are relatively low in calories.",
+                "Counting calories helps manage weight."
+            ],
+            "review": {
+                "canonicalTerm": "calorie",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a unit used to measure the energy provided by food",
+                "collocations": [],
+                "tags": ["food", "nutrition-eating"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0216",
+            "term": "nutrition",
+            "currentMeaningVi": "dinh dưỡng",
+            "currentIpa": "/nuˈtrɪʃn/",
+            "currentExamples": [
+                "Good nutrition helps children grow healthy.",
+                "Vegetables provide essential nutrition."
+            ],
+            "review": {
+                "canonicalTerm": "nutrition",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the process of getting and using food needed for health and growth",
+                "collocations": [],
+                "tags": ["food", "nutrition-eating"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0217",
+            "term": "nutrient",
+            "currentMeaningVi": "chất dinh dưỡng",
+            "currentIpa": "/ˈnuːtriənt/",
+            "currentExamples": [
+                "Nuts contain important nutrients and healthy fats.",
+                "Steaming preserves nutrients better than boiling."
+            ],
+            "review": {
+                "canonicalTerm": "nutrient",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a substance in food that the body needs for health and growth",
+                "collocations": [],
+                "tags": ["food", "nutrition-eating"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0218",
+            "term": "vitamin",
+            "currentMeaningVi": "vitamin",
+            "currentIpa": "/ˈvaɪtəmɪn/",
+            "currentExamples": [
+                "Oranges are rich in vitamin C.",
+                "Take daily vitamin supplements if needed."
+            ],
+            "review": {
+                "canonicalTerm": "vitamin",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a natural substance needed in small amounts for good health",
+                "collocations": [],
+                "tags": ["food", "nutrition-eating"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0219",
+            "term": "protein",
+            "currentMeaningVi": "chất đạm, protein",
+            "currentIpa": "/ˈproʊtiːn/",
+            "currentExamples": [
+                "Eggs and chicken breast are full of protein.",
+                "Athletes need plenty of protein in their diet."
+            ],
+            "review": {
+                "canonicalTerm": "protein",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a nutrient needed for growth and repair of body tissues",
+                "collocations": [],
+                "tags": ["food", "nutrition-eating"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0220",
+            "term": "carbohydrate",
+            "currentMeaningVi": "tinh bột, carbohydrate",
+            "currentIpa": "/ˌkɑːrboʊˈhaɪdreɪt/",
+            "currentExamples": [
+                "Bread, pasta, and rice are high in carbohydrates.",
+                "Carbohydrates give your body energy."
+            ],
+            "review": {
+                "canonicalTerm": "carbohydrate",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a nutrient such as sugar or starch that provides energy",
+                "collocations": [],
+                "tags": ["food", "nutrition-eating"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0221",
+            "term": "fat",
+            "currentMeaningVi": "chất béo",
+            "currentIpa": "/fæt/",
+            "currentExamples": [
+                "Avocados contain healthy natural fats.",
+                "Limit your intake of saturated fat."
+            ],
+            "review": {
+                "canonicalTerm": "fat",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a nutrient that stores energy and helps the body function",
+                "collocations": [],
+                "tags": ["food", "nutrition-eating"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0222",
+            "term": "fiber",
+            "currentMeaningVi": "chất xơ",
+            "currentIpa": "/ˈfaɪbər/",
+            "currentExamples": [
+                "Whole grains provide plenty of dietary fiber.",
+                "Fiber helps keep your digestive system healthy."
+            ],
+            "review": {
+                "canonicalTerm": "fiber",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the part of plant food that helps digestion",
+                "collocations": [],
+                "tags": ["food", "nutrition-eating"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0223",
+            "term": "garnish",
+            "currentMeaningVi": "trang trí món ăn",
+            "currentIpa": "/ˈɡɑːrnɪʃ/",
+            "currentExamples": [
+                "Garnish the dish with fresh cilantro leaves.",
+                "A lemon slice makes a nice garnish for fish."
+            ],
+            "review": {
+                "canonicalTerm": "garnish",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a small amount of food used to decorate or add flavor to a dish",
+                "collocations": [],
+                "tags": ["food", "nutrition-eating"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0224",
+            "term": "dip",
+            "currentMeaningVi": "chấm / sốt chấm",
+            "currentIpa": "/dɪp/",
+            "currentExamples": [
+                "Dip the spring rolls into the sauce.",
+                "Salsa is a popular dip for tortilla chips."
+            ],
+            "review": {
+                "canonicalTerm": "dip",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a thick sauce into which pieces of food are dipped",
+                "collocations": [],
+                "tags": ["food", "nutrition-eating"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0225",
+            "term": "drizzle",
+            "currentMeaningVi": "rưới (sốt/dầu) lên trên",
+            "currentIpa": "/ˈdrɪzl/",
+            "currentExamples": [
+                "Drizzle olive oil over the fresh salad.",
+                "Drizzle honey on top of your pancakes."
+            ],
+            "review": {
+                "canonicalTerm": "drizzle",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to pour a small amount of liquid slowly over food",
+                "collocations": [],
+                "tags": ["food", "nutrition-eating"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0226",
+            "term": "sprinkle",
+            "currentMeaningVi": "rắc (muối, hạt, đường)",
+            "currentIpa": "/ˈsprɪŋkl/",
+            "currentExamples": [
+                "Sprinkle grated cheese over the baked pasta.",
+                "Sprinkle a pinch of cinnamon on the coffee."
+            ],
+            "review": {
+                "canonicalTerm": "sprinkle",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "verb",
+                "definitionEn": "to scatter small amounts of something over food",
+                "collocations": [],
+                "tags": ["food", "nutrition-eating"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-food-0227",
+            "term": "serve",
+            "currentMeaningVi": "phục vụ, dọn đồ ăn",
+            "currentIpa": "/sɜːrv/",
+            "currentExamples": [
+                "Serve the soup while it is still hot.",
+                "The restaurant serves authentic Italian food."
+            ],
+            "review": {
+                "canonicalTerm": "serve",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to give or present food or drink to someone",
+                "collocations": [],
+                "tags": ["food", "nutrition-eating"],
+                "approved": true,
+                "notes": ""
+            }
+        }
+    ]
+}

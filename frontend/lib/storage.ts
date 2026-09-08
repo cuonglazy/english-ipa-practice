@@ -1,8 +1,16 @@
 import type { SkillId } from "./catalog";
 import type { CefrLevel, LearningGoalId } from "./roadmap";
+import { deriveMasteryStatus, type MasteryStatus as ContentMasteryStatus } from "./learning/mastery";
+import type { PracticeScope } from "./learning/contract";
+import type { DailyLessonPlan } from "./learning/dailyLesson";
+import { appendLearningSessionHistory, createEmptyLearningHistoryStore } from "./learning/learningHistory";
+import type { ReviewSessionState } from "./learning/reviewSession";
+
+export type AttemptSupport = "hint" | "explanation" | "unknown";
 
 export interface PracticeResult {
   id: string;
+  contentId?: string;
   skill: SkillId;
   topic: string;
   prompt: string;
@@ -11,6 +19,14 @@ export interface PracticeResult {
   correct: boolean;
   points: number;
   createdAt: number;
+  lessonId?: string;
+  lessonSessionId?: string;
+  activityId?: string;
+  attemptNumber?: number;
+  supportUsed?: AttemptSupport[];
+  errorSignal?: "incorrect" | "unknown" | "failed-recovery";
+  recoveryOf?: string;
+  recovered?: boolean;
 }
 
 export type QuizQuestionType = "input" | "multiple-choice";
@@ -22,6 +38,7 @@ export interface QuizQuestion {
   meaning?: string;
   topic?: string;
   choices?: string[];
+  sourceItemId?: string;
 }
 export interface QuizDraft {
   id: string;
@@ -30,6 +47,7 @@ export interface QuizDraft {
   className: string;
   skill: SkillId;
   topic: string;
+  level?: CefrLevel;
   timeLimit: number;
   questions: QuizQuestion[];
   questionType: QuizQuestionType;
@@ -63,6 +81,119 @@ export interface QuizAnswerReview {
   answer: string;
   correctAnswer: string;
   correct: boolean;
+  sourceItemId?: string;
+  topic?: string;
+}
+
+export interface ContentProgress {
+  contentId: string;
+  attempts: number;
+  correct: number;
+  wrong: number;
+  lastSeenAt: number;
+  lastCorrectAt?: number;
+  latestCorrect: boolean;
+}
+
+export interface SmartReviewItem extends ContentProgress {
+  status: ContentMasteryStatus;
+  accuracy: number;
+}
+
+export interface LearningAnalytics {
+  learned: number;
+  mastered: number;
+  learning: number;
+  needsReview: number;
+  attempts: number;
+  correct: number;
+  wrong: number;
+  accuracy: number;
+  masteryRate: number;
+}
+
+export interface DailyLessonOutcome {
+  activityId: string;
+  correct: boolean;
+  attempts: number;
+  recovered: boolean;
+  /** False for an introduction card: completed, but not treated as proof of recall. */
+  assessed?: boolean;
+  /** The answer/explanation was revealed before this content returned for recovery. */
+  revealed?: boolean;
+}
+
+export interface DailyLessonRecovery {
+  id: string;
+  sourceActivityId: string;
+  contentId: string;
+  status: "pending" | "recovered" | "unresolved";
+}
+
+export interface DailyLessonSummary {
+  correctActivities: number;
+  totalActivities: number;
+  durationSeconds: number;
+  strengthenedContentIds: string[];
+  recoveredContentIds: string[];
+  topicLabels: string[];
+}
+
+export interface DailyLessonSession {
+  schemaVersion?: 2;
+  sessionId?: string;
+  lessonId: string;
+  date: string;
+  activityIndex: number;
+  outcomes: Record<string, DailyLessonOutcome>;
+  activityOrder: string[];
+  recoveries: Record<string, DailyLessonRecovery>;
+  startedAt: number;
+  completedAt?: number;
+  summary?: DailyLessonSummary;
+  planSnapshot?: DailyLessonPlan;
+}
+
+export interface LearningSessionHistory {
+  schemaVersion: 1;
+  id: string;
+  sessionId: string;
+  lessonId: string;
+  date: string;
+  completedAt: number;
+  durationSeconds: number;
+  theme: string;
+  topicIds: string[];
+  learnerState: string;
+  activityCount: number;
+  uniqueContentCount: number;
+  contentIds: string[];
+  newContentIds: string[];
+  reviewContentIds: string[];
+  weakContentIds: string[];
+  mistakeContentIds: string[];
+  recoveredContentIds: string[];
+  failedRecoveryContentIds: string[];
+  strengthenedContentIds: string[];
+  activityKinds: string[];
+  correctActivities: number;
+}
+
+export interface LearningHistoryArchive {
+  sessionCount: number;
+  durationSeconds: number;
+  activityCount: number;
+  recoveredCount: number;
+  failedRecoveryCount: number;
+  learningDays: string[];
+  topicCounts: Record<string, number>;
+  sessionIds: string[];
+}
+
+export interface LearningHistoryStore {
+  schemaVersion: 1;
+  recent: LearningSessionHistory[];
+  archive: LearningHistoryArchive;
 }
 
 export interface QuizParticipant {
@@ -101,6 +232,11 @@ const QUIZ_KEY = "evolve.quizDrafts.v2";
 const ATTEMPT_KEY = "evolve.quizAttempts.v2";
 const ROOM_KEY = "evolve.quizRooms.v2";
 const PROFILE_PREFIX = "evolve.profile.v2";
+const CONTENT_PROGRESS_PREFIX = "evolve.contentProgress.v2";
+const DAILY_LESSON_PREFIX = "evolve.dailyLesson.v1";
+const LEARNING_HISTORY_PREFIX = "evolve.learningHistory.v1";
+const PRACTICE_SCOPE_KEY = "evolve.practiceScope.v1";
+const REVIEW_SESSION_PREFIX = "evolve.reviewSession.v1";
 
 const defaultProfile: UserProfile = { displayName: "Người học", dailyGoal: 15, dialect: "en-US", soundEnabled: true, currentLevel: "A1", learningGoal: "foundation" };
 const demoAccounts: UserAccount[] = [
@@ -204,6 +340,175 @@ function accountKey(prefix: string) {
   return user ? `${prefix}:${user.id}` : null;
 }
 
+function dailyLessonKey(date: string) {
+  const user = getCurrentUser();
+  // Daily sessions are date-scoped: an unfinished older plan remains untouched
+  // and is never silently merged with today's planner output.
+  return `${DAILY_LESSON_PREFIX}:${user?.id ?? "guest"}:${date}`;
+}
+
+function learningHistoryKey() {
+  const user = getCurrentUser();
+  return `${LEARNING_HISTORY_PREFIX}:${user?.id ?? "guest"}`;
+}
+
+function reviewSessionKey() {
+  const user = getCurrentUser();
+  return `${REVIEW_SESSION_PREFIX}:${user?.id ?? "guest"}`;
+}
+
+export function getPracticeScope(): PracticeScope | null {
+  return readJson<PracticeScope | null>(PRACTICE_SCOPE_KEY, null);
+}
+
+export function savePracticeScope(scope: PracticeScope) {
+  writeJson(PRACTICE_SCOPE_KEY, scope);
+  return scope;
+}
+
+export function getDailyLessonSession(date: string) {
+  const stored = readJson<DailyLessonSession | null>(dailyLessonKey(date), null);
+  if (!stored) return null;
+  return {
+    ...stored,
+    outcomes: stored.outcomes ?? {},
+    activityOrder: stored.activityOrder ?? [],
+    recoveries: stored.recoveries ?? {},
+  };
+}
+
+export function getMostRecentStaleDailyLessonSession(today: string) {
+  if (typeof window === "undefined") return null;
+  const user = getCurrentUser();
+  const keyPrefix = `${DAILY_LESSON_PREFIX}:${user?.id ?? "guest"}:`;
+  const candidates: DailyLessonSession[] = [];
+  for (let index = 0; index < window.localStorage.length; index += 1) {
+    const key = window.localStorage.key(index);
+    if (!key?.startsWith(keyPrefix) || key === dailyLessonKey(today)) continue;
+    const stored = readJson<DailyLessonSession | null>(key, null);
+    if (!stored || stored.completedAt || stored.date >= today || !stored.planSnapshot) continue;
+    candidates.push({
+      ...stored,
+      outcomes: stored.outcomes ?? {},
+      activityOrder: stored.activityOrder ?? stored.planSnapshot.activities.map((activity) => activity.id),
+      recoveries: stored.recoveries ?? {},
+    });
+  }
+  return candidates.sort((a, b) => b.date.localeCompare(a.date))[0] ?? null;
+}
+
+export function saveDailyLessonSession(session: DailyLessonSession) {
+  writeJson(dailyLessonKey(session.date), session);
+  return session;
+}
+
+export function getReviewSession() {
+  return readJson<ReviewSessionState | null>(reviewSessionKey(), null);
+}
+
+export function saveReviewSession(session: ReviewSessionState) {
+  writeJson(reviewSessionKey(), session);
+  return session;
+}
+
+export function clearReviewSession() {
+  if (typeof window !== "undefined") window.localStorage.removeItem(reviewSessionKey());
+}
+
+export function getLearningHistory() {
+  const stored = readJson<LearningHistoryStore | null>(learningHistoryKey(), null);
+  if (!stored || stored.schemaVersion !== 1) return createEmptyLearningHistoryStore();
+  return {
+    schemaVersion: 1 as const,
+    recent: Array.isArray(stored.recent) ? stored.recent : [],
+    archive: { ...createEmptyLearningHistoryStore().archive, ...(stored.archive ?? {}) },
+  };
+}
+
+export function saveLearningSessionHistory(record: LearningSessionHistory) {
+  const result = appendLearningSessionHistory(getLearningHistory(), record);
+  if (!result.inserted) return false;
+  writeJson<LearningHistoryStore>(learningHistoryKey(), result.history);
+  return result.inserted;
+}
+
+export function getContentMasteryStatus(progress?: ContentProgress): ContentMasteryStatus {
+  return deriveMasteryStatus(progress);
+}
+
+function applyResultToProgress(
+  progress: Record<string, ContentProgress>,
+  result: PracticeResult,
+) {
+  if (!result.contentId) return progress;
+  const current = progress[result.contentId];
+  return {
+    ...progress,
+    [result.contentId]: {
+      contentId: result.contentId,
+      attempts: (current?.attempts ?? 0) + 1,
+      correct: (current?.correct ?? 0) + (result.correct ? 1 : 0),
+      wrong: (current?.wrong ?? 0) + (result.correct ? 0 : 1),
+      lastSeenAt: result.createdAt,
+      lastCorrectAt: result.correct ? result.createdAt : current?.lastCorrectAt,
+      latestCorrect: result.correct,
+    },
+  };
+}
+
+function buildProgress(results: PracticeResult[]) {
+  return [...results]
+    .sort((a, b) => a.createdAt - b.createdAt)
+    .reduce<Record<string, ContentProgress>>(applyResultToProgress, {});
+}
+
+export function getContentProgress() {
+  const key = accountKey(CONTENT_PROGRESS_PREFIX);
+  if (!key) return {};
+  const stored = readJson<Record<string, ContentProgress>>(key, {});
+  if (Object.keys(stored).length > 0) return stored;
+  const migrated = buildProgress(getPracticeResults());
+  if (Object.keys(migrated).length > 0) writeJson(key, migrated);
+  return migrated;
+}
+
+export function getSmartReviewItems(contentIds?: string[]) {
+  const allowed = contentIds ? new Set(contentIds) : null;
+  return Object.values(getContentProgress())
+    .filter((item) => !allowed || allowed.has(item.contentId))
+    .map((item): SmartReviewItem => ({
+      ...item,
+      status: getContentMasteryStatus(item),
+      accuracy: item.attempts ? Math.round((item.correct / item.attempts) * 100) : 0,
+    }))
+    .filter((item) => item.status !== "mastered")
+    .sort((a, b) => {
+      const priority = (value: SmartReviewItem) => value.status === "review" ? 0 : 1;
+      return priority(a) - priority(b) || a.accuracy - b.accuracy || a.lastSeenAt - b.lastSeenAt;
+    });
+}
+
+export function getLearningAnalytics(): LearningAnalytics {
+  const items = Object.values(getContentProgress());
+  const statuses = items.map((item) => getContentMasteryStatus(item));
+  const attempts = items.reduce((sum, item) => sum + item.attempts, 0);
+  const correct = items.reduce((sum, item) => sum + item.correct, 0);
+  const mastered = statuses.filter((status) => status === "mastered").length;
+  const learning = statuses.filter((status) => status === "learning").length;
+  const needsReview = statuses.filter((status) => status === "review").length;
+  return {
+    learned: items.length,
+    mastered,
+    learning,
+    needsReview,
+    attempts,
+    correct,
+    wrong: attempts - correct,
+    accuracy: attempts ? Math.round((correct / attempts) * 100) : 0,
+    masteryRate: items.length ? Math.round((mastered / items.length) * 100) : 0,
+  };
+}
+
 export function getPracticeResults() {
   const key = accountKey(RESULT_PREFIX);
   return key ? readJson<PracticeResult[]>(key, []) : [];
@@ -212,7 +517,13 @@ export function getPracticeResults() {
 export function addPracticeResult(result: PracticeResult) {
   const key = accountKey(RESULT_PREFIX);
   if (!key) return false;
-  writeJson(key, [result, ...getPracticeResults()].slice(0, 500));
+  const results = getPracticeResults();
+  if (results.some((item) => item.id === result.id)) return false;
+  writeJson(key, [result, ...results].slice(0, 500));
+  if (result.contentId) {
+    const progressKey = accountKey(CONTENT_PROGRESS_PREFIX);
+    if (progressKey) writeJson(progressKey, applyResultToProgress(getContentProgress(), result));
+  }
   return true;
 }
 
@@ -220,6 +531,8 @@ export function clearPracticeResults() {
   const key = accountKey(RESULT_PREFIX);
   if (!key) return false;
   writeJson<PracticeResult[]>(key, []);
+  const progressKey = accountKey(CONTENT_PROGRESS_PREFIX);
+  if (progressKey) writeJson<Record<string, ContentProgress>>(progressKey, {});
   return true;
 }
 
@@ -384,6 +697,24 @@ export function saveQuizAttempt(attempt: QuizAttempt) {
   return attempt;
 }
 
+export function saveQuizPracticeProgress(quiz: QuizDraft, attempt: QuizAttempt) {
+  attempt.answers.forEach((review, index) => {
+    const question = quiz.questions[index];
+    addPracticeResult({
+      id: `${attempt.id}:question:${index + 1}`,
+      contentId: review.sourceItemId ?? question?.sourceItemId,
+      skill: quiz.skill,
+      topic: review.topic ?? question?.topic ?? quiz.topic,
+      prompt: review.prompt,
+      userAnswer: review.answer,
+      correctAnswer: review.correctAnswer,
+      correct: review.correct,
+      points: review.correct ? 100 : 0,
+      createdAt: attempt.createdAt,
+    });
+  });
+}
+
 export function getLeaderboard(quizId?: string) {
   const filtered = quizId ? getQuizAttempts().filter((item) => item.quizId === quizId) : getQuizAttempts();
   const bestByName = new Map<string, QuizAttempt>();
@@ -420,4 +751,21 @@ export function calculateStats(results = getPracticeResults()) {
     return { skill, total: skillResults.length, accuracy: skillResults.length ? Math.round((skillCorrect / skillResults.length) * 100) : 0 };
   });
   return { total, correct, xp, accuracy, activeDays, bySkill };
+}
+
+export function calculateCurrentStreak(results = getPracticeResults()) {
+  const days = new Set(results.map((item) => new Date(item.createdAt).toISOString().slice(0, 10)));
+  if (days.size === 0) return 0;
+  const cursor = new Date();
+  const today = cursor.toISOString().slice(0, 10);
+  if (!days.has(today)) {
+    cursor.setDate(cursor.getDate() - 1);
+    if (!days.has(cursor.toISOString().slice(0, 10))) return 0;
+  }
+  let streak = 0;
+  while (days.has(cursor.toISOString().slice(0, 10))) {
+    streak += 1;
+    cursor.setDate(cursor.getDate() - 1);
+  }
+  return streak;
 }
