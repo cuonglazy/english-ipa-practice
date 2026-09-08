@@ -226,5 +226,5 @@ test("Cases J and K: adaptive continuity stays local and cannot change explicit 
   for (const contract of ["Active scope", "Learning target", "savePracticeScope", "selectedSkill", "selectedTopic"]) assert.ok(practice.includes(contract), `Missing self-directed scope guard: ${contract}`);
   for (const provider of ["LessonPlannerProvider", "CoachProvider", "FeedbackProvider", "ExplanationProvider", "ConversationProvider", "localLearningProviders"]) assert.ok(providers.includes(provider), `Missing provider boundary: ${provider}`);
   assert.ok(providers.includes("available: false"), "Conversation must explicitly report unavailable before Phase 6.");
-  assert.equal(/\bfetch\s*\(|axios|openai/i.test(providers), false, "Local Phase 5 providers must not introduce an API dependency.");
+  assert.equal(/\bfetch\s*\(|axios|generativelanguage|@google\/genai/i.test(providers), false, "Local Phase 5 providers must not introduce a remote AI dependency.");
 });
