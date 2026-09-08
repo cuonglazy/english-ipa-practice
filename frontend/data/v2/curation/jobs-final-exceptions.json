@@ -1,0 +1,33 @@
+{
+    "schemaVersion": 1,
+    "topicId": "jobs",
+    "source": "data/v2/vocabulary/jobs.json",
+    "count": 1,
+    "items": [
+        {
+            "id": "vocab-jobs-0096",
+            "term": "occupation hazard",
+            "currentMeaningVi": "nguy hiểm nghề nghiệp",
+            "currentIpa": "/ˌɑːkjuˈpeɪʃn ˈhæzərd/",
+            "currentExamples": [
+                "Construction workers face occupational hazards.",
+                "Safety gear reduces occupational hazards."
+            ],
+            "review": {
+                "canonicalTerm": "occupational hazard",
+                "canonicalIpa": "/ˌɑːkjəˈpeɪʃənəl ˈhæzərd/",
+                "alternativeForms": ["occupation hazard"],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a danger or health risk that is connected with a particular job",
+                "collocations": [
+                    "occupational hazards",
+                    "reduce occupational hazards"
+                ],
+                "tags": ["jobs", "workplace", "safety"],
+                "approved": true,
+                "notes": "Corrected the nonstandard legacy collocation."
+            }
+        }
+    ]
+}

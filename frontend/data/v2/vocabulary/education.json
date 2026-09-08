@@ -7,11 +7,11 @@
       "id": "vocab-education-0001",
       "type": "vocabulary",
       "term": "school",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "trường học",
       "pronunciations": {
         "default": {
@@ -29,22 +29,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a place where children or young people receive education",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0002",
       "type": "vocabulary",
       "term": "university",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "trường đại học",
       "pronunciations": {
         "default": {
@@ -62,22 +67,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "an institution of higher education where students study for degrees and research is carried out",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0003",
       "type": "vocabulary",
       "term": "college",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "trường cao đẳng / đại học",
       "pronunciations": {
         "default": {
@@ -95,22 +105,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "an institution where students continue their education after high school",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0004",
       "type": "vocabulary",
       "term": "high school",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "trường trung học phổ thông",
       "pronunciations": {
         "default": {
@@ -128,22 +143,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a school for older teenagers before college or university",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0005",
       "type": "vocabulary",
       "term": "middle school",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "trường trung học cơ sở",
       "pronunciations": {
         "default": {
@@ -161,22 +181,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a school for students between primary school and high school",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0006",
       "type": "vocabulary",
       "term": "primary school",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "trường tiểu học",
       "pronunciations": {
         "default": {
@@ -194,22 +219,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a school for young children in the first years of formal education",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0007",
       "type": "vocabulary",
       "term": "kindergarten",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "trường mầm non",
       "pronunciations": {
         "default": {
@@ -227,22 +257,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a class or school for young children before primary school",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0008",
       "type": "vocabulary",
       "term": "classroom",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "lớp học",
       "pronunciations": {
         "default": {
@@ -260,22 +295,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a room where a class of students is taught",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0009",
       "type": "vocabulary",
       "term": "library",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "thư viện",
       "pronunciations": {
         "default": {
@@ -293,22 +333,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a place where books and other learning resources are kept for people to use",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0010",
       "type": "vocabulary",
       "term": "laboratory",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "phòng thí nghiệm",
       "pronunciations": {
         "default": {
@@ -326,22 +371,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a room or building equipped for scientific experiments and research",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0011",
       "type": "vocabulary",
       "term": "cafeteria",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "nhà ăn trường học",
       "pronunciations": {
         "default": {
@@ -359,22 +409,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a place in a school or other institution where meals are served",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0012",
       "type": "vocabulary",
       "term": "playground",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sân chơi",
       "pronunciations": {
         "default": {
@@ -392,22 +447,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "an outdoor area where children can play, especially at a school",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0013",
       "type": "vocabulary",
       "term": "principal",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "hiệu trưởng",
       "pronunciations": {
         "default": {
@@ -425,22 +485,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the person in charge of a school",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0014",
       "type": "vocabulary",
       "term": "teacher",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "giáo viên",
       "pronunciations": {
         "default": {
@@ -458,22 +523,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a person whose job is to help students learn",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0015",
       "type": "vocabulary",
       "term": "professor",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "giáo sư",
       "pronunciations": {
         "default": {
@@ -491,22 +561,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a senior teacher or academic at a college or university",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0016",
       "type": "vocabulary",
       "term": "student",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "học sinh / sinh viên",
       "pronunciations": {
         "default": {
@@ -524,22 +599,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a person who studies at a school, college, or university",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0017",
       "type": "vocabulary",
       "term": "classmate",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "bạn cùng lớp",
       "pronunciations": {
         "default": {
@@ -557,22 +637,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a person who is in the same class as you",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0018",
       "type": "vocabulary",
       "term": "tutor",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "gia sư",
       "pronunciations": {
         "default": {
@@ -590,22 +675,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a person who teaches an individual student or a small group",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0019",
       "type": "vocabulary",
       "term": "subject",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "môn học",
       "pronunciations": {
         "default": {
@@ -623,22 +713,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "subjects"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "an area of knowledge that is studied at school or university",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0020",
       "type": "vocabulary",
       "term": "mathematics",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "môn toán học",
       "pronunciations": {
         "default": {
@@ -656,22 +751,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "subjects"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the study of numbers, quantities, shapes, and patterns",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0021",
       "type": "vocabulary",
       "term": "science",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "khoa học",
       "pronunciations": {
         "default": {
@@ -689,22 +789,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "subjects"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the systematic study of the natural and physical world",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0022",
       "type": "vocabulary",
       "term": "physics",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "vật lý",
       "pronunciations": {
         "default": {
@@ -722,22 +827,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "subjects"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the science that studies matter, energy, forces, and motion",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0023",
       "type": "vocabulary",
       "term": "chemistry",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "hóa học",
       "pronunciations": {
         "default": {
@@ -755,22 +865,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "subjects"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the science that studies substances and how they change or combine",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0024",
       "type": "vocabulary",
       "term": "biology",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sinh học",
       "pronunciations": {
         "default": {
@@ -788,22 +903,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "subjects"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the science that studies living things",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0025",
       "type": "vocabulary",
       "term": "history",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "lịch sử",
       "pronunciations": {
         "default": {
@@ -821,22 +941,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "subjects"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the study of past events and societies",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0026",
       "type": "vocabulary",
       "term": "geography",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "địa lý",
       "pronunciations": {
         "default": {
@@ -854,22 +979,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "subjects"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the study of places, environments, and the Earth's surface",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0027",
       "type": "vocabulary",
       "term": "literature",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "văn học",
       "pronunciations": {
         "default": {
@@ -887,22 +1017,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "subjects"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "written works, especially novels, poems, and plays studied for their artistic value",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0028",
       "type": "vocabulary",
       "term": "art",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "mỹ thuật",
       "pronunciations": {
         "default": {
@@ -920,22 +1055,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "subjects"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the study or creation of drawing, painting, sculpture, and other visual forms",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0029",
       "type": "vocabulary",
       "term": "music",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "âm nhạc",
       "pronunciations": {
         "default": {
@@ -953,22 +1093,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "subjects"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the study or creation of organized sound using voices or instruments",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0030",
       "type": "vocabulary",
       "term": "physical education",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "môn giáo dục thể chất",
       "pronunciations": {
         "default": {
@@ -986,22 +1131,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "subjects"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a school subject involving exercise, sports, and physical fitness",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0031",
       "type": "vocabulary",
       "term": "lesson",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "bài học",
       "pronunciations": {
         "default": {
@@ -1019,22 +1169,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "assessment"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a period of teaching or a unit of learning",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0032",
       "type": "vocabulary",
       "term": "lecture",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "bài giảng đại học",
       "pronunciations": {
         "default": {
@@ -1052,22 +1207,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "assessment"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a formal talk given to teach a group, especially at a university",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0033",
       "type": "vocabulary",
       "term": "homework",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "bài tập về nhà",
       "pronunciations": {
         "default": {
@@ -1085,22 +1245,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "assessment"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "schoolwork that students are expected to do outside class",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0034",
       "type": "vocabulary",
       "term": "assignment",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "nhiệm vụ / bài tập được giao",
       "pronunciations": {
         "default": {
@@ -1118,22 +1283,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "assessment"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a piece of work given to a student to complete",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0035",
       "type": "vocabulary",
       "term": "project",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "dự án, đề tài nghiên cứu",
       "pronunciations": {
         "default": {
@@ -1151,22 +1321,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "assessment"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a planned piece of work or research completed over a period of time",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0036",
       "type": "vocabulary",
       "term": "essay",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "bài văn, bài luận",
       "pronunciations": {
         "default": {
@@ -1184,22 +1359,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "assessment"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a short piece of writing on a particular subject",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0037",
       "type": "vocabulary",
       "term": "exam",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "kỳ thi",
       "pronunciations": {
         "default": {
@@ -1217,22 +1397,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "assessment"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a formal test of a person's knowledge or ability",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0038",
       "type": "vocabulary",
       "term": "test",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "bài kiểm tra",
       "pronunciations": {
         "default": {
@@ -1250,22 +1435,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "assessment"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a set of questions or tasks used to measure knowledge or ability",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0039",
       "type": "vocabulary",
       "term": "quiz",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "bài kiểm tra ngắn",
       "pronunciations": {
         "default": {
@@ -1283,22 +1473,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "assessment"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a short test, often with a small number of questions",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0040",
       "type": "vocabulary",
       "term": "grade",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "điểm số / lớp học",
       "pronunciations": {
         "default": {
@@ -1316,22 +1511,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "assessment"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a score or level given for academic work",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0041",
       "type": "vocabulary",
       "term": "mark",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "điểm thi",
       "pronunciations": {
         "default": {
@@ -1349,22 +1549,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "assessment"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a score given for a piece of academic work or an exam",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0042",
       "type": "vocabulary",
       "term": "score",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "điểm số",
       "pronunciations": {
         "default": {
@@ -1382,22 +1587,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "assessment"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the number of points achieved in a test or assessment",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0043",
       "type": "vocabulary",
       "term": "degree",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "bằng cấp đại học",
       "pronunciations": {
         "default": {
@@ -1415,22 +1625,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "assessment"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "an academic qualification awarded by a university or college",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0044",
       "type": "vocabulary",
       "term": "diploma",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "bằng tốt nghiệp / chứng chỉ",
       "pronunciations": {
         "default": {
@@ -1448,22 +1663,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "assessment"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "an official document showing that a course of study has been completed",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0045",
       "type": "vocabulary",
       "term": "certificate",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "chứng chỉ",
       "pronunciations": {
         "default": {
@@ -1481,22 +1701,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "assessment"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "an official document showing that someone has completed a course or achieved a qualification",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0046",
       "type": "vocabulary",
       "term": "scholarship",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "học bổng",
       "pronunciations": {
         "default": {
@@ -1514,22 +1739,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "assessment"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "money awarded to help a student pay for education",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0047",
       "type": "vocabulary",
       "term": "tuition fee",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "học phí",
       "pronunciations": {
         "default": {
@@ -1547,22 +1777,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "assessment"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "money paid for teaching at a school, college, or university",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0048",
       "type": "vocabulary",
       "term": "semester",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "học kỳ",
       "pronunciations": {
         "default": {
@@ -1580,22 +1815,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "assessment"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "one of the main periods into which an academic year is divided",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0049",
       "type": "vocabulary",
       "term": "term",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "kỳ học",
       "pronunciations": {
         "default": {
@@ -1613,22 +1853,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "assessment"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "one of the periods into which a school or academic year is divided",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0050",
       "type": "vocabulary",
       "term": "course",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "khóa học",
       "pronunciations": {
         "default": {
@@ -1646,22 +1891,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "assessment"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a series of classes or lessons in a particular subject",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0051",
       "type": "vocabulary",
       "term": "syllabus",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "đề cương môn học",
       "pronunciations": {
         "default": {
@@ -1679,22 +1929,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-supplies"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a plan describing the topics and requirements of a course",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0052",
       "type": "vocabulary",
       "term": "textbook",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sách giáo khoa",
       "pronunciations": {
         "default": {
@@ -1712,22 +1967,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-supplies"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a book used for studying a particular subject",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0053",
       "type": "vocabulary",
       "term": "notebook",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "vở ghi chép",
       "pronunciations": {
         "default": {
@@ -1745,22 +2005,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-supplies"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a book of blank or lined pages used for writing notes",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0054",
       "type": "vocabulary",
       "term": "whiteboard",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "bảng trắng",
       "pronunciations": {
         "default": {
@@ -1778,22 +2043,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-supplies"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a smooth white surface used for writing on in a classroom",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0055",
       "type": "vocabulary",
       "term": "marker",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "bút viết bảng",
       "pronunciations": {
         "default": {
@@ -1811,22 +2081,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-supplies"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a pen with a broad tip, often used for writing on a whiteboard",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0056",
       "type": "vocabulary",
       "term": "chalk",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "phấn viết bảng",
       "pronunciations": {
         "default": {
@@ -1844,22 +2119,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-supplies"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a soft white or colored material used for writing on a blackboard",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0057",
       "type": "vocabulary",
       "term": "blackboard",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "bảng đen",
       "pronunciations": {
         "default": {
@@ -1877,22 +2157,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-supplies"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a dark board used for writing on with chalk",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0058",
       "type": "vocabulary",
       "term": "eraser",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "cục tẩy / mút xóa bảng",
       "pronunciations": {
         "default": {
@@ -1910,22 +2195,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-supplies"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "an object used to remove pencil marks or writing from a board",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0059",
       "type": "vocabulary",
       "term": "ruler",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "thước kẻ",
       "pronunciations": {
         "default": {
@@ -1943,22 +2233,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-supplies"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a straight measuring tool used for drawing lines and measuring length",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0060",
       "type": "vocabulary",
       "term": "calculator",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "máy tính cầm tay",
       "pronunciations": {
         "default": {
@@ -1976,22 +2271,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-supplies"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a small electronic device used for mathematical calculations",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0061",
       "type": "vocabulary",
       "term": "backpack",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "ba lô học sinh",
       "pronunciations": {
         "default": {
@@ -2009,22 +2309,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-supplies"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a bag carried on the back, often used by students",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0062",
       "type": "vocabulary",
       "term": "pencil case",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "hộp bút",
       "pronunciations": {
         "default": {
@@ -2042,22 +2347,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-supplies"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a small container used for keeping pens, pencils, and other stationery",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0063",
       "type": "vocabulary",
       "term": "sharpener",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "gọt bút chì",
       "pronunciations": {
         "default": {
@@ -2075,22 +2385,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-supplies"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a small tool used for making a pencil point sharp",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0064",
       "type": "vocabulary",
       "term": "glue",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "keo dán, hồ dán",
       "pronunciations": {
         "default": {
@@ -2108,22 +2423,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-supplies"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a sticky substance used for joining materials together",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0065",
       "type": "vocabulary",
       "term": "scissors",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "kéo",
       "pronunciations": {
         "default": {
@@ -2141,22 +2461,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-supplies"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a cutting tool with two blades joined in the middle",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0066",
       "type": "vocabulary",
       "term": "uniform",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "đồng phục trường",
       "pronunciations": {
         "default": {
@@ -2174,22 +2499,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-supplies"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a standard set of clothes worn by members of a school or organization",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0067",
       "type": "vocabulary",
       "term": "study",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "học, nghiên cứu",
       "pronunciations": {
         "default": {
@@ -2207,22 +2537,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "to spend time learning about a subject",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0068",
       "type": "vocabulary",
       "term": "learn",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "học hỏi, tiếp thu",
       "pronunciations": {
         "default": {
@@ -2240,22 +2575,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "to gain knowledge or a skill through study, experience, or teaching",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0069",
       "type": "vocabulary",
       "term": "teach",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "giảng dạy",
       "pronunciations": {
         "default": {
@@ -2273,22 +2613,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "to help someone learn by giving instruction or explanation",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0070",
       "type": "vocabulary",
       "term": "instruct",
-      "cefr": null,
+      "cefr": "A2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "hướng dẫn, truyền thụ",
       "pronunciations": {
         "default": {
@@ -2306,22 +2651,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "to teach someone how to do something or give detailed directions",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0071",
       "type": "vocabulary",
       "term": "read",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "đọc",
       "pronunciations": {
         "default": {
@@ -2339,22 +2689,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "to look at and understand written words",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0072",
       "type": "vocabulary",
       "term": "write",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "viết",
       "pronunciations": {
         "default": {
@@ -2372,22 +2727,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "to form words or text using a pen, keyboard, or other method",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0073",
       "type": "vocabulary",
       "term": "listen",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "lắng nghe",
       "pronunciations": {
         "default": {
@@ -2405,22 +2765,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "to pay attention to sounds or spoken information",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0074",
       "type": "vocabulary",
       "term": "speak",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "nói",
       "pronunciations": {
         "default": {
@@ -2438,22 +2803,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "to use your voice to communicate words and ideas",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0075",
       "type": "vocabulary",
       "term": "memorize",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "ghi nhớ, học thuộc lòng",
       "pronunciations": {
         "default": {
@@ -2471,22 +2841,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "to learn something so that you can remember it exactly",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0076",
       "type": "vocabulary",
       "term": "review",
-      "cefr": null,
+      "cefr": "A2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "ôn tập",
       "pronunciations": {
         "default": {
@@ -2504,22 +2879,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "to study something again in order to remember or understand it better",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0077",
       "type": "vocabulary",
       "term": "revise",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "ôn lại bài, sửa lại",
       "pronunciations": {
         "default": {
@@ -2537,22 +2917,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "to study material again, especially before an exam, or to improve written work",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0078",
       "type": "vocabulary",
       "term": "concentrate",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "tập trung",
       "pronunciations": {
         "default": {
@@ -2570,22 +2955,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "to give all your attention to a task or subject",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0079",
       "type": "vocabulary",
       "term": "comprehend",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "hiểu thấu đáo",
       "pronunciations": {
         "default": {
@@ -2603,22 +2993,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "to understand something fully",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0080",
       "type": "vocabulary",
       "term": "comprehension",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sự hiểu, năng lực đọc hiểu",
       "pronunciations": {
         "default": {
@@ -2636,22 +3031,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the ability to understand information, especially written or spoken language",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0081",
       "type": "vocabulary",
       "term": "knowledge",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "kiến thức",
       "pronunciations": {
         "default": {
@@ -2669,22 +3069,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "information and understanding gained through learning or experience",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0082",
       "type": "vocabulary",
       "term": "understanding",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sự hiểu biết",
       "pronunciations": {
         "default": {
@@ -2702,22 +3107,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "knowledge of how or why something works or what something means",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0083",
       "type": "vocabulary",
       "term": "education",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "nền giáo dục / sự học hành",
       "pronunciations": {
         "default": {
@@ -2735,22 +3145,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the process of teaching, learning, and developing knowledge and skills",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0084",
       "type": "vocabulary",
       "term": "educational",
-      "cefr": null,
+      "cefr": "A2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "adjective",
       "meaningVi": "mang tính giáo dục",
       "pronunciations": {
         "default": {
@@ -2768,22 +3183,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "related to teaching, learning, or education",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0085",
       "type": "vocabulary",
       "term": "literacy",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "trình độ biết đọc biết viết",
       "pronunciations": {
         "default": {
@@ -2801,22 +3221,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the ability to read and write",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0086",
       "type": "vocabulary",
       "term": "illiteracy",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "nạn mù chữ",
       "pronunciations": {
         "default": {
@@ -2834,22 +3259,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the condition of being unable to read or write",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0087",
       "type": "vocabulary",
       "term": "illiterate",
-      "cefr": null,
+      "cefr": "A2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "adjective",
       "meaningVi": "mù chữ",
       "pronunciations": {
         "default": {
@@ -2867,22 +3297,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "unable to read or write",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0088",
       "type": "vocabulary",
       "term": "academic",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "adjective",
       "meaningVi": "thuộc về học thuật / học tập",
       "pronunciations": {
         "default": {
@@ -2900,22 +3335,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "related to education, study, or scholarly work",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0089",
       "type": "vocabulary",
       "term": "curriculum",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "chương trình giảng dạy",
       "pronunciations": {
         "default": {
@@ -2933,22 +3373,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-life"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the subjects and content taught in a school or course",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0090",
       "type": "vocabulary",
       "term": "pedagogy",
-      "cefr": null,
+      "cefr": "C1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "phương pháp sư phạm",
       "pronunciations": {
         "default": {
@@ -2966,22 +3411,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-life"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the theory and practice of teaching",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0091",
       "type": "vocabulary",
       "term": "discipline",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "kỷ luật school",
       "pronunciations": {
         "default": {
@@ -2999,22 +3449,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-life"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "controlled behavior and respect for rules, especially in a school",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0092",
       "type": "vocabulary",
       "term": "attendance",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sự điểm danh / chuyên cần",
       "pronunciations": {
         "default": {
@@ -3032,22 +3487,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-life"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the act or record of being present at classes or school",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0093",
       "type": "vocabulary",
       "term": "absent",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "adjective",
       "meaningVi": "vắng mặt",
       "pronunciations": {
         "default": {
@@ -3065,22 +3525,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-life"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "not present at a place where you are expected to be",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0094",
       "type": "vocabulary",
       "term": "present",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "adjective",
       "meaningVi": "có mặt",
       "pronunciations": {
         "default": {
@@ -3098,22 +3563,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-life"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "being at a place where you are expected to be",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0095",
       "type": "vocabulary",
       "term": "punctual",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "adjective",
       "meaningVi": "đúng giờ",
       "pronunciations": {
         "default": {
@@ -3131,22 +3601,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-life"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "arriving or doing something at the expected time",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0096",
       "type": "vocabulary",
       "term": "tardy",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "adjective",
       "meaningVi": "đi muộn",
       "pronunciations": {
         "default": {
@@ -3164,22 +3639,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-life"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "late for school, class, or another expected activity",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0097",
       "type": "vocabulary",
       "term": "suspension",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sự đình chỉ học",
       "pronunciations": {
         "default": {
@@ -3197,22 +3677,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-life"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a temporary ban from attending school as a punishment",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0098",
       "type": "vocabulary",
       "term": "expulsion",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sự đuổi học",
       "pronunciations": {
         "default": {
@@ -3230,22 +3715,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-life"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the permanent removal of a student from a school as a punishment",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0099",
       "type": "vocabulary",
       "term": "graduate",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "tốt nghiệp",
       "pronunciations": {
         "default": {
@@ -3263,22 +3753,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-life"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "to successfully complete a course of study at a school, college, or university",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0100",
       "type": "vocabulary",
       "term": "graduation",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "lễ tốt nghiệp",
       "pronunciations": {
         "default": {
@@ -3296,22 +3791,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-life"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the completion of a course of study, often marked by a formal ceremony",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0101",
       "type": "vocabulary",
       "term": "alumni",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "cựu học sinh / sinh viên",
       "pronunciations": {
         "default": {
@@ -3329,22 +3829,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-life"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "former students or graduates of a school, college, or university",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0102",
       "type": "vocabulary",
       "term": "enroll",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "đăng ký học",
       "pronunciations": {
         "default": {
@@ -3362,22 +3867,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-life"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "to officially join a school, course, or program",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0103",
       "type": "vocabulary",
       "term": "enrollment",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sự nhập học / số lượng ghi danh",
       "pronunciations": {
         "default": {
@@ -3395,22 +3905,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-life"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the process or number of people officially joining a school or course",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0104",
       "type": "vocabulary",
       "term": "register",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "đăng ký môn học",
       "pronunciations": {
         "default": {
@@ -3428,22 +3943,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-life"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "to officially sign up for a course, class, or program",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0105",
       "type": "vocabulary",
       "term": "registration",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "việc đăng ký",
       "pronunciations": {
         "default": {
@@ -3461,22 +3981,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-life"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the process of officially signing up for something",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0106",
       "type": "vocabulary",
       "term": "drop out",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "phrasal-verb",
       "meaningVi": "bỏ học giữa chừng",
       "pronunciations": {
         "default": {
@@ -3494,22 +4019,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-life"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "to leave school or a course before completing it",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0107",
       "type": "vocabulary",
       "term": "dropout",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "người bỏ học",
       "pronunciations": {
         "default": {
@@ -3527,22 +4057,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "school-life"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a person who leaves school or a course before completing it",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0108",
       "type": "vocabulary",
       "term": "academic year",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "năm học",
       "pronunciations": {
         "default": {
@@ -3560,22 +4095,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "higher-education"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the yearly period during which a school or university holds classes",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0109",
       "type": "vocabulary",
       "term": "break",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "giờ giải lao / nghỉ hè",
       "pronunciations": {
         "default": {
@@ -3593,22 +4133,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "higher-education"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a period of rest between classes or a longer holiday from school",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0110",
       "type": "vocabulary",
       "term": "recess",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "giờ ra chơi",
       "pronunciations": {
         "default": {
@@ -3626,22 +4171,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "higher-education"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a short break during the school day, especially for children",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0111",
       "type": "vocabulary",
       "term": "vacation",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "kỳ nghỉ dài",
       "pronunciations": {
         "default": {
@@ -3659,22 +4209,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "higher-education"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a period when school or work is closed and people are free from regular duties",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0112",
       "type": "vocabulary",
       "term": "orientation",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "buổi định hướng tân sinh viên",
       "pronunciations": {
         "default": {
@@ -3692,22 +4247,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "higher-education"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "an introductory program that helps new students become familiar with a school or university",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0113",
       "type": "vocabulary",
       "term": "freshman",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sinh viên năm nhất",
       "pronunciations": {
         "default": {
@@ -3725,22 +4285,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "higher-education"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a first-year student at a high school, college, or university",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0114",
       "type": "vocabulary",
       "term": "sophomore",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sinh viên năm hai",
       "pronunciations": {
         "default": {
@@ -3758,22 +4323,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "higher-education"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a second-year student at a high school or college in the United States",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0115",
       "type": "vocabulary",
       "term": "junior",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sinh viên năm ba",
       "pronunciations": {
         "default": {
@@ -3791,22 +4361,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "higher-education"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a student in the year before the final year of high school or college in the United States",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0116",
       "type": "vocabulary",
       "term": "senior",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sinh viên năm cuối",
       "pronunciations": {
         "default": {
@@ -3824,22 +4399,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "higher-education"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a student in the final year of high school or college",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0117",
       "type": "vocabulary",
       "term": "major",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "chuyên ngành chính",
       "pronunciations": {
         "default": {
@@ -3857,22 +4437,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "higher-education"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the main subject a university or college student studies",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0118",
       "type": "vocabulary",
       "term": "minor",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "chuyên ngành phụ",
       "pronunciations": {
         "default": {
@@ -3890,22 +4475,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "higher-education"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a secondary subject studied alongside a student's main subject",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0119",
       "type": "vocabulary",
       "term": "elective",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "môn học tự chọn",
       "pronunciations": {
         "default": {
@@ -3923,22 +4513,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "higher-education"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a course that a student chooses rather than one that is required",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0120",
       "type": "vocabulary",
       "term": "credit",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "tín chỉ học tập",
       "pronunciations": {
         "default": {
@@ -3956,22 +4551,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "higher-education"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a unit showing that a student has successfully completed part of a course",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0121",
       "type": "vocabulary",
       "term": "prerequisite",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "môn học điều kiện tiên quyết",
       "pronunciations": {
         "default": {
@@ -3989,22 +4589,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "higher-education"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a course or requirement that must be completed before another course can be taken",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0122",
       "type": "vocabulary",
       "term": "thesis",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "luận văn tốt nghiệp",
       "pronunciations": {
         "default": {
@@ -4022,22 +4627,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "higher-education"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a long piece of academic writing based on original study or research",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0123",
       "type": "vocabulary",
       "term": "dissertation",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "luận án tiến sĩ",
       "pronunciations": {
         "default": {
@@ -4055,22 +4665,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "higher-education"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a long formal research paper, especially for an advanced university degree",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0124",
       "type": "vocabulary",
       "term": "research",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "nghiên cứu khoa học",
       "pronunciations": {
         "default": {
@@ -4088,22 +4703,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "higher-education"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "careful study carried out to discover or develop knowledge",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0125",
       "type": "vocabulary",
       "term": "experiment",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "thí nghiệm",
       "pronunciations": {
         "default": {
@@ -4121,22 +4741,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "higher-education"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a scientific test carried out to discover what happens under particular conditions",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0126",
       "type": "vocabulary",
       "term": "theory",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "lý thuyết",
       "pronunciations": {
         "default": {
@@ -4154,22 +4779,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "higher-education"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a set of ideas intended to explain facts or events",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0127",
       "type": "vocabulary",
       "term": "practice",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "thực hành",
       "pronunciations": {
         "default": {
@@ -4187,22 +4817,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "higher-education"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "repeated activity or practical work done to improve a skill",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0128",
       "type": "vocabulary",
       "term": "internship",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "kỳ thực tập",
       "pronunciations": {
         "default": {
@@ -4220,22 +4855,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "higher-education"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a period of practical work experience, often for a student or recent graduate",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0129",
       "type": "vocabulary",
       "term": "intern",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "thực tập sinh",
       "pronunciations": {
         "default": {
@@ -4253,22 +4893,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "higher-education"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a person who works temporarily to gain practical experience",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0130",
       "type": "vocabulary",
       "term": "campus",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "khuôn viên trường đại học",
       "pronunciations": {
         "default": {
@@ -4286,22 +4931,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "higher-education"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the buildings and grounds of a university, college, or school",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0131",
       "type": "vocabulary",
       "term": "dormitory",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "ký túc xá",
       "pronunciations": {
         "default": {
@@ -4319,22 +4969,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "higher-education"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a building where students live, especially at a college or university",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0132",
       "type": "vocabulary",
       "term": "auditorium",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "giảng đường lớn / hội trường",
       "pronunciations": {
         "default": {
@@ -4352,22 +5007,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "higher-education"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a large room or hall where lectures, performances, or meetings are held",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0133",
       "type": "vocabulary",
       "term": "hall",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "hội trường / đại sảnh",
       "pronunciations": {
         "default": {
@@ -4385,22 +5045,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "higher-education"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a large room or public space in a school or university building",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0134",
       "type": "vocabulary",
       "term": "faculty",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "khoa / đội ngũ giảng viên",
       "pronunciations": {
         "default": {
@@ -4418,22 +5083,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "higher-education"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the teaching staff of a university or a major academic division within it",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0135",
       "type": "vocabulary",
       "term": "department",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "bộ môn / khoa chuyên ngành",
       "pronunciations": {
         "default": {
@@ -4451,22 +5121,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "higher-education"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a division of a school or university responsible for a particular subject area",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0136",
       "type": "vocabulary",
       "term": "dean",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "trưởng khoa đại học",
       "pronunciations": {
         "default": {
@@ -4484,22 +5159,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "higher-education"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a senior official responsible for a faculty or division at a university",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0137",
       "type": "vocabulary",
       "term": "advisor",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "cố vấn học tập",
       "pronunciations": {
         "default": {
@@ -4517,22 +5197,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "higher-education"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a person who gives students guidance about academic choices",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0138",
       "type": "vocabulary",
       "term": "mentor",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "người hướng dẫn / cố vấn",
       "pronunciations": {
         "default": {
@@ -4550,22 +5235,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "higher-education"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "an experienced person who guides and supports a less experienced person",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0139",
       "type": "vocabulary",
       "term": "scholar",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "học giả / nhà nghiên cứu",
       "pronunciations": {
         "default": {
@@ -4583,22 +5273,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "academic-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a person with deep knowledge of a subject, especially through academic study",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0140",
       "type": "vocabulary",
       "term": "intellectual",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "trí thức / thuộc về trí tuệ",
       "pronunciations": {
         "default": {
@@ -4616,22 +5311,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "academic-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a person who seriously studies and thinks about complex ideas",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0141",
       "type": "vocabulary",
       "term": "intelligence",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "trí thông minh",
       "pronunciations": {
         "default": {
@@ -4649,22 +5349,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "academic-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the ability to learn, understand, reason, and solve problems",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0142",
       "type": "vocabulary",
       "term": "talent",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "tài năng",
       "pronunciations": {
         "default": {
@@ -4682,22 +5387,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "academic-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a natural ability to do something well",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0143",
       "type": "vocabulary",
       "term": "gifted",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "adjective",
       "meaningVi": "năng khiếu, thiên bẩm",
       "pronunciations": {
         "default": {
@@ -4715,22 +5425,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "academic-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "having unusually high natural ability or intelligence",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0144",
       "type": "vocabulary",
       "term": "ability",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "khả năng, năng lực",
       "pronunciations": {
         "default": {
@@ -4748,22 +5463,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "academic-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the skill or capacity to do something",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0145",
       "type": "vocabulary",
       "term": "skill",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "kỹ năng",
       "pronunciations": {
         "default": {
@@ -4781,22 +5501,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "academic-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "an ability developed through training, practice, or experience",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0146",
       "type": "vocabulary",
       "term": "competence",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "năng lực, trình độ",
       "pronunciations": {
         "default": {
@@ -4814,22 +5539,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "academic-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the ability to do something successfully and effectively",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0147",
       "type": "vocabulary",
       "term": "presentation",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "bài thuyết trình",
       "pronunciations": {
         "default": {
@@ -4847,22 +5577,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "academic-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a talk in which information or ideas are explained to an audience",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0148",
       "type": "vocabulary",
       "term": "debate",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "tranh luận",
       "pronunciations": {
         "default": {
@@ -4880,22 +5615,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "academic-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a formal discussion in which people present different views on a subject",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0149",
       "type": "vocabulary",
       "term": "group work",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "làm việc nhóm",
       "pronunciations": {
         "default": {
@@ -4913,22 +5653,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "academic-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "learning or completing a task together with other students",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0150",
       "type": "vocabulary",
       "term": "collaboration",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sự hợp tác",
       "pronunciations": {
         "default": {
@@ -4946,22 +5691,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "academic-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the act of working with others to achieve a shared result",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0151",
       "type": "vocabulary",
       "term": "discussion",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "thảo luận",
       "pronunciations": {
         "default": {
@@ -4979,22 +5729,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "academic-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a conversation in which people exchange ideas about a subject",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0152",
       "type": "vocabulary",
       "term": "brainstorm",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "động não, tìm ý tưởng",
       "pronunciations": {
         "default": {
@@ -5012,22 +5767,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "academic-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "to produce many ideas quickly, usually as part of a group",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0153",
       "type": "vocabulary",
       "term": "critical thinking",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "tư duy phản biện",
       "pronunciations": {
         "default": {
@@ -5045,22 +5805,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "academic-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "careful analysis and evaluation of information before reaching a judgment",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0154",
       "type": "vocabulary",
       "term": "problem solving",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "giải quyết vấn đề",
       "pronunciations": {
         "default": {
@@ -5078,22 +5843,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "academic-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the process of finding effective answers to difficulties or questions",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0155",
       "type": "vocabulary",
       "term": "analysis",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sự phân tích",
       "pronunciations": {
         "default": {
@@ -5111,22 +5881,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "academic-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the detailed examination of something in order to understand it",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0156",
       "type": "vocabulary",
       "term": "analyze",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "phân tích",
       "pronunciations": {
         "default": {
@@ -5144,22 +5919,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "academic-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "to examine something carefully in order to understand its parts or meaning",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0157",
       "type": "vocabulary",
       "term": "evaluate",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "đánh giá",
       "pronunciations": {
         "default": {
@@ -5177,22 +5957,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "academic-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "to judge the quality, value, or effectiveness of something",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0158",
       "type": "vocabulary",
       "term": "evaluation",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sự đánh giá",
       "pronunciations": {
         "default": {
@@ -5210,22 +5995,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "academic-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the process of judging the quality, value, or effectiveness of something",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0159",
       "type": "vocabulary",
       "term": "assessment",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "bài/sự kiểm tra đánh giá",
       "pronunciations": {
         "default": {
@@ -5243,22 +6033,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "academic-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a task or process used to measure a student's knowledge, skill, or progress",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0160",
       "type": "vocabulary",
       "term": "feedback",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "nhận xét, phản hồi",
       "pronunciations": {
         "default": {
@@ -5276,22 +6071,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "academic-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "comments or information given to help someone improve their work",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0161",
       "type": "vocabulary",
       "term": "constructive criticism",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "góp ý mang tính xây dựng",
       "pronunciations": {
         "default": {
@@ -5309,22 +6109,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "academic-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "helpful comments that identify problems and suggest ways to improve",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0162",
       "type": "vocabulary",
       "term": "plagiarism",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "đạo văn",
       "pronunciations": {
         "default": {
@@ -5342,22 +6147,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "academic-writing"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the act of using another person's words or ideas without proper acknowledgment",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0163",
       "type": "vocabulary",
       "term": "cite",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "trích dẫn nguồn",
       "pronunciations": {
         "default": {
@@ -5375,22 +6185,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "academic-writing"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "to identify the source of information or a quotation in academic work",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0164",
       "type": "vocabulary",
       "term": "citation",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "trích dẫn / nguồn tham khảo",
       "pronunciations": {
         "default": {
@@ -5408,22 +6223,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "academic-writing"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a reference that identifies the source of information used in academic work",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0165",
       "type": "vocabulary",
       "term": "reference",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "tài liệu tham khảo",
       "pronunciations": {
         "default": {
@@ -5441,22 +6261,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "academic-writing"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a source of information used in study or research",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0166",
       "type": "vocabulary",
       "term": "bibliography",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "danh mục tài liệu tham khảo",
       "pronunciations": {
         "default": {
@@ -5474,22 +6299,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "academic-writing"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a list of books, articles, and other sources used or consulted in academic work",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0167",
       "type": "vocabulary",
       "term": "journal",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "tạp chí khoa học / học thuật",
       "pronunciations": {
         "default": {
@@ -5507,22 +6337,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "academic-writing"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "an academic publication containing research articles in a particular field",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0168",
       "type": "vocabulary",
       "term": "publication",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "ấn phẩm công bố khoa học",
       "pronunciations": {
         "default": {
@@ -5540,22 +6375,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "academic-writing"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a work such as an article or book that has been formally published",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0169",
       "type": "vocabulary",
       "term": "e-learning",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "học trực tuyến",
       "pronunciations": {
         "default": {
@@ -5573,22 +6413,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "study-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "learning carried out using digital technology and the internet",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0170",
       "type": "vocabulary",
       "term": "distance learning",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "đào tạo từ xa",
       "pronunciations": {
         "default": {
@@ -5606,22 +6451,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "study-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "education in which students study remotely rather than attending classes in person",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0171",
       "type": "vocabulary",
       "term": "online course",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "khóa học online",
       "pronunciations": {
         "default": {
@@ -5639,22 +6489,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "study-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a course that is taught mainly or entirely over the internet",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0172",
       "type": "vocabulary",
       "term": "virtual classroom",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "lớp học ảo",
       "pronunciations": {
         "default": {
@@ -5672,22 +6527,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "study-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "an online environment where teachers and students interact for lessons",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0173",
       "type": "vocabulary",
       "term": "educational app",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "ứng dụng học tập",
       "pronunciations": {
         "default": {
@@ -5705,22 +6565,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "study-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a software application designed to support teaching or learning",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0174",
       "type": "vocabulary",
       "term": "flashcard",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "thẻ ghi nhớ từ vựng",
       "pronunciations": {
         "default": {
@@ -5738,22 +6603,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "study-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a card or digital item with information used for study and memorization",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0175",
       "type": "vocabulary",
       "term": "study habit",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "thói quen học tập",
       "pronunciations": {
         "default": {
@@ -5771,22 +6641,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "study-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a regular behavior or routine used when studying",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0176",
       "type": "vocabulary",
       "term": "time management",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "quản lý thời gian",
       "pronunciations": {
         "default": {
@@ -5804,22 +6679,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "study-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the skill of organizing how time is used to complete tasks effectively",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0177",
       "type": "vocabulary",
       "term": "procrastination",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sự trì hoãn",
       "pronunciations": {
         "default": {
@@ -5837,22 +6717,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "study-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the habit of delaying tasks that should be done",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0178",
       "type": "vocabulary",
       "term": "cram",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "học nhồi nhét",
       "pronunciations": {
         "default": {
@@ -5870,22 +6755,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "study-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "to study a large amount of material in a short time, especially before an exam",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0179",
       "type": "vocabulary",
       "term": "all-nighter",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "thức trắng đêm học bài",
       "pronunciations": {
         "default": {
@@ -5903,22 +6793,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "study-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a night spent staying awake to study or complete work",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0180",
       "type": "vocabulary",
       "term": "burnout",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sự kiệt sức do quá tải",
       "pronunciations": {
         "default": {
@@ -5936,22 +6831,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "study-skills"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "extreme physical or mental exhaustion caused by prolonged stress or overwork",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0181",
       "type": "vocabulary",
       "term": "stress",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sự căng thẳng học tập",
       "pronunciations": {
         "default": {
@@ -5969,22 +6869,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "student-life"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "mental or emotional pressure caused by difficult demands",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0182",
       "type": "vocabulary",
       "term": "peer pressure",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "áp lực bạn bè đồng lứa",
       "pronunciations": {
         "default": {
@@ -6002,22 +6907,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "student-life"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "influence from people of the same age or social group to behave in a certain way",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0183",
       "type": "vocabulary",
       "term": "extracurricular activity",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "hoạt động ngoại khóa",
       "pronunciations": {
         "default": {
@@ -6035,22 +6945,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "student-life"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "an organized activity done outside regular academic classes",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0184",
       "type": "vocabulary",
       "term": "club",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "câu lạc bộ trường học",
       "pronunciations": {
         "default": {
@@ -6068,22 +6983,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "student-life"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "an organized group of students who share an interest or activity",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0185",
       "type": "vocabulary",
       "term": "volunteer",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "tình nguyện viên / làm tình nguyện",
       "pronunciations": {
         "default": {
@@ -6101,22 +7021,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "student-life"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "to offer time and work to help others without being paid",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0186",
       "type": "vocabulary",
       "term": "community service",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "hoạt động phục vụ cộng đồng",
       "pronunciations": {
         "default": {
@@ -6134,22 +7059,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "student-life"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "unpaid work done to help people or improve the local community",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0187",
       "type": "vocabulary",
       "term": "exchange program",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "chương trình trao đổi sinh viên",
       "pronunciations": {
         "default": {
@@ -6167,22 +7097,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "student-life"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a program that allows students to study temporarily at another institution or in another country",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0188",
       "type": "vocabulary",
       "term": "study abroad",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "phrase",
       "meaningVi": "du học",
       "pronunciations": {
         "default": {
@@ -6200,22 +7135,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "student-life"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "to study in a foreign country for a period of time",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0189",
       "type": "vocabulary",
       "term": "international student",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "du học sinh quốc tế",
       "pronunciations": {
         "default": {
@@ -6233,22 +7173,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "student-life"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a student who studies in a country other than their home country",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0190",
       "type": "vocabulary",
       "term": "honor student",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "học sinh sinh viên xuất sắc",
       "pronunciations": {
         "default": {
@@ -6266,22 +7211,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "student-life"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a student recognized for consistently high academic achievement",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0191",
       "type": "vocabulary",
       "term": "valedictorian",
-      "cefr": null,
+      "cefr": "C1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "thủ khoa đầu ra / người đọc diễn văn tốt nghiệp",
       "pronunciations": {
         "default": {
@@ -6299,22 +7249,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "student-life"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the graduating student with the highest academic standing who often gives a graduation speech",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0192",
       "type": "vocabulary",
       "term": "salutatorian",
-      "cefr": null,
+      "cefr": "C1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "á khoa tốt nghiệp",
       "pronunciations": {
         "default": {
@@ -6332,22 +7287,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "student-life"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the graduating student with the second-highest academic standing in some North American schools",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0193",
       "type": "vocabulary",
       "term": "lifelong learning",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "học tập suốt đời",
       "pronunciations": {
         "default": {
@@ -6365,22 +7325,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "student-life"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the continuing process of gaining knowledge and skills throughout life",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0194",
       "type": "vocabulary",
       "term": "self-study",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "tự học",
       "pronunciations": {
         "default": {
@@ -6398,22 +7363,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "student-life"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "learning a subject independently without direct instruction from a teacher",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0195",
       "type": "vocabulary",
       "term": "autodidact",
-      "cefr": null,
+      "cefr": "C1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "người tự học không qua trường lớp",
       "pronunciations": {
         "default": {
@@ -6431,22 +7401,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "student-life"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a person who has largely educated themselves without formal teaching",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0196",
       "type": "vocabulary",
       "term": "knowledgeable",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "adjective",
       "meaningVi": "có hiểu biết sâu rộng",
       "pronunciations": {
         "default": {
@@ -6464,22 +7439,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning-development"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "having a lot of knowledge about a subject",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0197",
       "type": "vocabulary",
       "term": "educated",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "adjective",
       "meaningVi": "có học thức, được giáo dục",
       "pronunciations": {
         "default": {
@@ -6497,22 +7477,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning-development"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "having received a good level of education and knowledge",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0198",
       "type": "vocabulary",
       "term": "scholarly",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "adjective",
       "meaningVi": "mang tính uyên bác / học thuật",
       "pronunciations": {
         "default": {
@@ -6530,22 +7515,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning-development"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "showing deep academic knowledge or careful study",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0199",
       "type": "vocabulary",
       "term": "inquisitive",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "adjective",
       "meaningVi": "ham học hỏi, tò mò khám phá",
       "pronunciations": {
         "default": {
@@ -6563,22 +7553,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning-development"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "eager to learn, ask questions, and discover new things",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0200",
       "type": "vocabulary",
       "term": "curiosity",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sự tò mò, lòng ham hiểu biết",
       "pronunciations": {
         "default": {
@@ -6596,22 +7591,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning-development"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a strong desire to know or learn something",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0201",
       "type": "vocabulary",
       "term": "enlighten",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "khai sáng, làm sáng tỏ",
       "pronunciations": {
         "default": {
@@ -6629,22 +7629,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning-development"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "to give someone greater knowledge or understanding",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0202",
       "type": "vocabulary",
       "term": "enlightenment",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sự khai sáng, sự nâng cao nhạn thức",
       "pronunciations": {
         "default": {
@@ -6662,22 +7667,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning-development"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the state or process of gaining greater knowledge or understanding",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0203",
       "type": "vocabulary",
       "term": "empowerment",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sự tiếp sức / trao quyền qua giáo dục",
       "pronunciations": {
         "default": {
@@ -6695,22 +7705,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning-development"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the process of giving people greater confidence, ability, or control over their lives",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0204",
       "type": "vocabulary",
       "term": "growth mindset",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "tư duy phát triển",
       "pronunciations": {
         "default": {
@@ -6728,22 +7743,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning-development"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the belief that abilities can improve through effort, learning, and practice",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0205",
       "type": "vocabulary",
       "term": "learning style",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "phương pháp/phong cách học",
       "pronunciations": {
         "default": {
@@ -6761,22 +7781,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning-development"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a person's preferred way of approaching learning activities",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0206",
       "type": "vocabulary",
       "term": "visual learner",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "người học qua hình ảnh",
       "pronunciations": {
         "default": {
@@ -6794,22 +7819,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning-development"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a learner who prefers to use visual information such as diagrams or images",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0207",
       "type": "vocabulary",
       "term": "auditory learner",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "người học qua thính giác / âm thanh",
       "pronunciations": {
         "default": {
@@ -6827,22 +7857,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning-development"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a learner who prefers to learn through listening and spoken information",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0208",
       "type": "vocabulary",
       "term": "kinesthetic learner",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "người học qua vận động / thực hành",
       "pronunciations": {
         "default": {
@@ -6860,22 +7895,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning-development"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a learner who prefers hands-on activity and physical involvement in learning",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0209",
       "type": "vocabulary",
       "term": "mind map",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sơ đồ tư duy",
       "pronunciations": {
         "default": {
@@ -6893,22 +7933,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning-development"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "a diagram that organizes ideas around a central topic",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0210",
       "type": "vocabulary",
       "term": "mnemonics",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "phương pháp ghi nhớ mẹo",
       "pronunciations": {
         "default": {
@@ -6926,22 +7971,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning-development"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "memory techniques that make information easier to remember",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0211",
       "type": "vocabulary",
       "term": "comprehend concepts",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "phrase",
       "meaningVi": "nắm vững khái niệm",
       "pronunciations": {
         "default": {
@@ -6959,22 +8009,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning-development"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "to understand ideas or principles clearly",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0212",
       "type": "vocabulary",
       "term": "pass an exam",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "phrase",
       "meaningVi": "đỗ kỳ thi",
       "pronunciations": {
         "default": {
@@ -6992,22 +8047,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning-development"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "to achieve a result high enough to succeed in an examination",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0213",
       "type": "vocabulary",
       "term": "fail an exam",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "phrase",
       "meaningVi": "trượt kỳ thi",
       "pronunciations": {
         "default": {
@@ -7025,22 +8085,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning-development"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "to receive a result that is not high enough to pass an examination",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0214",
       "type": "vocabulary",
       "term": "retake",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "thi lại / học lại",
       "pronunciations": {
         "default": {
@@ -7058,22 +8123,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning-development"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "to take an exam or course again",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0215",
       "type": "vocabulary",
       "term": "cheat",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "gian lận thi cử",
       "pronunciations": {
         "default": {
@@ -7091,22 +8161,27 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning-development"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "to act dishonestly in order to gain an unfair advantage in academic work",
+      "alternativeForms": []
     },
     {
       "id": "vocab-education-0216",
       "type": "vocabulary",
       "term": "academic integrity",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "education"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "liêm chính học thuật",
       "pronunciations": {
         "default": {
@@ -7124,12 +8199,17 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "education",
+        "learning-development"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/education.json"
-      }
+      },
+      "definitionEn": "the practice of being honest, responsible, and ethical in academic work",
+      "alternativeForms": []
     }
   ]
 }

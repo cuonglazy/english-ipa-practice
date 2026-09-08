@@ -7,3 +7,7 @@
   NODE_VERSION = "22.13.0"
   NPM_FLAGS = "--prefer-offline --no-audit"
   NEXT_TELEMETRY_DISABLED = "1"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"

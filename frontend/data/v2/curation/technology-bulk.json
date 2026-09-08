@@ -1,0 +1,3920 @@
+{
+  "schemaVersion": 1,
+  "topicId": "technology",
+  "source": "data/v2/vocabulary/technology.json",
+  "count": 163,
+  "items": [
+    {
+      "id": "vocab-technology-0001",
+      "term": "technology",
+      "currentMeaningVi": "công nghệ",
+      "currentIpa": "/tekˈnɑːlədʒi/",
+      "currentExamples": [
+        "Modern technology makes communication much easier.",
+        "She works in the technology sector."
+      ],
+      "review": {
+        "canonicalTerm": "technology",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the use of scientific knowledge, tools, and systems to solve problems or perform tasks",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0002",
+      "term": "computer",
+      "currentMeaningVi": "máy tính",
+      "currentIpa": "/kəmˈpjuːtər/",
+      "currentExamples": [
+        "I use my computer for work every day.",
+        "Turn off your computer before leaving the office."
+      ],
+      "review": {
+        "canonicalTerm": "computer",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "an electronic machine that processes and stores data",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0003",
+      "term": "laptop",
+      "currentMeaningVi": "máy tính xách tay",
+      "currentIpa": "/ˈlæptɑːp/",
+      "currentExamples": [
+        "She bought a lightweight laptop for college.",
+        "My laptop battery lasts for eight hours."
+      ],
+      "review": {
+        "canonicalTerm": "laptop",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a portable computer with a built-in screen and keyboard",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0004",
+      "term": "desktop",
+      "currentMeaningVi": "máy tính để bàn",
+      "currentIpa": "/ˈdesktɑːp/",
+      "currentExamples": [
+        "A desktop computer is ideal for heavy gaming.",
+        "He set up his new desktop on the table."
+      ],
+      "review": {
+        "canonicalTerm": "desktop",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a computer designed to stay on a desk rather than be carried",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0005",
+      "term": "smartphone",
+      "currentMeaningVi": "điện thoại thông minh",
+      "currentIpa": "/ˈsmɑːrtfoʊn/",
+      "currentExamples": [
+        "Smartphones have become an essential part of daily life.",
+        "She checked her smartphone for new messages."
+      ],
+      "review": {
+        "canonicalTerm": "smartphone",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a mobile phone with advanced computing and internet functions",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0006",
+      "term": "tablet",
+      "currentMeaningVi": "máy tính bảng",
+      "currentIpa": "/ˈtæblət/",
+      "currentExamples": [
+        "He reads digital books on his tablet.",
+        "The teacher uses a tablet to show diagrams."
+      ],
+      "review": {
+        "canonicalTerm": "tablet",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a thin portable touchscreen computer",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0007",
+      "term": "screen",
+      "currentMeaningVi": "màn hình",
+      "currentIpa": "/skriːn/",
+      "currentExamples": [
+        "Don't stare at the screen for too long.",
+        "The smartphone features a touch screen."
+      ],
+      "review": {
+        "canonicalTerm": "screen",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the flat surface on a device where images and information are displayed",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0008",
+      "term": "monitor",
+      "currentMeaningVi": "màn hình máy tính",
+      "currentIpa": "/ˈmɑːnɪtər/",
+      "currentExamples": [
+        "He connected two monitors to his workstation.",
+        "Adjust the brightness of your monitor."
+      ],
+      "review": {
+        "canonicalTerm": "monitor",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a screen used to display output from a computer",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0009",
+      "term": "keyboard",
+      "currentMeaningVi": "bàn phím",
+      "currentIpa": "/ˈkiːbɔːrd/",
+      "currentExamples": [
+        "I need a quiet keyboard for night typing.",
+        "Clean your keyboard regularly to remove dust."
+      ],
+      "review": {
+        "canonicalTerm": "keyboard",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a set of keys used to type information into a computer",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0010",
+      "term": "mouse",
+      "currentMeaningVi": "con chuột máy tính",
+      "currentIpa": "/maʊs/",
+      "currentExamples": [
+        "Wireless mice are very convenient to use.",
+        "Click the left button on your mouse."
+      ],
+      "review": {
+        "canonicalTerm": "mouse",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a handheld pointing device used to control a cursor on a computer",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0011",
+      "term": "touchpad",
+      "currentMeaningVi": "bàn di chuột",
+      "currentIpa": "/ˈtʌtʃpæd/",
+      "currentExamples": [
+        "Swipe two fingers on the touchpad to scroll.",
+        "The laptop touchpad is very responsive."
+      ],
+      "review": {
+        "canonicalTerm": "touchpad",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a touch-sensitive surface used to control a cursor, especially on a laptop",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0012",
+      "term": "printer",
+      "currentMeaningVi": "máy in",
+      "currentIpa": "/ˈprɪntər/",
+      "currentExamples": [
+        "Connect the printer to the wireless network.",
+        "The printer is out of paper."
+      ],
+      "review": {
+        "canonicalTerm": "printer",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a machine that produces text or images on paper",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0013",
+      "term": "scanner",
+      "currentMeaningVi": "máy quét, máy scan",
+      "currentIpa": "/ˈskænər/",
+      "currentExamples": [
+        "Use the scanner to digitize old documents.",
+        "Place the paper face down on the scanner."
+      ],
+      "review": {
+        "canonicalTerm": "scanner",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a device that converts paper documents or images into digital form",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0014",
+      "term": "speaker",
+      "currentMeaningVi": "loa",
+      "currentIpa": "/ˈspiːkər/",
+      "currentExamples": [
+        "He bought Bluetooth speakers for the party.",
+        "Turn up the speaker volume slightly."
+      ],
+      "review": {
+        "canonicalTerm": "speaker",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a device that produces sound from an electronic signal",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0015",
+      "term": "headphones",
+      "currentMeaningVi": "tai nghe chụp tai",
+      "currentIpa": "/ˈhedfoʊnz/",
+      "currentExamples": [
+        "Noise-canceling headphones are great for travel.",
+        "Put on your headphones to listen to music."
+      ],
+      "review": {
+        "canonicalTerm": "headphones",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a pair of small speakers worn over or on the ears",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0016",
+      "term": "earbuds",
+      "currentMeaningVi": "tai nghe nhét tai",
+      "currentIpa": "/ˈɪrbʌdz/",
+      "currentExamples": [
+        "Wireless earbuds fit comfortably in your ears.",
+        "She lost one of her wireless earbuds."
+      ],
+      "review": {
+        "canonicalTerm": "earbuds",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "small earphones worn inside or just outside the ears",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0017",
+      "term": "microphone",
+      "currentMeaningVi": "mic, micro",
+      "currentIpa": "/ˈmaɪkrəfoʊn/",
+      "currentExamples": [
+        "Mute your microphone when you are not speaking.",
+        "The streamer uses a high-quality microphone."
+      ],
+      "review": {
+        "canonicalTerm": "microphone",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a device that converts sound into an electrical or digital signal",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0018",
+      "term": "webcam",
+      "currentMeaningVi": "camera máy tính",
+      "currentIpa": "/ˈwebkæm/",
+      "currentExamples": [
+        "Turn on your webcam during the online meeting.",
+        "The webcam records in high definition."
+      ],
+      "review": {
+        "canonicalTerm": "webcam",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a small camera used to send video through a computer or the internet",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0019",
+      "term": "charger",
+      "currentMeaningVi": "cục sạc, dây sạc",
+      "currentIpa": "/ˈtʃɑːrdʒər/",
+      "currentExamples": [
+        "Can I borrow your phone charger?",
+        "Always unplug the charger after use."
+      ],
+      "review": {
+        "canonicalTerm": "charger",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a device used to supply power to a battery",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0020",
+      "term": "battery",
+      "currentMeaningVi": "pin",
+      "currentIpa": "/ˈbætəri/",
+      "currentExamples": [
+        "My phone battery is running low.",
+        "Fast charging extends battery life quickly."
+      ],
+      "review": {
+        "canonicalTerm": "battery",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a device that stores energy and supplies electrical power",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0021",
+      "term": "cable",
+      "currentMeaningVi": "dây cáp",
+      "currentIpa": "/ˈkeɪbl/",
+      "currentExamples": [
+        "Use a USB cable to transfer files.",
+        "Keep your cables organized to avoid tangles."
+      ],
+      "review": {
+        "canonicalTerm": "cable",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a wire or group of wires used to carry power or data",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0022",
+      "term": "usb drive",
+      "currentMeaningVi": "ổ cứng USB, thẻ nhớ USB",
+      "currentIpa": "/ˌjuː es ˈbiː draɪv/",
+      "currentExamples": [
+        "Save your presentation on a USB drive.",
+        "Plug the USB drive into the port."
+      ],
+      "review": {
+        "canonicalTerm": "usb drive",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a small portable storage device that connects through a USB port",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0023",
+      "term": "hard drive",
+      "currentMeaningVi": "ổ cứng máy tính",
+      "currentIpa": "/ˈhɑːrd draɪv/",
+      "currentExamples": [
+        "Back up your files to an external hard drive.",
+        "The hard drive has one terabyte of storage."
+      ],
+      "review": {
+        "canonicalTerm": "hard drive",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a device used to store large amounts of digital data",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0024",
+      "term": "ssd",
+      "currentMeaningVi": "ổ cứng thể rắn (SSD)",
+      "currentIpa": "/ˌes es ˈdiː/",
+      "currentExamples": [
+        "An SSD makes your laptop boot much faster.",
+        "Replacing an old HDD with an SSD improves speed."
+      ],
+      "review": {
+        "canonicalTerm": "ssd",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a solid-state storage device that uses flash memory and has no moving parts",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0025",
+      "term": "memory",
+      "currentMeaningVi": "bộ nhớ",
+      "currentIpa": "/ˈmeməri/",
+      "currentExamples": [
+        "High RAM memory allows better multitasking.",
+        "This application takes up too much memory."
+      ],
+      "review": {
+        "canonicalTerm": "memory",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the electronic storage used by a computer to hold data and instructions",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0026",
+      "term": "processor",
+      "currentMeaningVi": "bộ xử lý (CPU)",
+      "currentIpa": "/ˈprɑːsesər/",
+      "currentExamples": [
+        "A fast processor improves overall computer speed.",
+        "Intel and AMD manufacture computer processors."
+      ],
+      "review": {
+        "canonicalTerm": "processor",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the main electronic component that performs calculations and executes instructions",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0027",
+      "term": "hardware",
+      "currentMeaningVi": "phần cứng",
+      "currentIpa": "/ˈhɑːrdwer/",
+      "currentExamples": [
+        "Upgrading computer hardware boosts performance.",
+        "Hardware includes physical parts like monitors and keyboards."
+      ],
+      "review": {
+        "canonicalTerm": "hardware",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the physical parts of a computer or electronic system",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0028",
+      "term": "software",
+      "currentMeaningVi": "phần mềm",
+      "currentIpa": "/ˈsɔːftwer/",
+      "currentExamples": [
+        "Install the latest software update today.",
+        "Anti-virus software protects your machine."
+      ],
+      "review": {
+        "canonicalTerm": "software",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "programs and instructions used by a computer",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0029",
+      "term": "application",
+      "currentMeaningVi": "ứng dụng",
+      "currentIpa": "/ˌæplɪˈkeɪʃn/",
+      "currentExamples": [
+        "Download the official application from the store.",
+        "This web application works smoothly on mobile."
+      ],
+      "review": {
+        "canonicalTerm": "application",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a software program designed to perform a particular task",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0030",
+      "term": "app",
+      "currentMeaningVi": "ứng dụng (viết tắt)",
+      "currentIpa": "/æp/",
+      "currentExamples": [
+        "I use a fitness app to track my steps.",
+        "Update your apps to fix security bugs."
+      ],
+      "review": {
+        "canonicalTerm": "app",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "an application, especially one designed for a phone or tablet",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0031",
+      "term": "operating system",
+      "currentMeaningVi": "hệ điều hành",
+      "currentIpa": "/ˈɑːpəreɪtɪŋ ˈsɪstəm/",
+      "currentExamples": [
+        "Windows and macOS are major operating systems.",
+        "Restart your device to apply operating system updates."
+      ],
+      "review": {
+        "canonicalTerm": "operating system",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the main software that manages a computer or device and runs applications",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0032",
+      "term": "program",
+      "currentMeaningVi": "chương trình máy tính",
+      "currentIpa": "/ˈproʊɡræm/",
+      "currentExamples": [
+        "Close background programs to free up resources.",
+        "He wrote a simple program to automate tasks."
+      ],
+      "review": {
+        "canonicalTerm": "program",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a set of coded instructions that tells a computer what to do",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0033",
+      "term": "internet",
+      "currentMeaningVi": "mạng internet",
+      "currentIpa": "/ˈɪntərnet/",
+      "currentExamples": [
+        "The internet connects millions of devices globally.",
+        "I searched for the solution on the internet."
+      ],
+      "review": {
+        "canonicalTerm": "internet",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the global network connecting computers and devices around the world",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0034",
+      "term": "wi-fi",
+      "currentMeaningVi": "mạng không dây, Wi-Fi",
+      "currentIpa": "/ˈwaɪ faɪ/",
+      "currentExamples": [
+        "Is there free Wi-Fi available here?",
+        "Connect your device to the home Wi-Fi network."
+      ],
+      "review": {
+        "canonicalTerm": "wi-fi",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "wireless technology used to connect devices to a local network and the internet",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0035",
+      "term": "network",
+      "currentMeaningVi": "mạng lưới, kết nối mạng",
+      "currentIpa": "/ˈnetwɜːrk/",
+      "currentExamples": [
+        "The office network is currently offline.",
+        "A secure network prevents unauthorized access."
+      ],
+      "review": {
+        "canonicalTerm": "network",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a group of connected computers or devices that can communicate and share resources",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0036",
+      "term": "router",
+      "currentMeaningVi": "bộ phát Wi-Fi, cục router",
+      "currentIpa": "/ˈraʊtər/",
+      "currentExamples": [
+        "Restart the router if connection speeds drop.",
+        "Place the router in a central location."
+      ],
+      "review": {
+        "canonicalTerm": "router",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a device that directs data between networks and connects devices to the internet",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0037",
+      "term": "bandwidth",
+      "currentMeaningVi": "băng thông",
+      "currentIpa": "/ˈbændwɪdtθ/",
+      "currentExamples": [
+        "Streaming 4K video consumes high bandwidth.",
+        "We upgraded our plan for unlimited bandwidth."
+      ],
+      "review": {
+        "canonicalTerm": "bandwidth",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the amount of data that can be transmitted over a connection in a given time",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0038",
+      "term": "connection",
+      "currentMeaningVi": "sự kết nối",
+      "currentIpa": "/kəˈnekʃn/",
+      "currentExamples": [
+        "My internet connection is very stable today.",
+        "Check your network settings if connection fails."
+      ],
+      "review": {
+        "canonicalTerm": "connection",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a link between devices, systems, or a device and a network",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0039",
+      "term": "online",
+      "currentMeaningVi": "trực tuyến",
+      "currentIpa": "/ˌɑːnˈlaɪn/",
+      "currentExamples": [
+        "She prefers shopping online for convenience.",
+        "Are you online right now?"
+      ],
+      "review": {
+        "canonicalTerm": "online",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "adjective",
+        "definitionEn": "connected to or available through the internet",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0040",
+      "term": "offline",
+      "currentMeaningVi": "ngoại tuyến, không có mạng",
+      "currentIpa": "/ˌɑːfˈlaɪn/",
+      "currentExamples": [
+        "You can read saved articles offline.",
+        "The server went offline for maintenance."
+      ],
+      "review": {
+        "canonicalTerm": "offline",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "adjective",
+        "definitionEn": "not connected to the internet or a network",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0041",
+      "term": "website",
+      "currentMeaningVi": "trang web",
+      "currentIpa": "/ˈwebsaɪt/",
+      "currentExamples": [
+        "Visit our official website for more info.",
+        "The company redesigned its corporate website."
+      ],
+      "review": {
+        "canonicalTerm": "website",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a collection of related web pages available under one domain",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0042",
+      "term": "webpage",
+      "currentMeaningVi": "trang mạng (thuộc website)",
+      "currentIpa": "/ˈwebpeɪdʒ/",
+      "currentExamples": [
+        "Bookmark this webpage for quick reference.",
+        "The webpage loaded in less than a second."
+      ],
+      "review": {
+        "canonicalTerm": "webpage",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a single document or page viewed on the web",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0043",
+      "term": "browser",
+      "currentMeaningVi": "trình duyệt web",
+      "currentIpa": "/ˈbraʊzər/",
+      "currentExamples": [
+        "Chrome and Firefox are popular web browsers.",
+        "Clear your browser cache regularly."
+      ],
+      "review": {
+        "canonicalTerm": "browser",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "software used to access and view websites",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0044",
+      "term": "search engine",
+      "currentMeaningVi": "công cụ tìm kiếm",
+      "currentIpa": "/ˈsɜːrtʃ ˈendʒɪn/",
+      "currentExamples": [
+        "Google is the most widely used search engine.",
+        "Type your keywords into the search engine."
+      ],
+      "review": {
+        "canonicalTerm": "search engine",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "an online service used to find information on the web",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0045",
+      "term": "url",
+      "currentMeaningVi": "địa chỉ trang web (URL)",
+      "currentIpa": "/ˌjuː ɑːr ˈel/",
+      "currentExamples": [
+        "Paste the URL into your browser address bar.",
+        "Double-check the URL to avoid phishing sites."
+      ],
+      "review": {
+        "canonicalTerm": "url",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the web address of a page or online resource",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0046",
+      "term": "link",
+      "currentMeaningVi": "đường dẫn, liên kết",
+      "currentIpa": "/lɪŋk/",
+      "currentExamples": [
+        "Click the link to access the survey.",
+        "I emailed you the direct link."
+      ],
+      "review": {
+        "canonicalTerm": "link",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a clickable connection that takes a user to another page or resource",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0047",
+      "term": "download",
+      "currentMeaningVi": "tải về",
+      "currentIpa": "/ˌdaʊnˈloʊd/",
+      "currentExamples": [
+        "You can download the file for free.",
+        "The download finished in three minutes."
+      ],
+      "review": {
+        "canonicalTerm": "download",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to copy data or a file from a remote system to your device",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0048",
+      "term": "upload",
+      "currentMeaningVi": "tải lên",
+      "currentIpa": "/ˌʌpˈloʊd/",
+      "currentExamples": [
+        "Upload your photo to complete your profile.",
+        "Fast upload speeds are needed for video calls."
+      ],
+      "review": {
+        "canonicalTerm": "upload",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to send data or a file from your device to a remote system",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0049",
+      "term": "stream",
+      "currentMeaningVi": "phát trực tuyến, xem trực tuyến",
+      "currentIpa": "/striːm/",
+      "currentExamples": [
+        "We stream movies on weekend evenings.",
+        "Gamers stream their matches live online."
+      ],
+      "review": {
+        "canonicalTerm": "stream",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to play or send audio or video over the internet without downloading the whole file first",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0050",
+      "term": "account",
+      "currentMeaningVi": "tài khoản",
+      "currentIpa": "/əˈkaʊnt/",
+      "currentExamples": [
+        "Create an account to start using the service.",
+        "Log out of your account on public computers."
+      ],
+      "review": {
+        "canonicalTerm": "account",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a registered identity that lets a user access a service or system",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0051",
+      "term": "username",
+      "currentMeaningVi": "tên người dùng, tên đăng nhập",
+      "currentIpa": "/ˈjuːzərneɪm/",
+      "currentExamples": [
+        "Enter your registered username and password.",
+        "That username is already taken by someone else."
+      ],
+      "review": {
+        "canonicalTerm": "username",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a name used to identify a user account",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0052",
+      "term": "password",
+      "currentMeaningVi": "mật khẩu",
+      "currentIpa": "/ˈpæswɜːrd/",
+      "currentExamples": [
+        "Use a strong password with numbers and symbols.",
+        "Never share your password with anyone."
+      ],
+      "review": {
+        "canonicalTerm": "password",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a secret set of characters used to verify access to an account or system",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0053",
+      "term": "log in",
+      "currentMeaningVi": "đăng nhập",
+      "currentIpa": "/lɔːɡ ɪn/",
+      "currentExamples": [
+        "Log in to access your private Dashboard.",
+        "You need to log in first."
+      ],
+      "review": {
+        "canonicalTerm": "log in",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "phrasal-verb",
+        "definitionEn": "to enter credentials in order to access an account or system",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0054",
+      "term": "log out",
+      "currentMeaningVi": "đăng xuất",
+      "currentIpa": "/lɔːɡ aʊt/",
+      "currentExamples": [
+        "Always log out when using a shared terminal.",
+        "She logged out after finishing her work."
+      ],
+      "review": {
+        "canonicalTerm": "log out",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "phrasal-verb",
+        "definitionEn": "to end a signed-in session on an account or system",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0055",
+      "term": "sign up",
+      "currentMeaningVi": "đăng ký",
+      "currentIpa": "/saɪn ʌp/",
+      "currentExamples": [
+        "Sign up for our newsletter to get updates.",
+        "It takes only one minute to sign up."
+      ],
+      "review": {
+        "canonicalTerm": "sign up",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "phrasal-verb",
+        "definitionEn": "to register for an account, service, or website",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0056",
+      "term": "profile",
+      "currentMeaningVi": "hồ sơ cá nhân",
+      "currentIpa": "/ˈproʊfaɪl/",
+      "currentExamples": [
+        "Update your profile picture regularly.",
+        "Your profile contains contact details."
+      ],
+      "review": {
+        "canonicalTerm": "profile",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a page or record containing information about a user",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0057",
+      "term": "privacy",
+      "currentMeaningVi": "quyền riêng tư",
+      "currentIpa": "/ˈpraɪvəsi/",
+      "currentExamples": [
+        "Adjust your privacy settings on social media.",
+        "Protecting user privacy is essential."
+      ],
+      "review": {
+        "canonicalTerm": "privacy",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "control over personal information and who can access it",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0058",
+      "term": "security",
+      "currentMeaningVi": "sự bảo mật",
+      "currentIpa": "/səˈkjʊrəti/",
+      "currentExamples": [
+        "Enable two-factor authentication for extra security.",
+        "Cyber security is a growing concern."
+      ],
+      "review": {
+        "canonicalTerm": "security",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "protection of data, devices, and systems from unauthorized access or harm",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0059",
+      "term": "data",
+      "currentMeaningVi": "dữ liệu",
+      "currentIpa": "/ˈdeɪtə/",
+      "currentExamples": [
+        "The app encrypts all personal data.",
+        "Save your data before turning off the system."
+      ],
+      "review": {
+        "canonicalTerm": "data",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "information stored or processed by a computer",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0060",
+      "term": "database",
+      "currentMeaningVi": "cơ sở dữ liệu",
+      "currentIpa": "/ˈdeɪtəbeɪs/",
+      "currentExamples": [
+        "Customer details are stored in a secure database.",
+        "Query the database to retrieve sales reports."
+      ],
+      "review": {
+        "canonicalTerm": "database",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "an organized collection of data that can be stored, searched, and updated",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0061",
+      "term": "file",
+      "currentMeaningVi": "tệp, file",
+      "currentIpa": "/faɪl/",
+      "currentExamples": [
+        "Attach the PDF file to your email.",
+        "Organize your files into folders."
+      ],
+      "review": {
+        "canonicalTerm": "file",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a named collection of digital information stored on a device",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0062",
+      "term": "folder",
+      "currentMeaningVi": "thư mục",
+      "currentIpa": "/ˈfoʊldər/",
+      "currentExamples": [
+        "Create a new folder on your desktop.",
+        "Move old documents into the archive folder."
+      ],
+      "review": {
+        "canonicalTerm": "folder",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a digital container used to organize files",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0063",
+      "term": "cloud",
+      "currentMeaningVi": "lưu trữ đám mây",
+      "currentIpa": "/klaʊd/",
+      "currentExamples": [
+        "Photos automatically sync to the cloud.",
+        "Cloud storage allows access from anywhere."
+      ],
+      "review": {
+        "canonicalTerm": "cloud",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "remote internet-based servers used to store data or run services",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0064",
+      "term": "backup",
+      "currentMeaningVi": "sao lưu",
+      "currentIpa": "/ˈbækʌp/",
+      "currentExamples": [
+        "Make a weekly backup of important files.",
+        "Cloud backups keep your data safe."
+      ],
+      "review": {
+        "canonicalTerm": "backup",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a copy of data kept so it can be restored if the original is lost",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0065",
+      "term": "restore",
+      "currentMeaningVi": "phục hồi",
+      "currentIpa": "/rɪˈstɔːr/",
+      "currentExamples": [
+        "Restore your files from the recent backup.",
+        "The system restored factory default settings."
+      ],
+      "review": {
+        "canonicalTerm": "restore",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "verb",
+        "definitionEn": "to return data or a system to an earlier saved state",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0066",
+      "term": "delete",
+      "currentMeaningVi": "xóa",
+      "currentIpa": "/dɪˈliːt/",
+      "currentExamples": [
+        "Delete unwanted emails to save space.",
+        "Be careful not to delete important files."
+      ],
+      "review": {
+        "canonicalTerm": "delete",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to remove data, a file, or other digital content",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0067",
+      "term": "save",
+      "currentMeaningVi": "lưu lại",
+      "currentIpa": "/seɪv/",
+      "currentExamples": [
+        "Press Ctrl+S to save your work frequently.",
+        "Did you save the changes to the document?"
+      ],
+      "review": {
+        "canonicalTerm": "save",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to store changes or data so they can be used later",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0068",
+      "term": "edit",
+      "currentMeaningVi": "chỉnh sửa",
+      "currentIpa": "/ˈedɪt/",
+      "currentExamples": [
+        "Edit the text before sending the final draft.",
+        "Use photo software to edit image colors."
+      ],
+      "review": {
+        "canonicalTerm": "edit",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to change digital text, images, code, or other content",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0069",
+      "term": "copy",
+      "currentMeaningVi": "sao chép",
+      "currentIpa": "/ˈkɑːpi/",
+      "currentExamples": [
+        "Copy the text and paste it here.",
+        "Make a copy of the contract for your records."
+      ],
+      "review": {
+        "canonicalTerm": "copy",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to make a duplicate of selected digital content",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0070",
+      "term": "paste",
+      "currentMeaningVi": "dán",
+      "currentIpa": "/peɪst/",
+      "currentExamples": [
+        "Paste the copied URL into the browser.",
+        "Select text, copy, and paste it below."
+      ],
+      "review": {
+        "canonicalTerm": "paste",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to insert copied or cut content into a new location",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0071",
+      "term": "cut",
+      "currentMeaningVi": "cắt",
+      "currentIpa": "/kʌt/",
+      "currentExamples": [
+        "Cut the paragraph and move it to chapter two.",
+        "Use the cut shortcut to relocate text."
+      ],
+      "review": {
+        "canonicalTerm": "cut",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to remove selected content while placing it in temporary storage for moving",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0072",
+      "term": "undo",
+      "currentMeaningVi": "hoàn tác, quay lại bước trước",
+      "currentIpa": "/ʌnˈduː/",
+      "currentExamples": [
+        "Press Ctrl+Z to undo your last action.",
+        "You can undo mistake edits easily."
+      ],
+      "review": {
+        "canonicalTerm": "undo",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to reverse the most recent action",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0073",
+      "term": "redo",
+      "currentMeaningVi": "làm lại bước vừa hoàn tác",
+      "currentIpa": "/ˌriːˈduː/",
+      "currentExamples": [
+        "Click redo if you undid a change by mistake.",
+        "Redo brings back the reverted action."
+      ],
+      "review": {
+        "canonicalTerm": "redo",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to perform again an action that was undone",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0074",
+      "term": "click",
+      "currentMeaningVi": "nhấp chuột",
+      "currentIpa": "/klɪk/",
+      "currentExamples": [
+        "Click the icon to open the application.",
+        "Double-click on the folder to view contents."
+      ],
+      "review": {
+        "canonicalTerm": "click",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to press and release a mouse button to select or activate something",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0075",
+      "term": "scroll",
+      "currentMeaningVi": "cuộn (màn hình)",
+      "currentIpa": "/skroʊl/",
+      "currentExamples": [
+        "Scroll down to read the full article.",
+        "Use the mouse wheel to scroll smoothly."
+      ],
+      "review": {
+        "canonicalTerm": "scroll",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to move through content on a screen vertically or horizontally",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0076",
+      "term": "swipe",
+      "currentMeaningVi": "vuốt (màn hình cảm ứng)",
+      "currentIpa": "/swaɪp/",
+      "currentExamples": [
+        "Swipe left to see the next photo.",
+        "Swipe down to refresh the page."
+      ],
+      "review": {
+        "canonicalTerm": "swipe",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to move a finger across a touchscreen",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0077",
+      "term": "drag",
+      "currentMeaningVi": "kéo (đối tượng)",
+      "currentIpa": "/dræɡ/",
+      "currentExamples": [
+        "Drag the file into the recycle bin.",
+        "Drag and drop icons to rearrange your desktop."
+      ],
+      "review": {
+        "canonicalTerm": "drag",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to move an item on a screen while holding it selected",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0078",
+      "term": "tap",
+      "currentMeaningVi": "chạm nhẹ (màn hình)",
+      "currentIpa": "/tæp/",
+      "currentExamples": [
+        "Tap the screen to wake up the tablet.",
+        "Tap the button to confirm your payment."
+      ],
+      "review": {
+        "canonicalTerm": "tap",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to touch a touchscreen briefly to select or activate something",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0079",
+      "term": "search",
+      "currentMeaningVi": "tìm kiếm",
+      "currentIpa": "/sɜːrtʃ/",
+      "currentExamples": [
+        "Search for relevant articles online.",
+        "Enter your query in the search bar."
+      ],
+      "review": {
+        "canonicalTerm": "search",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to look for information, files, or content using a system or service",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0080",
+      "term": "install",
+      "currentMeaningVi": "cài đặt",
+      "currentIpa": "/ɪnˈstɔːl/",
+      "currentExamples": [
+        "Install the software by following on-screen prompts.",
+        "It takes two minutes to install the update."
+      ],
+      "review": {
+        "canonicalTerm": "install",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to put software onto a device so it can be used",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0081",
+      "term": "uninstall",
+      "currentMeaningVi": "gỡ cài đặt",
+      "currentIpa": "/ˌʌnɪnˈstɔːl/",
+      "currentExamples": [
+        "Uninstall unused apps to clear space.",
+        "Go to settings to uninstall the driver."
+      ],
+      "review": {
+        "canonicalTerm": "uninstall",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to remove installed software from a device",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0082",
+      "term": "update",
+      "currentMeaningVi": "cập nhật",
+      "currentIpa": "/ˌʌpˈdeɪt/",
+      "currentExamples": [
+        "Update your browser for better performance.",
+        "The latest update includes security patches."
+      ],
+      "review": {
+        "canonicalTerm": "update",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to make software or data more current, often by installing a newer version",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0083",
+      "term": "upgrade",
+      "currentMeaningVi": "nâng cấp",
+      "currentIpa": "/ˌʌpˈɡreɪd/",
+      "currentExamples": [
+        "Upgrade your RAM to run heavy applications.",
+        "We upgraded our internet subscription plan."
+      ],
+      "review": {
+        "canonicalTerm": "upgrade",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to replace or improve a system, device, or software with a better version",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0084",
+      "term": "restart",
+      "currentMeaningVi": "khởi động lại",
+      "currentIpa": "/ˌriːˈstɑːrt/",
+      "currentExamples": [
+        "Restart your computer after installing updates.",
+        "A simple restart often fixes temporary glitches."
+      ],
+      "review": {
+        "canonicalTerm": "restart",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to stop and start a device or program again",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0085",
+      "term": "reboot",
+      "currentMeaningVi": "khởi động lại hệ thống",
+      "currentIpa": "/ˌriːˈbuːt/",
+      "currentExamples": [
+        "Reboot the server to apply network settings.",
+        "The router needs a reboot."
+      ],
+      "review": {
+        "canonicalTerm": "reboot",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to restart a computer or electronic device",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0086",
+      "term": "bug",
+      "currentMeaningVi": "lỗi phần mềm",
+      "currentIpa": "/bʌɡ/",
+      "currentExamples": [
+        "Developers fixed the bug in the recent patch.",
+        "A minor software bug caused the crash."
+      ],
+      "review": {
+        "canonicalTerm": "bug",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "an error or flaw in software or code",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0087",
+      "term": "glitch",
+      "currentMeaningVi": "sự cố nhỏ, trặc kỹ thuật",
+      "currentIpa": "/ɡlɪtʃ/",
+      "currentExamples": [
+        "A temporary display glitch made the screen flicker.",
+        "The stream paused briefly due to a technical glitch."
+      ],
+      "review": {
+        "canonicalTerm": "glitch",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a small temporary technical problem or error",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0088",
+      "term": "crash",
+      "currentMeaningVi": "treo máy, sập ứng dụng",
+      "currentIpa": "/kræʃ/",
+      "currentExamples": [
+        "The application crashed when I tried saving.",
+        "System crashes can result in unsaved data loss."
+      ],
+      "review": {
+        "canonicalTerm": "crash",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "verb",
+        "definitionEn": "a sudden failure that causes a program or system to stop working",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0089",
+      "term": "freeze",
+      "currentMeaningVi": "đơ màn hình",
+      "currentIpa": "/friːz/",
+      "currentExamples": [
+        "If the screen freezes, press Ctrl+Alt+Delete.",
+        "My laptop freezes when opening too many tabs."
+      ],
+      "review": {
+        "canonicalTerm": "freeze",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "verb",
+        "definitionEn": "to stop responding to user input while still appearing on screen",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0090",
+      "term": "virus",
+      "currentMeaningVi": "vi-rút máy tính",
+      "currentIpa": "/ˈvaɪrəs/",
+      "currentExamples": [
+        "Run a scan to detect computer viruses.",
+        "Never click suspicious attachments to avoid viruses."
+      ],
+      "review": {
+        "canonicalTerm": "virus",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "malicious software designed to spread and damage or disrupt systems",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0091",
+      "term": "malware",
+      "currentMeaningVi": "mã độc",
+      "currentIpa": "/ˈmælwer/",
+      "currentExamples": [
+        "Antivirus tools protect your system against malware.",
+        "Malware can compromise sensitive financial information."
+      ],
+      "review": {
+        "canonicalTerm": "malware",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "software designed to damage, disrupt, or gain unauthorized access to systems",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0092",
+      "term": "phishing",
+      "currentMeaningVi": "lừa đảo qua mạng",
+      "currentIpa": "/ˈfɪʃɪŋ/",
+      "currentExamples": [
+        "Beware of phishing emails asking for credit details.",
+        "Phishing scams disguise as official bank notices."
+      ],
+      "review": {
+        "canonicalTerm": "phishing",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a scam that tries to steal sensitive information by pretending to be trustworthy",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0093",
+      "term": "hacker",
+      "currentMeaningVi": "tin tặc",
+      "currentIpa": "/ˈhækər/",
+      "currentExamples": [
+        "Hackers attempted to breach the corporate database.",
+        "Ethical hackers help companies strengthen security."
+      ],
+      "review": {
+        "canonicalTerm": "hacker",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a person who uses technical skills to access or manipulate computer systems",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0094",
+      "term": "hack",
+      "currentMeaningVi": "thâm nhập trái phép, hack",
+      "currentIpa": "/hæk/",
+      "currentExamples": [
+        "His social media account was hacked yesterday.",
+        "Strong authentication makes systems hard to hack."
+      ],
+      "review": {
+        "canonicalTerm": "hack",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "verb",
+        "definitionEn": "to gain unauthorized access to a computer system or account",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0095",
+      "term": "firewall",
+      "currentMeaningVi": "tường lửa",
+      "currentIpa": "/ˈfaɪərwɔːl/",
+      "currentExamples": [
+        "The firewall blocks unauthorized network traffic.",
+        "Keep your firewall enabled at all times."
+      ],
+      "review": {
+        "canonicalTerm": "firewall",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a security system that controls network traffic according to rules",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0096",
+      "term": "encryption",
+      "currentMeaningVi": "sự mã hóa",
+      "currentIpa": "/ɪnˈkrɪpʃn/",
+      "currentExamples": [
+        "Data encryption keeps online transactions safe.",
+        "End-to-end encryption protects messaging privacy."
+      ],
+      "review": {
+        "canonicalTerm": "encryption",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the process of converting data into a coded form to protect it from unauthorized access",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0097",
+      "term": "artificial intelligence",
+      "currentMeaningVi": "trí tuệ nhân tạo",
+      "currentIpa": "/ˌɑːrtɪˈfɪʃl ɪnˈtelɪdʒəns/",
+      "currentExamples": [
+        "Artificial intelligence powers modern search tools.",
+        "Healthcare uses artificial intelligence for diagnosis."
+      ],
+      "review": {
+        "canonicalTerm": "artificial intelligence",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "technology that enables machines to perform tasks that normally require human intelligence",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0098",
+      "term": "ai",
+      "currentMeaningVi": "trí tuệ nhân tạo (viết tắt)",
+      "currentIpa": "/ˌeɪ ˈaɪ/",
+      "currentExamples": [
+        "AI tools generate natural language responses.",
+        "AI is transforming tech industries rapidly."
+      ],
+      "review": {
+        "canonicalTerm": "ai",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "an abbreviation for artificial intelligence",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0099",
+      "term": "machine learning",
+      "currentMeaningVi": "học máy",
+      "currentIpa": "/məˈʃiːn ˈlɜːrnɪŋ/",
+      "currentExamples": [
+        "Machine learning models improve with more data.",
+        "Recommendation systems rely on machine learning."
+      ],
+      "review": {
+        "canonicalTerm": "machine learning",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a type of artificial intelligence in which systems learn patterns from data",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0100",
+      "term": "algorithm",
+      "currentMeaningVi": "thuật toán",
+      "currentIpa": "/ˈælɡərɪðəm/",
+      "currentExamples": [
+        "Social media feeds use algorithms to rank content.",
+        "The algorithm processes search queries fast."
+      ],
+      "review": {
+        "canonicalTerm": "algorithm",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a defined set of steps used to solve a problem or perform a computation",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0101",
+      "term": "automation",
+      "currentMeaningVi": "sự tự động hóa",
+      "currentIpa": "/ˌɔːtəˈmeɪʃn/",
+      "currentExamples": [
+        "Workplace automation saves time on repetitive tasks.",
+        "Robotic automation increases factory efficiency."
+      ],
+      "review": {
+        "canonicalTerm": "automation",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the use of technology to perform tasks with little or no human action",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0102",
+      "term": "robot",
+      "currentMeaningVi": "rô-bốt",
+      "currentIpa": "/ˈroʊbɑːt/",
+      "currentExamples": [
+        "Industrial robots assemble car parts accurately.",
+        "Vacuum robots clean living room floors automatically."
+      ],
+      "review": {
+        "canonicalTerm": "robot",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a programmable machine that can perform physical tasks automatically",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0103",
+      "term": "robotics",
+      "currentMeaningVi": "ngành khoa học rô-bốt",
+      "currentIpa": "/roʊˈbɑːtɪks/",
+      "currentExamples": [
+        "She studies robotics and automated systems.",
+        "Robotics plays a huge role in space exploration."
+      ],
+      "review": {
+        "canonicalTerm": "robotics",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the field concerned with designing, building, and using robots",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0104",
+      "term": "virtual reality",
+      "currentMeaningVi": "thực tế ảo (VR)",
+      "currentIpa": "/ˈvɜːrtʃuəl riˈæləti/",
+      "currentExamples": [
+        "Virtual reality headsets create immersive gaming.",
+        "Medical students train using virtual reality simulations."
+      ],
+      "review": {
+        "canonicalTerm": "virtual reality",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "computer-generated environments that users can experience as if they were real",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0105",
+      "term": "augmented reality",
+      "currentMeaningVi": "thực tế tăng cường (AR)",
+      "currentIpa": "/ɔːɡˈmentɪd riˈæləti/",
+      "currentExamples": [
+        "Augmented reality overlays digital graphics on real screens.",
+        "AR shopping apps let you preview furniture at home."
+      ],
+      "review": {
+        "canonicalTerm": "augmented reality",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "technology that adds digital information or images to a view of the real world",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0106",
+      "term": "digital",
+      "currentMeaningVi": "kỹ thuật số",
+      "currentIpa": "/ˈdɪdʒɪtl/",
+      "currentExamples": [
+        "Digital cameras store images electronically.",
+        "We live in a fast-paced digital era."
+      ],
+      "review": {
+        "canonicalTerm": "digital",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "adjective",
+        "definitionEn": "using or relating to electronic data and computer technology",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0107",
+      "term": "cyber",
+      "currentMeaningVi": "thuộc về mạng/không gian mạng",
+      "currentIpa": "/ˈsaɪbər/",
+      "currentExamples": [
+        "Companies invest heavily in cyber security.",
+        "Cyber threats evolve constantly."
+      ],
+      "review": {
+        "canonicalTerm": "cyber",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "adjective",
+        "definitionEn": "relating to computers, networks, or the internet",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0108",
+      "term": "cyberspace",
+      "currentMeaningVi": "không gian mạng",
+      "currentIpa": "/ˈsaɪbərspeɪs/",
+      "currentExamples": [
+        "Information circulates rapidly in cyberspace.",
+        "Laws exist to maintain order in cyberspace."
+      ],
+      "review": {
+        "canonicalTerm": "cyberspace",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the online environment formed by connected computer networks",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0109",
+      "term": "device",
+      "currentMeaningVi": "thiết bị",
+      "currentIpa": "/dɪˈvaɪs/",
+      "currentExamples": [
+        "Disconnect all electronics before storm season.",
+        "Smart home devices automate lighting."
+      ],
+      "review": {
+        "canonicalTerm": "device",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a piece of electronic equipment designed for a particular purpose",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0110",
+      "term": "gadget",
+      "currentMeaningVi": "dụng cụ/thiết bị điện tử nhỏ",
+      "currentIpa": "/ˈɡædʒɪt/",
+      "currentExamples": [
+        "He loves buying the latest kitchen gadgets.",
+        "Smartwatches are useful fitness gadgets."
+      ],
+      "review": {
+        "canonicalTerm": "gadget",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a small useful electronic or mechanical device",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0111",
+      "term": "smart home",
+      "currentMeaningVi": "nhà thông minh",
+      "currentIpa": "/smɑːrt hoʊm/",
+      "currentExamples": [
+        "Smart home tech controls thermostats via phone.",
+        "Voice assistants help manage smart home devices."
+      ],
+      "review": {
+        "canonicalTerm": "smart home",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a home with connected devices that can be monitored or controlled automatically or remotely",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0112",
+      "term": "smartwatch",
+      "currentMeaningVi": "đồng hồ thông minh",
+      "currentIpa": "/ˈsmɑːrtwɑːtʃ/",
+      "currentExamples": [
+        "Her smartwatch tracks heart rate and daily steps.",
+        "You can read text notifications on your smartwatch."
+      ],
+      "review": {
+        "canonicalTerm": "smartwatch",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a digital wristwatch with computing and communication features",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0113",
+      "term": "bluetooth",
+      "currentMeaningVi": "kết nối Bluetooth",
+      "currentIpa": "/ˈbluːtuːθ/",
+      "currentExamples": [
+        "Pair your wireless headphones via Bluetooth.",
+        "Turn on Bluetooth to transfer files locally."
+      ],
+      "review": {
+        "canonicalTerm": "bluetooth",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a short-range wireless technology used to connect devices",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0114",
+      "term": "notification",
+      "currentMeaningVi": "thông báo",
+      "currentIpa": "/ˌnoʊtɪfɪˈkeɪʃn/",
+      "currentExamples": [
+        "I turned off push notifications during work hours.",
+        "Check your phone for unread notifications."
+      ],
+      "review": {
+        "canonicalTerm": "notification",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a message or alert from an app, device, or system",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0115",
+      "term": "message",
+      "currentMeaningVi": "tin nhắn",
+      "currentIpa": "/ˈmesɪdʒ/",
+      "currentExamples": [
+        "Send me a message when you arrive.",
+        "He replied to my text message instantly."
+      ],
+      "review": {
+        "canonicalTerm": "message",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a piece of information sent electronically from one person or system to another",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0116",
+      "term": "text",
+      "currentMeaningVi": "nhắn tin",
+      "currentIpa": "/tekst/",
+      "currentExamples": [
+        "Text me the address so I can navigate.",
+        "I'll text you as soon as the meeting ends."
+      ],
+      "review": {
+        "canonicalTerm": "text",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to send a written message using a phone or messaging service",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0117",
+      "term": "email",
+      "currentMeaningVi": "thư điện tử, email",
+      "currentIpa": "/ˈiːmeɪl/",
+      "currentExamples": [
+        "Check your inbox for the confirmation email.",
+        "She sent an email to customer support."
+      ],
+      "review": {
+        "canonicalTerm": "email",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "an electronic message sent over the internet",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0118",
+      "term": "inbox",
+      "currentMeaningVi": "hộp thư đến",
+      "currentIpa": "/ˈɪnbɑːks/",
+      "currentExamples": [
+        "My email inbox is full of unread messages.",
+        "Check your inbox for activation details."
+      ],
+      "review": {
+        "canonicalTerm": "inbox",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the place in an email or messaging service where received messages are stored",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0119",
+      "term": "spam",
+      "currentMeaningVi": "thư rác",
+      "currentIpa": "/spæm/",
+      "currentExamples": [
+        "Check your spam folder if email hasn't arrived.",
+        "Filters block promotional spam automatically."
+      ],
+      "review": {
+        "canonicalTerm": "spam",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "unwanted or irrelevant electronic messages sent in large numbers",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0120",
+      "term": "social media",
+      "currentMeaningVi": "mạng xã hội",
+      "currentIpa": "/ˈsoʊʃl ˈmiːdiə/",
+      "currentExamples": [
+        "She shares travel photos on social media.",
+        "Social media connects people across continents."
+      ],
+      "review": {
+        "canonicalTerm": "social media",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "websites and apps where users create, share, and interact with content",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0121",
+      "term": "feed",
+      "currentMeaningVi": "bảng tin (mạng xã hội)",
+      "currentIpa": "/fiːd/",
+      "currentExamples": [
+        "Scroll down your news feed for updates.",
+        "Algorithms organize posts on your main feed."
+      ],
+      "review": {
+        "canonicalTerm": "feed",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a continuously updated list of posts or content shown in an app or website",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0122",
+      "term": "post",
+      "currentMeaningVi": "bài đăng / đăng bài",
+      "currentIpa": "/poʊst/",
+      "currentExamples": [
+        "He published a new post on his tech blog.",
+        "Think carefully before you post online."
+      ],
+      "review": {
+        "canonicalTerm": "post",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "content published on a website, blog, or social media service",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0123",
+      "term": "comment",
+      "currentMeaningVi": "bình luận",
+      "currentIpa": "/ˈkɑːment/",
+      "currentExamples": [
+        "Leave a comment below the video.",
+        "She replied to every user comment."
+      ],
+      "review": {
+        "canonicalTerm": "comment",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a written response or remark posted online",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0124",
+      "term": "share",
+      "currentMeaningVi": "chia sẻ",
+      "currentIpa": "/ʃer/",
+      "currentExamples": [
+        "Share this article with your colleagues.",
+        "Click the button to share the post."
+      ],
+      "review": {
+        "canonicalTerm": "share",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to send or make digital content available to other people",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0125",
+      "term": "like",
+      "currentMeaningVi": "thích (lượt thích)",
+      "currentIpa": "/laɪk/",
+      "currentExamples": [
+        "Her photo received hundreds of likes.",
+        "Hit the like button if you enjoyed the video."
+      ],
+      "review": {
+        "canonicalTerm": "like",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "an online reaction showing approval or enjoyment of content",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0126",
+      "term": "follow",
+      "currentMeaningVi": "theo dõi",
+      "currentIpa": "/ˈfɑːloʊ/",
+      "currentExamples": [
+        "Follow our page for daily tech tips.",
+        "Millions of users follow the account."
+      ],
+      "review": {
+        "canonicalTerm": "follow",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to subscribe to updates from a person, page, or account on a platform",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0127",
+      "term": "follower",
+      "currentMeaningVi": "người theo dõi",
+      "currentIpa": "/ˈfɑːloʊər/",
+      "currentExamples": [
+        "The channel gained 10,000 followers this month.",
+        "Influencers engage regularly with their followers."
+      ],
+      "review": {
+        "canonicalTerm": "follower",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a person or account that follows another account online",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0128",
+      "term": "subscriber",
+      "currentMeaningVi": "người đăng ký kênh",
+      "currentIpa": "/səbˈskraɪbər/",
+      "currentExamples": [
+        "Subscribers receive exclusive content weekly.",
+        "The YouTube channel hit one million subscribers."
+      ],
+      "review": {
+        "canonicalTerm": "subscriber",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a person or account registered to receive content or a service",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0129",
+      "term": "subscribe",
+      "currentMeaningVi": "đăng ký kênh/dịch vụ",
+      "currentIpa": "/səbˈskraɪb/",
+      "currentExamples": [
+        "Subscribe to our podcast on Spotify.",
+        "Click subscribe to get notified of new uploads."
+      ],
+      "review": {
+        "canonicalTerm": "subscribe",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to sign up to receive content, updates, or access to a service",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0130",
+      "term": "channel",
+      "currentMeaningVi": "kênh truyền thông",
+      "currentIpa": "/ˈtʃænl/",
+      "currentExamples": [
+        "He launched an educational tech channel.",
+        "Switch to the news channel for live updates."
+      ],
+      "review": {
+        "canonicalTerm": "channel",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "an account or space used to publish a series of videos, messages, or other content",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0131",
+      "term": "video call",
+      "currentMeaningVi": "cuộc gọi video",
+      "currentIpa": "/ˈvɪdioʊ kɔːl/",
+      "currentExamples": [
+        "We had a family video call on Sunday.",
+        "The team joined a video call to discuss plans."
+      ],
+      "review": {
+        "canonicalTerm": "video call",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a live conversation over the internet in which participants can see and hear each other",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0132",
+      "term": "e-commerce",
+      "currentMeaningVi": "thương mại điện tử",
+      "currentIpa": "/ˈiː kɑːmɜːrs/",
+      "currentExamples": [
+        "E-commerce sales spike during holiday seasons.",
+        "She manages an online e-commerce storefront."
+      ],
+      "review": {
+        "canonicalTerm": "e-commerce",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the buying and selling of goods or services over the internet",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0133",
+      "term": "digital payment",
+      "currentMeaningVi": "thanh toán kỹ thuật số",
+      "currentIpa": "/ˈdɪdʒɪtl ˈpeɪmənt/",
+      "currentExamples": [
+        "Digital payments are fast and secure.",
+        "Scan the QR code to complete digital payment."
+      ],
+      "review": {
+        "canonicalTerm": "digital payment",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a payment made electronically rather than with physical cash",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0134",
+      "term": "qr code",
+      "currentMeaningVi": "mã QR",
+      "currentIpa": "/ˌkjuː ˈɑːr koʊd/",
+      "currentExamples": [
+        "Scan the QR code to view the menu.",
+        "Each ticket displays a unique QR code."
+      ],
+      "review": {
+        "canonicalTerm": "qr code",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a square machine-readable code that can store a link or other information",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0135",
+      "term": "developer",
+      "currentMeaningVi": "lập trình viên, người phát triển",
+      "currentIpa": "/dɪˈveləpər/",
+      "currentExamples": [
+        "He works as a senior software developer.",
+        "Developers fixed bugs in the latest patch."
+      ],
+      "review": {
+        "canonicalTerm": "developer",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a person who creates software, applications, or digital systems",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0136",
+      "term": "programmer",
+      "currentMeaningVi": "lập trình viên",
+      "currentIpa": "/ˈproʊɡræmər/",
+      "currentExamples": [
+        "The programmer wrote clean, efficient code.",
+        "She trained as a python programmer."
+      ],
+      "review": {
+        "canonicalTerm": "programmer",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a person who writes and maintains computer programs",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0137",
+      "term": "coder",
+      "currentMeaningVi": "người viết mã, coder",
+      "currentIpa": "/ˈkoʊdər/",
+      "currentExamples": [
+        "Coders build websites and applications.",
+        "He joined a coding bootcamp to become a coder."
+      ],
+      "review": {
+        "canonicalTerm": "coder",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a person who writes computer code",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0138",
+      "term": "code",
+      "currentMeaningVi": "mã lập trình / viết mã",
+      "currentIpa": "/koʊd/",
+      "currentExamples": [
+        "Review the source code for logical errors.",
+        "She learned how to code in HTML and CSS."
+      ],
+      "review": {
+        "canonicalTerm": "code",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "instructions written in a programming language for a computer to execute",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0139",
+      "term": "programming language",
+      "currentMeaningVi": "ngôn ngữ lập trình",
+      "currentIpa": "/ˈproʊɡræmɪŋ ˈlæŋɡwɪdʒ/",
+      "currentExamples": [
+        "Python is a popular programming language.",
+        "Which programming language should beginners learn first?"
+      ],
+      "review": {
+        "canonicalTerm": "programming language",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a formal language used to write instructions for computers",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0140",
+      "term": "syntax",
+      "currentMeaningVi": "cú pháp lập trình",
+      "currentIpa": "/ˈsɪntæks/",
+      "currentExamples": [
+        "Check your code syntax for missing brackets.",
+        "Correct syntax is necessary for execution."
+      ],
+      "review": {
+        "canonicalTerm": "syntax",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the rules that define how code must be written in a programming language",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0141",
+      "term": "debug",
+      "currentMeaningVi": "sửa lỗi lập trình",
+      "currentIpa": "/ˌdiːˈbʌɡ/",
+      "currentExamples": [
+        "Developers debug code to resolve crashes.",
+        "Use debugging tools to inspect variables."
+      ],
+      "review": {
+        "canonicalTerm": "debug",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "verb",
+        "definitionEn": "to find and fix errors in software or code",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0142",
+      "term": "interface",
+      "currentMeaningVi": "giao diện",
+      "currentIpa": "/ˈɪntərfeɪs/",
+      "currentExamples": [
+        "The user interface is simple and clean.",
+        "Good interface design improves user experience."
+      ],
+      "review": {
+        "canonicalTerm": "interface",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the part of a system through which a user or another system interacts with it",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0143",
+      "term": "ui",
+      "currentMeaningVi": "giao diện người dùng (UI)",
+      "currentIpa": "/ˌjuː ˈaɪ/",
+      "currentExamples": [
+        "UI designers focus on visual layouts.",
+        "The app features an intuitive UI."
+      ],
+      "review": {
+        "canonicalTerm": "ui",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "an abbreviation for user interface, the visible controls and layout through which a user interacts with software",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0144",
+      "term": "ux",
+      "currentMeaningVi": "trải nghiệm người dùng (UX)",
+      "currentIpa": "/ˌjuː ˈeks/",
+      "currentExamples": [
+        "Good UX makes navigation smooth and effortless.",
+        "UX research gathers feedback from real testers."
+      ],
+      "review": {
+        "canonicalTerm": "ux",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "an abbreviation for user experience, the overall experience a person has while using a product or service",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0145",
+      "term": "compatibility",
+      "currentMeaningVi": "tính tương thích",
+      "currentIpa": "/kəmˌpætəˈbɪləti/",
+      "currentExamples": [
+        "Check software compatibility before installing.",
+        "This app maintains cross-platform compatibility."
+      ],
+      "review": {
+        "canonicalTerm": "compatibility",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the ability of devices, software, or systems to work correctly together",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0146",
+      "term": "sync",
+      "currentMeaningVi": "đồng bộ hóa",
+      "currentIpa": "/sɪŋk/",
+      "currentExamples": [
+        "Sync your calendar across all mobile devices.",
+        "Data syncs automatically when online."
+      ],
+      "review": {
+        "canonicalTerm": "sync",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "verb",
+        "definitionEn": "to keep the same data updated across two or more devices or systems",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0147",
+      "term": "latency",
+      "currentMeaningVi": "độ trễ mạng",
+      "currentIpa": "/ˈleɪtənsi/",
+      "currentExamples": [
+        "Low latency is essential for online multiplayer games.",
+        "High latency causes video lagging during streams."
+      ],
+      "review": {
+        "canonicalTerm": "latency",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the delay between sending a request or signal and receiving a response",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0148",
+      "term": "lag",
+      "currentMeaningVi": "sự giật lag, trễ",
+      "currentIpa": "/læɡ/",
+      "currentExamples": [
+        "Close background apps to reduce game lag.",
+        "The video stream experienced noticeable lag."
+      ],
+      "review": {
+        "canonicalTerm": "lag",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a noticeable delay between an action and the system’s response",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0149",
+      "term": "ping",
+      "currentMeaningVi": "tốc độ phản hồi mạng (ping)",
+      "currentIpa": "/pɪŋ/",
+      "currentExamples": [
+        "A lower ping value ensures smoother gameplay.",
+        "My ping dropped after switching to fiber optic."
+      ],
+      "review": {
+        "canonicalTerm": "ping",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a measure or test of how long network data takes to travel to a destination and back",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0150",
+      "term": "server",
+      "currentMeaningVi": "máy chủ",
+      "currentIpa": "/ˈsɜːrvər/",
+      "currentExamples": [
+        "The game server undergoes weekly maintenance.",
+        "Data is hosted on cloud servers."
+      ],
+      "review": {
+        "canonicalTerm": "server",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a computer or program that provides data or services to other computers",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0151",
+      "term": "domain",
+      "currentMeaningVi": "tên miền website",
+      "currentIpa": "/doʊˈmeɪn/",
+      "currentExamples": [
+        "Register a custom domain name for your business.",
+        "The domain renewal is due next month."
+      ],
+      "review": {
+        "canonicalTerm": "domain",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the unique name used to identify a website on the internet",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0152",
+      "term": "hosting",
+      "currentMeaningVi": "dịch vụ lưu trữ web (hosting)",
+      "currentIpa": "/ˈhoʊstɪŋ/",
+      "currentExamples": [
+        "Choose a reliable web hosting provider.",
+        "Cloud hosting guarantees high website uptime."
+      ],
+      "review": {
+        "canonicalTerm": "hosting",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the service of storing a website or application on servers so it can be accessed online",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0153",
+      "term": "tech-savvy",
+      "currentMeaningVi": "am hiểu công nghệ",
+      "currentIpa": "/tek ˈsævi/",
+      "currentExamples": [
+        "Younger generations are generally tech-savvy.",
+        "She is tech-savvy and fixes office IT issues."
+      ],
+      "review": {
+        "canonicalTerm": "tech-savvy",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "adjective",
+        "definitionEn": "skilled and confident in using modern technology",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0154",
+      "term": "obsolete",
+      "currentMeaningVi": "lỗi thời, lạc hậu",
+      "currentIpa": "/ˌɑːbsəˈliːt/",
+      "currentExamples": [
+        "Floppy disks are completely obsolete today.",
+        "Rapid advances make old electronics obsolete fast."
+      ],
+      "review": {
+        "canonicalTerm": "obsolete",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "adjective",
+        "definitionEn": "no longer useful or current because newer technology has replaced it",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0155",
+      "term": "cutting-edge",
+      "currentMeaningVi": "tiên tiến, mới nhất",
+      "currentIpa": "/ˌkʌtɪŋ ˈedʒ/",
+      "currentExamples": [
+        "The lab utilizes cutting-edge medical technology.",
+        "They research cutting-edge AI developments."
+      ],
+      "review": {
+        "canonicalTerm": "cutting-edge",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "adjective",
+        "definitionEn": "using the newest and most advanced technology or ideas",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0156",
+      "term": "state-of-the-art",
+      "currentMeaningVi": "hiện đại nhất",
+      "currentIpa": "/ˌsteɪt əv ðə ˈɑːrt/",
+      "currentExamples": [
+        "The facility is equipped with state-of-the-art tech.",
+        "This studio uses state-of-the-art recording gear."
+      ],
+      "review": {
+        "canonicalTerm": "state-of-the-art",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "adjective",
+        "definitionEn": "using the most modern and advanced technology currently available",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0157",
+      "term": "user-friendly",
+      "currentMeaningVi": "dễ sử dụng",
+      "currentIpa": "/ˌjuːzər ˈfrendli/",
+      "currentExamples": [
+        "The app interface is intuitive and user-friendly.",
+        "Designing user-friendly products increases adoption."
+      ],
+      "review": {
+        "canonicalTerm": "user-friendly",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "adjective",
+        "definitionEn": "easy for people to understand and use",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0158",
+      "term": "portable",
+      "currentMeaningVi": "máy/thiết bị có thể mang theo",
+      "currentIpa": "/ˈpɔːrtəbl/",
+      "currentExamples": [
+        "A portable power bank keeps phones charged outdoors.",
+        "Laptops are convenient portable computers."
+      ],
+      "review": {
+        "canonicalTerm": "portable",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "adjective",
+        "definitionEn": "easy to carry or move from one place to another",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0159",
+      "term": "wireless",
+      "currentMeaningVi": "không dây",
+      "currentIpa": "/ˈwaɪərləs/",
+      "currentExamples": [
+        "Wireless charging pads simplify battery top-ups.",
+        "I upgraded to a wireless keyboard."
+      ],
+      "review": {
+        "canonicalTerm": "wireless",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "adjective",
+        "definitionEn": "using radio or other signals instead of physical cables",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0160",
+      "term": "rechargeable",
+      "currentMeaningVi": "có thể sạc lại",
+      "currentIpa": "/ˌriːˈtʃɑːrdʒəbl/",
+      "currentExamples": [
+        "Use rechargeable batteries to reduce electronic waste.",
+        "The mouse features a built-in rechargeable battery."
+      ],
+      "review": {
+        "canonicalTerm": "rechargeable",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "adjective",
+        "definitionEn": "able to have its battery charged and used again",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0161",
+      "term": "high-tech",
+      "currentMeaningVi": "công nghệ cao",
+      "currentIpa": "/ˌhaɪ ˈtek/",
+      "currentExamples": [
+        "The city built a new high-tech innovation park.",
+        "High-tech devices streamline office operations."
+      ],
+      "review": {
+        "canonicalTerm": "high-tech",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "adjective",
+        "definitionEn": "using very advanced technology",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0162",
+      "term": "innovative",
+      "currentMeaningVi": "có tính đổi mới, sáng tạo",
+      "currentIpa": "/ˈɪnəveɪtɪv/",
+      "currentExamples": [
+        "Startups introduce innovative solutions to markets.",
+        "Her team developed an innovative mobile feature."
+      ],
+      "review": {
+        "canonicalTerm": "innovative",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "adjective",
+        "definitionEn": "introducing new ideas, methods, or technology",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-technology-0163",
+      "term": "innovation",
+      "currentMeaningVi": "sự đổi mới công nghệ",
+      "currentIpa": "/ˌɪnəˈveɪʃn/",
+      "currentExamples": [
+        "Technological innovation drives economic growth.",
+        "The company encourages innovation among engineers."
+      ],
+      "review": {
+        "canonicalTerm": "innovation",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a new idea, method, or technology, or the process of creating one",
+        "collocations": [],
+        "tags": [
+          "technology",
+          "digital"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    }
+  ]
+}

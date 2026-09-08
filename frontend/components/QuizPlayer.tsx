@@ -5,7 +5,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Check, Clock3, LockKeyhole, Trophy, Users, Volume2, X } from "lucide-react";
 import { normalizeAnswer } from "@/lib/catalog";
-import { decodeQuiz, getIdentity, hashRoomPassword, saveQuizAttempt, setGuestNickname, type QuizAttempt, type QuizDraft, type QuizParticipant, type QuizRoom } from "@/lib/storage";
+import { decodeQuiz, getIdentity, hashRoomPassword, saveQuizAttempt, saveQuizPracticeProgress, setGuestNickname, type QuizAttempt, type QuizDraft, type QuizParticipant, type QuizRoom } from "@/lib/storage";
 import { createSharedRoom, getSharedRoomByCode, joinSharedRoom, leaveSharedRoom, subscribeSharedRoom, updateSharedParticipant } from "@/lib/firebaseQuizRooms";
 
 function formatTime(seconds: number) { const minutes = Math.floor(seconds / 60); return `${String(minutes).padStart(2, "0")}:${String(seconds % 60).padStart(2, "0")}`; }
@@ -123,7 +123,7 @@ export function QuizPlayer() {
   function finishQuiz(finalAnswers = answersRef.current) {
     if (!quiz || result || finishingRef.current) return;
     finishingRef.current = true;
-    const reviews = quiz.questions.map((question, index) => ({ questionId: question.id || `question-${index}`, prompt: question.prompt, answer: finalAnswers[index] || "", correctAnswer: question.answer, correct: isCorrect(finalAnswers[index] || "", question.answer) }));
+    const reviews = quiz.questions.map((question, index) => ({ questionId: question.id || `question-${index}`, prompt: question.prompt, answer: finalAnswers[index] || "", correctAnswer: question.answer, correct: isCorrect(finalAnswers[index] || "", question.answer), sourceItemId: question.sourceItemId, topic: question.topic }));
     const correct = reviews.filter((item) => item.correct).length;
     const wrong = quiz.questions.length - correct;
     const durationSeconds = Math.max(1, Math.round((Date.now() - (startedAt || Date.now())) / 1000));
@@ -132,6 +132,7 @@ export function QuizPlayer() {
     const speedScore = correct ? Math.max(0, Math.round((1 - Math.min(durationSeconds, timeBudget) / timeBudget) * 200)) : 0;
     const attempt: QuizAttempt = { id: `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`, quizId: quiz.id, quizTitle: quiz.title, nickname, identityType, score: accuracyScore + speedScore, correct, wrong, total: quiz.questions.length, durationSeconds, createdAt: Date.now(), answers: reviews };
     saveQuizAttempt(attempt);
+    saveQuizPracticeProgress(quiz, attempt);
     if (participant && room) void updateSharedParticipant(room.code, participant.id, { status: "finished", currentQuestion: quiz.questions.length - 1, currentAnswer: finalAnswers.at(-1) || "", correct, wrong, score: attempt.score, total: quiz.questions.length, finishedAt: Date.now() });
     answersRef.current = finalAnswers; setAnswers(finalAnswers); setResult(attempt);
   }

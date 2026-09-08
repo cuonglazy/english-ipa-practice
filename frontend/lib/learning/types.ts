@@ -93,6 +93,8 @@ export interface VocabularyItemV2
 
   definitionEn?: string;
 
+  alternativeForms?: string[];
+
   pronunciations:
     Partial<Record<PronunciationVariant, PronunciationV2>>;
 

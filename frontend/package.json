@@ -12,8 +12,10 @@
         "lint": "eslint . --ignore-pattern .next",
         "typecheck": "tsc --noEmit",
         "data:migrate:v2": "node scripts/migrate-vocabulary-v2.mjs",
-        "data:check:v2": "node scripts/check-learning-data-v2.mjs",
-        "test": "npm run typecheck && npm run lint && npm run build && node --test tests/next-build.test.mjs",
+        "data:check:v2": "node scripts/check-learning-data-v2.mjs && node scripts/check-sentence-data-v2.mjs",
+        "data:curate:sentences:auto": "node scripts/auto-curate-sentences-v2.mjs",
+        "lesson:inspect": "node scripts/inspect-daily-lesson-planner.mjs",
+        "test": "npm run typecheck && npm run lint && npm run build && node --test tests/next-build.test.mjs tests/progress-mastery.test.mjs tests/learning-contract.test.mjs tests/daily-lesson-planner.test.mjs tests/phase5-continuity.test.mjs tests/phase6-ai-review.test.mjs",
         "check": "npm run typecheck && npm run lint"
     },
     "dependencies": {

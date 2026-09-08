@@ -1,0 +1,6846 @@
+{
+  "schemaVersion": 2,
+  "contentType": "sentence",
+  "topicId": "wh-question",
+  "items": [
+    {
+      "id": "sentence-wh-question-0001",
+      "type": "sentence",
+      "text": "What is your name?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tên bạn là gì?",
+      "structure": "What + be + possessive pronoun + noun",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɒt ɪz jɔːr neɪm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0001-ex-01",
+          "text": "What is your full name?"
+        },
+        {
+          "id": "sentence-wh-question-0001-ex-02",
+          "text": "What is his sister's name?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0002",
+      "type": "sentence",
+      "text": "What do you do for a living?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn làm nghề gì để kiếm sống?",
+      "structure": "What + do + subject + do + prepositional phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɒt duː juː duː fɔːr ə ˈlɪvɪŋ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0002-ex-01",
+          "text": "What does your father do for a living?"
+        },
+        {
+          "id": "sentence-wh-question-0002-ex-02",
+          "text": "What do they do for work?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0003",
+      "type": "sentence",
+      "text": "What time does the train leave?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Mấy giờ chuyến tàu khởi hành?",
+      "structure": "What + noun + does + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɒt taɪm dʌz ðə treɪn liːv/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0003-ex-01",
+          "text": "What time does the store open?"
+        },
+        {
+          "id": "sentence-wh-question-0003-ex-02",
+          "text": "What time does your flight arrive?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "travel",
+        "time"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0004",
+      "type": "sentence",
+      "text": "What are you doing right now?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn đang làm gì ngay lúc này?",
+      "structure": "What + be + subject + verb-ing",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɒt ɑːr juː ˈduːɪŋ raɪt naʊ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0004-ex-01",
+          "text": "What is she cooking right now?"
+        },
+        {
+          "id": "sentence-wh-question-0004-ex-02",
+          "text": "What are they studying in the room?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "continuous-aspect"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0005",
+      "type": "sentence",
+      "text": "What kind of music do you like?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn thích loại nhạc nào?",
+      "structure": "What + noun phrase + do + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɒt kaɪnd əv ˈmjuːzɪk duː juː laɪk/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0005-ex-01",
+          "text": "What kind of movies do you watch?"
+        },
+        {
+          "id": "sentence-wh-question-0005-ex-02",
+          "text": "What kind of sports does he play?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "hobbies"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0006",
+      "type": "sentence",
+      "text": "What happened to your car?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Chuyện gì đã xảy ra với xe của bạn vậy?",
+      "structure": "What + verb-past + prepositional phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɒt ˈhæpənd tuː jɔːr kɑːr/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0006-ex-01",
+          "text": "What happened at school yesterday?"
+        },
+        {
+          "id": "sentence-wh-question-0006-ex-02",
+          "text": "What happened to your phone screen?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0007",
+      "type": "sentence",
+      "text": "What would you like to drink?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn muốn uống đồ uống gì?",
+      "structure": "What + would + subject + like + to-infinitive",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɒt wʊd juː laɪk tuː drɪŋk/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0007-ex-01",
+          "text": "What would you like to eat for dinner?"
+        },
+        {
+          "id": "sentence-wh-question-0007-ex-02",
+          "text": "What would she like for her birthday?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "modal-verbs",
+        "food",
+        "requests"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0008",
+      "type": "sentence",
+      "text": "What makes you feel happy?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Điều gì làm bạn cảm thấy hạnh phúc?",
+      "structure": "What + verb-s + object + bare-infinitive + adjective",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɒt meɪks juː fiːl ˈhæpi/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0008-ex-01",
+          "text": "What makes him feel stressed?"
+        },
+        {
+          "id": "sentence-wh-question-0008-ex-02",
+          "text": "What makes this place so special?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0009",
+      "type": "sentence",
+      "text": "What did you buy at the supermarket?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn đã mua gì ở siêu thị?",
+      "structure": "What + did + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɒt dɪd juː baɪ æt ðə ˈsuːpəmɑːkɪt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0009-ex-01",
+          "text": "What did she say to you?"
+        },
+        {
+          "id": "sentence-wh-question-0009-ex-02",
+          "text": "What did they learn in class today?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple",
+        "shopping"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0010",
+      "type": "sentence",
+      "text": "What should I wear to the party?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tôi nên mặc gì đến bữa tiệc?",
+      "structure": "What + modal + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɒt ʃʊd aɪ weər tuː ðə ˈpɑːti/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0010-ex-01",
+          "text": "What should we do this weekend?"
+        },
+        {
+          "id": "sentence-wh-question-0010-ex-02",
+          "text": "What should he bring to the interview?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "modal-verbs"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0011",
+      "type": "sentence",
+      "text": "What is your favorite color?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Màu sắc yêu thích của bạn là gì?",
+      "structure": "What + be + possessive pronoun + adjective + noun",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɒt ɪz jɔːr ˈfeɪvərɪt ˈkʌlər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0011-ex-01",
+          "text": "What is her favorite dish?"
+        },
+        {
+          "id": "sentence-wh-question-0011-ex-02",
+          "text": "What is your favorite season of the year?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0012",
+      "type": "sentence",
+      "text": "What do you mean by that?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Ý bạn là sao khi nói như vậy?",
+      "structure": "What + do + subject + mean + prepositional phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɒt duː juː miːn baɪ ðæt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0012-ex-01",
+          "text": "What does this word mean?"
+        },
+        {
+          "id": "sentence-wh-question-0012-ex-02",
+          "text": "What do you mean by this statement?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0013",
+      "type": "sentence",
+      "text": "What size of shoes do you wear?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn đi giày cỡ bao nhiêu?",
+      "structure": "What + noun phrase + do + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɒt saɪz əv ʃuːz duː juː weər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0013-ex-01",
+          "text": "What size shirt do you need?"
+        },
+        {
+          "id": "sentence-wh-question-0013-ex-02",
+          "text": "What color jacket does she wear?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "shopping"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0014",
+      "type": "sentence",
+      "text": "What is the weather like today?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Thời tiết hôm nay thế nào?",
+      "structure": "What + be + subject + like",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɒt ɪz ðə ˈweðər laɪk təˈdeɪ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0014-ex-01",
+          "text": "What is the city like in winter?"
+        },
+        {
+          "id": "sentence-wh-question-0014-ex-02",
+          "text": "What is your new teacher like?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "weather",
+        "time"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0015",
+      "type": "sentence",
+      "text": "What are your main goals for this year?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Các mục tiêu chính của bạn trong năm nay là gì?",
+      "structure": "What + be + possessive pronoun + noun",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɒt ɑːr jɔːr meɪn ɡəʊlz fɔːr ðɪs jɪər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0015-ex-01",
+          "text": "What are your plans for tomorrow?"
+        },
+        {
+          "id": "sentence-wh-question-0015-ex-02",
+          "text": "What are his duties at the company?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "time"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0016",
+      "type": "sentence",
+      "text": "What seems to be the problem here?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Dường như có vấn đề gì ở đây vậy?",
+      "structure": "What + seems + to-infinitive + noun phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɒt siːmz tuː biː ðə ˈprɒbləm hɪər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0016-ex-01",
+          "text": "What seems to be wrong with the engine?"
+        },
+        {
+          "id": "sentence-wh-question-0016-ex-02",
+          "text": "What appears to be the main cause?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0017",
+      "type": "sentence",
+      "text": "What time are we meeting tomorrow?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Mấy giờ chúng ta gặp nhau vào ngày mai?",
+      "structure": "What + time + be + subject + verb-ing",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɒt taɪm ɑːr wiː ˈmiːtɪŋ təˈmɒrəʊ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0017-ex-01",
+          "text": "What time are they leaving the office?"
+        },
+        {
+          "id": "sentence-wh-question-0017-ex-02",
+          "text": "What time is she arriving at the airport?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "continuous-aspect",
+        "jobs",
+        "time"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0018",
+      "type": "sentence",
+      "text": "What made you change your mind?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Điều gì đã khiến bạn thay đổi ý định?",
+      "structure": "What + verb-past + object + bare-infinitive",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɒt meɪd juː tʃeɪndʒ jɔːr maɪnd/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0018-ex-01",
+          "text": "What made him choose this career?"
+        },
+        {
+          "id": "sentence-wh-question-0018-ex-02",
+          "text": "What made them decide to move abroad?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0019",
+      "type": "sentence",
+      "text": "What is the best way to learn English?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Cách tốt nhất để học tiếng Anh là gì?",
+      "structure": "What + be + noun phrase + to-infinitive",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɒt ɪz ðə best weɪ tuː lɜːn ˈɪŋɡlɪʃ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0019-ex-01",
+          "text": "What is the fastest way to get to the station?"
+        },
+        {
+          "id": "sentence-wh-question-0019-ex-02",
+          "text": "What is the easiest method to solve this?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "education"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0020",
+      "type": "sentence",
+      "text": "What do you usually eat for breakfast?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn thường ăn gì vào bữa sáng?",
+      "structure": "What + do + subject + adverb + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɒt duː juː ˈjuːʒuəli iːt fɔːr ˈbrekfəst/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0020-ex-01",
+          "text": "What do you usually do on Sundays?"
+        },
+        {
+          "id": "sentence-wh-question-0020-ex-02",
+          "text": "What does she usually read in the evening?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "food",
+        "routines"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0021",
+      "type": "sentence",
+      "text": "What language do they speak in Brazil?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Họ nói ngôn ngữ gì ở Brazil?",
+      "structure": "What + noun + do + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɒt ˈlæŋɡwɪdʒ duː ðeɪ spiːk ɪn brəˈzɪl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0021-ex-01",
+          "text": "What language do people speak in Canada?"
+        },
+        {
+          "id": "sentence-wh-question-0021-ex-02",
+          "text": "What dialect does he speak at home?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0022",
+      "type": "sentence",
+      "text": "What time do you go to bed?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Mấy giờ bạn đi ngủ?",
+      "structure": "What + time + do + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɒt taɪm duː juː ɡəʊ tuː bed/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0022-ex-01",
+          "text": "What time do you wake up every morning?"
+        },
+        {
+          "id": "sentence-wh-question-0022-ex-02",
+          "text": "What time does he finish work?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "routines",
+        "time"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0023",
+      "type": "sentence",
+      "text": "Where do you live?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn sống ở đâu?",
+      "structure": "Where + do + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wer duː juː lɪv/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0023-ex-01",
+          "text": "Where does your family live?"
+        },
+        {
+          "id": "sentence-wh-question-0023-ex-02",
+          "text": "Where do they work during the week?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "home"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0024",
+      "type": "sentence",
+      "text": "Where did you go on vacation last summer?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn đã đi đâu nghỉ mát vào mùa hè năm ngoái?",
+      "structure": "Where + did + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wer dɪd juː ɡəʊ ɒn vəˈkeɪʃn lɑːst ˈsʌmər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0024-ex-01",
+          "text": "Where did she study university?"
+        },
+        {
+          "id": "sentence-wh-question-0024-ex-02",
+          "text": "Where did you buy that beautiful sweater?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple",
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0025",
+      "type": "sentence",
+      "text": "Where is the nearest bus stop?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Trạm xe buýt gần nhất ở đâu?",
+      "structure": "Where + be + noun phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wer ɪz ðə ˈnɪərɪst bʌs stɒp/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0025-ex-01",
+          "text": "Where is the main hospital located?"
+        },
+        {
+          "id": "sentence-wh-question-0025-ex-02",
+          "text": "Where is the nearest automated teller machine?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0026",
+      "type": "sentence",
+      "text": "Where can I park my car?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tôi có thể đỗ xe ô tô ở đâu?",
+      "structure": "Where + modal + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wer kæn aɪ pɑːk maɪ kɑːr/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0026-ex-01",
+          "text": "Where can we buy fresh vegetables?"
+        },
+        {
+          "id": "sentence-wh-question-0026-ex-02",
+          "text": "Where can I find a quiet place to study?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "modal-verbs",
+        "requests"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0027",
+      "type": "sentence",
+      "text": "Where were you born?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn sinh ra ở đâu?",
+      "structure": "Where + be-past + subject + verb-participle",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wer wɜːr juː bɔːn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0027-ex-01",
+          "text": "Where was your grandfather born?"
+        },
+        {
+          "id": "sentence-wh-question-0027-ex-02",
+          "text": "Where were those shoes made?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple",
+        "passive-voice"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0028",
+      "type": "sentence",
+      "text": "Where are you going right now?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bây giờ bạn đang đi đâu thế?",
+      "structure": "Where + be + subject + verb-ing",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wer ɑːr juː ˈɡəʊɪŋ raɪt naʊ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0028-ex-01",
+          "text": "Where is she travelling next week?"
+        },
+        {
+          "id": "sentence-wh-question-0028-ex-02",
+          "text": "Where are they heading after the movie?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "continuous-aspect"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0029",
+      "type": "sentence",
+      "text": "Where do you usually buy your clothes?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn thường mua quần áo ở đâu?",
+      "structure": "Where + do + subject + adverb + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wer duː juː ˈjuːʒuəli baɪ jɔːr kləʊðz/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0029-ex-01",
+          "text": "Where do you usually spend your holidays?"
+        },
+        {
+          "id": "sentence-wh-question-0029-ex-02",
+          "text": "Where does he usually exercise in the morning?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "shopping",
+        "routines"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0030",
+      "type": "sentence",
+      "text": "Where should we meet for lunch?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Chúng ta nên gặp nhau ở đâu để ăn trưa?",
+      "structure": "Where + modal + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wer ʃʊd wiː miːt fɔːr lʌntʃ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0030-ex-01",
+          "text": "Where should I put these heavy boxes?"
+        },
+        {
+          "id": "sentence-wh-question-0030-ex-02",
+          "text": "Where should they submit the application form?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "modal-verbs",
+        "food"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0031",
+      "type": "sentence",
+      "text": "Where have you been all day?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Cả ngày hôm nay bạn đã ở đâu vậy?",
+      "structure": "Where + have + subject + been",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wer hæv juː biːn ɔːl deɪ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0031-ex-01",
+          "text": "Where has she worked before this job?"
+        },
+        {
+          "id": "sentence-wh-question-0031-ex-02",
+          "text": "Where have they hidden the keys?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0032",
+      "type": "sentence",
+      "text": "Where is the rest room in this building?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Nhà vệ sinh ở đâu trong tòa nhà này?",
+      "structure": "Where + be + noun phrase + prepositional phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wer ɪz ðə rest ruːm ɪn ðɪs ˈbɪldɪŋ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0032-ex-01",
+          "text": "Where is the emergency exit on this floor?"
+        },
+        {
+          "id": "sentence-wh-question-0032-ex-02",
+          "text": "Where is the customer service desk?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "health",
+        "home"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0033",
+      "type": "sentence",
+      "text": "Where do these keys belong?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Những chiếc chìa khóa này thuộc về chỗ nào?",
+      "structure": "Where + do + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wer duː ðiːz kiːz bɪˈlɒŋ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0033-ex-01",
+          "text": "Where do these books belong on the shelf?"
+        },
+        {
+          "id": "sentence-wh-question-0033-ex-02",
+          "text": "Where does this document go?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0034",
+      "type": "sentence",
+      "text": "Where did you hide the extra money?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn đã giấu số tiền dư ở đâu?",
+      "structure": "Where + did + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wer dɪd juː haɪd ði ˈekstrə ˈmʌni/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0034-ex-01",
+          "text": "Where did he put his passport?"
+        },
+        {
+          "id": "sentence-wh-question-0034-ex-02",
+          "text": "Where did she leave her handbag?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0035",
+      "type": "sentence",
+      "text": "Where will you live after graduation?",
+      "cefr": "B1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn sẽ sống ở đâu sau khi tốt nghiệp?",
+      "structure": "Where + will + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wer wɪl juː lɪv ˈɑːftər ˌɡrædʒuˈeɪʃn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0035-ex-01",
+          "text": "Where will they build the new station?"
+        },
+        {
+          "id": "sentence-wh-question-0035-ex-02",
+          "text": "Where will she stay during her trip?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "modal-verbs",
+        "subordinate-clauses",
+        "home"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0036",
+      "type": "sentence",
+      "text": "Where does this bus lead to?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Chuyến xe buýt này dẫn đến đâu?",
+      "structure": "Where + does + subject + verb + preposition",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wer dʌz ðɪs bʌs liːd tuː/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0036-ex-01",
+          "text": "Where does this highway go?"
+        },
+        {
+          "id": "sentence-wh-question-0036-ex-02",
+          "text": "Where does this narrow path lead?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0037",
+      "type": "sentence",
+      "text": "Where can we get the tickets?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Chúng ta có thể lấy vé ở đâu?",
+      "structure": "Where + modal + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wer kæn wiː ɡet ðə ˈtɪkɪts/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0037-ex-01",
+          "text": "Where can I exchange money here?"
+        },
+        {
+          "id": "sentence-wh-question-0037-ex-02",
+          "text": "Where can she rent a bicycle?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "modal-verbs"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0038",
+      "type": "sentence",
+      "text": "Where were you at 8 p.m yesterday?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn đã ở đâu lúc 8 giờ tối qua?",
+      "structure": "Where + be-past + subject + prepositional phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wer wɜːr juː æt eɪt piː em ˈjestədeɪ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0038-ex-01",
+          "text": "Where was he when the phone rang?"
+        },
+        {
+          "id": "sentence-wh-question-0038-ex-02",
+          "text": "Where were they when the power went out?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple",
+        "time"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0039",
+      "type": "sentence",
+      "text": "Where are my reading glasses?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Kính đọc sách của tôi đang ở đâu?",
+      "structure": "Where + be + possessive pronoun + noun",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wer ɑːr maɪ ˈriːdɪŋ ˈɡlɑːsɪz/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0039-ex-01",
+          "text": "Where are your car keys?"
+        },
+        {
+          "id": "sentence-wh-question-0039-ex-02",
+          "text": "Where are his documents stored?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0040",
+      "type": "sentence",
+      "text": "Where did you spend your childhood?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn đã trải qua thời thơ ấu ở đâu?",
+      "structure": "Where + did + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wer dɪd juː spend jɔːr ˈtʃaɪldhʊd/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0040-ex-01",
+          "text": "Where did she grow up?"
+        },
+        {
+          "id": "sentence-wh-question-0040-ex-02",
+          "text": "Where did they spend their winter holiday?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0041",
+      "type": "sentence",
+      "text": "Where is the best coffee shop around here?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Quán cà phê ngon nhất quanh đây ở đâu?",
+      "structure": "Where + be + noun phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wer ɪz ðə best ˈkɒfi ʃɒp əˈraʊnd hɪər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0041-ex-01",
+          "text": "Where is the nearest Italian restaurant?"
+        },
+        {
+          "id": "sentence-wh-question-0041-ex-02",
+          "text": "Where is the quietest park in town?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "shopping",
+        "food"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0042",
+      "type": "sentence",
+      "text": "Where do you plan to go this evening?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tối nay bạn dự định đi đâu?",
+      "structure": "Where + do + subject + verb + to-infinitive",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wer duː juː plæn tuː ɡəʊ ðɪs ˈiːvnɪŋ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0042-ex-01",
+          "text": "Where does she intend to travel next?"
+        },
+        {
+          "id": "sentence-wh-question-0042-ex-02",
+          "text": "Where do they plan to hold the conference?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "time"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0043",
+      "type": "sentence",
+      "text": "When is your birthday?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Khi nào là sinh nhật của bạn?",
+      "structure": "When + be + possessive pronoun + noun",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wen ɪz jɔːr ˈbɜːθdeɪ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0043-ex-01",
+          "text": "When is their wedding anniversary?"
+        },
+        {
+          "id": "sentence-wh-question-0043-ex-02",
+          "text": "When is the official national holiday?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0044",
+      "type": "sentence",
+      "text": "When does the library close?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Khi nào thư viện đóng cửa?",
+      "structure": "When + does + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wen dʌz ðə ˈlaɪbrəri kləʊz/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0044-ex-01",
+          "text": "When does the museum open in the morning?"
+        },
+        {
+          "id": "sentence-wh-question-0044-ex-02",
+          "text": "When does the supermarket close on Sundays?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "education"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0045",
+      "type": "sentence",
+      "text": "When did you graduate from college?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn đã tốt nghiệp đại học khi nào?",
+      "structure": "When + did + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wen dɪd juː ˈɡrædʒueɪt frəm ˈkɒlɪdʒ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0045-ex-01",
+          "text": "When did she start working at the firm?"
+        },
+        {
+          "id": "sentence-wh-question-0045-ex-02",
+          "text": "When did they move into this house?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0046",
+      "type": "sentence",
+      "text": "When will the meeting start?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Khi nào cuộc họp sẽ bắt đầu?",
+      "structure": "When + will + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wen wɪl ðə ˈmiːtɪŋ stɑːt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0046-ex-01",
+          "text": "When will the train arrive at the station?"
+        },
+        {
+          "id": "sentence-wh-question-0046-ex-02",
+          "text": "When will the new hospital open?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "modal-verbs",
+        "jobs"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0047",
+      "type": "sentence",
+      "text": "When are you going to visit your parents?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Khi nào bạn dự định đi thăm bố mẹ?",
+      "structure": "When + be + subject + going to + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wen ɑːr juː ˈɡəʊɪŋ tuː ˈvɪzɪt jɔːr ˈpeərənts/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0047-ex-01",
+          "text": "When is she going to submit her thesis?"
+        },
+        {
+          "id": "sentence-wh-question-0047-ex-02",
+          "text": "When are they going to fix the road?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0048",
+      "type": "sentence",
+      "text": "When is the deadline for this project?",
+      "cefr": "B1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Khi nào là hạn chót cho dự án này?",
+      "structure": "When + be + noun phrase + prepositional phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wen ɪz ðə ˈdedlaɪn fɔːr ðɪs ˈprɒdʒekt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0048-ex-01",
+          "text": "When is the deadline for application?"
+        },
+        {
+          "id": "sentence-wh-question-0048-ex-02",
+          "text": "When is the final date for submission?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "jobs"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0049",
+      "type": "sentence",
+      "text": "When do you usually wake up on weekends?",
+      "cefr": "B1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn thường thức dậy khi nào vào cuối tuần?",
+      "structure": "When + do + subject + adverb + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wen duː juː ˈjuːʒuəli weɪk ʌp ɒn ˌwiːkˈendz/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0049-ex-01",
+          "text": "When do you usually exercise during the day?"
+        },
+        {
+          "id": "sentence-wh-question-0049-ex-02",
+          "text": "When does he usually leave for work?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "phrasal-verbs",
+        "routines"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0050",
+      "type": "sentence",
+      "text": "When was the last time you saw him?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Lần cuối cùng bạn gặp anh ấy là khi nào?",
+      "structure": "When + be-past + noun phrase + subject + verb-past",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wen wɒz ðə lɑːst taɪm juː sɔː hɪm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0050-ex-01",
+          "text": "When was the last time she called you?"
+        },
+        {
+          "id": "sentence-wh-question-0050-ex-02",
+          "text": "When was the last time they went abroad?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple",
+        "time"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0051",
+      "type": "sentence",
+      "text": "When can I expect your reply?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Khi nào tôi có thể trông chờ câu trả lời của bạn?",
+      "structure": "When + modal + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wen kæn aɪ ɪkˈspekt jɔːr rɪˈplaɪ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0051-ex-01",
+          "text": "When can we collect the results?"
+        },
+        {
+          "id": "sentence-wh-question-0051-ex-02",
+          "text": "When can she start her new job?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "modal-verbs",
+        "requests"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0052",
+      "type": "sentence",
+      "text": "When did it start raining?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Trời đã bắt đầu mưa từ khi nào?",
+      "structure": "When + did + subject + verb + verb-ing",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wen dɪd ɪt stɑːt ˈreɪnɪŋ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0052-ex-01",
+          "text": "When did the snow start falling?"
+        },
+        {
+          "id": "sentence-wh-question-0052-ex-02",
+          "text": "When did the concert begin?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple",
+        "weather"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0053",
+      "type": "sentence",
+      "text": "When does the plane take off?",
+      "cefr": "B1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Khi nào máy bay cất cánh?",
+      "structure": "When + does + subject + phrasal verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wen dʌz ðə pleɪn teɪk ɒf/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0053-ex-01",
+          "text": "When does the bus depart from the terminal?"
+        },
+        {
+          "id": "sentence-wh-question-0053-ex-02",
+          "text": "When does the boat set sail?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "phrasal-verbs"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0054",
+      "type": "sentence",
+      "text": "When will you return my book?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Khi nào bạn sẽ trả lại sách cho tôi?",
+      "structure": "When + will + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wen wɪl juː rɪˈtɜːn maɪ bʊk/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0054-ex-01",
+          "text": "When will he finish repairing the roof?"
+        },
+        {
+          "id": "sentence-wh-question-0054-ex-02",
+          "text": "When will she pay back the loan?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "modal-verbs",
+        "hobbies"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0055",
+      "type": "sentence",
+      "text": "When are they arriving at the hotel?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Khi nào họ sẽ đến khách sạn?",
+      "structure": "When + be + subject + verb-ing",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wen ɑːr ðeɪ əˈraɪvɪŋ æt ðə həʊˈtel/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0055-ex-01",
+          "text": "When is the manager coming back?"
+        },
+        {
+          "id": "sentence-wh-question-0055-ex-02",
+          "text": "When are the guests landing at the airport?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "continuous-aspect",
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0056",
+      "type": "sentence",
+      "text": "When should we turn off the lights?",
+      "cefr": "B1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Khi nào chúng ta nên tắt đèn?",
+      "structure": "When + modal + subject + phrasal verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wen ʃʊd wiː tɜːn ɒf ðə laɪts/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0056-ex-01",
+          "text": "When should I stop taking this medication?"
+        },
+        {
+          "id": "sentence-wh-question-0056-ex-02",
+          "text": "When should they submit their reports?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "modal-verbs",
+        "phrasal-verbs"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0057",
+      "type": "sentence",
+      "text": "When did you first meet your best friend?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Lần đầu tiên bạn gặp người bạn thân nhất là khi nào?",
+      "structure": "When + did + subject + adverb + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wen dɪd juː fɜːst miːt jɔːr best frend/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0057-ex-01",
+          "text": "When did she first learn to drive?"
+        },
+        {
+          "id": "sentence-wh-question-0057-ex-02",
+          "text": "When did they first visit this city?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0058",
+      "type": "sentence",
+      "text": "When is the next train to London?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Khi nào có chuyến tàu tiếp theo đi Luân Đôn?",
+      "structure": "When + be + noun phrase + prepositional phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wen ɪz ðə nekst treɪn tuː ˈlʌndən/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0058-ex-01",
+          "text": "When is the next departure to Paris?"
+        },
+        {
+          "id": "sentence-wh-question-0058-ex-02",
+          "text": "When is the next available appointment?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0059",
+      "type": "sentence",
+      "text": "When does school break up for summer?",
+      "cefr": "B1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Khi nào trường học nghỉ hè?",
+      "structure": "When + does + subject + phrasal verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wen dʌz skuːl breɪk ʌp fɔːr ˈsʌmər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0059-ex-01",
+          "text": "When does the festival start this month?"
+        },
+        {
+          "id": "sentence-wh-question-0059-ex-02",
+          "text": "When does the semester end?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "phrasal-verbs",
+        "education"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0060",
+      "type": "sentence",
+      "text": "When were these photos taken?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Những bức ảnh này được chụp từ khi nào?",
+      "structure": "When + be-past + subject + verb-participle",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wen wɜːr ðiːz ˈfəʊtəʊz ˈteɪkən/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0060-ex-01",
+          "text": "When was this castle built?"
+        },
+        {
+          "id": "sentence-wh-question-0060-ex-02",
+          "text": "When were these documents written?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple",
+        "passive-voice"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0061",
+      "type": "sentence",
+      "text": "When will the doctor be available?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Khi nào bác sĩ sẽ có mặt?",
+      "structure": "When + will + subject + be + adjective",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wen wɪl ðə ˈdɒktər biː əˈveɪləbl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0061-ex-01",
+          "text": "When will the manager be free?"
+        },
+        {
+          "id": "sentence-wh-question-0061-ex-02",
+          "text": "When will the room be ready for check-in?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "modal-verbs",
+        "health"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0062",
+      "type": "sentence",
+      "text": "When do you feel most productive?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn cảm thấy làm việc năng suất nhất vào khi nào?",
+      "structure": "When + do + subject + feel + adjective",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wen duː juː fiːl məʊst prəˈdʌktɪv/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0062-ex-01",
+          "text": "When does he feel most relaxed?"
+        },
+        {
+          "id": "sentence-wh-question-0062-ex-02",
+          "text": "When do you feel most creative?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0063",
+      "type": "sentence",
+      "text": "Why are you so late today?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tại sao hôm nay bạn lại đến muộn thế?",
+      "structure": "Why + be + subject + adjective",
+      "pronunciations": {
+        "default": {
+          "ipa": "/waɪ ɑːr juː səʊ leɪt təˈdeɪ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0063-ex-01",
+          "text": "Why is she so tired this morning?"
+        },
+        {
+          "id": "sentence-wh-question-0063-ex-02",
+          "text": "Why are they so excited about the trip?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "time"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0064",
+      "type": "sentence",
+      "text": "Why did you choose to study medicine?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tại sao bạn lại chọn học ngành y?",
+      "structure": "Why + did + subject + verb + to-infinitive",
+      "pronunciations": {
+        "default": {
+          "ipa": "/waɪ dɪd juː tʃuːz tuː ˈstʌdi ˈmedsn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0064-ex-01",
+          "text": "Why did he decide to quit his job?"
+        },
+        {
+          "id": "sentence-wh-question-0064-ex-02",
+          "text": "Why did she move to another city?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple",
+        "education",
+        "health"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0065",
+      "type": "sentence",
+      "text": "Why isn't the computer working?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tại sao chiếc máy tính lại không hoạt động?",
+      "structure": "Why + be-negative + subject + verb-ing",
+      "pronunciations": {
+        "default": {
+          "ipa": "/waɪ ˈɪznt ðə kəmˈpjuːtər ˈwɜːkɪŋ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0065-ex-01",
+          "text": "Why isn't the air conditioner turning on?"
+        },
+        {
+          "id": "sentence-wh-question-0065-ex-02",
+          "text": "Why aren't they answering the phone?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "continuous-aspect",
+        "technology"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0066",
+      "type": "sentence",
+      "text": "Why do leaves turn yellow in autumn?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tại sao lá cây lại chuyển sang màu vàng vào mùa thu?",
+      "structure": "Why + do + subject + verb + adjective",
+      "pronunciations": {
+        "default": {
+          "ipa": "/waɪ duː liːvz tɜːn ˈjeləʊ ɪn ˈɔːtəm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0066-ex-01",
+          "text": "Why do birds fly south for winter?"
+        },
+        {
+          "id": "sentence-wh-question-0066-ex-02",
+          "text": "Why does ice float on water?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0067",
+      "type": "sentence",
+      "text": "Why did she leave the meeting early?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tại sao cô ấy lại rời cuộc họp sớm?",
+      "structure": "Why + did + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/waɪ dɪd ʃiː liːv ðə ˈmiːtɪŋ ˈɜːli/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0067-ex-01",
+          "text": "Why did you sell your old bicycle?"
+        },
+        {
+          "id": "sentence-wh-question-0067-ex-02",
+          "text": "Why did they cancel the outdoor event?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple",
+        "jobs"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0068",
+      "type": "sentence",
+      "text": "Why do you think English is important?",
+      "cefr": "B1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tại sao bạn nghĩ tiếng Anh lại quan trọng?",
+      "structure": "Why + do + subject + think + clause",
+      "pronunciations": {
+        "default": {
+          "ipa": "/waɪ duː juː θɪŋk ˈɪŋɡlɪʃ ɪz ɪmˈpɔːtnt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0068-ex-01",
+          "text": "Why do you think he was angry?"
+        },
+        {
+          "id": "sentence-wh-question-0068-ex-02",
+          "text": "Why do you think this plan will fail?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "education"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0069",
+      "type": "sentence",
+      "text": "Why should we hire you for this position?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tại sao chúng tôi nên tuyển dụng bạn vào vị trí này?",
+      "structure": "Why + modal + subject + verb + object",
+      "pronunciations": {
+        "default": {
+          "ipa": "/waɪ ʃʊd wiː ˈhaɪər juː fɔːr ðɪs pəˈzɪʃn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0069-ex-01",
+          "text": "Why should consumers buy this product?"
+        },
+        {
+          "id": "sentence-wh-question-0069-ex-02",
+          "text": "Why should they change the system?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "modal-verbs"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0070",
+      "type": "sentence",
+      "text": "Why are you laughing at me?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tại sao bạn lại cười tôi?",
+      "structure": "Why + be + subject + verb-ing + prepositional phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/waɪ ɑːr juː ˈlɑːfɪŋ æt miː/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0070-ex-01",
+          "text": "Why is he staring at the wall?"
+        },
+        {
+          "id": "sentence-wh-question-0070-ex-02",
+          "text": "Why are they shouting in the hallway?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "continuous-aspect"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0071",
+      "type": "sentence",
+      "text": "Why didn't you inform me earlier?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tại sao bạn không báo cho tôi biết sớm hơn?",
+      "structure": "Why + did-negative + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/waɪ ˈdɪdnt juː ɪnˈfɔːm miː ˈɜːliər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0071-ex-01",
+          "text": "Why didn't she attend the lecture?"
+        },
+        {
+          "id": "sentence-wh-question-0071-ex-02",
+          "text": "Why didn't they complete the task on time?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0072",
+      "type": "sentence",
+      "text": "Why is prices going up so fast?",
+      "cefr": "B1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tại sao giá cả lại tăng nhanh như vậy?",
+      "structure": "Why + be + subject + phrasal verb-ing",
+      "pronunciations": {
+        "default": {
+          "ipa": "/waɪ ɪz ˈpraɪsɪz ˈɡəʊɪŋ ʌp səʊ fɑːst/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0072-ex-01",
+          "text": "Why is rent increasing every year?"
+        },
+        {
+          "id": "sentence-wh-question-0072-ex-02",
+          "text": "Why is the population growing rapidly?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "continuous-aspect",
+        "phrasal-verbs"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0073",
+      "type": "sentence",
+      "text": "Why don't we take a break now?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tại sao chúng ta không nghỉ giải lao ngay bây giờ nhỉ?",
+      "structure": "Why + do-negative + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/waɪ dəʊnt wiː teɪk ə breɪk naʊ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0073-ex-01",
+          "text": "Why don't you try calling her again?"
+        },
+        {
+          "id": "sentence-wh-question-0073-ex-02",
+          "text": "Why don't we eat out tonight?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0074",
+      "type": "sentence",
+      "text": "Why did you change your phone number?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tại sao bạn lại thay đổi số điện thoại?",
+      "structure": "Why + did + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/waɪ dɪd juː tʃeɪndʒ jɔːr fəʊn ˈnʌmbər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0074-ex-01",
+          "text": "Why did he close his social media account?"
+        },
+        {
+          "id": "sentence-wh-question-0074-ex-02",
+          "text": "Why did she switch her college major?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple",
+        "technology"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0075",
+      "type": "sentence",
+      "text": "Why are you wearing a heavy coat in summer?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tại sao bạn lại mặc áo khoác dày vào mùa hè?",
+      "structure": "Why + be + subject + verb-ing + object",
+      "pronunciations": {
+        "default": {
+          "ipa": "/waɪ ɑːr juː ˈweərɪŋ ə ˈhevi kəʊt ɪn ˈsʌmər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0075-ex-01",
+          "text": "Why is he carrying a large umbrella on a sunny day?"
+        },
+        {
+          "id": "sentence-wh-question-0075-ex-02",
+          "text": "Why are they wearing formal suits today?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "continuous-aspect"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0076",
+      "type": "sentence",
+      "text": "Why does she look so upset today?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tại sao trông cô ấy lại buồn rầu như vậy hôm nay?",
+      "structure": "Why + does + subject + feel/look + adjective",
+      "pronunciations": {
+        "default": {
+          "ipa": "/waɪ dʌz ʃiː lʊk səʊ ʌpˈset təˈdeɪ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0076-ex-01",
+          "text": "Why does he look so worried about the news?"
+        },
+        {
+          "id": "sentence-wh-question-0076-ex-02",
+          "text": "Why do they look so happy today?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "time"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0077",
+      "type": "sentence",
+      "text": "Why was the flight canceled last night?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tại sao chuyến bay lại bị hủy vào tối qua?",
+      "structure": "Why + be-past + subject + verb-participle",
+      "pronunciations": {
+        "default": {
+          "ipa": "/waɪ wɒz ðə flaɪt ˈkænsəld lɑːst naɪt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0077-ex-01",
+          "text": "Why was the football match postponed?"
+        },
+        {
+          "id": "sentence-wh-question-0077-ex-02",
+          "text": "Why were the concert tickets sold out so quickly?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple",
+        "passive-voice",
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0078",
+      "type": "sentence",
+      "text": "Why do you always drink coffee in the evening?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tại sao bạn luôn uống cà phê vào buổi tối?",
+      "structure": "Why + do + subject + adverb + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/waɪ duː juː ˈɔːlweɪz drɪŋk ˈkɒfi ɪn ði ˈiːvnɪŋ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0078-ex-01",
+          "text": "Why does she always arrive ten minutes early?"
+        },
+        {
+          "id": "sentence-wh-question-0078-ex-02",
+          "text": "Why do they always argue over small things?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "food",
+        "routines",
+        "time"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0079",
+      "type": "sentence",
+      "text": "Why didn't you lock the back door?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tại sao bạn không khóa cửa sau?",
+      "structure": "Why + did-negative + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/waɪ ˈdɪdnt juː lɒk ðə bæk dɔːr/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0079-ex-01",
+          "text": "Why didn't he turn off the stove?"
+        },
+        {
+          "id": "sentence-wh-question-0079-ex-02",
+          "text": "Why didn't she save her document before closing?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0080",
+      "type": "sentence",
+      "text": "Why is it important to save energy?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tại sao việc tiết kiệm năng lượng lại quan trọng?",
+      "structure": "Why + be + it + adjective + to-infinitive",
+      "pronunciations": {
+        "default": {
+          "ipa": "/waɪ ɪz ɪt ɪmˈpɔːtnt tuː seɪv ˈenədʒi/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0080-ex-01",
+          "text": "Why is it necessary to sleep eight hours?"
+        },
+        {
+          "id": "sentence-wh-question-0080-ex-02",
+          "text": "Why is it difficult to learn a new skill?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0081",
+      "type": "sentence",
+      "text": "Why will they close the bridge tomorrow?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tại sao họ sẽ đóng cửa cây cầu vào ngày mai?",
+      "structure": "Why + will + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/waɪ wɪl ðeɪ kləʊz ðə brɪdʒ təˈmɒrəʊ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0081-ex-01",
+          "text": "Why will the price of petrol rise next week?"
+        },
+        {
+          "id": "sentence-wh-question-0081-ex-02",
+          "text": "Why will the school remain shut on Monday?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "modal-verbs",
+        "time"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0082",
+      "type": "sentence",
+      "text": "Why do we need to exercise regularly?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tại sao chúng ta cần tập thể dục đều đặn?",
+      "structure": "Why + do + subject + need + to-infinitive",
+      "pronunciations": {
+        "default": {
+          "ipa": "/waɪ duː wiː niːd tuː ˈeksəsaɪz ˈreɡjələli/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0082-ex-01",
+          "text": "Why do people need to drink water daily?"
+        },
+        {
+          "id": "sentence-wh-question-0082-ex-02",
+          "text": "Why does she need to get a passport?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "health"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0083",
+      "type": "sentence",
+      "text": "Who is your favorite English teacher?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Ai là giáo viên tiếng Anh yêu thích của bạn?",
+      "structure": "Who + be + possessive pronoun + noun",
+      "pronunciations": {
+        "default": {
+          "ipa": "/huː ɪz jɔːr ˈfeɪvərɪt ˈɪŋɡlɪʃ ˈtiːtʃər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0083-ex-01",
+          "text": "Who is your favorite movie director?"
+        },
+        {
+          "id": "sentence-wh-question-0083-ex-02",
+          "text": "Who is his primary doctor?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "education"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0084",
+      "type": "sentence",
+      "text": "Who broke the glass vase on the table?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Ai đã làm vỡ chiếc bình thủy tinh trên bàn?",
+      "structure": "Who + verb-past + object + prepositional phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/huː brəʊk ðə ɡlɑːs vɑːz ɒn ðə ˈteɪbl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0084-ex-01",
+          "text": "Who left the window open all night?"
+        },
+        {
+          "id": "sentence-wh-question-0084-ex-02",
+          "text": "Who dropped the keys under the couch?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0085",
+      "type": "sentence",
+      "text": "Who are you waiting for at the station?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn đang chờ ai ở nhà ga vậy?",
+      "structure": "Who + be + subject + verb-ing + preposition",
+      "pronunciations": {
+        "default": {
+          "ipa": "/huː ɑːr juː ˈweɪtɪŋ fɔːr æt ðə ˈsteɪʃn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0085-ex-01",
+          "text": "Who is she looking for in the crowd?"
+        },
+        {
+          "id": "sentence-wh-question-0085-ex-02",
+          "text": "Who are they talking to near the gate?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "continuous-aspect",
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0086",
+      "type": "sentence",
+      "text": "Who will lead the team in this project?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Ai sẽ dẫn dắt đội trong dự án này?",
+      "structure": "Who + will + verb + object",
+      "pronunciations": {
+        "default": {
+          "ipa": "/huː wɪl liːd ðə tiːm ɪn ðɪs ˈprɒdʒekt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0086-ex-01",
+          "text": "Who will present the report tomorrow?"
+        },
+        {
+          "id": "sentence-wh-question-0086-ex-02",
+          "text": "Who will organize the annual event?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "modal-verbs"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0087",
+      "type": "sentence",
+      "text": "Who did you invite to your birthday party?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn đã mời những ai tới bữa tiệc sinh nhật của mình?",
+      "structure": "Who + did + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/huː dɪd juː ɪnˈvaɪt tuː jɔːr ˈbɜːθdeɪ ˈpɑːti/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0087-ex-01",
+          "text": "Who did she meet at the conference?"
+        },
+        {
+          "id": "sentence-wh-question-0087-ex-02",
+          "text": "Who did they consult before making the choice?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0088",
+      "type": "sentence",
+      "text": "Who left this red jacket on the chair?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Ai đã để chiếc áo khoác màu đỏ này trên ghế?",
+      "structure": "Who + verb-past + object + prepositional phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/huː left ðɪs red ˈdʒækɪt ɒn ðə tʃeər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0088-ex-01",
+          "text": "Who brought these delicious pastries?"
+        },
+        {
+          "id": "sentence-wh-question-0088-ex-02",
+          "text": "Who wrote this note on the whiteboard?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple",
+        "shopping"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0089",
+      "type": "sentence",
+      "text": "Who is responsible for managing this department?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Ai chịu trách nhiệm quản lý phòng ban này?",
+      "structure": "Who + be + adjective + prepositional phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/huː ɪz rɪˈspɒnsəbl fɔːr ˈmænɪdʒɪŋ ðɪs dɪˈpɑːtmənt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0089-ex-01",
+          "text": "Who is responsible for organizing the workshop?"
+        },
+        {
+          "id": "sentence-wh-question-0089-ex-02",
+          "text": "Who is in charge of customer support?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0090",
+      "type": "sentence",
+      "text": "Who told you about the secret news?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Ai đã nói với bạn về tin tức bí mật này?",
+      "structure": "Who + verb-past + object + prepositional phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/huː təʊld juː əˈbaʊt ðə ˈsiːkrət njuːz/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0090-ex-01",
+          "text": "Who taught you how to play chess?"
+        },
+        {
+          "id": "sentence-wh-question-0090-ex-02",
+          "text": "Who showed her how to operate the machine?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0091",
+      "type": "sentence",
+      "text": "Who is knocking at the front door?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Ai đang gõ cửa trước vậy?",
+      "structure": "Who + be + verb-ing + prepositional phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/huː ɪz ˈnɒkɪŋ æt ðə frʌnt dɔːr/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0091-ex-01",
+          "text": "Who is calling you at this late hour?"
+        },
+        {
+          "id": "sentence-wh-question-0091-ex-02",
+          "text": "Who is playing the piano downstairs?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "continuous-aspect"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0092",
+      "type": "sentence",
+      "text": "Who solved this difficult math problem?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Ai đã giải bài toán khó này?",
+      "structure": "Who + verb-past + object",
+      "pronunciations": {
+        "default": {
+          "ipa": "/huː sɒlvd ðɪs ˈdɪfɪkəlt mæθ ˈprɒbləm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0092-ex-01",
+          "text": "Who designed this modern building?"
+        },
+        {
+          "id": "sentence-wh-question-0092-ex-02",
+          "text": "Who invented the light bulb?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0093",
+      "type": "sentence",
+      "text": "Who do you think will win the match?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn nghĩ ai sẽ thắng trận đấu này?",
+      "structure": "Who + do + subject + think + clause",
+      "pronunciations": {
+        "default": {
+          "ipa": "/huː duː juː θɪŋk wɪl wɪn ðə mætʃ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0093-ex-01",
+          "text": "Who do you think took the file?"
+        },
+        {
+          "id": "sentence-wh-question-0093-ex-02",
+          "text": "Who do you think will be elected?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "modal-verbs"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0094",
+      "type": "sentence",
+      "text": "Who can help me carry these heavy bags?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Ai có thể giúp tôi xách những chiếc túi nặng này?",
+      "structure": "Who + modal + verb + object + bare-infinitive",
+      "pronunciations": {
+        "default": {
+          "ipa": "/huː kæn help miː ˈkæri ðiːz ˈhevi bæɡz/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0094-ex-01",
+          "text": "Who can answer this question?"
+        },
+        {
+          "id": "sentence-wh-question-0094-ex-02",
+          "text": "Who can translate this document for me?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "modal-verbs"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0095",
+      "type": "sentence",
+      "text": "Who was sitting next to you at dinner?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Ai đã ngồi cạnh bạn trong bữa ăn tối?",
+      "structure": "Who + be-past + verb-ing + prepositional phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/huː wɒz ˈsɪtɪŋ nekst tuː juː æt ˈdɪnər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0095-ex-01",
+          "text": "Who was driving the car during the crash?"
+        },
+        {
+          "id": "sentence-wh-question-0095-ex-02",
+          "text": "Who was speaking on stage earlier?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple",
+        "food"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0096",
+      "type": "sentence",
+      "text": "Who should I speak to regarding the refund?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tôi nên nói chuyện với ai về việc hoàn tiền?",
+      "structure": "Who + modal + subject + verb + preposition",
+      "pronunciations": {
+        "default": {
+          "ipa": "/huː ʃʊd aɪ spiːk tuː rɪˈɡɑːdɪŋ ðə ˈriːfʌnd/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0096-ex-01",
+          "text": "Who should we contact for technical support?"
+        },
+        {
+          "id": "sentence-wh-question-0096-ex-02",
+          "text": "Who should she consult about the contract?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "modal-verbs"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0097",
+      "type": "sentence",
+      "text": "Who knows the answer to this question?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Ai biết câu trả lời cho câu hỏi này?",
+      "structure": "Who + verb-s + object",
+      "pronunciations": {
+        "default": {
+          "ipa": "/huː nəʊz ðə ˈɑːnsər tuː ðɪs ˈkwestʃən/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0097-ex-01",
+          "text": "Who knows the way to the museum?"
+        },
+        {
+          "id": "sentence-wh-question-0097-ex-02",
+          "text": "Who knows where the meeting room is?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0098",
+      "type": "sentence",
+      "text": "Who painted this incredible portrait?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Ai đã vẽ bức chân dung tuyệt vời này?",
+      "structure": "Who + verb-past + object",
+      "pronunciations": {
+        "default": {
+          "ipa": "/huː ˈpeɪntɪd ðɪs ɪnˈkredəbl ˈpɔːtreɪt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0098-ex-01",
+          "text": "Who composed this classical symphony?"
+        },
+        {
+          "id": "sentence-wh-question-0098-ex-02",
+          "text": "Who wrote this bestselling novel?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0099",
+      "type": "sentence",
+      "text": "Who did you go to the cinema with?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn đã đi xem phim cùng với ai?",
+      "structure": "Who + did + subject + verb + preposition",
+      "pronunciations": {
+        "default": {
+          "ipa": "/huː dɪd juː ɡəʊ tuː ðə ˈsɪnəmɑː wɪð/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0099-ex-01",
+          "text": "Who did she travel to Italy with?"
+        },
+        {
+          "id": "sentence-wh-question-0099-ex-02",
+          "text": "Who did they play tennis with yesterday?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0100",
+      "type": "sentence",
+      "text": "Who is the owner of this red sports car?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Ai là chủ sở hữu của chiếc xe thể thao màu đỏ này?",
+      "structure": "Who + be + noun phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/huː ɪz ði ˈəʊnər əv ðɪs red spɔːts kɑːr/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0100-ex-01",
+          "text": "Who is the author of this famous book?"
+        },
+        {
+          "id": "sentence-wh-question-0100-ex-02",
+          "text": "Who is the CEO of this corporation?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0101",
+      "type": "sentence",
+      "text": "Who has taken my dictionary from the desk?",
+      "cefr": "B1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Ai đã lấy cuốn từ điển của tôi khỏi bàn làm việc?",
+      "structure": "Who + have/has + verb-participle + object",
+      "pronunciations": {
+        "default": {
+          "ipa": "/huː hæz ˈteɪkən maɪ ˈdɪkʃənri frəm ðə desk/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0101-ex-01",
+          "text": "Who has eaten the last slice of cake?"
+        },
+        {
+          "id": "sentence-wh-question-0101-ex-02",
+          "text": "Who has moved my paperwork?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "present-perfect",
+        "passive-voice"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0102",
+      "type": "sentence",
+      "text": "Who wants some fresh orange juice?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Ai muốn uống một ít nước cam tươi nào?",
+      "structure": "Who + verb-s + object",
+      "pronunciations": {
+        "default": {
+          "ipa": "/huː wɒnts sʌm freʃ ˈɒrɪndʒ dʒuːs/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0102-ex-01",
+          "text": "Who wants to join our football team?"
+        },
+        {
+          "id": "sentence-wh-question-0102-ex-02",
+          "text": "Who wants an extra slice of pizza?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0103",
+      "type": "sentence",
+      "text": "Which shirt looks better on me?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Chiếc áo sơ mi nào trông hợp với tôi hơn?",
+      "structure": "Which + noun + verb-s + adjective",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɪtʃ ʃɜːt lʊks ˈbetər ɒn miː/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0103-ex-01",
+          "text": "Which color suits her best?"
+        },
+        {
+          "id": "sentence-wh-question-0103-ex-02",
+          "text": "Which dress fits you better?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "shopping"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0104",
+      "type": "sentence",
+      "text": "Which route is faster to the airport?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tuyến đường nào đi đến sân bay nhanh hơn?",
+      "structure": "Which + noun + be + adjective-comparative",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɪtʃ ruːt ɪz ˈfɑːstər tuː ði ˈeəpɔːt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0104-ex-01",
+          "text": "Which train is cheaper to take?"
+        },
+        {
+          "id": "sentence-wh-question-0104-ex-02",
+          "text": "Which hotel is closer to the beach?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0105",
+      "type": "sentence",
+      "text": "Which book did you choose to read?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn đã chọn đọc cuốn sách nào?",
+      "structure": "Which + noun + did + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɪtʃ bʊk dɪd juː tʃuːz tuː riːd/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0105-ex-01",
+          "text": "Which movie did they decide to watch?"
+        },
+        {
+          "id": "sentence-wh-question-0105-ex-02",
+          "text": "Which seat did she select on the plane?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple",
+        "hobbies"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0106",
+      "type": "sentence",
+      "text": "Which country would you like to visit first?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn muốn đến thăm quốc gia nào đầu tiên?",
+      "structure": "Which + noun + would + subject + like + to-infinitive",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɪtʃ ˈkʌntri wʊd juː laɪk tuː ˈvɪzɪt fɜːst/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0106-ex-01",
+          "text": "Which university would he like to attend?"
+        },
+        {
+          "id": "sentence-wh-question-0106-ex-02",
+          "text": "Which language would she like to learn?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "modal-verbs",
+        "requests"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0107",
+      "type": "sentence",
+      "text": "Which bus goes directly to the city center?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tuyến xe buýt nào đi thẳng đến trung tâm thành phố?",
+      "structure": "Which + noun + verb-s + adverb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɪtʃ bʌs ɡəʊz dəˈrektli tuː ðə ˈsɪti ˈsentər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0107-ex-01",
+          "text": "Which road leads to the train station?"
+        },
+        {
+          "id": "sentence-wh-question-0107-ex-02",
+          "text": "Which flight arrives earlier in the evening?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0108",
+      "type": "sentence",
+      "text": "Which floor is your office located on?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Văn phòng của bạn nằm ở tầng mấy?",
+      "structure": "Which + noun + be + subject + verb-participle + preposition",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɪtʃ flɔːr ɪz jɔːr ˈɒfɪs ləʊˈkeɪtɪd ɒn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0108-ex-01",
+          "text": "Which side of the road is the museum on?"
+        },
+        {
+          "id": "sentence-wh-question-0108-ex-02",
+          "text": "Which shelf are those files kept on?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "passive-voice",
+        "jobs"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0109",
+      "type": "sentence",
+      "text": "Which flavor of ice cream do you prefer?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn thích hương vị kem nào hơn?",
+      "structure": "Which + noun phrase + do + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɪtʃ ˈfleɪvər əv aɪs kriːm duː juː prɪˈfɜːr/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0109-ex-01",
+          "text": "Which brand of coffee do you buy?"
+        },
+        {
+          "id": "sentence-wh-question-0109-ex-02",
+          "text": "Which type of accommodation do they prefer?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0110",
+      "type": "sentence",
+      "text": "Which of these two laptops is more powerful?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Chiếc máy tính xách tay nào trong hai chiếc này mạnh hơn?",
+      "structure": "Which of + noun phrase + be + comparative adjective",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɪtʃ əv ðiːz tuː ˈlæptɒps ɪz mɔːr ˈpaʊəfl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0110-ex-01",
+          "text": "Which of these phones has a better camera?"
+        },
+        {
+          "id": "sentence-wh-question-0110-ex-02",
+          "text": "Which of those cars is more fuel-efficient?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0111",
+      "type": "sentence",
+      "text": "Which team won the championship last year?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Đội nào đã giành chức vô địch vào năm ngoái?",
+      "structure": "Which + noun + verb-past + object",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɪtʃ tiːm wʌn ðə ˈtʃæmpiənʃɪp lɑːst jɪər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0111-ex-01",
+          "text": "Which candidate received the most votes?"
+        },
+        {
+          "id": "sentence-wh-question-0111-ex-02",
+          "text": "Which company launched the new product?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple",
+        "time"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0112",
+      "type": "sentence",
+      "text": "Which laptop belong to the new employee?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Chiếc máy tính xách tay nào thuộc về nhân viên mới?",
+      "structure": "Which + noun + verb + prepositional phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɪtʃ ˈlæptɒp bɪˈlɒŋ tuː ðə njuː ɪmˈplɔɪiː/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0112-ex-01",
+          "text": "Which umbrella belongs to you?"
+        },
+        {
+          "id": "sentence-wh-question-0112-ex-02",
+          "text": "Which set of keys belongs to the manager?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0113",
+      "type": "sentence",
+      "text": "Which size fits you better, medium or large?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Kích cỡ nào vừa với bạn hơn, vừa hay lớn?",
+      "structure": "Which + noun + verb + object + comparative",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɪtʃ saɪz fɪts juː ˈbetər, ˈmiːdiəm ɔː lɑːdʒ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0113-ex-01",
+          "text": "Which color suits the room better, white or blue?"
+        },
+        {
+          "id": "sentence-wh-question-0113-ex-02",
+          "text": "Which option works better for your schedule?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "shopping"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0114",
+      "type": "sentence",
+      "text": "Which key unlocks the front entrance?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Chiếc chìa khóa nào mở được cửa chính?",
+      "structure": "Which + noun + verb-s + object",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɪtʃ kiː ʌnˈlɒks ðə frʌnt ˈentrəns/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0114-ex-01",
+          "text": "Which button turns off the display?"
+        },
+        {
+          "id": "sentence-wh-question-0114-ex-02",
+          "text": "Which pedal controls the vehicle speed?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0115",
+      "type": "sentence",
+      "text": "Which song are you listening to right now?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn đang nghe bài hát nào ngay lúc này?",
+      "structure": "Which + noun + be + subject + verb-ing + preposition",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɪtʃ sɒŋ ɑːr juː ˈlɪsnɪŋ tuː raɪt naʊ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0115-ex-01",
+          "text": "Which channel are you watching on TV?"
+        },
+        {
+          "id": "sentence-wh-question-0115-ex-02",
+          "text": "Which podcast is she listening to?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "continuous-aspect"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0116",
+      "type": "sentence",
+      "text": "Which subject do you find most difficult?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn thấy môn học nào là khó nhất?",
+      "structure": "Which + noun + do + subject + find + superlative",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɪtʃ ˈsʌbdʒɪkt duː juː faɪnd məʊst ˈdɪfɪkəlt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0116-ex-01",
+          "text": "Which topic do you find most interesting?"
+        },
+        {
+          "id": "sentence-wh-question-0116-ex-02",
+          "text": "Which task do they find most challenging?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0117",
+      "type": "sentence",
+      "text": "Which restaurant serves the best seafood in town?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Nhà hàng nào phục vụ đồ hải sản ngon nhất trong thành phố?",
+      "structure": "Which + noun + verb-s + object",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɪtʃ ˈrestrɒnt sɜːvz ðə best ˈsiːfuːd ɪn taʊn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0117-ex-01",
+          "text": "Which bakery sells fresh sourdough bread?"
+        },
+        {
+          "id": "sentence-wh-question-0117-ex-02",
+          "text": "Which shop offers the best discounts on shoes?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "food"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0118",
+      "type": "sentence",
+      "text": "Which train should we take to get there on time?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Chúng ta nên bắt chuyến tàu nào để đến đó đúng giờ?",
+      "structure": "Which + noun + modal + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɪtʃ treɪn ʃʊd wiː teɪk tuː ɡet ðeər ɒn taɪm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0118-ex-01",
+          "text": "Which flight should they book for the conference?"
+        },
+        {
+          "id": "sentence-wh-question-0118-ex-02",
+          "text": "Which platform should I wait on?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "modal-verbs",
+        "travel",
+        "time"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0119",
+      "type": "sentence",
+      "text": "Which dish did you order for dinner?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn đã gọi món ăn nào cho bữa tối?",
+      "structure": "Which + noun + did + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɪtʃ dɪʃ dɪd juː ˈɔːdər fɔːr ˈdɪnər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0119-ex-01",
+          "text": "Which dessert did she choose from the menu?"
+        },
+        {
+          "id": "sentence-wh-question-0119-ex-02",
+          "text": "Which drink did he order at the bar?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple",
+        "food"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0120",
+      "type": "sentence",
+      "text": "Which day of the week works best for you?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Ngày nào trong tuần là thuận tiện nhất cho bạn?",
+      "structure": "Which + noun phrase + verb-s + superlative",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɪtʃ deɪ əv ðə wiːk wɜːks best fɔːr juː/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0120-ex-01",
+          "text": "Which time slot suits your schedule best?"
+        },
+        {
+          "id": "sentence-wh-question-0120-ex-02",
+          "text": "Which afternoon is free for our meeting?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0121",
+      "type": "sentence",
+      "text": "Which doctor did you consult about your back pain?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn đã tham vấn bác sĩ nào về tình trạng đau lưng của mình?",
+      "structure": "Which + noun + did + subject + verb + prepositional phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɪtʃ ˈdɒktər dɪd juː kənˈsʌlt əˈbaʊt jɔːr bæk peɪn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0121-ex-01",
+          "text": "Which specialist did she see yesterday?"
+        },
+        {
+          "id": "sentence-wh-question-0121-ex-02",
+          "text": "Which lawyer did they hire for the case?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple",
+        "health"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0122",
+      "type": "sentence",
+      "text": "Which university offers the best computer science program?",
+      "cefr": "B1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Trường đại học nào cung cấp chương trình khoa học máy tính tốt nhất?",
+      "structure": "Which + noun + verb-s + object",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɪtʃ ˌjuːnɪˈvɜːsəti ˈɒfəz ðə best kəmˈpjuːtər ˈsaɪəns ˈprəʊɡræm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0122-ex-01",
+          "text": "Which college has the best sports facilities?"
+        },
+        {
+          "id": "sentence-wh-question-0122-ex-02",
+          "text": "Which institute offers online degrees?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "education",
+        "technology"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0123",
+      "type": "sentence",
+      "text": "How do you commute to work every day?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn đi làm bằng phương tiện gì mỗi ngày?",
+      "structure": "How + do + subject + verb + prepositional phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/haʊ duː juː kəˈmjuːt tuː wɜːk ˈevri deɪ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0123-ex-01",
+          "text": "How does she travel to school?"
+        },
+        {
+          "id": "sentence-wh-question-0123-ex-02",
+          "text": "How do they commute during winter?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "jobs",
+        "routines"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0124",
+      "type": "sentence",
+      "text": "How much does this leather jacket cost?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Chiếc áo khoác da này giá bao nhiêu?",
+      "structure": "How much + does + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/haʊ mʌtʃ dʌz ðɪs ˈleðər ˈdʒækɪt kɒst/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0124-ex-01",
+          "text": "How much does a ticket to New York cost?"
+        },
+        {
+          "id": "sentence-wh-question-0124-ex-02",
+          "text": "How much does this smartphone cost here?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "shopping"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0125",
+      "type": "sentence",
+      "text": "How many languages can you speak fluently?",
+      "cefr": "B1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn có thể nói trôi chảy bao nhiêu ngôn ngữ?",
+      "structure": "How many + plural noun + modal + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/haʊ ˈmeni ˈlæŋɡwɪdʒɪz kæn juː spiːk ˈfluːəntli/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0125-ex-01",
+          "text": "How many students are in your classroom?"
+        },
+        {
+          "id": "sentence-wh-question-0125-ex-02",
+          "text": "How many countries has she visited so far?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "modal-verbs",
+        "requests"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0126",
+      "type": "sentence",
+      "text": "How far is it from here to the train station?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Từ đây đến ga tàu bao xa?",
+      "structure": "How far + be + it + prepositional phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/haʊ fɑːr ɪz ɪt frəm hɪər tuː ðə treɪn ˈsteɪʃn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0126-ex-01",
+          "text": "How far is the beach from our hotel?"
+        },
+        {
+          "id": "sentence-wh-question-0126-ex-02",
+          "text": "How far is it to the nearest hospital?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0127",
+      "type": "sentence",
+      "text": "How long have you lived in this city?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn đã sống ở thành phố này bao lâu rồi?",
+      "structure": "How long + have + subject + verb-participle",
+      "pronunciations": {
+        "default": {
+          "ipa": "/haʊ lɒŋ hæv juː lɪvd ɪn ðɪs ˈsɪti/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0127-ex-01",
+          "text": "How long has she worked for this corporation?"
+        },
+        {
+          "id": "sentence-wh-question-0127-ex-02",
+          "text": "How long have they been married?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "passive-voice"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0128",
+      "type": "sentence",
+      "text": "How often do you go to the gym?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bao lâu thì bạn đi đến phòng tập gym một lần?",
+      "structure": "How often + do + subject + verb + prepositional phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/haʊ ˈɒfn duː juː ɡəʊ tuː ðə dʒɪm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0128-ex-01",
+          "text": "How often does he visit his grandparents?"
+        },
+        {
+          "id": "sentence-wh-question-0128-ex-02",
+          "text": "How often do they clean the swimming pool?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "routines"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0129",
+      "type": "sentence",
+      "text": "How old is your younger brother?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Em trai của bạn bao nhiêu tuổi?",
+      "structure": "How old + be + possessive pronoun + noun",
+      "pronunciations": {
+        "default": {
+          "ipa": "/haʊ əʊld ɪz jɔːr ˈjʌŋɡər ˈbrʌðər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0129-ex-01",
+          "text": "How old is this historic building?"
+        },
+        {
+          "id": "sentence-wh-question-0129-ex-02",
+          "text": "How old are your children now?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "family"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0130",
+      "type": "sentence",
+      "text": "How do I turn on this coffee machine?",
+      "cefr": "B1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Làm thế nào để tôi bật chiếc máy pha cà phê này?",
+      "structure": "How + do + subject + phrasal verb + object",
+      "pronunciations": {
+        "default": {
+          "ipa": "/haʊ duː aɪ tɜːn ɒn ðɪs ˈkɒfi məˈʃiːn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0130-ex-01",
+          "text": "How do I reset my account password?"
+        },
+        {
+          "id": "sentence-wh-question-0130-ex-02",
+          "text": "How do I connect to the local Wi-Fi?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "phrasal-verbs",
+        "food"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0131",
+      "type": "sentence",
+      "text": "How was your trip to Japan last month?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Chuyến đi Nhật Bản của bạn vào tháng trước thế nào?",
+      "structure": "How + be-past + possessive pronoun + noun",
+      "pronunciations": {
+        "default": {
+          "ipa": "/haʊ wɒz jɔːr trɪp tuː dʒəˈpæn lɑːst mʌnθ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0131-ex-01",
+          "text": "How was your job interview yesterday?"
+        },
+        {
+          "id": "sentence-wh-question-0131-ex-02",
+          "text": "How was the concert last night?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple",
+        "travel",
+        "time"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0132",
+      "type": "sentence",
+      "text": "How can we solve this complex problem?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Làm cách nào chúng ta có thể giải quyết vấn đề phức tạp này?",
+      "structure": "How + modal + subject + verb + object",
+      "pronunciations": {
+        "default": {
+          "ipa": "/haʊ kæn wiː sɒlv ðɪs ˈkɒmpleks ˈprɒbləm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0132-ex-01",
+          "text": "How can I improve my English pronunciation?"
+        },
+        {
+          "id": "sentence-wh-question-0132-ex-02",
+          "text": "How can she reduce her daily expenses?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "modal-verbs"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0133",
+      "type": "sentence",
+      "text": "How tall is the tallest building in the world?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tòa nhà cao nhất thế giới cao bao nhiêu?",
+      "structure": "How tall + be + noun phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/haʊ tɔːl ɪz ðə ˈtɔːlɪst ˈbɪldɪŋ ɪn ðə wɜːld/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0133-ex-01",
+          "text": "How tall is your father?"
+        },
+        {
+          "id": "sentence-wh-question-0133-ex-02",
+          "text": "How tall are those oak trees?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0134",
+      "type": "sentence",
+      "text": "How heavy is this package you received?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Gói hàng bạn nhận được nặng bao nhiêu?",
+      "structure": "How heavy + be + noun phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/haʊ ˈhevi ɪz ðɪs ˈpækɪdʒ juː rɪˈsiːvd/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0134-ex-01",
+          "text": "How heavy is your luggage bag?"
+        },
+        {
+          "id": "sentence-wh-question-0134-ex-02",
+          "text": "How heavy is that piece of furniture?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0135",
+      "type": "sentence",
+      "text": "How deep is the swimming pool at the resort?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Hồ bơi ở khu nghỉ dưỡng sâu bao nhiêu?",
+      "structure": "How deep + be + noun phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/haʊ diːp ɪz ðə ˈswɪmɪŋ puːl æt ðə rɪˈzɔːt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0135-ex-01",
+          "text": "How deep is this river near the valley?"
+        },
+        {
+          "id": "sentence-wh-question-0135-ex-02",
+          "text": "How deep is the ocean at this point?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0136",
+      "type": "sentence",
+      "text": "How fast can this sports car drive?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Chiếc xe thể thao này có thể chạy nhanh tới mức nào?",
+      "structure": "How fast + modal + noun phrase + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/haʊ fɑːst kæn ðɪs spɔːts kɑːr draɪv/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0136-ex-01",
+          "text": "How fast can an cheetah run?"
+        },
+        {
+          "id": "sentence-wh-question-0136-ex-02",
+          "text": "How fast does this train travel?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "modal-verbs"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0137",
+      "type": "sentence",
+      "text": "How many people were attending the seminar?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Có bao nhiêu người đã tham dự buổi thảo luận?",
+      "structure": "How many + plural noun + be-past + verb-ing",
+      "pronunciations": {
+        "default": {
+          "ipa": "/haʊ ˈmeni ˈpiːpl wɜːr əˈtendɪŋ ðə ˈsemɪnɑːr/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0137-ex-01",
+          "text": "How many guests were invited to the dinner?"
+        },
+        {
+          "id": "sentence-wh-question-0137-ex-02",
+          "text": "How many candidates were interviewed today?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0138",
+      "type": "sentence",
+      "text": "How much sugar do you take in your tea?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn cho bao nhiêu đường vào trà?",
+      "structure": "How much + uncountable noun + do + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/haʊ mʌtʃ ˈʃʊɡər duː juː teɪk ɪn jɔːr tiː/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0138-ex-01",
+          "text": "How much water should I drink daily?"
+        },
+        {
+          "id": "sentence-wh-question-0138-ex-02",
+          "text": "How much money did he spend on books?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "food"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0139",
+      "type": "sentence",
+      "text": "How long does it take to travel to London by train?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Mất bao lâu để đi đến Luân Đôn bằng tàu hỏa?",
+      "structure": "How long + does + it + take + to-infinitive",
+      "pronunciations": {
+        "default": {
+          "ipa": "/haʊ lɒŋ dʌz ɪt teɪk tuː ˈtrævl tuː ˈlʌndən baɪ treɪn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0139-ex-01",
+          "text": "How long does it take to cook this dish?"
+        },
+        {
+          "id": "sentence-wh-question-0139-ex-02",
+          "text": "How long does it take to fly from Paris to Tokyo?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0140",
+      "type": "sentence",
+      "text": "How late is the supermarket open tonight?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tối nay siêu thị mở cửa đến muộn thế nào?",
+      "structure": "How late + be + subject + adjective",
+      "pronunciations": {
+        "default": {
+          "ipa": "/haʊ leɪt ɪz ðə ˈsuːpəmɑːkɪt ˈəʊpən təˈnaɪt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0140-ex-01",
+          "text": "How late does the pharmacy stay open on Saturdays?"
+        },
+        {
+          "id": "sentence-wh-question-0140-ex-02",
+          "text": "How late can we check into the hotel?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "time"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0141",
+      "type": "sentence",
+      "text": "How early do you have to leave for work?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn phải đi làm sớm từ mấy giờ?",
+      "structure": "How early + do + subject + have to + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/haʊ ˈɜːli duː juː hæv tuː liːv fɔːr wɜːk/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0141-ex-01",
+          "text": "How early does the bakery open in the morning?"
+        },
+        {
+          "id": "sentence-wh-question-0141-ex-02",
+          "text": "How early should we arrive at the airport terminal?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "modal-verbs",
+        "jobs"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0142",
+      "type": "sentence",
+      "text": "How come you didn't call me last night?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Làm sao mà tối qua bạn không gọi điện cho tôi?",
+      "structure": "How come + subject + verb-past",
+      "pronunciations": {
+        "default": {
+          "ipa": "/haʊ kʌm juː ˈdɪdnt kɔːl miː lɑːst naɪt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0142-ex-01",
+          "text": "How come she didn't attend the party?"
+        },
+        {
+          "id": "sentence-wh-question-0142-ex-02",
+          "text": "How come they moved without telling anyone?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0143",
+      "type": "sentence",
+      "text": "What time do you usually have lunch?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Mấy giờ bạn thường ăn trưa?",
+      "structure": "What time + do + subject + adverb + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɒt taɪm duː juː ˈjuːʒuəli hæv lʌntʃ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0143-ex-01",
+          "text": "What time do they serve dinner at the hotel?"
+        },
+        {
+          "id": "sentence-wh-question-0143-ex-02",
+          "text": "What time does she finish her afternoon shift?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "food",
+        "routines",
+        "time"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0144",
+      "type": "sentence",
+      "text": "What is the capital city of Australia?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Thành phố thủ đô của Úc là gì?",
+      "structure": "What + be + noun phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɒt ɪz ðə ˈkæpɪtl ˈsɪti əv ɒˈstreɪliə/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0144-ex-01",
+          "text": "What is the capital city of Japan?"
+        },
+        {
+          "id": "sentence-wh-question-0144-ex-02",
+          "text": "What is the largest island in the world?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0145",
+      "type": "sentence",
+      "text": "What kind of car do you drive?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn lái loại xe ô tô nào?",
+      "structure": "What + noun phrase + do + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɒt kaɪnd əv kɑːr duː juː draɪv/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0145-ex-01",
+          "text": "What kind of computer do you use at work?"
+        },
+        {
+          "id": "sentence-wh-question-0145-ex-02",
+          "text": "What kind of books does she read?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0146",
+      "type": "sentence",
+      "text": "Where did you buy this beautiful painting?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn đã mua bức tranh đẹp này ở đâu?",
+      "structure": "Where + did + subject + verb + object",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wer dɪd juː baɪ ðɪs ˈbjuːtɪfl ˈpeɪntɪŋ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0146-ex-01",
+          "text": "Where did she find that vintage dress?"
+        },
+        {
+          "id": "sentence-wh-question-0146-ex-02",
+          "text": "Where did they purchase their wooden table?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple",
+        "shopping"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0147",
+      "type": "sentence",
+      "text": "Where are you planning to spend Christmas?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn đang lên kế hoạch đón Giáng sinh ở đâu?",
+      "structure": "Where + be + subject + verb-ing + to-infinitive",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wer ɑːr juː ˈplænɪŋ tuː spend ˈkrɪsməs/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0147-ex-01",
+          "text": "Where is he planning to go after graduation?"
+        },
+        {
+          "id": "sentence-wh-question-0147-ex-02",
+          "text": "Where are they planning to set up the new office?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "continuous-aspect"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0148",
+      "type": "sentence",
+      "text": "When will the construction project be finished?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Khi nào dự án xây dựng sẽ hoàn thành?",
+      "structure": "When + will + subject + be + verb-participle",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wen wɪl ðə kənˈstrʌkʃn ˈprɒdʒekt biː ˈfɪnɪʃt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0148-ex-01",
+          "text": "When will the new bridge be opened to traffic?"
+        },
+        {
+          "id": "sentence-wh-question-0148-ex-02",
+          "text": "When will the website update be completed?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "modal-verbs",
+        "passive-voice"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0149",
+      "type": "sentence",
+      "text": "When do you plan to retire from your job?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Khi nào bạn dự định nghỉ hưu khỏi công việc của mình?",
+      "structure": "When + do + subject + plan + to-infinitive",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wen duː juː plæn tuː rɪˈtaɪər frəm jɔːr dʒɒb/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0149-ex-01",
+          "text": "When does he plan to sell his house?"
+        },
+        {
+          "id": "sentence-wh-question-0149-ex-02",
+          "text": "When do they plan to launch their company?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "jobs"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0150",
+      "type": "sentence",
+      "text": "Why did the company cancel the launch event?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tại sao công ty lại hủy sự kiện ra mắt?",
+      "structure": "Why + did + subject + verb + object",
+      "pronunciations": {
+        "default": {
+          "ipa": "/waɪ dɪd ðə ˈkʌmpəni ˈkænsəl ðə lɔːntʃ ɪˈvent/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0150-ex-01",
+          "text": "Why did the airline delay the morning flight?"
+        },
+        {
+          "id": "sentence-wh-question-0150-ex-02",
+          "text": "Why did the school close the sports ground?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0151",
+      "type": "sentence",
+      "text": "Why do you prefer working remotely from home?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tại sao bạn thích làm việc từ xa tại nhà hơn?",
+      "structure": "Why + do + subject + prefer + verb-ing",
+      "pronunciations": {
+        "default": {
+          "ipa": "/waɪ duː juː prɪˈfɜːr ˈwɜːkɪŋ rɪˈməʊtli frəm həʊm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0151-ex-01",
+          "text": "Why does she prefer living in the countryside?"
+        },
+        {
+          "id": "sentence-wh-question-0151-ex-02",
+          "text": "Why do they prefer taking the train over driving?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "continuous-aspect",
+        "home"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0152",
+      "type": "sentence",
+      "text": "Who is going to present the keynote speech?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Ai sẽ là người trình bày bài phát biểu chính?",
+      "structure": "Who + be + going to + verb + object",
+      "pronunciations": {
+        "default": {
+          "ipa": "/huː ɪz ˈɡəʊɪŋ tuː prɪˈzent ðə ˈkiːnəʊt spiːtʃ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0152-ex-01",
+          "text": "Who is going to host the annual awards?"
+        },
+        {
+          "id": "sentence-wh-question-0152-ex-02",
+          "text": "Who is going to clean up after the party?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0153",
+      "type": "sentence",
+      "text": "Who won the gold medal in the marathon?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Ai đã giành huy chương vàng môn chạy marathon?",
+      "structure": "Who + verb-past + object + prepositional phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/huː wʌn ðə ɡəʊld ˈmedl ɪn ðə ˈmærəθən/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0153-ex-01",
+          "text": "Who won the first prize in the singing contest?"
+        },
+        {
+          "id": "sentence-wh-question-0153-ex-02",
+          "text": "Who took home the trophy last night?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0154",
+      "type": "sentence",
+      "text": "Which hotel did you stay at during your stay?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn đã ở khách sạn nào trong thời gian lưu trú?",
+      "structure": "Which + noun + did + subject + verb + preposition",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɪtʃ həʊˈtel dɪd juː steɪ æt ˈdjʊərɪŋ jɔːr steɪ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0154-ex-01",
+          "text": "Which apartment did she choose to rent?"
+        },
+        {
+          "id": "sentence-wh-question-0154-ex-02",
+          "text": "Which resort did they pick for their holiday?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple",
+        "travel"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0155",
+      "type": "sentence",
+      "text": "Which course do you think is more useful for my career?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn nghĩ khóa học nào hữu ích hơn cho sự nghiệp của tôi?",
+      "structure": "Which + noun + do + subject + think + clause",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɪtʃ kɔːs duː juː θɪŋk ɪz mɔːr ˈjuːsfl fɔːr maɪ kəˈrɪər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0155-ex-01",
+          "text": "Which certificate do you think is better recognized?"
+        },
+        {
+          "id": "sentence-wh-question-0155-ex-02",
+          "text": "Which language do you think is easier to master?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "jobs"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0156",
+      "type": "sentence",
+      "text": "How do you manage to stay fit with a busy schedule?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Làm thế nào bạn có thể giữ vóc dáng cân đối với một lịch trình bận rộn?",
+      "structure": "How + do + subject + manage + to-infinitive",
+      "pronunciations": {
+        "default": {
+          "ipa": "/haʊ duː juː ˈmænɪdʒ tuː steɪ fɪt wɪð ə ˈbɪzi ˈʃedjuːl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0156-ex-01",
+          "text": "How does she manage to study and work simultaneously?"
+        },
+        {
+          "id": "sentence-wh-question-0156-ex-02",
+          "text": "How do they manage to stay calm under stress?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0157",
+      "type": "sentence",
+      "text": "How much energy does this refrigerator consume per year?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tủ lạnh này tiêu thụ bao nhiêu năng lượng mỗi năm?",
+      "structure": "How much + noun + does + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/haʊ mʌtʃ ˈenədʒi dʌz ðɪs rɪˈfrɪdʒəreɪtər kənˈsjuːm pɜːr jɪər/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0157-ex-01",
+          "text": "How much fuel does this truck use per mile?"
+        },
+        {
+          "id": "sentence-wh-question-0157-ex-02",
+          "text": "How much water does this washing machine need?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "time"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0158",
+      "type": "sentence",
+      "text": "What subjects do you study at school?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn học những môn học nào ở trường?",
+      "structure": "What + plural noun + do + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɒt ˈsʌbdʒɪkts duː juː ˈstʌdi æt skuːl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0158-ex-01",
+          "text": "What modules do you take this semester?"
+        },
+        {
+          "id": "sentence-wh-question-0158-ex-02",
+          "text": "What skills do you learn in this course?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "education"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0159",
+      "type": "sentence",
+      "text": "What is the main reason for your visit?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Lý do chính cho chuyến thăm của bạn là gì?",
+      "structure": "What + be + noun phrase + prepositional phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɒt ɪz ðə meɪn ˈriːzn fɔːr jɔːr ˈvɪzɪt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0159-ex-01",
+          "text": "What is the primary purpose of this meeting?"
+        },
+        {
+          "id": "sentence-wh-question-0159-ex-02",
+          "text": "What is the main advantage of this technology?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0160",
+      "type": "sentence",
+      "text": "Where did you leave your umbrella yesterday?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn đã để quên chiếc ô của mình ở đâu vào ngày hôm qua?",
+      "structure": "Where + did + subject + verb + object",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wer dɪd juː liːv jɔːr ʌmˈbrelə ˈjestədeɪ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0160-ex-01",
+          "text": "Where did he lose his wallet?"
+        },
+        {
+          "id": "sentence-wh-question-0160-ex-02",
+          "text": "Where did she park her bicycle this morning?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple",
+        "time"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0161",
+      "type": "sentence",
+      "text": "Where do you usually go for a quiet walk?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn thường đi đâu để đi dạo yên tĩnh?",
+      "structure": "Where + do + subject + adverb + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wer duː juː ˈjuːʒuəli ɡəʊ fɔːr ə ˈkwaɪət wɔːk/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0161-ex-01",
+          "text": "Where does he usually go to read books?"
+        },
+        {
+          "id": "sentence-wh-question-0161-ex-02",
+          "text": "Where do they usually meet after work?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "routines"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0162",
+      "type": "sentence",
+      "text": "When will the results of the examination be published?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Khi nào kết quả của kỳ thi sẽ được công bố?",
+      "structure": "When + will + noun phrase + be + verb-participle",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wen wɪl ðə rɪˈzʌlts əv ði ɪɡˌzæmɪˈneɪʃn biː ˈpʌblɪʃt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0162-ex-01",
+          "text": "When will the winner of the contest be announced?"
+        },
+        {
+          "id": "sentence-wh-question-0162-ex-02",
+          "text": "When will the final report be released?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "modal-verbs",
+        "passive-voice"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0163",
+      "type": "sentence",
+      "text": "When do you plan to complete the assignment?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Khi nào bạn dự định hoàn thành bài tập?",
+      "structure": "When + do + subject + plan + to-infinitive",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wen duː juː plæn tuː kəmˈpliːt ðɪ əˈsaɪnmənt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0163-ex-01",
+          "text": "When does she plan to finish writing her paper?"
+        },
+        {
+          "id": "sentence-wh-question-0163-ex-02",
+          "text": "When do they plan to send out the invoices?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "education"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0164",
+      "type": "sentence",
+      "text": "Why did you decide to learn English online?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tại sao bạn lại quyết định học tiếng Anh trực tuyến?",
+      "structure": "Why + did + subject + decide + to-infinitive",
+      "pronunciations": {
+        "default": {
+          "ipa": "/waɪ dɪd juː dɪˈsaɪd tuː lɜːn ˈɪŋɡlɪʃ ˌɒnˈlaɪn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0164-ex-01",
+          "text": "Why did he choose to study coding at home?"
+        },
+        {
+          "id": "sentence-wh-question-0164-ex-02",
+          "text": "Why did she decide to buy a house in the suburbs?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple",
+        "education",
+        "technology"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0165",
+      "type": "sentence",
+      "text": "Why is the road closed to traffic today?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tại sao con đường lại cấm xe lưu thông vào hôm nay?",
+      "structure": "Why + be + subject + adjective + prepositional phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/waɪ ɪz ðə rəʊd kləʊzd tuː ˈtræfɪk təˈdeɪ/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0165-ex-01",
+          "text": "Why is the park shut to visitors this week?"
+        },
+        {
+          "id": "sentence-wh-question-0165-ex-02",
+          "text": "Why is the main hall restricted today?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "time"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0166",
+      "type": "sentence",
+      "text": "Who is responsible for taking care of the office plants?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Ai chịu trách nhiệm chăm sóc cây cảnh ở văn phòng?",
+      "structure": "Who + be + adjective + preposition + verb-ing",
+      "pronunciations": {
+        "default": {
+          "ipa": "/huː ɪz rɪˈspɒnsəbl fɔːr ˈteɪkɪŋ keər əv ði ˈɒfɪs plɑːnts/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0166-ex-01",
+          "text": "Who is responsible for cleaning the kitchen area?"
+        },
+        {
+          "id": "sentence-wh-question-0166-ex-02",
+          "text": "Who is responsible for locking the doors at night?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "continuous-aspect",
+        "jobs"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0167",
+      "type": "sentence",
+      "text": "Who did you consult about setting up your business?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn đã tham khảo ý kiến của ai về việc thành lập doanh nghiệp?",
+      "structure": "Who + did + subject + verb + prepositional phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/huː dɪd juː kənˈsʌlt əˈbaʊt ˈsetɪŋ ʌp jɔːr ˈbɪznəs/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0167-ex-01",
+          "text": "Who did she ask about buying a new home?"
+        },
+        {
+          "id": "sentence-wh-question-0167-ex-02",
+          "text": "Who did they speak with regarding financial support?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0168",
+      "type": "sentence",
+      "text": "Which airline offers the best customer service?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Hãng hàng không nào cung cấp dịch vụ khách hàng tốt nhất?",
+      "structure": "Which + noun + verb-s + object",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɪtʃ ˈeəlaɪn ˈɒfəz ðə best ˈkʌstəmər ˈsɜːvɪs/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0168-ex-01",
+          "text": "Which bank offers the highest interest rate?"
+        },
+        {
+          "id": "sentence-wh-question-0168-ex-02",
+          "text": "Which mobile operator provides the fastest internet?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0169",
+      "type": "sentence",
+      "text": "Which university degree did you pursue?",
+      "cefr": "B1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn đã theo học bằng đại học nào?",
+      "structure": "Which + noun phrase + did + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɪtʃ ˌjuːnɪˈvɜːsəti dɪˈɡriː dɪd juː pəˈsjuː/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0169-ex-01",
+          "text": "Which professional path did she follow?"
+        },
+        {
+          "id": "sentence-wh-question-0169-ex-02",
+          "text": "Which specialization did he choose in medical school?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple",
+        "education"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0170",
+      "type": "sentence",
+      "text": "How many hours of sleep do you get every night?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn ngủ bao nhiêu tiếng mỗi đêm?",
+      "structure": "How many + plural noun + do + subject + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/haʊ ˈmeni ˈaʊəz əv sliːp duː juː ɡet ˈevri naɪt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0170-ex-01",
+          "text": "How many cups of water do you drink daily?"
+        },
+        {
+          "id": "sentence-wh-question-0170-ex-02",
+          "text": "How many miles do you run each morning?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "health"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0171",
+      "type": "sentence",
+      "text": "How long will the repair work take?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Công việc sửa chữa sẽ mất bao lâu?",
+      "structure": "How long + will + noun phrase + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/haʊ lɒŋ wɪl ðə rɪˈpeər wɜːk teɪk/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0171-ex-01",
+          "text": "How long will the flight delay last?"
+        },
+        {
+          "id": "sentence-wh-question-0171-ex-02",
+          "text": "How long will the construction process continue?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "modal-verbs",
+        "jobs"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0172",
+      "type": "sentence",
+      "text": "What time does the morning workout class start?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Mấy giờ lớp tập thể dục buổi sáng bắt đầu?",
+      "structure": "What time + does + noun phrase + verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɒt taɪm dʌz ðə ˈmɔːnɪŋ ˈwɜːkaʊt klɑːs stɑːt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0172-ex-01",
+          "text": "What time does the afternoon session begin?"
+        },
+        {
+          "id": "sentence-wh-question-0172-ex-02",
+          "text": "What time does the evening show commence?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "time"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0173",
+      "type": "sentence",
+      "text": "Where can I register for the upcoming conference?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tôi có thể đăng ký tham dự hội thảo sắp tới ở đâu?",
+      "structure": "Where + modal + subject + verb + prepositional phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wer kæn aɪ ˈredʒɪstər fɔːr ði ˈʌpˌkʌmɪŋ ˈkɒnfərəns/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0173-ex-01",
+          "text": "Where can she apply for a student visa?"
+        },
+        {
+          "id": "sentence-wh-question-0173-ex-02",
+          "text": "Where can they sign up for the marathon?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "modal-verbs",
+        "requests"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0174",
+      "type": "sentence",
+      "text": "When will the new version of the application be released?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Khi nào phiên bản mới của ứng dụng sẽ được phát hành?",
+      "structure": "When + will + noun phrase + be + verb-participle",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wen wɪl ðə njuː ˈvɜːʃn əv ði ˌæplɪˈkeɪʃn biː rɪˈliːst/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0174-ex-01",
+          "text": "When will the updated software be deployed?"
+        },
+        {
+          "id": "sentence-wh-question-0174-ex-02",
+          "text": "When will the official statement be published?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "modal-verbs",
+        "passive-voice",
+        "jobs"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0175",
+      "type": "sentence",
+      "text": "Why did you choose this specific English course?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tại sao bạn chọn khóa học tiếng Anh cụ thể này?",
+      "structure": "Why + did + subject + verb + object",
+      "pronunciations": {
+        "default": {
+          "ipa": "/waɪ dɪd juː tʃuːz ðɪs spəˈsɪfɪk ˈɪŋɡlɪʃ kɔːs/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0175-ex-01",
+          "text": "Why did he select this university program?"
+        },
+        {
+          "id": "sentence-wh-question-0175-ex-02",
+          "text": "Why did she pick this training institute?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple",
+        "education"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0176",
+      "type": "sentence",
+      "text": "Who is currently managing the sales team?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Ai hiện đang quản lý đội ngũ bán hàng?",
+      "structure": "Who + be + adverb + verb-ing + object",
+      "pronunciations": {
+        "default": {
+          "ipa": "/huː ɪz ˈkʌrəntli ˈmænɪdʒɪŋ ðə seɪlz tiːm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0176-ex-01",
+          "text": "Who is currently leading the research project?"
+        },
+        {
+          "id": "sentence-wh-question-0176-ex-02",
+          "text": "Who is currently directing the marketing campaign?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "continuous-aspect"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0177",
+      "type": "sentence",
+      "text": "Which option is best suited for beginners?",
+      "cefr": "A1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Lựa chọn nào phù hợp nhất cho người mới bắt đầu?",
+      "structure": "Which + noun + be + superlative + suited + prepositional phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɪtʃ ˈɒpʃn ɪz best ˈsjuːtɪd fɔːr bɪˈɡɪnəz/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0177-ex-01",
+          "text": "Which class is best tailored for intermediate learners?"
+        },
+        {
+          "id": "sentence-wh-question-0177-ex-02",
+          "text": "Which software is best designed for young students?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0178",
+      "type": "sentence",
+      "text": "How often do you review your vocabulary notes?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bao lâu thì bạn ôn tập lại ghi chú từ vựng của mình một lần?",
+      "structure": "How often + do + subject + verb + object",
+      "pronunciations": {
+        "default": {
+          "ipa": "/haʊ ˈɒfn duː juː rɪˈvjuː jɔːr vəˈkæbjələri nəʊts/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0178-ex-01",
+          "text": "How often do you practice pronunciation with recordings?"
+        },
+        {
+          "id": "sentence-wh-question-0178-ex-02",
+          "text": "How often does she test her listening skills?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "routines"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0179",
+      "type": "sentence",
+      "text": "How far is the nearest train station from your house?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Trạm xe lửa gần nhất cách nhà bạn bao xa?",
+      "structure": "How far + be + noun phrase + prepositional phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/haʊ fɑːr ɪz ðə ˈnɪərɪst treɪn ˈsteɪʃn frəm jɔːr haʊs/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0179-ex-01",
+          "text": "How far is the international airport from the city center?"
+        },
+        {
+          "id": "sentence-wh-question-0179-ex-02",
+          "text": "How far is the secondary school from your neighborhood?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "travel",
+        "home"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0180",
+      "type": "sentence",
+      "text": "What features make this smartphone stand out?",
+      "cefr": "B1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Những tính năng nào làm cho chiếc điện thoại thông minh này nổi bật?",
+      "structure": "What + plural noun + verb + object + phrasal verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɒt ˈfiːtʃəz meɪk ðɪs ˈsmɑːtfəʊn stænd aʊt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0180-ex-01",
+          "text": "What qualities make him a successful manager?"
+        },
+        {
+          "id": "sentence-wh-question-0180-ex-02",
+          "text": "What aspects make this city attractive to tourists?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "phrasal-verbs"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0181",
+      "type": "sentence",
+      "text": "Where do you store your backup files safely?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn lưu trữ các tệp sao lưu của mình ở đâu một cách an toàn?",
+      "structure": "Where + do + subject + verb + object + adverb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wer duː juː stɔːr jɔːr ˈbækʌp faɪlz ˈseɪfli/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0181-ex-01",
+          "text": "Where does she keep her important documents?"
+        },
+        {
+          "id": "sentence-wh-question-0181-ex-02",
+          "text": "Where do they save their digital photo collections?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "shopping"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0182",
+      "type": "sentence",
+      "text": "When are you planning to renew your driving license?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Khi nào bạn định gia hạn bằng lái xe của mình?",
+      "structure": "When + be + subject + verb-ing + to-infinitive",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wen ɑːr juː ˈplænɪŋ tuː rɪˈnjuː jɔːr ˈdraɪvɪŋ ˈlaɪsns/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0182-ex-01",
+          "text": "When is she planning to extend her passport validity?"
+        },
+        {
+          "id": "sentence-wh-question-0182-ex-02",
+          "text": "When are they planning to upgrade their service contract?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "continuous-aspect"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0183",
+      "type": "sentence",
+      "text": "Why did the electricity go off suddenly?",
+      "cefr": "B1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tại sao điện đột ngột bị cúp vậy?",
+      "structure": "Why + did + subject + phrasal verb + adverb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/waɪ dɪd ði ɪˌlekˈtrɪsəti ɡəʊ ɒf ˈsʌdənli/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0183-ex-01",
+          "text": "Why did the system shut down unexpectedly?"
+        },
+        {
+          "id": "sentence-wh-question-0183-ex-02",
+          "text": "Why did the alarm sound automatically?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple",
+        "phrasal-verbs"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0184",
+      "type": "sentence",
+      "text": "Who wrote the documentation for this application?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Ai đã viết tài liệu hướng dẫn cho ứng dụng này?",
+      "structure": "Who + verb-past + object + prepositional phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/huː rəʊt ðə ˌdɒkjumenˈteɪʃn fɔːr ðɪs ˌæplɪˈkeɪʃn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0184-ex-01",
+          "text": "Who designed the user interface for this website?"
+        },
+        {
+          "id": "sentence-wh-question-0184-ex-02",
+          "text": "Who prepared the training manual for new employees?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple",
+        "jobs"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0185",
+      "type": "sentence",
+      "text": "Which methodology do you follow for project management?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn làm theo phương pháp luận nào để quản lý dự án?",
+      "structure": "Which + noun + do + subject + verb + prepositional phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɪtʃ ˌmeθəˈdɒlədʒi duː juː ˈfɒləʊ fɔːr ˈprɒdʒekt ˈmænɪdʒmənt/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0185-ex-01",
+          "text": "Which framework do they use for software development?"
+        },
+        {
+          "id": "sentence-wh-question-0185-ex-02",
+          "text": "Which strategy does the company employ for marketing?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0186",
+      "type": "sentence",
+      "text": "How can I improve my English grammar effectively?",
+      "cefr": "B1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Làm thế nào tôi có thể cải thiện ngữ pháp tiếng Anh của mình một cách hiệu quả?",
+      "structure": "How + modal + subject + verb + object + adverb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/haʊ kæn aɪ ɪmˈpruːv maɪ ˈɪŋɡlɪʃ ˈɡræmər ɪˈfektɪvli/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0186-ex-01",
+          "text": "How can she enhance her vocabulary retention?"
+        },
+        {
+          "id": "sentence-wh-question-0186-ex-02",
+          "text": "How can we boost our reading comprehension speed?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "modal-verbs",
+        "education",
+        "requests"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0187",
+      "type": "sentence",
+      "text": "What time does the international flight take off?",
+      "cefr": "B1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Mấy giờ chuyến bay quốc tế cất cánh?",
+      "structure": "What time + does + noun phrase + phrasal verb",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɒt taɪm dʌz ðə ˌɪntəˈnæʃnəl flaɪt teɪk ɒf/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0187-ex-01",
+          "text": "What time does the express train depart?"
+        },
+        {
+          "id": "sentence-wh-question-0187-ex-02",
+          "text": "What time does the long-distance bus leave?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "phrasal-verbs",
+        "travel",
+        "time"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0188",
+      "type": "sentence",
+      "text": "Where should I submit the completed registration form?",
+      "cefr": "B1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tôi nên nộp đơn đăng ký đã hoàn tất ở đâu?",
+      "structure": "Where + modal + subject + verb + noun phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wer ʃʊd aɪ səbˈmɪt ðə kəmˈpliːtɪd ˌredʒɪˈstreɪʃn fɔːm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0188-ex-01",
+          "text": "Where should she send the signed agreement?"
+        },
+        {
+          "id": "sentence-wh-question-0188-ex-02",
+          "text": "Where should they turn in their assignment sheets?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "modal-verbs"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0189",
+      "type": "sentence",
+      "text": "When will the next software update be available?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Khi nào bản cập nhật phần mềm tiếp theo sẽ có sẵn?",
+      "structure": "When + will + noun phrase + be + adjective",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wen wɪl ðə nekst ˈsɒftweər ʌpˈdeɪt biː əˈveɪləbl/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0189-ex-01",
+          "text": "When will the revised schedule be ready?"
+        },
+        {
+          "id": "sentence-wh-question-0189-ex-02",
+          "text": "When will the updated version be accessible?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "modal-verbs",
+        "technology"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0190",
+      "type": "sentence",
+      "text": "Why do you think reading books improves concentration?",
+      "cefr": "B1",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Tại sao bạn nghĩ việc đọc sách cải thiện khả năng tập trung?",
+      "structure": "Why + do + subject + think + clause",
+      "pronunciations": {
+        "default": {
+          "ipa": "/waɪ duː juː θɪŋk ˈriːdɪŋ bʊks ɪmˈpruːvz ˌkɒnsnˈtreɪʃn/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0190-ex-01",
+          "text": "Why do you think meditation reduces daily stress?"
+        },
+        {
+          "id": "sentence-wh-question-0190-ex-02",
+          "text": "Why do you think physical exercise boosts mood?"
+        }
+      ],
+      "tags": [
+        "wh-question"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0191",
+      "type": "sentence",
+      "text": "Who is going to supervise the construction work?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Ai sẽ giám sát công trình xây dựng?",
+      "structure": "Who + be + going to + verb + object",
+      "pronunciations": {
+        "default": {
+          "ipa": "/huː ɪz ˈɡəʊɪŋ tuː ˈsuːpəvaɪz ðə kənˈstrʌkʃn wɜːk/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0191-ex-01",
+          "text": "Who is going to audit the financial records?"
+        },
+        {
+          "id": "sentence-wh-question-0191-ex-02",
+          "text": "Who is going to inspect the new equipment?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "jobs"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0192",
+      "type": "sentence",
+      "text": "Which strategy did you use to solve the problem?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn đã sử dụng chiến lược nào để giải quyết vấn đề?",
+      "structure": "Which + noun + did + subject + verb + to-infinitive",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɪtʃ ˈstrætədʒi dɪd juː juːz tuː sɒlv ðə ˈprɒbləm/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0192-ex-01",
+          "text": "Which technique did she apply to fix the error?"
+        },
+        {
+          "id": "sentence-wh-question-0192-ex-02",
+          "text": "Which approach did they adopt for negotiation?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "past-simple"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0193",
+      "type": "sentence",
+      "text": "How long have you been studying English on this app?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Bạn đã học tiếng Anh trên ứng dụng này bao lâu rồi?",
+      "structure": "How long + have + subject + been + verb-ing + prepositional phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/haʊ lɒŋ hæv juː biːn ˈstʌdɪɪŋ ˈɪŋɡlɪʃ ɒn ðɪs æp/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0193-ex-01",
+          "text": "How long has she been practicing pronunciation online?"
+        },
+        {
+          "id": "sentence-wh-question-0193-ex-02",
+          "text": "How long have they been using this learning platform?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "continuous-aspect",
+        "education"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    },
+    {
+      "id": "sentence-wh-question-0194",
+      "type": "sentence",
+      "text": "What is the primary benefit of daily English practice?",
+      "cefr": "A2",
+      "topicIds": [
+        "wh-question"
+      ],
+      "meaningVi": "Lợi ích chính của việc luyện tập tiếng Anh hàng ngày là gì?",
+      "structure": "What + be + noun phrase + prepositional phrase",
+      "pronunciations": {
+        "default": {
+          "ipa": "/wɒt ɪz ðə ˈpraɪməri ˈbenɪfɪt əv ˈdeɪli ˈɪŋɡlɪʃ ˈpræktɪs/"
+        }
+      },
+      "examples": [
+        {
+          "id": "sentence-wh-question-0194-ex-01",
+          "text": "What is the main goal of this language training?"
+        },
+        {
+          "id": "sentence-wh-question-0194-ex-02",
+          "text": "What is the key advantage of learning spaced repetition?"
+        }
+      ],
+      "tags": [
+        "wh-question",
+        "education",
+        "routines"
+      ],
+      "status": "published",
+      "source": {
+        "kind": "legacy-import",
+        "reference": "data/sentences/wh-question.json"
+      }
+    }
+  ]
+}

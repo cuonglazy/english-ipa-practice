@@ -1,0 +1,5192 @@
+{
+  "schemaVersion": 1,
+  "topicId": "education",
+  "source": "data/v2/vocabulary/education.json",
+  "count": 216,
+  "items": [
+    {
+      "id": "vocab-education-0001",
+      "term": "school",
+      "currentMeaningVi": "trường học",
+      "currentIpa": "/skuːl/",
+      "currentExamples": [
+        "Children go to school every weekday.",
+        "Our school has a big playground."
+      ],
+      "review": {
+        "canonicalTerm": "school",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a place where children or young people receive education",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0002",
+      "term": "university",
+      "currentMeaningVi": "trường đại học",
+      "currentIpa": "/ˌjuːnɪˈvɜːrsəti/",
+      "currentExamples": [
+        "She wants to study medicine at university.",
+        "The university campus is very beautiful."
+      ],
+      "review": {
+        "canonicalTerm": "university",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "an institution of higher education where students study for degrees and research is carried out",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0003",
+      "term": "college",
+      "currentMeaningVi": "trường cao đẳng / đại học",
+      "currentIpa": "/ˈkɑːlɪdʒ/",
+      "currentExamples": [
+        "He applies to a local community college.",
+        "She graduated from college last year."
+      ],
+      "review": {
+        "canonicalTerm": "college",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "an institution where students continue their education after high school",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0004",
+      "term": "high school",
+      "currentMeaningVi": "trường trung học phổ thông",
+      "currentIpa": "/haɪ skuːl/",
+      "currentExamples": [
+        "High school students prepare for final exams.",
+        "We met when we were in high school."
+      ],
+      "review": {
+        "canonicalTerm": "high school",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a school for older teenagers before college or university",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0005",
+      "term": "middle school",
+      "currentMeaningVi": "trường trung học cơ sở",
+      "currentIpa": "/ˈmɪdl skuːl/",
+      "currentExamples": [
+        "My younger brother attends middle school.",
+        "Middle school usually lasts three to four years."
+      ],
+      "review": {
+        "canonicalTerm": "middle school",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a school for students between primary school and high school",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0006",
+      "term": "primary school",
+      "currentMeaningVi": "trường tiểu học",
+      "currentIpa": "/ˈpraɪmeri skuːl/",
+      "currentExamples": [
+        "Kids learn basic math in primary school.",
+        "Her daughter is starting primary school this fall."
+      ],
+      "review": {
+        "canonicalTerm": "primary school",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a school for young children in the first years of formal education",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0007",
+      "term": "kindergarten",
+      "currentMeaningVi": "trường mầm non",
+      "currentIpa": "/ˈkɪndərɡɑːrtn/",
+      "currentExamples": [
+        "The children play games in kindergarten.",
+        "She works as a kindergarten teacher."
+      ],
+      "review": {
+        "canonicalTerm": "kindergarten",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a class or school for young children before primary school",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0008",
+      "term": "classroom",
+      "currentMeaningVi": "lớp học",
+      "currentIpa": "/ˈklæsruːm/",
+      "currentExamples": [
+        "The students sat quietly in the classroom.",
+        "Our classroom is equipped with a projector."
+      ],
+      "review": {
+        "canonicalTerm": "classroom",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a room where a class of students is taught",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0009",
+      "term": "library",
+      "currentMeaningVi": "thư viện",
+      "currentIpa": "/ˈlaɪbreri/",
+      "currentExamples": [
+        "I often borrow books from the library.",
+        "Silence must be maintained in the library."
+      ],
+      "review": {
+        "canonicalTerm": "library",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a place where books and other learning resources are kept for people to use",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0010",
+      "term": "laboratory",
+      "currentMeaningVi": "phòng thí nghiệm",
+      "currentIpa": "/ˈlæbrətɔːri/",
+      "currentExamples": [
+        "Students conduct chemistry experiments in the laboratory.",
+        "Wear safety goggles in the science laboratory."
+      ],
+      "review": {
+        "canonicalTerm": "laboratory",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a room or building equipped for scientific experiments and research",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0011",
+      "term": "cafeteria",
+      "currentMeaningVi": "nhà ăn trường học",
+      "currentIpa": "/ˌkæfəˈtɪriə/",
+      "currentExamples": [
+        "We eat lunch together in the school cafeteria.",
+        "The cafeteria offers a variety of fresh meals."
+      ],
+      "review": {
+        "canonicalTerm": "cafeteria",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a place in a school or other institution where meals are served",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0012",
+      "term": "playground",
+      "currentMeaningVi": "sân chơi",
+      "currentIpa": "/ˈpleɪɡraʊnd/",
+      "currentExamples": [
+        "Children run around the playground during break time.",
+        "The school built a new soccer field on the playground."
+      ],
+      "review": {
+        "canonicalTerm": "playground",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "an outdoor area where children can play, especially at a school",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0013",
+      "term": "principal",
+      "currentMeaningVi": "hiệu trưởng",
+      "currentIpa": "/ˈprɪnsəpl/",
+      "currentExamples": [
+        "The principal gave a speech at the opening ceremony.",
+        "Students respect our school principal."
+      ],
+      "review": {
+        "canonicalTerm": "principal",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the person in charge of a school",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0014",
+      "term": "teacher",
+      "currentMeaningVi": "giáo viên",
+      "currentIpa": "/ˈtiːtʃər/",
+      "currentExamples": [
+        "The teacher explains the lesson clearly.",
+        "Our English teacher is very patient."
+      ],
+      "review": {
+        "canonicalTerm": "teacher",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a person whose job is to help students learn",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0015",
+      "term": "professor",
+      "currentMeaningVi": "giáo sư",
+      "currentIpa": "/prəˈfesər/",
+      "currentExamples": [
+        "The history professor gave a fascinating lecture.",
+        "He asked his professor for research guidance."
+      ],
+      "review": {
+        "canonicalTerm": "professor",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a senior teacher or academic at a college or university",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0016",
+      "term": "student",
+      "currentMeaningVi": "học sinh / sinh viên",
+      "currentIpa": "/ˈstuːdnt/",
+      "currentExamples": [
+        "Every student must complete the assignment.",
+        "She is a dedicated medical student."
+      ],
+      "review": {
+        "canonicalTerm": "student",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a person who studies at a school, college, or university",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0017",
+      "term": "classmate",
+      "currentMeaningVi": "bạn cùng lớp",
+      "currentIpa": "/ˈklæsmeɪt/",
+      "currentExamples": [
+        "I study for exams with my classmates.",
+        "She helped her classmate solve the math problem."
+      ],
+      "review": {
+        "canonicalTerm": "classmate",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a person who is in the same class as you",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0018",
+      "term": "tutor",
+      "currentMeaningVi": "gia sư",
+      "currentIpa": "/ˈtuːtər/",
+      "currentExamples": [
+        "His parents hired a tutor to help with math.",
+        "She works as a private English tutor."
+      ],
+      "review": {
+        "canonicalTerm": "tutor",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a person who teaches an individual student or a small group",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0019",
+      "term": "subject",
+      "currentMeaningVi": "môn học",
+      "currentIpa": "/ˈsʌbdʒɪkt/",
+      "currentExamples": [
+        "What is your favorite school subject?",
+        "Mathematics is an important core subject."
+      ],
+      "review": {
+        "canonicalTerm": "subject",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "an area of knowledge that is studied at school or university",
+        "collocations": [],
+        "tags": [
+          "education",
+          "subjects"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0020",
+      "term": "mathematics",
+      "currentMeaningVi": "môn toán học",
+      "currentIpa": "/ˌmæθəˈmætɪks/",
+      "currentExamples": [
+        "Mathematics requires logical thinking and practice.",
+        "She excels at advanced mathematics."
+      ],
+      "review": {
+        "canonicalTerm": "mathematics",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the study of numbers, quantities, shapes, and patterns",
+        "collocations": [],
+        "tags": [
+          "education",
+          "subjects"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0021",
+      "term": "science",
+      "currentMeaningVi": "khoa học",
+      "currentIpa": "/ˈsaɪəns/",
+      "currentExamples": [
+        "Science helps us understand the natural world.",
+        "We learned about gravity in science class."
+      ],
+      "review": {
+        "canonicalTerm": "science",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the systematic study of the natural and physical world",
+        "collocations": [],
+        "tags": [
+          "education",
+          "subjects"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0022",
+      "term": "physics",
+      "currentMeaningVi": "vật lý",
+      "currentIpa": "/ˈfɪzɪks/",
+      "currentExamples": [
+        "Physics studies matter and energy.",
+        "He finds physics concepts challenging but interesting."
+      ],
+      "review": {
+        "canonicalTerm": "physics",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the science that studies matter, energy, forces, and motion",
+        "collocations": [],
+        "tags": [
+          "education",
+          "subjects"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0023",
+      "term": "chemistry",
+      "currentMeaningVi": "hóa học",
+      "currentIpa": "/ˈkemɪstri/",
+      "currentExamples": [
+        "We do experiments in our chemistry class.",
+        "Chemistry involves learning chemical formulas."
+      ],
+      "review": {
+        "canonicalTerm": "chemistry",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the science that studies substances and how they change or combine",
+        "collocations": [],
+        "tags": [
+          "education",
+          "subjects"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0024",
+      "term": "biology",
+      "currentMeaningVi": "sinh học",
+      "currentIpa": "/baɪˈɑːlədʒi/",
+      "currentExamples": [
+        "Biology is the study of living organisms.",
+        "She examined plant cells in biology class."
+      ],
+      "review": {
+        "canonicalTerm": "biology",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the science that studies living things",
+        "collocations": [],
+        "tags": [
+          "education",
+          "subjects"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0025",
+      "term": "history",
+      "currentMeaningVi": "lịch sử",
+      "currentIpa": "/ˈhɪstəri/",
+      "currentExamples": [
+        "Learning history teaches us about past events.",
+        "He reads books about ancient history."
+      ],
+      "review": {
+        "canonicalTerm": "history",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the study of past events and societies",
+        "collocations": [],
+        "tags": [
+          "education",
+          "subjects"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0026",
+      "term": "geography",
+      "currentMeaningVi": "địa lý",
+      "currentIpa": "/dʒiˈɑːɡrəfi/",
+      "currentExamples": [
+        "Geography lessons teach us about countries and maps.",
+        "She drew a map for her geography project."
+      ],
+      "review": {
+        "canonicalTerm": "geography",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the study of places, environments, and the Earth's surface",
+        "collocations": [],
+        "tags": [
+          "education",
+          "subjects"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0027",
+      "term": "literature",
+      "currentMeaningVi": "văn học",
+      "currentIpa": "/ˈlɪtrətʃʊr/",
+      "currentExamples": [
+        "We read classic novels in literature class.",
+        "Literature inspires deep reflection."
+      ],
+      "review": {
+        "canonicalTerm": "literature",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "written works, especially novels, poems, and plays studied for their artistic value",
+        "collocations": [],
+        "tags": [
+          "education",
+          "subjects"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0028",
+      "term": "art",
+      "currentMeaningVi": "mỹ thuật",
+      "currentIpa": "/ɑːrt/",
+      "currentExamples": [
+        "Students draw and paint in art class.",
+        "She loves expressing her ideas through art."
+      ],
+      "review": {
+        "canonicalTerm": "art",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the study or creation of drawing, painting, sculpture, and other visual forms",
+        "collocations": [],
+        "tags": [
+          "education",
+          "subjects"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0029",
+      "term": "music",
+      "currentMeaningVi": "âm nhạc",
+      "currentIpa": "/ˈmjuːzɪk/",
+      "currentExamples": [
+        "They learn to read notes in music class.",
+        "Music education boosts creativity."
+      ],
+      "review": {
+        "canonicalTerm": "music",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the study or creation of organized sound using voices or instruments",
+        "collocations": [],
+        "tags": [
+          "education",
+          "subjects"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0030",
+      "term": "physical education",
+      "currentMeaningVi": "môn giáo dục thể chất",
+      "currentIpa": "/ˈfɪzɪkl ˌedʒuˈkeɪʃn/",
+      "currentExamples": [
+        "Students play basketball during physical education.",
+        "Physical education helps kids stay active."
+      ],
+      "review": {
+        "canonicalTerm": "physical education",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a school subject involving exercise, sports, and physical fitness",
+        "collocations": [],
+        "tags": [
+          "education",
+          "subjects"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0031",
+      "term": "lesson",
+      "currentMeaningVi": "bài học",
+      "currentIpa": "/ˈlesn/",
+      "currentExamples": [
+        "Pay attention during the English lesson.",
+        "The teacher prepared an engaging lesson."
+      ],
+      "review": {
+        "canonicalTerm": "lesson",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a period of teaching or a unit of learning",
+        "collocations": [],
+        "tags": [
+          "education",
+          "assessment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0032",
+      "term": "lecture",
+      "currentMeaningVi": "bài giảng đại học",
+      "currentIpa": "/ˈlektʃər/",
+      "currentExamples": [
+        "The professor gave a two-hour lecture.",
+        "Students took detailed notes during the lecture."
+      ],
+      "review": {
+        "canonicalTerm": "lecture",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a formal talk given to teach a group, especially at a university",
+        "collocations": [],
+        "tags": [
+          "education",
+          "assessment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0033",
+      "term": "homework",
+      "currentMeaningVi": "bài tập về nhà",
+      "currentIpa": "/ˈhoʊmwɜːrk/",
+      "currentExamples": [
+        "I must finish my math homework tonight.",
+        "The teacher assigned homework for the weekend."
+      ],
+      "review": {
+        "canonicalTerm": "homework",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "schoolwork that students are expected to do outside class",
+        "collocations": [],
+        "tags": [
+          "education",
+          "assessment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0034",
+      "term": "assignment",
+      "currentMeaningVi": "nhiệm vụ / bài tập được giao",
+      "currentIpa": "/əˈsaɪnmənt/",
+      "currentExamples": [
+        "Submit your assignment before Friday.",
+        "She worked late to complete her writing assignment."
+      ],
+      "review": {
+        "canonicalTerm": "assignment",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a piece of work given to a student to complete",
+        "collocations": [],
+        "tags": [
+          "education",
+          "assessment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0035",
+      "term": "project",
+      "currentMeaningVi": "dự án, đề tài nghiên cứu",
+      "currentIpa": "/ˈprɑːdʒekt/",
+      "currentExamples": [
+        "We are working on a group science project.",
+        "Her presentation for the history project was excellent."
+      ],
+      "review": {
+        "canonicalTerm": "project",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a planned piece of work or research completed over a period of time",
+        "collocations": [],
+        "tags": [
+          "education",
+          "assessment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0036",
+      "term": "essay",
+      "currentMeaningVi": "bài văn, bài luận",
+      "currentIpa": "/ˈeseɪ/",
+      "currentExamples": [
+        "Write a 500-word essay on environmental protection.",
+        "He proofread his essay carefully before submitting."
+      ],
+      "review": {
+        "canonicalTerm": "essay",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a short piece of writing on a particular subject",
+        "collocations": [],
+        "tags": [
+          "education",
+          "assessment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0037",
+      "term": "exam",
+      "currentMeaningVi": "kỳ thi",
+      "currentIpa": "/ɪɡˈzæm/",
+      "currentExamples": [
+        "Students review their notes before the final exam.",
+        "She passed the entrance exam with high scores."
+      ],
+      "review": {
+        "canonicalTerm": "exam",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a formal test of a person's knowledge or ability",
+        "collocations": [],
+        "tags": [
+          "education",
+          "assessment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0038",
+      "term": "test",
+      "currentMeaningVi": "bài kiểm tra",
+      "currentIpa": "/test/",
+      "currentExamples": [
+        "We have a short spelling test every Monday.",
+        "He got a perfect score on his vocabulary test."
+      ],
+      "review": {
+        "canonicalTerm": "test",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a set of questions or tasks used to measure knowledge or ability",
+        "collocations": [],
+        "tags": [
+          "education",
+          "assessment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0039",
+      "term": "quiz",
+      "currentMeaningVi": "bài kiểm tra ngắn",
+      "currentIpa": "/kwɪz/",
+      "currentExamples": [
+        "The teacher gave us a pop quiz this morning.",
+        "I got full marks on the geography quiz."
+      ],
+      "review": {
+        "canonicalTerm": "quiz",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a short test, often with a small number of questions",
+        "collocations": [],
+        "tags": [
+          "education",
+          "assessment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0040",
+      "term": "grade",
+      "currentMeaningVi": "điểm số / lớp học",
+      "currentIpa": "/ɡreɪd/",
+      "currentExamples": [
+        "She received an A grade on her research paper.",
+        "My son is currently in fifth grade."
+      ],
+      "review": {
+        "canonicalTerm": "grade",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a score or level given for academic work",
+        "collocations": [],
+        "tags": [
+          "education",
+          "assessment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0041",
+      "term": "mark",
+      "currentMeaningVi": "điểm thi",
+      "currentIpa": "/mɑːrk/",
+      "currentExamples": [
+        "He worked hard to get good marks in all subjects.",
+        "The teacher corrected tests and gave marks."
+      ],
+      "review": {
+        "canonicalTerm": "mark",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a score given for a piece of academic work or an exam",
+        "collocations": [],
+        "tags": [
+          "education",
+          "assessment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0042",
+      "term": "score",
+      "currentMeaningVi": "điểm số",
+      "currentIpa": "/skɔːr/",
+      "currentExamples": [
+        "What was your final score on the test?",
+        "She achieved a high score in English."
+      ],
+      "review": {
+        "canonicalTerm": "score",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the number of points achieved in a test or assessment",
+        "collocations": [],
+        "tags": [
+          "education",
+          "assessment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0043",
+      "term": "degree",
+      "currentMeaningVi": "bằng cấp đại học",
+      "currentIpa": "/dɪˈɡriː/",
+      "currentExamples": [
+        "He earned a bachelor's degree in engineering.",
+        "A university degree can broaden your career choices."
+      ],
+      "review": {
+        "canonicalTerm": "degree",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "an academic qualification awarded by a university or college",
+        "collocations": [],
+        "tags": [
+          "education",
+          "assessment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0044",
+      "term": "diploma",
+      "currentMeaningVi": "bằng tốt nghiệp / chứng chỉ",
+      "currentIpa": "/dɪˈploʊmə/",
+      "currentExamples": [
+        "She received her high school diploma yesterday.",
+        "He was awarded a diploma in graphic design."
+      ],
+      "review": {
+        "canonicalTerm": "diploma",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "an official document showing that a course of study has been completed",
+        "collocations": [],
+        "tags": [
+          "education",
+          "assessment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0045",
+      "term": "certificate",
+      "currentMeaningVi": "chứng chỉ",
+      "currentIpa": "/sərˈtɪfɪkət/",
+      "currentExamples": [
+        "You will receive a certificate after completing the course.",
+        "An English language certificate is required for the job."
+      ],
+      "review": {
+        "canonicalTerm": "certificate",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "an official document showing that someone has completed a course or achieved a qualification",
+        "collocations": [],
+        "tags": [
+          "education",
+          "assessment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0046",
+      "term": "scholarship",
+      "currentMeaningVi": "học bổng",
+      "currentIpa": "/ˈskɑːlərʃɪp/",
+      "currentExamples": [
+        "She won a full scholarship to study abroad.",
+        "Applying for a scholarship requires high academic scores."
+      ],
+      "review": {
+        "canonicalTerm": "scholarship",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "money awarded to help a student pay for education",
+        "collocations": [],
+        "tags": [
+          "education",
+          "assessment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0047",
+      "term": "tuition fee",
+      "currentMeaningVi": "học phí",
+      "currentIpa": "/tuˈɪʃn fiː/",
+      "currentExamples": [
+        "The university increased its tuition fee this year.",
+        "Many students work part-time to pay their tuition fee."
+      ],
+      "review": {
+        "canonicalTerm": "tuition fee",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "money paid for teaching at a school, college, or university",
+        "collocations": [],
+        "tags": [
+          "education",
+          "assessment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0048",
+      "term": "semester",
+      "currentMeaningVi": "học kỳ",
+      "currentIpa": "/sɪˈmestər/",
+      "currentExamples": [
+        "The first semester ends in December.",
+        "She is taking four courses this semester."
+      ],
+      "review": {
+        "canonicalTerm": "semester",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "one of the main periods into which an academic year is divided",
+        "collocations": [],
+        "tags": [
+          "education",
+          "assessment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0049",
+      "term": "term",
+      "currentMeaningVi": "kỳ học",
+      "currentIpa": "/tɜːrm/",
+      "currentExamples": [
+        "Students have a break at the end of each term.",
+        "The school term begins in September."
+      ],
+      "review": {
+        "canonicalTerm": "term",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "one of the periods into which a school or academic year is divided",
+        "collocations": [],
+        "tags": [
+          "education",
+          "assessment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0050",
+      "term": "course",
+      "currentMeaningVi": "khóa học",
+      "currentIpa": "/kɔːrs/",
+      "currentExamples": [
+        "I enrolled in an online programming course.",
+        "The course lasts for three months."
+      ],
+      "review": {
+        "canonicalTerm": "course",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a series of classes or lessons in a particular subject",
+        "collocations": [],
+        "tags": [
+          "education",
+          "assessment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0051",
+      "term": "syllabus",
+      "currentMeaningVi": "đề cương môn học",
+      "currentIpa": "/ˈsɪləbəs/",
+      "currentExamples": [
+        "The professor distributed the syllabus on the first day.",
+        "Check the syllabus for exam dates."
+      ],
+      "review": {
+        "canonicalTerm": "syllabus",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a plan describing the topics and requirements of a course",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-supplies"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0052",
+      "term": "textbook",
+      "currentMeaningVi": "sách giáo khoa",
+      "currentIpa": "/ˈtekstbʊk/",
+      "currentExamples": [
+        "Open your textbook to page 45.",
+        "He bought a second-hand math textbook."
+      ],
+      "review": {
+        "canonicalTerm": "textbook",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a book used for studying a particular subject",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-supplies"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0053",
+      "term": "notebook",
+      "currentMeaningVi": "vở ghi chép",
+      "currentIpa": "/ˈnoʊtbʊk/",
+      "currentExamples": [
+        "Write important key points in your notebook.",
+        "She bought a new colorful notebook."
+      ],
+      "review": {
+        "canonicalTerm": "notebook",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a book of blank or lined pages used for writing notes",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-supplies"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0054",
+      "term": "whiteboard",
+      "currentMeaningVi": "bảng trắng",
+      "currentIpa": "/ˈwaɪtbɔːrd/",
+      "currentExamples": [
+        "The teacher wrote the solution on the whiteboard.",
+        "Please erase the whiteboard after class."
+      ],
+      "review": {
+        "canonicalTerm": "whiteboard",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a smooth white surface used for writing on in a classroom",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-supplies"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0055",
+      "term": "marker",
+      "currentMeaningVi": "bút viết bảng",
+      "currentIpa": "/ˈmɑːrkər/",
+      "currentExamples": [
+        "Use a black marker to write on the board.",
+        "The marker ran out of ink."
+      ],
+      "review": {
+        "canonicalTerm": "marker",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a pen with a broad tip, often used for writing on a whiteboard",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-supplies"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0056",
+      "term": "chalk",
+      "currentMeaningVi": "phấn viết bảng",
+      "currentIpa": "/tʃɔːk/",
+      "currentExamples": [
+        "The teacher used white chalk to draw a diagram.",
+        "Chalk dust covers the desk."
+      ],
+      "review": {
+        "canonicalTerm": "chalk",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a soft white or colored material used for writing on a blackboard",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-supplies"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0057",
+      "term": "blackboard",
+      "currentMeaningVi": "bảng đen",
+      "currentIpa": "/ˈblækbɔːrd/",
+      "currentExamples": [
+        "The teacher wrote homework instructions on the blackboard.",
+        "Look at the blackboard for the daily schedule."
+      ],
+      "review": {
+        "canonicalTerm": "blackboard",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a dark board used for writing on with chalk",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-supplies"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0058",
+      "term": "eraser",
+      "currentMeaningVi": "cục tẩy / mút xóa bảng",
+      "currentIpa": "/ɪˈreɪsər/",
+      "currentExamples": [
+        "I need an eraser to fix my drawing mistake.",
+        "Pass me the board eraser, please."
+      ],
+      "review": {
+        "canonicalTerm": "eraser",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "an object used to remove pencil marks or writing from a board",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-supplies"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0059",
+      "term": "ruler",
+      "currentMeaningVi": "thước kẻ",
+      "currentIpa": "/ˈruːlər/",
+      "currentExamples": [
+        "Use a ruler to draw straight lines.",
+        "A standard ruler is 30 centimeters long."
+      ],
+      "review": {
+        "canonicalTerm": "ruler",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a straight measuring tool used for drawing lines and measuring length",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-supplies"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0060",
+      "term": "calculator",
+      "currentMeaningVi": "máy tính cầm tay",
+      "currentIpa": "/ˈkælkjuleɪtər/",
+      "currentExamples": [
+        "Calculators are allowed during the math exam.",
+        "He used a scientific calculator for physics calculations."
+      ],
+      "review": {
+        "canonicalTerm": "calculator",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a small electronic device used for mathematical calculations",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-supplies"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0061",
+      "term": "backpack",
+      "currentMeaningVi": "ba lô học sinh",
+      "currentIpa": "/ˈbækpæk/",
+      "currentExamples": [
+        "Put your textbooks inside your backpack.",
+        "Her school backpack is heavy with books."
+      ],
+      "review": {
+        "canonicalTerm": "backpack",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a bag carried on the back, often used by students",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-supplies"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0062",
+      "term": "pencil case",
+      "currentMeaningVi": "hộp bút",
+      "currentIpa": "/ˈpensl keɪs/",
+      "currentExamples": [
+        "Keep your pens and pencils inside your pencil case.",
+        "She bought a cute pencil case for school."
+      ],
+      "review": {
+        "canonicalTerm": "pencil case",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a small container used for keeping pens, pencils, and other stationery",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-supplies"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0063",
+      "term": "sharpener",
+      "currentMeaningVi": "gọt bút chì",
+      "currentIpa": "/ˈʃɑːrpənər/",
+      "currentExamples": [
+        "I need a sharpener because my pencil tip broke.",
+        "Keep a pencil sharpener in your pencil case."
+      ],
+      "review": {
+        "canonicalTerm": "sharpener",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a small tool used for making a pencil point sharp",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-supplies"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0064",
+      "term": "glue",
+      "currentMeaningVi": "keo dán, hồ dán",
+      "currentIpa": "/ɡluː/",
+      "currentExamples": [
+        "Use glue to stick the paper onto the poster.",
+        "The teacher handed out glue sticks for the art project."
+      ],
+      "review": {
+        "canonicalTerm": "glue",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a sticky substance used for joining materials together",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-supplies"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0065",
+      "term": "scissors",
+      "currentMeaningVi": "kéo",
+      "currentIpa": "/ˈsɪzərz/",
+      "currentExamples": [
+        "Cut the paper carefully with round-tip scissors.",
+        "Be cautious when handling sharp scissors."
+      ],
+      "review": {
+        "canonicalTerm": "scissors",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a cutting tool with two blades joined in the middle",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-supplies"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0066",
+      "term": "uniform",
+      "currentMeaningVi": "đồng phục trường",
+      "currentIpa": "/ˈjuːnɪfɔːrm/",
+      "currentExamples": [
+        "Students must wear a clean uniform every school day.",
+        "Our school uniform includes a white shirt and dark trousers."
+      ],
+      "review": {
+        "canonicalTerm": "uniform",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a standard set of clothes worn by members of a school or organization",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-supplies"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0067",
+      "term": "study",
+      "currentMeaningVi": "học, nghiên cứu",
+      "currentIpa": "/ˈstʌdi/",
+      "currentExamples": [
+        "I study English for two hours every day.",
+        "She studies late at night in the library."
+      ],
+      "review": {
+        "canonicalTerm": "study",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to spend time learning about a subject",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0068",
+      "term": "learn",
+      "currentMeaningVi": "học hỏi, tiếp thu",
+      "currentIpa": "/lɜːrn/",
+      "currentExamples": [
+        "Children learn best through interactive games.",
+        "He wants to learn how to play guitar."
+      ],
+      "review": {
+        "canonicalTerm": "learn",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to gain knowledge or a skill through study, experience, or teaching",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0069",
+      "term": "teach",
+      "currentMeaningVi": "giảng dạy",
+      "currentIpa": "/tiːtʃ/",
+      "currentExamples": [
+        "Teachers instruct and teach students valuable knowledge.",
+        "She teaches mathematics at a local high school."
+      ],
+      "review": {
+        "canonicalTerm": "teach",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to help someone learn by giving instruction or explanation",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0070",
+      "term": "instruct",
+      "currentMeaningVi": "hướng dẫn, truyền thụ",
+      "currentIpa": "/ɪnˈstrʌkt/",
+      "currentExamples": [
+        "The teacher instructed the class to turn to page ten.",
+        "Follow the instructions carefully."
+      ],
+      "review": {
+        "canonicalTerm": "instruct",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "verb",
+        "definitionEn": "to teach someone how to do something or give detailed directions",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0071",
+      "term": "read",
+      "currentMeaningVi": "đọc",
+      "currentIpa": "/riːd/",
+      "currentExamples": [
+        "Reading books improves your vocabulary.",
+        "She reads a chapter before going to sleep."
+      ],
+      "review": {
+        "canonicalTerm": "read",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to look at and understand written words",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0072",
+      "term": "write",
+      "currentMeaningVi": "viết",
+      "currentIpa": "/raɪt/",
+      "currentExamples": [
+        "Write your answers clearly on the test sheet.",
+        "He is writing a short story."
+      ],
+      "review": {
+        "canonicalTerm": "write",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to form words or text using a pen, keyboard, or other method",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0073",
+      "term": "listen",
+      "currentMeaningVi": "lắng nghe",
+      "currentIpa": "/ˈlɪsn/",
+      "currentExamples": [
+        "Listen carefully to the teacher's instructions.",
+        "She listens to audio files to practice listening."
+      ],
+      "review": {
+        "canonicalTerm": "listen",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to pay attention to sounds or spoken information",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0074",
+      "term": "speak",
+      "currentMeaningVi": "nói",
+      "currentIpa": "/spiːk/",
+      "currentExamples": [
+        "Practice speaking English with your classmates.",
+        "He spoke confidently in front of the audience."
+      ],
+      "review": {
+        "canonicalTerm": "speak",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to use your voice to communicate words and ideas",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0075",
+      "term": "memorize",
+      "currentMeaningVi": "ghi nhớ, học thuộc lòng",
+      "currentIpa": "/ˈmeməraɪz/",
+      "currentExamples": [
+        "Try to memorize ten new vocabulary words daily.",
+        "She memorized the poem for her literature class."
+      ],
+      "review": {
+        "canonicalTerm": "memorize",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to learn something so that you can remember it exactly",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0076",
+      "term": "review",
+      "currentMeaningVi": "ôn tập",
+      "currentIpa": "/rɪˈvjuː/",
+      "currentExamples": [
+        "Review your notes regularly to prepare for tests.",
+        "We reviewed key concepts before the final exam."
+      ],
+      "review": {
+        "canonicalTerm": "review",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "verb",
+        "definitionEn": "to study something again in order to remember or understand it better",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0077",
+      "term": "revise",
+      "currentMeaningVi": "ôn lại bài, sửa lại",
+      "currentIpa": "/rɪˈvaɪz/",
+      "currentExamples": [
+        "It is important to revise before taking an exam.",
+        "She revised her essay to improve its structure."
+      ],
+      "review": {
+        "canonicalTerm": "revise",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to study material again, especially before an exam, or to improve written work",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0078",
+      "term": "concentrate",
+      "currentMeaningVi": "tập trung",
+      "currentIpa": "/ˈkɑːnsntreɪt/",
+      "currentExamples": [
+        "Turn off your phone so you can concentrate on studying.",
+        "He found it hard to concentrate with noise outside."
+      ],
+      "review": {
+        "canonicalTerm": "concentrate",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to give all your attention to a task or subject",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0079",
+      "term": "comprehend",
+      "currentMeaningVi": "hiểu thấu đáo",
+      "currentIpa": "/ˌkɑːmprɪˈhend/",
+      "currentExamples": [
+        "Read slowly to comprehend complex passages.",
+        "She struggled to comprehend the quantum physics theory."
+      ],
+      "review": {
+        "canonicalTerm": "comprehend",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to understand something fully",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0080",
+      "term": "comprehension",
+      "currentMeaningVi": "sự hiểu, năng lực đọc hiểu",
+      "currentIpa": "/ˌkɑːmprɪˈhenʃn/",
+      "currentExamples": [
+        "Reading comprehension tests evaluate your understanding.",
+        "The exam includes a listening comprehension part."
+      ],
+      "review": {
+        "canonicalTerm": "comprehension",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the ability to understand information, especially written or spoken language",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0081",
+      "term": "knowledge",
+      "currentMeaningVi": "kiến thức",
+      "currentIpa": "/ˈnɑːlɪdʒ/",
+      "currentExamples": [
+        "Knowledge is power when used correctly.",
+        "Reading helps you gain broad general knowledge."
+      ],
+      "review": {
+        "canonicalTerm": "knowledge",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "information and understanding gained through learning or experience",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0082",
+      "term": "understanding",
+      "currentMeaningVi": "sự hiểu biết",
+      "currentIpa": "/ˌʌndərˈstændɪŋ/",
+      "currentExamples": [
+        "A clear understanding of basics is essential.",
+        "He showed a deep understanding of history."
+      ],
+      "review": {
+        "canonicalTerm": "understanding",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "knowledge of how or why something works or what something means",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0083",
+      "term": "education",
+      "currentMeaningVi": "nền giáo dục / sự học hành",
+      "currentIpa": "/ˌedʒuˈkeɪʃn/",
+      "currentExamples": [
+        "Education creates better employment opportunities.",
+        "Quality education should be accessible to everyone."
+      ],
+      "review": {
+        "canonicalTerm": "education",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the process of teaching, learning, and developing knowledge and skills",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0084",
+      "term": "educational",
+      "currentMeaningVi": "mang tính giáo dục",
+      "currentIpa": "/ˌedʒuˈkeɪʃənl/",
+      "currentExamples": [
+        "Educational games make learning fun for children.",
+        "We watched an educational documentary about nature."
+      ],
+      "review": {
+        "canonicalTerm": "educational",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "adjective",
+        "definitionEn": "related to teaching, learning, or education",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0085",
+      "term": "literacy",
+      "currentMeaningVi": "trình độ biết đọc biết viết",
+      "currentIpa": "/ˈlɪtərəsi/",
+      "currentExamples": [
+        "The adult literacy rate has increased significantly.",
+        "Literacy is fundamental for personal empowerment."
+      ],
+      "review": {
+        "canonicalTerm": "literacy",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the ability to read and write",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0086",
+      "term": "illiteracy",
+      "currentMeaningVi": "nạn mù chữ",
+      "currentIpa": "/ɪˈlɪtərəsi/",
+      "currentExamples": [
+        "Programs were started to eliminate illiteracy in rural areas.",
+        "Illiteracy holds communities back from economic growth."
+      ],
+      "review": {
+        "canonicalTerm": "illiteracy",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the condition of being unable to read or write",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0087",
+      "term": "illiterate",
+      "currentMeaningVi": "mù chữ",
+      "currentIpa": "/ɪˈlɪtərət/",
+      "currentExamples": [
+        "Teaching illiterate adults to read changes their lives.",
+        "The program helps illiterate individuals learn basic math."
+      ],
+      "review": {
+        "canonicalTerm": "illiterate",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "adjective",
+        "definitionEn": "unable to read or write",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0088",
+      "term": "academic",
+      "currentMeaningVi": "thuộc về học thuật / học tập",
+      "currentIpa": "/ˌækəˈdemɪk/",
+      "currentExamples": [
+        "She received an award for academic excellence.",
+        "The school year is divided into academic terms."
+      ],
+      "review": {
+        "canonicalTerm": "academic",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "adjective",
+        "definitionEn": "related to education, study, or scholarly work",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0089",
+      "term": "curriculum",
+      "currentMeaningVi": "chương trình giảng dạy",
+      "currentIpa": "/kəˈrɪkjələm/",
+      "currentExamples": [
+        "The national curriculum includes STEM subjects.",
+        "Schools are updating their computer science curriculum."
+      ],
+      "review": {
+        "canonicalTerm": "curriculum",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the subjects and content taught in a school or course",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0090",
+      "term": "pedagogy",
+      "currentMeaningVi": "phương pháp sư phạm",
+      "currentIpa": "/ˈpedəɡɑːdʒi/",
+      "currentExamples": [
+        "Modern pedagogy emphasizes student-centered learning.",
+        "Teachers study pedagogy to improve teaching skills."
+      ],
+      "review": {
+        "canonicalTerm": "pedagogy",
+        "alternativeForms": [],
+        "cefr": "C1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the theory and practice of teaching",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0091",
+      "term": "discipline",
+      "currentMeaningVi": "kỷ luật school",
+      "currentIpa": "/ˈdɪsəplɪn/",
+      "currentExamples": [
+        "School discipline maintains a good learning environment.",
+        "Self-discipline helps students finish tasks on time."
+      ],
+      "review": {
+        "canonicalTerm": "discipline",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "controlled behavior and respect for rules, especially in a school",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0092",
+      "term": "attendance",
+      "currentMeaningVi": "sự điểm danh / chuyên cần",
+      "currentIpa": "/əˈtendəns/",
+      "currentExamples": [
+        "The teacher takes attendance every morning.",
+        "High attendance is required to pass the course."
+      ],
+      "review": {
+        "canonicalTerm": "attendance",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the act or record of being present at classes or school",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0093",
+      "term": "absent",
+      "currentMeaningVi": "vắng mặt",
+      "currentIpa": "/ˈæbsənt/",
+      "currentExamples": [
+        "He was absent from school due to fever.",
+        "Please inform the teacher if you will be absent."
+      ],
+      "review": {
+        "canonicalTerm": "absent",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "adjective",
+        "definitionEn": "not present at a place where you are expected to be",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0094",
+      "term": "present",
+      "currentMeaningVi": "có mặt",
+      "currentIpa": "/ˈpreznt/",
+      "currentExamples": [
+        "All students were present for the final presentation.",
+        "Answer 'present' when your name is called."
+      ],
+      "review": {
+        "canonicalTerm": "present",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "adjective",
+        "definitionEn": "being at a place where you are expected to be",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0095",
+      "term": "punctual",
+      "currentMeaningVi": "đúng giờ",
+      "currentIpa": "/ˈpʌŋktʃuəl/",
+      "currentExamples": [
+        "Students should be punctual for all classes.",
+        "Being punctual shows respect for the teacher."
+      ],
+      "review": {
+        "canonicalTerm": "punctual",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "adjective",
+        "definitionEn": "arriving or doing something at the expected time",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0096",
+      "term": "tardy",
+      "currentMeaningVi": "đi muộn",
+      "currentIpa": "/ˈtɑːrdi/",
+      "currentExamples": [
+        "Three tardy marks result in a warning.",
+        "He was marked tardy because of heavy traffic."
+      ],
+      "review": {
+        "canonicalTerm": "tardy",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "adjective",
+        "definitionEn": "late for school, class, or another expected activity",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0097",
+      "term": "suspension",
+      "currentMeaningVi": "sự đình chỉ học",
+      "currentIpa": "/səˈspenʃn/",
+      "currentExamples": [
+        "Breaking school rules led to a three-day suspension.",
+        "The principal issued a temporary suspension."
+      ],
+      "review": {
+        "canonicalTerm": "suspension",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a temporary ban from attending school as a punishment",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0098",
+      "term": "expulsion",
+      "currentMeaningVi": "sự đuổi học",
+      "currentIpa": "/ɪkˈspʌlʃn/",
+      "currentExamples": [
+        "Severe cheating can lead to expulsion from university.",
+        "Expulsion is the ultimate disciplinary action."
+      ],
+      "review": {
+        "canonicalTerm": "expulsion",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the permanent removal of a student from a school as a punishment",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0099",
+      "term": "graduate",
+      "currentMeaningVi": "tốt nghiệp",
+      "currentIpa": "/ˈɡrædʒueɪt/",
+      "currentExamples": [
+        "She will graduate from high school next month.",
+        "Over 500 students graduated this year."
+      ],
+      "review": {
+        "canonicalTerm": "graduate",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to successfully complete a course of study at a school, college, or university",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0100",
+      "term": "graduation",
+      "currentMeaningVi": "lễ tốt nghiệp",
+      "currentIpa": "/ˌɡrædʒuˈeɪʃn/",
+      "currentExamples": [
+        "Parents attended the graduation ceremony with pride.",
+        "She wore a cap and gown for graduation."
+      ],
+      "review": {
+        "canonicalTerm": "graduation",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the completion of a course of study, often marked by a formal ceremony",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0101",
+      "term": "alumni",
+      "currentMeaningVi": "cựu học sinh / sinh viên",
+      "currentIpa": "/əˈlʌmnaɪ/",
+      "currentExamples": [
+        "The university invited prominent alumni for a reunion.",
+        "An alumni association helps support current students."
+      ],
+      "review": {
+        "canonicalTerm": "alumni",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "former students or graduates of a school, college, or university",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0102",
+      "term": "enroll",
+      "currentMeaningVi": "đăng ký học",
+      "currentIpa": "/ɪnˈroʊl/",
+      "currentExamples": [
+        "You can enroll in courses online.",
+        "He enrolled in an advanced Spanish class."
+      ],
+      "review": {
+        "canonicalTerm": "enroll",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to officially join a school, course, or program",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0103",
+      "term": "enrollment",
+      "currentMeaningVi": "sự nhập học / số lượng ghi danh",
+      "currentIpa": "/ɪnˈroʊlmənt/",
+      "currentExamples": [
+        "Student enrollment increased significantly this term.",
+        "Complete your enrollment form before the deadline."
+      ],
+      "review": {
+        "canonicalTerm": "enrollment",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the process or number of people officially joining a school or course",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0104",
+      "term": "register",
+      "currentMeaningVi": "đăng ký môn học",
+      "currentIpa": "/ˈredʒɪstər/",
+      "currentExamples": [
+        "Register early to secure a place in the class.",
+        "Students register for exams online."
+      ],
+      "review": {
+        "canonicalTerm": "register",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to officially sign up for a course, class, or program",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0105",
+      "term": "registration",
+      "currentMeaningVi": "việc đăng ký",
+      "currentIpa": "/ˌredʒɪˈstreɪʃn/",
+      "currentExamples": [
+        "The registration deadline is tomorrow afternoon.",
+        "Bring your ID card to the registration desk."
+      ],
+      "review": {
+        "canonicalTerm": "registration",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the process of officially signing up for something",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0106",
+      "term": "drop out",
+      "currentMeaningVi": "bỏ học giữa chừng",
+      "currentIpa": "/drɑːp aʊt/",
+      "currentExamples": [
+        "He decided to drop out of university to start a business.",
+        "Programs were designed to help students not drop out."
+      ],
+      "review": {
+        "canonicalTerm": "drop out",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "phrasal-verb",
+        "definitionEn": "to leave school or a course before completing it",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0107",
+      "term": "dropout",
+      "currentMeaningVi": "người bỏ học",
+      "currentIpa": "/ˈdrɑːpaʊt/",
+      "currentExamples": [
+        "Some famous entrepreneurs were college dropouts.",
+        "The school is trying to lower the dropout rate."
+      ],
+      "review": {
+        "canonicalTerm": "dropout",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a person who leaves school or a course before completing it",
+        "collocations": [],
+        "tags": [
+          "education",
+          "school-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0108",
+      "term": "academic year",
+      "currentMeaningVi": "năm học",
+      "currentIpa": "/ˌækəˈdemɪk jɪr/",
+      "currentExamples": [
+        "The new academic year starts in autumn.",
+        "She performed well throughout the academic year."
+      ],
+      "review": {
+        "canonicalTerm": "academic year",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the yearly period during which a school or university holds classes",
+        "collocations": [],
+        "tags": [
+          "education",
+          "higher-education"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0109",
+      "term": "break",
+      "currentMeaningVi": "giờ giải lao / nghỉ hè",
+      "currentIpa": "/breɪk/",
+      "currentExamples": [
+        "Students chat and eat snacks during the 15-minute break.",
+        "Summer break is a great time to travel."
+      ],
+      "review": {
+        "canonicalTerm": "break",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a period of rest between classes or a longer holiday from school",
+        "collocations": [],
+        "tags": [
+          "education",
+          "higher-education"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0110",
+      "term": "recess",
+      "currentMeaningVi": "giờ ra chơi",
+      "currentIpa": "/ˈriːses/",
+      "currentExamples": [
+        "Children love playing games outdoors at recess.",
+        "The teacher supervised the playground during recess."
+      ],
+      "review": {
+        "canonicalTerm": "recess",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a short break during the school day, especially for children",
+        "collocations": [],
+        "tags": [
+          "education",
+          "higher-education"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0111",
+      "term": "vacation",
+      "currentMeaningVi": "kỳ nghỉ dài",
+      "currentIpa": "/veɪˈkeɪʃn/",
+      "currentExamples": [
+        "Winter vacation lasts for two weeks.",
+        "We planned a family trip during summer vacation."
+      ],
+      "review": {
+        "canonicalTerm": "vacation",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a period when school or work is closed and people are free from regular duties",
+        "collocations": [],
+        "tags": [
+          "education",
+          "higher-education"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0112",
+      "term": "orientation",
+      "currentMeaningVi": "buổi định hướng tân sinh viên",
+      "currentIpa": "/ˌɔːriənˈteɪʃn/",
+      "currentExamples": [
+        "Freshmen attend an orientation session before classes begin.",
+        "The orientation program introduces campus resources."
+      ],
+      "review": {
+        "canonicalTerm": "orientation",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "an introductory program that helps new students become familiar with a school or university",
+        "collocations": [],
+        "tags": [
+          "education",
+          "higher-education"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0113",
+      "term": "freshman",
+      "currentMeaningVi": "sinh viên năm nhất",
+      "currentIpa": "/ˈfreʃmən/",
+      "currentExamples": [
+        "Freshmen often need time to adapt to university life.",
+        "He is a freshman studying computer science."
+      ],
+      "review": {
+        "canonicalTerm": "freshman",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a first-year student at a high school, college, or university",
+        "collocations": [],
+        "tags": [
+          "education",
+          "higher-education"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0114",
+      "term": "sophomore",
+      "currentMeaningVi": "sinh viên năm hai",
+      "currentIpa": "/ˈsɑːfəmɔːr/",
+      "currentExamples": [
+        "As a sophomore, she began selecting her major courses.",
+        "Sophomores usually live in campus dormitories."
+      ],
+      "review": {
+        "canonicalTerm": "sophomore",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a second-year student at a high school or college in the United States",
+        "collocations": [],
+        "tags": [
+          "education",
+          "higher-education"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0115",
+      "term": "junior",
+      "currentMeaningVi": "sinh viên năm ba",
+      "currentIpa": "/ˈdʒuːniər/",
+      "currentExamples": [
+        "Junior students start applying for internships.",
+        "He is a junior majoring in business administration."
+      ],
+      "review": {
+        "canonicalTerm": "junior",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a student in the year before the final year of high school or college in the United States",
+        "collocations": [],
+        "tags": [
+          "education",
+          "higher-education"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0116",
+      "term": "senior",
+      "currentMeaningVi": "sinh viên năm cuối",
+      "currentIpa": "/ˈsiːniər/",
+      "currentExamples": [
+        "Seniors are busy preparing graduation theses.",
+        "She will start her career after senior year."
+      ],
+      "review": {
+        "canonicalTerm": "senior",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a student in the final year of high school or college",
+        "collocations": [],
+        "tags": [
+          "education",
+          "higher-education"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0117",
+      "term": "major",
+      "currentMeaningVi": "chuyên ngành chính",
+      "currentIpa": "/ˈmeɪdʒər/",
+      "currentExamples": [
+        "Her major is English linguistics.",
+        "He decided to major in economics."
+      ],
+      "review": {
+        "canonicalTerm": "major",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the main subject a university or college student studies",
+        "collocations": [],
+        "tags": [
+          "education",
+          "higher-education"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0118",
+      "term": "minor",
+      "currentMeaningVi": "chuyên ngành phụ",
+      "currentIpa": "/ˈmaɪnər/",
+      "currentExamples": [
+        "She took a minor in psychology alongside her major.",
+        "A minor allows you to explore an additional field."
+      ],
+      "review": {
+        "canonicalTerm": "minor",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a secondary subject studied alongside a student's main subject",
+        "collocations": [],
+        "tags": [
+          "education",
+          "higher-education"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0119",
+      "term": "elective",
+      "currentMeaningVi": "môn học tự chọn",
+      "currentIpa": "/ɪˈlektɪv/",
+      "currentExamples": [
+        "Students can choose two elective courses this semester.",
+        "Photography is a popular creative elective."
+      ],
+      "review": {
+        "canonicalTerm": "elective",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a course that a student chooses rather than one that is required",
+        "collocations": [],
+        "tags": [
+          "education",
+          "higher-education"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0120",
+      "term": "credit",
+      "currentMeaningVi": "tín chỉ học tập",
+      "currentIpa": "/ˈkredɪt/",
+      "currentExamples": [
+        "You need 120 credits to complete the degree.",
+        "This science course is worth four credits."
+      ],
+      "review": {
+        "canonicalTerm": "credit",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a unit showing that a student has successfully completed part of a course",
+        "collocations": [],
+        "tags": [
+          "education",
+          "higher-education"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0121",
+      "term": "prerequisite",
+      "currentMeaningVi": "môn học điều kiện tiên quyết",
+      "currentIpa": "/ˌpriːˈrekwəzɪt/",
+      "currentExamples": [
+        "Basic Algebra is a prerequisite for Calculus.",
+        "Check prerequisite requirements before enrolling."
+      ],
+      "review": {
+        "canonicalTerm": "prerequisite",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a course or requirement that must be completed before another course can be taken",
+        "collocations": [],
+        "tags": [
+          "education",
+          "higher-education"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0122",
+      "term": "thesis",
+      "currentMeaningVi": "luận văn tốt nghiệp",
+      "currentIpa": "/ˈθiːsɪs/",
+      "currentExamples": [
+        "She spent six months writing her master's thesis.",
+        "He successfully defended his doctoral thesis."
+      ],
+      "review": {
+        "canonicalTerm": "thesis",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a long piece of academic writing based on original study or research",
+        "collocations": [],
+        "tags": [
+          "education",
+          "higher-education"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0123",
+      "term": "dissertation",
+      "currentMeaningVi": "luận án tiến sĩ",
+      "currentIpa": "/ˌdɪsərˈteɪʃn/",
+      "currentExamples": [
+        "Writing a Ph.D. dissertation requires extensive research.",
+        "His dissertation was published as a book."
+      ],
+      "review": {
+        "canonicalTerm": "dissertation",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a long formal research paper, especially for an advanced university degree",
+        "collocations": [],
+        "tags": [
+          "education",
+          "higher-education"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0124",
+      "term": "research",
+      "currentMeaningVi": "nghiên cứu khoa học",
+      "currentIpa": "/ˈriːsɜːrtʃ/",
+      "currentExamples": [
+        "The professor conducts medical research at the university.",
+        "Conducting thorough research is key to writing good papers."
+      ],
+      "review": {
+        "canonicalTerm": "research",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "careful study carried out to discover or develop knowledge",
+        "collocations": [],
+        "tags": [
+          "education",
+          "higher-education"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0125",
+      "term": "experiment",
+      "currentMeaningVi": "thí nghiệm",
+      "currentIpa": "/ɪkˈsperɪmənt/",
+      "currentExamples": [
+        "The science experiment yielded unexpected results.",
+        "Students perform chemistry experiments carefully."
+      ],
+      "review": {
+        "canonicalTerm": "experiment",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a scientific test carried out to discover what happens under particular conditions",
+        "collocations": [],
+        "tags": [
+          "education",
+          "higher-education"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0126",
+      "term": "theory",
+      "currentMeaningVi": "lý thuyết",
+      "currentIpa": "/ˈθiːəri/",
+      "currentExamples": [
+        "The course covers both theory and practical application.",
+        "Einstein developed the theory of relativity."
+      ],
+      "review": {
+        "canonicalTerm": "theory",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a set of ideas intended to explain facts or events",
+        "collocations": [],
+        "tags": [
+          "education",
+          "higher-education"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0127",
+      "term": "practice",
+      "currentMeaningVi": "thực hành",
+      "currentIpa": "/ˈpræktɪs/",
+      "currentExamples": [
+        "Practice makes perfect in language learning.",
+        "Students need more practical lab practice."
+      ],
+      "review": {
+        "canonicalTerm": "practice",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "repeated activity or practical work done to improve a skill",
+        "collocations": [],
+        "tags": [
+          "education",
+          "higher-education"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0128",
+      "term": "internship",
+      "currentMeaningVi": "kỳ thực tập",
+      "currentIpa": "/ˈɪntɜːrnʃɪp/",
+      "currentExamples": [
+        "She completed a summer internship at a law firm.",
+        "An internship provides hands-on work experience."
+      ],
+      "review": {
+        "canonicalTerm": "internship",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a period of practical work experience, often for a student or recent graduate",
+        "collocations": [],
+        "tags": [
+          "education",
+          "higher-education"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0129",
+      "term": "intern",
+      "currentMeaningVi": "thực tập sinh",
+      "currentIpa": "/ˈɪntɜːrn/",
+      "currentExamples": [
+        "The company hired five college interns for the summer.",
+        "He works as a marketing intern."
+      ],
+      "review": {
+        "canonicalTerm": "intern",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a person who works temporarily to gain practical experience",
+        "collocations": [],
+        "tags": [
+          "education",
+          "higher-education"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0130",
+      "term": "campus",
+      "currentMeaningVi": "khuôn viên trường đại học",
+      "currentIpa": "/ˈkæmpəs/",
+      "currentExamples": [
+        "The university campus has modern sports facilities.",
+        "Students walk across campus between lectures."
+      ],
+      "review": {
+        "canonicalTerm": "campus",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the buildings and grounds of a university, college, or school",
+        "collocations": [],
+        "tags": [
+          "education",
+          "higher-education"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0131",
+      "term": "dormitory",
+      "currentMeaningVi": "ký túc xá",
+      "currentIpa": "/ˈdɔːrmətɔːri/",
+      "currentExamples": [
+        "Many freshmen live in the campus dormitory.",
+        "Her dormitory room is shared with two roommates."
+      ],
+      "review": {
+        "canonicalTerm": "dormitory",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a building where students live, especially at a college or university",
+        "collocations": [],
+        "tags": [
+          "education",
+          "higher-education"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0132",
+      "term": "auditorium",
+      "currentMeaningVi": "giảng đường lớn / hội trường",
+      "currentIpa": "/ˌɔːdɪˈtɔːriəm/",
+      "currentExamples": [
+        "The orientation assembly was held in the auditorium.",
+        "The university auditorium seats over a thousand people."
+      ],
+      "review": {
+        "canonicalTerm": "auditorium",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a large room or hall where lectures, performances, or meetings are held",
+        "collocations": [],
+        "tags": [
+          "education",
+          "higher-education"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0133",
+      "term": "hall",
+      "currentMeaningVi": "hội trường / đại sảnh",
+      "currentIpa": "/hɔːl/",
+      "currentExamples": [
+        "Students gathered in the main hall for the announcement.",
+        "Exams are conducted in the examination hall."
+      ],
+      "review": {
+        "canonicalTerm": "hall",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a large room or public space in a school or university building",
+        "collocations": [],
+        "tags": [
+          "education",
+          "higher-education"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0134",
+      "term": "faculty",
+      "currentMeaningVi": "khoa / đội ngũ giảng viên",
+      "currentIpa": "/ˈfæklti/",
+      "currentExamples": [
+        "She joined the faculty of Science last year.",
+        "The university faculty consists of experienced scholars."
+      ],
+      "review": {
+        "canonicalTerm": "faculty",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the teaching staff of a university or a major academic division within it",
+        "collocations": [],
+        "tags": [
+          "education",
+          "higher-education"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0135",
+      "term": "department",
+      "currentMeaningVi": "bộ môn / khoa chuyên ngành",
+      "currentIpa": "/dɪˈpɑːrtmənt/",
+      "currentExamples": [
+        "The Department of Computer Science offers great programs.",
+        "Contact the English department for course details."
+      ],
+      "review": {
+        "canonicalTerm": "department",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a division of a school or university responsible for a particular subject area",
+        "collocations": [],
+        "tags": [
+          "education",
+          "higher-education"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0136",
+      "term": "dean",
+      "currentMeaningVi": "trưởng khoa đại học",
+      "currentIpa": "/diːn/",
+      "currentExamples": [
+        "The dean of the medical school praised the research team.",
+        "She made an appointment to meet the dean."
+      ],
+      "review": {
+        "canonicalTerm": "dean",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a senior official responsible for a faculty or division at a university",
+        "collocations": [],
+        "tags": [
+          "education",
+          "higher-education"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0137",
+      "term": "advisor",
+      "currentMeaningVi": "cố vấn học tập",
+      "currentIpa": "/ædˈvaɪzər/",
+      "currentExamples": [
+        "Consult your academic advisor before changing majors.",
+        "My advisor helped me choose my final subjects."
+      ],
+      "review": {
+        "canonicalTerm": "advisor",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a person who gives students guidance about academic choices",
+        "collocations": [],
+        "tags": [
+          "education",
+          "higher-education"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0138",
+      "term": "mentor",
+      "currentMeaningVi": "người hướng dẫn / cố vấn",
+      "currentIpa": "/ˈmentɔːr/",
+      "currentExamples": [
+        "A good mentor helps guide your academic path.",
+        "The professor served as a mentor to young researchers."
+      ],
+      "review": {
+        "canonicalTerm": "mentor",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "an experienced person who guides and supports a less experienced person",
+        "collocations": [],
+        "tags": [
+          "education",
+          "higher-education"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0139",
+      "term": "scholar",
+      "currentMeaningVi": "học giả / nhà nghiên cứu",
+      "currentIpa": "/ˈskɑːlər/",
+      "currentExamples": [
+        "Famous scholars were invited to speak at the conference.",
+        "He spent years in libraries becoming a history scholar."
+      ],
+      "review": {
+        "canonicalTerm": "scholar",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a person with deep knowledge of a subject, especially through academic study",
+        "collocations": [],
+        "tags": [
+          "education",
+          "academic-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0140",
+      "term": "intellectual",
+      "currentMeaningVi": "trí thức / thuộc về trí tuệ",
+      "currentIpa": "/ˌɪntəˈlektʃuəl/",
+      "currentExamples": [
+        "University provides an intellectually stimulating environment.",
+        "She enjoys deep intellectual debates with peers."
+      ],
+      "review": {
+        "canonicalTerm": "intellectual",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a person who seriously studies and thinks about complex ideas",
+        "collocations": [],
+        "tags": [
+          "education",
+          "academic-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0141",
+      "term": "intelligence",
+      "currentMeaningVi": "trí thông minh",
+      "currentIpa": "/ɪnˈtelɪdʒəns/",
+      "currentExamples": [
+        "Emotional intelligence is as important as academic skill.",
+        "Tests measure logical intelligence in children."
+      ],
+      "review": {
+        "canonicalTerm": "intelligence",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the ability to learn, understand, reason, and solve problems",
+        "collocations": [],
+        "tags": [
+          "education",
+          "academic-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0142",
+      "term": "talent",
+      "currentMeaningVi": "tài năng",
+      "currentIpa": "/ˈtælənt/",
+      "currentExamples": [
+        "The student showed an extraordinary talent for mathematics.",
+        "Teachers help nurture natural talent."
+      ],
+      "review": {
+        "canonicalTerm": "talent",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a natural ability to do something well",
+        "collocations": [],
+        "tags": [
+          "education",
+          "academic-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0143",
+      "term": "gifted",
+      "currentMeaningVi": "năng khiếu, thiên bẩm",
+      "currentIpa": "/ˈɡɪftɪd/",
+      "currentExamples": [
+        "He attends a special class for gifted students.",
+        "She is a gifted musician at a young age."
+      ],
+      "review": {
+        "canonicalTerm": "gifted",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "adjective",
+        "definitionEn": "having unusually high natural ability or intelligence",
+        "collocations": [],
+        "tags": [
+          "education",
+          "academic-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0144",
+      "term": "ability",
+      "currentMeaningVi": "khả năng, năng lực",
+      "currentIpa": "/əˈbɪləti/",
+      "currentExamples": [
+        "Practice improves your language abilities.",
+        "The test evaluates analytical ability."
+      ],
+      "review": {
+        "canonicalTerm": "ability",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the skill or capacity to do something",
+        "collocations": [],
+        "tags": [
+          "education",
+          "academic-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0145",
+      "term": "skill",
+      "currentMeaningVi": "kỹ năng",
+      "currentIpa": "/skɪl/",
+      "currentExamples": [
+        "Critical thinking is a crucial life skill.",
+        "Students develop presentation skills in class."
+      ],
+      "review": {
+        "canonicalTerm": "skill",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "an ability developed through training, practice, or experience",
+        "collocations": [],
+        "tags": [
+          "education",
+          "academic-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0146",
+      "term": "competence",
+      "currentMeaningVi": "năng lực, trình độ",
+      "currentIpa": "/ˈkɑːmpətəns/",
+      "currentExamples": [
+        "The exam tests language competence.",
+        "She demonstrated high technical competence."
+      ],
+      "review": {
+        "canonicalTerm": "competence",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the ability to do something successfully and effectively",
+        "collocations": [],
+        "tags": [
+          "education",
+          "academic-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0147",
+      "term": "presentation",
+      "currentMeaningVi": "bài thuyết trình",
+      "currentIpa": "/ˌpriːzenˈteɪʃn/",
+      "currentExamples": [
+        "Each group will give a 10-minute presentation.",
+        "She created clear slides for her presentation."
+      ],
+      "review": {
+        "canonicalTerm": "presentation",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a talk in which information or ideas are explained to an audience",
+        "collocations": [],
+        "tags": [
+          "education",
+          "academic-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0148",
+      "term": "debate",
+      "currentMeaningVi": "tranh luận",
+      "currentIpa": "/dɪˈbeɪt/",
+      "currentExamples": [
+        "The debate club meets every Tuesday after school.",
+        "Students debated the pros and cons of technology."
+      ],
+      "review": {
+        "canonicalTerm": "debate",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a formal discussion in which people present different views on a subject",
+        "collocations": [],
+        "tags": [
+          "education",
+          "academic-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0149",
+      "term": "group work",
+      "currentMeaningVi": "làm việc nhóm",
+      "currentIpa": "/ɡruːp wɜːrk/",
+      "currentExamples": [
+        "Group work teaches collaboration and communication.",
+        "We divided tasks fairly for group work."
+      ],
+      "review": {
+        "canonicalTerm": "group work",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "learning or completing a task together with other students",
+        "collocations": [],
+        "tags": [
+          "education",
+          "academic-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0150",
+      "term": "collaboration",
+      "currentMeaningVi": "sự hợp tác",
+      "currentIpa": "/kəˌlæbəˈreɪʃn/",
+      "currentExamples": [
+        "Successful projects require good collaboration.",
+        "The schools established a research collaboration."
+      ],
+      "review": {
+        "canonicalTerm": "collaboration",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the act of working with others to achieve a shared result",
+        "collocations": [],
+        "tags": [
+          "education",
+          "academic-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0151",
+      "term": "discussion",
+      "currentMeaningVi": "thảo luận",
+      "currentIpa": "/dɪˈskʌʃn/",
+      "currentExamples": [
+        "We had a lively discussion about poetry.",
+        "Participating in classroom discussions builds confidence."
+      ],
+      "review": {
+        "canonicalTerm": "discussion",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a conversation in which people exchange ideas about a subject",
+        "collocations": [],
+        "tags": [
+          "education",
+          "academic-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0152",
+      "term": "brainstorm",
+      "currentMeaningVi": "động não, tìm ý tưởng",
+      "currentIpa": "/ˈbreɪnstɔːrm/",
+      "currentExamples": [
+        "Let's brainstorm ideas for our presentation.",
+        "The team brainstormed solutions to the problem."
+      ],
+      "review": {
+        "canonicalTerm": "brainstorm",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to produce many ideas quickly, usually as part of a group",
+        "collocations": [],
+        "tags": [
+          "education",
+          "academic-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0153",
+      "term": "critical thinking",
+      "currentMeaningVi": "tư duy phản biện",
+      "currentIpa": "/ˈkrɪtɪkl ˈθɪŋkɪŋ/",
+      "currentExamples": [
+        "Higher education fosters critical thinking.",
+        "Questioning assumptions is part of critical thinking."
+      ],
+      "review": {
+        "canonicalTerm": "critical thinking",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "careful analysis and evaluation of information before reaching a judgment",
+        "collocations": [],
+        "tags": [
+          "education",
+          "academic-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0154",
+      "term": "problem solving",
+      "currentMeaningVi": "giải quyết vấn đề",
+      "currentIpa": "/ˈprɑːbləm ˈsɑːlvɪŋ/",
+      "currentExamples": [
+        "Mathematics develops problem-solving abilities.",
+        "Employers value strong problem-solving skills."
+      ],
+      "review": {
+        "canonicalTerm": "problem solving",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the process of finding effective answers to difficulties or questions",
+        "collocations": [],
+        "tags": [
+          "education",
+          "academic-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0155",
+      "term": "analysis",
+      "currentMeaningVi": "sự phân tích",
+      "currentIpa": "/əˈnæləsɪs/",
+      "currentExamples": [
+        "Conduct a thorough analysis of the text.",
+        "Data analysis is essential in scientific research."
+      ],
+      "review": {
+        "canonicalTerm": "analysis",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the detailed examination of something in order to understand it",
+        "collocations": [],
+        "tags": [
+          "education",
+          "academic-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0156",
+      "term": "analyze",
+      "currentMeaningVi": "phân tích",
+      "currentIpa": "/ˈænəlaɪz/",
+      "currentExamples": [
+        "Students must analyze the results of their experiment.",
+        "She analyzed historical documents for her paper."
+      ],
+      "review": {
+        "canonicalTerm": "analyze",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to examine something carefully in order to understand its parts or meaning",
+        "collocations": [],
+        "tags": [
+          "education",
+          "academic-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0157",
+      "term": "evaluate",
+      "currentMeaningVi": "đánh giá",
+      "currentIpa": "/ɪˈvæljueɪt/",
+      "currentExamples": [
+        "Teachers evaluate student progress through tests.",
+        "Evaluate the evidence before forming a conclusion."
+      ],
+      "review": {
+        "canonicalTerm": "evaluate",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "verb",
+        "definitionEn": "to judge the quality, value, or effectiveness of something",
+        "collocations": [],
+        "tags": [
+          "education",
+          "academic-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0158",
+      "term": "evaluation",
+      "currentMeaningVi": "sự đánh giá",
+      "currentIpa": "/ɪˌvæljuˈeɪʃn/",
+      "currentExamples": [
+        "The final evaluation includes class participation.",
+        "Course evaluations help teachers improve lessons."
+      ],
+      "review": {
+        "canonicalTerm": "evaluation",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the process of judging the quality, value, or effectiveness of something",
+        "collocations": [],
+        "tags": [
+          "education",
+          "academic-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0159",
+      "term": "assessment",
+      "currentMeaningVi": "bài/sự kiểm tra đánh giá",
+      "currentIpa": "/əˈsesmənt/",
+      "currentExamples": [
+        "Continuous assessment encourages regular study.",
+        "The teacher prepared a written assessment."
+      ],
+      "review": {
+        "canonicalTerm": "assessment",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a task or process used to measure a student's knowledge, skill, or progress",
+        "collocations": [],
+        "tags": [
+          "education",
+          "academic-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0160",
+      "term": "feedback",
+      "currentMeaningVi": "nhận xét, phản hồi",
+      "currentIpa": "/ˈfiːdbæk/",
+      "currentExamples": [
+        "The professor provided constructive feedback on my essay.",
+        "Listen to feedback to improve your work."
+      ],
+      "review": {
+        "canonicalTerm": "feedback",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "comments or information given to help someone improve their work",
+        "collocations": [],
+        "tags": [
+          "education",
+          "academic-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0161",
+      "term": "constructive criticism",
+      "currentMeaningVi": "góp ý mang tính xây dựng",
+      "currentIpa": "/kənˈstrʌktɪv ˈkrɪtɪsɪzəm/",
+      "currentExamples": [
+        "Constructive criticism helps students grow.",
+        "Accept constructive criticism with an open mind."
+      ],
+      "review": {
+        "canonicalTerm": "constructive criticism",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "helpful comments that identify problems and suggest ways to improve",
+        "collocations": [],
+        "tags": [
+          "education",
+          "academic-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0162",
+      "term": "plagiarism",
+      "currentMeaningVi": "đạo văn",
+      "currentIpa": "/ˈpleɪdʒərɪzəm/",
+      "currentExamples": [
+        "Plagiarism is a serious violation of academic integrity.",
+        "Always cite your sources to avoid plagiarism."
+      ],
+      "review": {
+        "canonicalTerm": "plagiarism",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the act of using another person's words or ideas without proper acknowledgment",
+        "collocations": [],
+        "tags": [
+          "education",
+          "academic-writing"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0163",
+      "term": "cite",
+      "currentMeaningVi": "trích dẫn nguồn",
+      "currentIpa": "/saɪt/",
+      "currentExamples": [
+        "Remember to cite all author references in your paper.",
+        "She cited three scientific articles in her report."
+      ],
+      "review": {
+        "canonicalTerm": "cite",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to identify the source of information or a quotation in academic work",
+        "collocations": [],
+        "tags": [
+          "education",
+          "academic-writing"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0164",
+      "term": "citation",
+      "currentMeaningVi": "trích dẫn / nguồn tham khảo",
+      "currentIpa": "/saɪˈteɪʃn/",
+      "currentExamples": [
+        "Include a bibliography of all citations at the end.",
+        "Correct citations prevent academic dishonesty."
+      ],
+      "review": {
+        "canonicalTerm": "citation",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a reference that identifies the source of information used in academic work",
+        "collocations": [],
+        "tags": [
+          "education",
+          "academic-writing"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0165",
+      "term": "reference",
+      "currentMeaningVi": "tài liệu tham khảo",
+      "currentIpa": "/ˈrefrəns/",
+      "currentExamples": [
+        "Use reference books from the library for your research.",
+        "List your references at the end of the paper."
+      ],
+      "review": {
+        "canonicalTerm": "reference",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a source of information used in study or research",
+        "collocations": [],
+        "tags": [
+          "education",
+          "academic-writing"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0166",
+      "term": "bibliography",
+      "currentMeaningVi": "danh mục tài liệu tham khảo",
+      "currentIpa": "/ˌbɪbliˈɑːɡrəfi/",
+      "currentExamples": [
+        "Check that your bibliography follows the required format.",
+        "The bibliography includes books, journal articles, and websites."
+      ],
+      "review": {
+        "canonicalTerm": "bibliography",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a list of books, articles, and other sources used or consulted in academic work",
+        "collocations": [],
+        "tags": [
+          "education",
+          "academic-writing"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0167",
+      "term": "journal",
+      "currentMeaningVi": "tạp chí khoa học / học thuật",
+      "currentIpa": "/ˈdʒɜːrnl/",
+      "currentExamples": [
+        "Her article was published in a prestigious medical journal.",
+        "Scholars read academic journals to stay updated."
+      ],
+      "review": {
+        "canonicalTerm": "journal",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "an academic publication containing research articles in a particular field",
+        "collocations": [],
+        "tags": [
+          "education",
+          "academic-writing"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0168",
+      "term": "publication",
+      "currentMeaningVi": "ấn phẩm công bố khoa học",
+      "currentIpa": "/ˌpʌblɪˈkeɪʃn/",
+      "currentExamples": [
+        "The professor has over twenty scientific publications.",
+        "Publication of research findings takes time."
+      ],
+      "review": {
+        "canonicalTerm": "publication",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a work such as an article or book that has been formally published",
+        "collocations": [],
+        "tags": [
+          "education",
+          "academic-writing"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0169",
+      "term": "e-learning",
+      "currentMeaningVi": "học trực tuyến",
+      "currentIpa": "/ˈiː lɜːrnɪŋ/",
+      "currentExamples": [
+        "E-learning allows students to study from home.",
+        "Many universities offer e-learning platforms."
+      ],
+      "review": {
+        "canonicalTerm": "e-learning",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "learning carried out using digital technology and the internet",
+        "collocations": [],
+        "tags": [
+          "education",
+          "study-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0170",
+      "term": "distance learning",
+      "currentMeaningVi": "đào tạo từ xa",
+      "currentIpa": "/ˈdɪstəns ˈlɜːrnɪŋ/",
+      "currentExamples": [
+        "Distance learning provides flexible study schedules.",
+        "She completed her degree through distance learning."
+      ],
+      "review": {
+        "canonicalTerm": "distance learning",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "education in which students study remotely rather than attending classes in person",
+        "collocations": [],
+        "tags": [
+          "education",
+          "study-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0171",
+      "term": "online course",
+      "currentMeaningVi": "khóa học online",
+      "currentIpa": "/ˌɑːnˈlaɪn kɔːrs/",
+      "currentExamples": [
+        "He registered for an online course in digital marketing.",
+        "Online courses offer video lectures and forums."
+      ],
+      "review": {
+        "canonicalTerm": "online course",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a course that is taught mainly or entirely over the internet",
+        "collocations": [],
+        "tags": [
+          "education",
+          "study-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0172",
+      "term": "virtual classroom",
+      "currentMeaningVi": "lớp học ảo",
+      "currentIpa": "/ˈvɜːrtʃuəl ˈklæsruːm/",
+      "currentExamples": [
+        "Students joined the virtual classroom via video call.",
+        "The virtual classroom was interactive and organized."
+      ],
+      "review": {
+        "canonicalTerm": "virtual classroom",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "an online environment where teachers and students interact for lessons",
+        "collocations": [],
+        "tags": [
+          "education",
+          "study-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0173",
+      "term": "educational app",
+      "currentMeaningVi": "ứng dụng học tập",
+      "currentIpa": "/ˌedʒuˈkeɪʃənl æp/",
+      "currentExamples": [
+        "This educational app helps users learn pronunciation.",
+        "Many children learn languages using educational apps."
+      ],
+      "review": {
+        "canonicalTerm": "educational app",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a software application designed to support teaching or learning",
+        "collocations": [],
+        "tags": [
+          "education",
+          "study-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0174",
+      "term": "flashcard",
+      "currentMeaningVi": "thẻ ghi nhớ từ vựng",
+      "currentIpa": "/ˈflæʃkɑːrd/",
+      "currentExamples": [
+        "Using vocabulary flashcards makes memorization easier.",
+        "She creates digital flashcards on her phone."
+      ],
+      "review": {
+        "canonicalTerm": "flashcard",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a card or digital item with information used for study and memorization",
+        "collocations": [],
+        "tags": [
+          "education",
+          "study-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0175",
+      "term": "study habit",
+      "currentMeaningVi": "thói quen học tập",
+      "currentIpa": "/ˈstʌdi ˈhæbɪt/",
+      "currentExamples": [
+        "Developing good study habits leads to exam success.",
+        "Consistent study habits prevent stress before tests."
+      ],
+      "review": {
+        "canonicalTerm": "study habit",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a regular behavior or routine used when studying",
+        "collocations": [],
+        "tags": [
+          "education",
+          "study-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0176",
+      "term": "time management",
+      "currentMeaningVi": "quản lý thời gian",
+      "currentIpa": "/taɪm ˈmænɪdʒmənt/",
+      "currentExamples": [
+        "Time management is crucial when balancing study and work.",
+        "Good time management helps avoid late submissions."
+      ],
+      "review": {
+        "canonicalTerm": "time management",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the skill of organizing how time is used to complete tasks effectively",
+        "collocations": [],
+        "tags": [
+          "education",
+          "study-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0177",
+      "term": "procrastination",
+      "currentMeaningVi": "sự trì hoãn",
+      "currentIpa": "/prəˌkræstɪˈneɪʃn/",
+      "currentExamples": [
+        "Overcoming procrastination is a key to academic success.",
+        "Procrastination often leads to last-minute exam cramming."
+      ],
+      "review": {
+        "canonicalTerm": "procrastination",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the habit of delaying tasks that should be done",
+        "collocations": [],
+        "tags": [
+          "education",
+          "study-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0178",
+      "term": "cram",
+      "currentMeaningVi": "học nhồi nhét",
+      "currentIpa": "/kræm/",
+      "currentExamples": [
+        "Don't cram all night before the final test.",
+        "He crammed for his history exam until dawn."
+      ],
+      "review": {
+        "canonicalTerm": "cram",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to study a large amount of material in a short time, especially before an exam",
+        "collocations": [],
+        "tags": [
+          "education",
+          "study-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0179",
+      "term": "all-nighter",
+      "currentMeaningVi": "thức trắng đêm học bài",
+      "currentIpa": "/ˌɔːl ˈnaɪtər/",
+      "currentExamples": [
+        "She pulled an all-nighter to finish her research paper.",
+        "Pulling all-nighters can make you exhausted on exam day."
+      ],
+      "review": {
+        "canonicalTerm": "all-nighter",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a night spent staying awake to study or complete work",
+        "collocations": [],
+        "tags": [
+          "education",
+          "study-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0180",
+      "term": "burnout",
+      "currentMeaningVi": "sự kiệt sức do quá tải",
+      "currentIpa": "/ˈbɜːrnaʊt/",
+      "currentExamples": [
+        "Taking breaks prevents academic burnout.",
+        "Studying without rest leads to mental burnout."
+      ],
+      "review": {
+        "canonicalTerm": "burnout",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "extreme physical or mental exhaustion caused by prolonged stress or overwork",
+        "collocations": [],
+        "tags": [
+          "education",
+          "study-skills"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0181",
+      "term": "stress",
+      "currentMeaningVi": "sự căng thẳng học tập",
+      "currentIpa": "/stres/",
+      "currentExamples": [
+        "Exam stress is common among final-year students.",
+        "Exercise helps reduce study-related stress."
+      ],
+      "review": {
+        "canonicalTerm": "stress",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "mental or emotional pressure caused by difficult demands",
+        "collocations": [],
+        "tags": [
+          "education",
+          "student-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0182",
+      "term": "peer pressure",
+      "currentMeaningVi": "áp lực bạn bè đồng lứa",
+      "currentIpa": "/pɪr ˈpreʃər/",
+      "currentExamples": [
+        "Teenagers often face peer pressure at school.",
+        "Learn to make your own choices despite peer pressure."
+      ],
+      "review": {
+        "canonicalTerm": "peer pressure",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "influence from people of the same age or social group to behave in a certain way",
+        "collocations": [],
+        "tags": [
+          "education",
+          "student-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0183",
+      "term": "extracurricular activity",
+      "currentMeaningVi": "hoạt động ngoại khóa",
+      "currentIpa": "/ˌekstrəkəˈrɪkjələr ækˈtɪvəti/",
+      "currentExamples": [
+        "Participating in extracurricular activities builds social skills.",
+        "She joined the debate club as an extracurricular activity."
+      ],
+      "review": {
+        "canonicalTerm": "extracurricular activity",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "an organized activity done outside regular academic classes",
+        "collocations": [],
+        "tags": [
+          "education",
+          "student-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0184",
+      "term": "club",
+      "currentMeaningVi": "câu lạc bộ trường học",
+      "currentIpa": "/klʌb/",
+      "currentExamples": [
+        "He joined the university chess club.",
+        "Clubs offer a great place to meet new friends."
+      ],
+      "review": {
+        "canonicalTerm": "club",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "an organized group of students who share an interest or activity",
+        "collocations": [],
+        "tags": [
+          "education",
+          "student-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0185",
+      "term": "volunteer",
+      "currentMeaningVi": "tình nguyện viên / làm tình nguyện",
+      "currentIpa": "/ˌvɑːlənˈtɪr/",
+      "currentExamples": [
+        "Many students volunteer at local community centers.",
+        "Volunteering enriches your university application."
+      ],
+      "review": {
+        "canonicalTerm": "volunteer",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to offer time and work to help others without being paid",
+        "collocations": [],
+        "tags": [
+          "education",
+          "student-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0186",
+      "term": "community service",
+      "currentMeaningVi": "hoạt động phục vụ cộng đồng",
+      "currentIpa": "/kəˈmjuːnəti ˈsɜːrvɪs/",
+      "currentExamples": [
+        "Doing community service teaches empathy and responsibility.",
+        "High school requires 20 hours of community service."
+      ],
+      "review": {
+        "canonicalTerm": "community service",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "unpaid work done to help people or improve the local community",
+        "collocations": [],
+        "tags": [
+          "education",
+          "student-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0187",
+      "term": "exchange program",
+      "currentMeaningVi": "chương trình trao đổi sinh viên",
+      "currentIpa": "/ɪksˈtʃeɪndʒ ˈproʊɡræm/",
+      "currentExamples": [
+        "She spent a semester in France on an exchange program.",
+        "Student exchange programs enhance cultural understanding."
+      ],
+      "review": {
+        "canonicalTerm": "exchange program",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a program that allows students to study temporarily at another institution or in another country",
+        "collocations": [],
+        "tags": [
+          "education",
+          "student-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0188",
+      "term": "study abroad",
+      "currentMeaningVi": "du học",
+      "currentIpa": "/ˈstʌdi əˈbrɔːd/",
+      "currentExamples": [
+        "Studying abroad exposes you to new cultures and perspectives.",
+        "He is preparing his application to study abroad next year."
+      ],
+      "review": {
+        "canonicalTerm": "study abroad",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to study in a foreign country for a period of time",
+        "collocations": [],
+        "tags": [
+          "education",
+          "student-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0189",
+      "term": "international student",
+      "currentMeaningVi": "du học sinh quốc tế",
+      "currentIpa": "/ˌɪntərˈnæʃnəl ˈstuːdnt/",
+      "currentExamples": [
+        "The university welcomed thousands of international students.",
+        "International students bring diverse perspectives to class."
+      ],
+      "review": {
+        "canonicalTerm": "international student",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a student who studies in a country other than their home country",
+        "collocations": [],
+        "tags": [
+          "education",
+          "student-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0190",
+      "term": "honor student",
+      "currentMeaningVi": "học sinh sinh viên xuất sắc",
+      "currentIpa": "/ˈɑːnər ˈstuːdnt/",
+      "currentExamples": [
+        "As an honor student, he received an academic certificate.",
+        "Honor students maintain high grades throughout the year."
+      ],
+      "review": {
+        "canonicalTerm": "honor student",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a student recognized for consistently high academic achievement",
+        "collocations": [],
+        "tags": [
+          "education",
+          "student-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0191",
+      "term": "valedictorian",
+      "currentMeaningVi": "thủ khoa đầu ra / người đọc diễn văn tốt nghiệp",
+      "currentIpa": "/ˌvælɪdɪkˈtɔːriən/",
+      "currentExamples": [
+        "She was named valedictorian of her graduating class.",
+        "The valedictorian delivered an inspiring speech."
+      ],
+      "review": {
+        "canonicalTerm": "valedictorian",
+        "alternativeForms": [],
+        "cefr": "C1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the graduating student with the highest academic standing who often gives a graduation speech",
+        "collocations": [],
+        "tags": [
+          "education",
+          "student-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0192",
+      "term": "salutatorian",
+      "currentMeaningVi": "á khoa tốt nghiệp",
+      "currentIpa": "/səˌluːtəˈtɔːriən/",
+      "currentExamples": [
+        "The salutatorian welcomed guests at the ceremony.",
+        "He worked hard to earn his position as salutatorian."
+      ],
+      "review": {
+        "canonicalTerm": "salutatorian",
+        "alternativeForms": [],
+        "cefr": "C1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the graduating student with the second-highest academic standing in some North American schools",
+        "collocations": [],
+        "tags": [
+          "education",
+          "student-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0193",
+      "term": "lifelong learning",
+      "currentMeaningVi": "học tập suốt đời",
+      "currentIpa": "/ˈlaɪflɔːŋ ˈlɜːrnɪŋ/",
+      "currentExamples": [
+        "Lifelong learning keeps your mind sharp and curious.",
+        "Modern careers demand a commitment to lifelong learning."
+      ],
+      "review": {
+        "canonicalTerm": "lifelong learning",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the continuing process of gaining knowledge and skills throughout life",
+        "collocations": [],
+        "tags": [
+          "education",
+          "student-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0194",
+      "term": "self-study",
+      "currentMeaningVi": "tự học",
+      "currentIpa": "/self ˈstʌdi/",
+      "currentExamples": [
+        "Self-study requires high discipline and clear motivation.",
+        "She learned coding through effective self-study."
+      ],
+      "review": {
+        "canonicalTerm": "self-study",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "learning a subject independently without direct instruction from a teacher",
+        "collocations": [],
+        "tags": [
+          "education",
+          "student-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0195",
+      "term": "autodidact",
+      "currentMeaningVi": "người tự học không qua trường lớp",
+      "currentIpa": "/ˌɔːtoʊdaɪˈdækt/",
+      "currentExamples": [
+        "Leonardo da Vinci was a famous autodidact.",
+        "As an autodidact, he taught himself five foreign languages."
+      ],
+      "review": {
+        "canonicalTerm": "autodidact",
+        "alternativeForms": [],
+        "cefr": "C1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a person who has largely educated themselves without formal teaching",
+        "collocations": [],
+        "tags": [
+          "education",
+          "student-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0196",
+      "term": "knowledgeable",
+      "currentMeaningVi": "có hiểu biết sâu rộng",
+      "currentIpa": "/ˈnɑːlɪdʒəbl/",
+      "currentExamples": [
+        "Our professor is extremely knowledgeable in world history.",
+        "Reading widely makes you more knowledgeable."
+      ],
+      "review": {
+        "canonicalTerm": "knowledgeable",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "adjective",
+        "definitionEn": "having a lot of knowledge about a subject",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning-development"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0197",
+      "term": "educated",
+      "currentMeaningVi": "có học thức, được giáo dục",
+      "currentIpa": "/ˈedʒukeɪtɪd/",
+      "currentExamples": [
+        "An educated person respects diverse viewpoints.",
+        "She comes from a highly educated family."
+      ],
+      "review": {
+        "canonicalTerm": "educated",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "adjective",
+        "definitionEn": "having received a good level of education and knowledge",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning-development"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0198",
+      "term": "scholarly",
+      "currentMeaningVi": "mang tính uyên bác / học thuật",
+      "currentIpa": "/ˈskɑːlərli/",
+      "currentExamples": [
+        "He published a scholarly paper on economics.",
+        "The library contains a vast collection of scholarly works."
+      ],
+      "review": {
+        "canonicalTerm": "scholarly",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "adjective",
+        "definitionEn": "showing deep academic knowledge or careful study",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning-development"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0199",
+      "term": "inquisitive",
+      "currentMeaningVi": "ham học hỏi, tò mò khám phá",
+      "currentIpa": "/ɪnˈkwɪzətɪv/",
+      "currentExamples": [
+        "Inquisitive students ask insightful questions in class.",
+        "Nurture an inquisitive mind from a young age."
+      ],
+      "review": {
+        "canonicalTerm": "inquisitive",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "adjective",
+        "definitionEn": "eager to learn, ask questions, and discover new things",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning-development"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0200",
+      "term": "curiosity",
+      "currentMeaningVi": "sự tò mò, lòng ham hiểu biết",
+      "currentIpa": "/ˌkjʊriˈɑːsəti/",
+      "currentExamples": [
+        "Scientific discovery is driven by human curiosity.",
+        "Curiosity motivates students to explore new topics."
+      ],
+      "review": {
+        "canonicalTerm": "curiosity",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a strong desire to know or learn something",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning-development"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0201",
+      "term": "enlighten",
+      "currentMeaningVi": "khai sáng, làm sáng tỏ",
+      "currentIpa": "/ɪnˈlaɪtn/",
+      "currentExamples": [
+        "Good teachers enlighten students with new ideas.",
+        "The lecture enlightened us on global environmental issues."
+      ],
+      "review": {
+        "canonicalTerm": "enlighten",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "verb",
+        "definitionEn": "to give someone greater knowledge or understanding",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning-development"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0202",
+      "term": "enlightenment",
+      "currentMeaningVi": "sự khai sáng, sự nâng cao nhạn thức",
+      "currentIpa": "/ɪnˈlaɪtnmənt/",
+      "currentExamples": [
+        "Education leads to personal growth and intellectual enlightenment.",
+        "The Renaissance was an era of cultural enlightenment."
+      ],
+      "review": {
+        "canonicalTerm": "enlightenment",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the state or process of gaining greater knowledge or understanding",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning-development"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0203",
+      "term": "empowerment",
+      "currentMeaningVi": "sự tiếp sức / trao quyền qua giáo dục",
+      "currentIpa": "/ɪmˈpaʊərmənt/",
+      "currentExamples": [
+        "Education is the most powerful tool for social empowerment.",
+        "Literacy brings economic empowerment to women."
+      ],
+      "review": {
+        "canonicalTerm": "empowerment",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the process of giving people greater confidence, ability, or control over their lives",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning-development"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0204",
+      "term": "growth mindset",
+      "currentMeaningVi": "tư duy phát triển",
+      "currentIpa": "/ɡroʊθ ˈmaɪndset/",
+      "currentExamples": [
+        "A growth mindset helps students embrace challenges.",
+        "People with a growth mindset believe intelligence can be developed."
+      ],
+      "review": {
+        "canonicalTerm": "growth mindset",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the belief that abilities can improve through effort, learning, and practice",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning-development"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0205",
+      "term": "learning style",
+      "currentMeaningVi": "phương pháp/phong cách học",
+      "currentIpa": "/ˈlɜːrnɪŋ staɪl/",
+      "currentExamples": [
+        "Identify your personal learning style to study effectively.",
+        "Visual learners prefer charts and diagrams as their learning style."
+      ],
+      "review": {
+        "canonicalTerm": "learning style",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a person's preferred way of approaching learning activities",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning-development"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0206",
+      "term": "visual learner",
+      "currentMeaningVi": "người học qua hình ảnh",
+      "currentIpa": "/ˈvɪʒuəl ˈlɜːrnər/",
+      "currentExamples": [
+        "Visual learners benefit from mind maps and color-coded notes.",
+        "He is a visual learner who remembers diagrams easily."
+      ],
+      "review": {
+        "canonicalTerm": "visual learner",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a learner who prefers to use visual information such as diagrams or images",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning-development"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0207",
+      "term": "auditory learner",
+      "currentMeaningVi": "người học qua thính giác / âm thanh",
+      "currentIpa": "/ˈɔːdətɔːri ˈlɜːrnər/",
+      "currentExamples": [
+        "Auditory learners learn best by listening to lectures and podcasts.",
+        "She prefers audiobooks because she is an auditory learner."
+      ],
+      "review": {
+        "canonicalTerm": "auditory learner",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a learner who prefers to learn through listening and spoken information",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning-development"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0208",
+      "term": "kinesthetic learner",
+      "currentMeaningVi": "người học qua vận động / thực hành",
+      "currentIpa": "/ˌkɪnɪsˈθetɪk ˈlɜːrnər/",
+      "currentExamples": [
+        "Kinesthetic learners absorb information through hands-on activities.",
+        "As a kinesthetic learner, he enjoys science experiments."
+      ],
+      "review": {
+        "canonicalTerm": "kinesthetic learner",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a learner who prefers hands-on activity and physical involvement in learning",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning-development"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0209",
+      "term": "mind map",
+      "currentMeaningVi": "sơ đồ tư duy",
+      "currentIpa": "/maɪnd mæp/",
+      "currentExamples": [
+        "Draw a mind map to organize your essay ideas.",
+        "Creating mind maps makes reviewing complex subjects simpler."
+      ],
+      "review": {
+        "canonicalTerm": "mind map",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a diagram that organizes ideas around a central topic",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning-development"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0210",
+      "term": "mnemonics",
+      "currentMeaningVi": "phương pháp ghi nhớ mẹo",
+      "currentIpa": "/nɪˈmɑːnɪks/",
+      "currentExamples": [
+        "Using mnemonics helps students remember lists of terms.",
+        "The acronym 'PEMDAS' is a mnemonic for math operations."
+      ],
+      "review": {
+        "canonicalTerm": "mnemonics",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "memory techniques that make information easier to remember",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning-development"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0211",
+      "term": "comprehend concepts",
+      "currentMeaningVi": "nắm vững khái niệm",
+      "currentIpa": "/ˌkɑːmprɪˈhend ˈkɑːnsepts/",
+      "currentExamples": [
+        "Make sure you comprehend basic concepts before moving on.",
+        "The tutor helped her comprehend key physics concepts."
+      ],
+      "review": {
+        "canonicalTerm": "comprehend concepts",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to understand ideas or principles clearly",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning-development"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0212",
+      "term": "pass an exam",
+      "currentMeaningVi": "đỗ kỳ thi",
+      "currentIpa": "/pæs æn ɪɡˈzæm/",
+      "currentExamples": [
+        "She studied hard to pass the final exam.",
+        "Congratulations on passing your entrance exam!"
+      ],
+      "review": {
+        "canonicalTerm": "pass an exam",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to achieve a result high enough to succeed in an examination",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning-development"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0213",
+      "term": "fail an exam",
+      "currentMeaningVi": "trượt kỳ thi",
+      "currentIpa": "/feɪl æn ɪɡˈzæm/",
+      "currentExamples": [
+        "If you don't revise, you might fail the exam.",
+        "Failing an exam is a chance to learn from mistakes."
+      ],
+      "review": {
+        "canonicalTerm": "fail an exam",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to receive a result that is not high enough to pass an examination",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning-development"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0214",
+      "term": "retake",
+      "currentMeaningVi": "thi lại / học lại",
+      "currentIpa": "/ˌriːˈteɪk/",
+      "currentExamples": [
+        "He had to retake the chemistry test to improve his grade.",
+        "Students who failed can retake the exam next month."
+      ],
+      "review": {
+        "canonicalTerm": "retake",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to take an exam or course again",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning-development"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0215",
+      "term": "cheat",
+      "currentMeaningVi": "gian lận thi cử",
+      "currentIpa": "/tʃiːt/",
+      "currentExamples": [
+        "Cheating on an exam results in an automatic zero score.",
+        "He was caught cheating during the test."
+      ],
+      "review": {
+        "canonicalTerm": "cheat",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to act dishonestly in order to gain an unfair advantage in academic work",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning-development"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-education-0216",
+      "term": "academic integrity",
+      "currentMeaningVi": "liêm chính học thuật",
+      "currentIpa": "/ˌækəˈdemɪk ɪnˈteɡrəti/",
+      "currentExamples": [
+        "Universities strictly enforce academic integrity policies.",
+        "Honesty in research is essential for academic integrity."
+      ],
+      "review": {
+        "canonicalTerm": "academic integrity",
+        "alternativeForms": [],
+        "cefr": "B2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the practice of being honest, responsible, and ethical in academic work",
+        "collocations": [],
+        "tags": [
+          "education",
+          "learning-development"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    }
+  ]
+}

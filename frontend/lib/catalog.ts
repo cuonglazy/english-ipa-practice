@@ -1,18 +1,24 @@
-import { cefrLevels, type CefrLevel } from "./roadmap";
-import { topicVocabularyBoosters } from "./topicEnrichment";
+import type { CefrLevel } from "./roadmap";
+import type { SentenceDatasetV2, SentenceItemV2, VocabularyDatasetV2, VocabularyItemV2 } from "./learning/types";
 
 export type SkillId = "vocabulary" | "listening" | "speaking" | "reading" | "writing";
+export type LearningContentType = "vocabulary" | "sentence";
 
 export interface VocabularyItem {
+  id?: string;
   word: string;
   ipa: string;
   meaning: string;
   partOfSpeech?: string;
+  definitionEn?: string;
+  alternativeForms?: string[];
+  collocations?: string[];
   examples: string[];
   level?: CefrLevel;
 }
 
 export interface SentenceItem {
+  id?: string;
   sentence: string;
   ipa: string;
   meaning: string;
@@ -23,15 +29,7 @@ export interface SentenceItem {
 
 export type LearningItem = VocabularyItem | SentenceItem;
 
-export const skillDefinitions: Array<{
-  id: SkillId;
-  label: string;
-  shortLabel: string;
-  icon: string;
-  description: string;
-  action: string;
-  color: string;
-}> = [
+export const skillDefinitions: Array<{ id: SkillId; label: string; shortLabel: string; icon: string; description: string; action: string; color: string }> = [
   { id: "vocabulary", label: "Vocabulary", shortLabel: "Từ vựng", icon: "V", description: "Học từ, nghĩa, IPA và ví dụ trong cùng một chủ đề.", action: "Xây vốn từ", color: "#b39cff" },
   { id: "listening", label: "Listening", shortLabel: "Nghe", icon: "L", description: "Nghe từ và câu trong tình huống hằng ngày.", action: "Nghe và chép chính tả", color: "#5ee5c3" },
   { id: "speaking", label: "Speaking", shortLabel: "Nói", icon: "S", description: "Nói lại, đọc thành tiếng và kiểm tra transcript.", action: "Luyện phát âm", color: "#9aaeff" },
@@ -54,69 +52,58 @@ export const vocabularyTopics = [
 ];
 
 export const sentenceTopics = [
-  { value: "daily", label: "Daily Conversations", description: "Đọc hiểu hội thoại thực tế" },
-  { value: "wh-question", label: "WH Questions", description: "Câu hỏi và tìm thông tin" },
-  { value: "conditional", label: "Conditional", description: "Tình huống và hệ quả" },
-  { value: "wish", label: "I Wish", description: "Mong ước và giả định" },
+  { value: "daily", label: "Daily Conversations", description: "Đọc hiểu hội thoại thực tế", image: "sprite-0" },
+  { value: "wh-question", label: "WH Questions", description: "Câu hỏi và tìm thông tin", image: "sprite-4" },
+  { value: "conditional", label: "Conditional", description: "Tình huống và hệ quả", image: "sprite-6" },
+  { value: "wish", label: "I Wish", description: "Mong ước và giả định", image: "sprite-7" },
 ];
 
-export function isSentenceItem(item: LearningItem): item is SentenceItem {
-  return "sentence" in item;
-}
+export function isSentenceItem(item: LearningItem): item is SentenceItem { return "sentence" in item; }
+export function learningContentType(item: LearningItem): LearningContentType { return isSentenceItem(item) ? "sentence" : "vocabulary"; }
+export function topicsForSkill(skill: SkillId) { return skill === "vocabulary" ? vocabularyTopics : sentenceTopics; }
 
-export function topicsForSkill(skill: SkillId) {
-  void skill;
-  return vocabularyTopics;
-}
-
-const vocabularyLoaders: Record<string, () => Promise<{ default: VocabularyItem[] }>> = {
-  "daily-life": () => import("@/data/vocabulary/daily-life.json"),
-  family: () => import("@/data/vocabulary/family.json"),
-  jobs: () => import("@/data/vocabulary/jobs.json"),
-  travel: () => import("@/data/vocabulary/travel.json"),
-  food: () => import("@/data/vocabulary/food.json"),
-  hobbies: () => import("@/data/vocabulary/hobbies.json"),
-  technology: () => import("@/data/vocabulary/technology.json"),
-  education: () => import("@/data/vocabulary/education.json"),
-  health: () => import("@/data/vocabulary/health.json"),
-  nature: () => import("@/data/vocabulary/nature.json"),
-  dreams: () => import("@/data/vocabulary/dreams.json"),
+const vocabularyLoaders: Record<string, () => Promise<{ default: unknown }>> = {
+  "daily-life": () => import("@/data/v2/vocabulary/daily-life.json"), family: () => import("@/data/v2/vocabulary/family.json"),
+  jobs: () => import("@/data/v2/vocabulary/jobs.json"), travel: () => import("@/data/v2/vocabulary/travel.json"),
+  food: () => import("@/data/v2/vocabulary/food.json"), hobbies: () => import("@/data/v2/vocabulary/hobbies.json"),
+  technology: () => import("@/data/v2/vocabulary/technology.json"), education: () => import("@/data/v2/vocabulary/education.json"),
+  health: () => import("@/data/v2/vocabulary/health.json"), nature: () => import("@/data/v2/vocabulary/nature.json"),
+  dreams: () => import("@/data/v2/vocabulary/dreams.json"),
 };
 
-const sentenceLoaders: Record<string, () => Promise<{ default: SentenceItem[] }>> = {
-  daily: () => import("@/data/sentences/daily.json"),
-  "wh-question": () => import("@/data/sentences/wh-question.json"),
-  conditional: () => import("@/data/sentences/conditional.json"),
-  wish: () => import("@/data/sentences/wish.json"),
+const sentenceLoaders: Record<string, () => Promise<{ default: unknown }>> = {
+  daily: () => import("@/data/v2/sentences/daily.json"),
+  "wh-question": () => import("@/data/v2/sentences/wh-question.json"),
+  conditional: () => import("@/data/v2/sentences/conditional.json"),
+  wish: () => import("@/data/v2/sentences/wish.json"),
 };
 
-function itemComplexity(item: LearningItem) {
-  const source = isSentenceItem(item) ? item.sentence : item.word;
-  const words = source.trim().split(/\s+/).length;
-  const longWords = source.split(/\s+/).filter((word) => word.replace(/[^a-z]/gi, "").length >= 8).length;
-  const structureWeight = isSentenceItem(item) && item.structure ? 3 : 0;
-  return words * 2 + longWords * 3 + source.length / 12 + structureWeight;
+function vocabularyV2ToCatalogItem(item: VocabularyItemV2): VocabularyItem {
+  return { id: item.id, word: item.term, ipa: item.pronunciations.default?.ipa ?? "", meaning: item.meaningVi, partOfSpeech: item.partOfSpeech ?? undefined, definitionEn: item.definitionEn, alternativeForms: item.alternativeForms ?? [], collocations: item.collocations ?? [], examples: item.examples.map((example) => example.text), level: item.cefr ?? undefined };
 }
 
-function tagByRelativeCefr(items: LearningItem[]): LearningItem[] {
-  const ranked = items.map((item, index) => ({ item, index, complexity: itemComplexity(item) })).sort((a, b) => a.complexity - b.complexity || a.index - b.index);
-  const tagged = new Array<LearningItem>(items.length);
-  ranked.forEach(({ item, index }, rank) => {
-    const levelIndex = Math.min(cefrLevels.length - 1, Math.floor((rank / Math.max(ranked.length, 1)) * cefrLevels.length));
-    tagged[index] = { ...item, level: item.level ?? cefrLevels[levelIndex] };
-  });
-  return tagged;
+function sentenceV2ToCatalogItem(item: SentenceItemV2): SentenceItem {
+  return { id: item.id, sentence: item.text, ipa: item.pronunciations.default?.ipa ?? "", meaning: item.meaningVi, structure: item.structure, examples: item.examples.map((example) => example.text), level: item.cefr ?? undefined };
 }
 
 export async function loadCatalog(skill: SkillId, topic: string, level?: CefrLevel): Promise<LearningItem[]> {
-  const loader = vocabularyLoaders[topic] ?? sentenceLoaders[topic];
+  if (skill === "vocabulary") {
+    const loader = vocabularyLoaders[topic];
+    if (!loader) throw new Error("Chủ đề không phù hợp với kỹ năng Vocabulary.");
+    const dataset = (await loader()).default as VocabularyDatasetV2;
+    if (dataset.schemaVersion !== 2 || dataset.contentType !== "vocabulary") throw new Error("Vocabulary dataset V2 không hợp lệ.");
+    const items = dataset.items.filter((item) => item.status === "published").map(vocabularyV2ToCatalogItem);
+    return level ? items.filter((item) => item.level === level) : items;
+  }
+  const loader = sentenceLoaders[topic];
   if (!loader) throw new Error("Chủ đề này chưa có dữ liệu.");
-  const loadedData = await loader();
-  const tagged = tagByRelativeCefr([...loadedData.default, ...(topicVocabularyBoosters[topic] ?? [])]);
-  return level ? tagged.filter((item) => item.level === level) : tagged;
+  const dataset = (await loader()).default as SentenceDatasetV2;
+  if (dataset.schemaVersion !== 2 || dataset.contentType !== "sentence") throw new Error("Sentence dataset V2 không hợp lệ.");
+  const items = dataset.items.filter((item) => item.status === "published").map(sentenceV2ToCatalogItem);
+  return level ? items.filter((item) => item.level === level) : items;
 }
 
-export function shuffle<T>(items: T[]): T[] {
+export function shuffle<T>(items: T[]) {
   const copy = [...items];
   for (let index = copy.length - 1; index > 0; index -= 1) {
     const randomIndex = Math.floor(Math.random() * (index + 1));
@@ -125,6 +112,4 @@ export function shuffle<T>(items: T[]): T[] {
   return copy;
 }
 
-export function normalizeAnswer(value: string) {
-  return value.toLocaleLowerCase("en").replace(/[.,!?;:'“”\-]/g, "").replace(/\s+/g, " ").trim();
-}
+export function normalizeAnswer(value: string) { return value.toLocaleLowerCase("en").replace(/[.,!?;:'“”\-]/g, "").replace(/\s+/g, " ").trim(); }

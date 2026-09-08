@@ -1,0 +1,4481 @@
+{
+    "schemaVersion": 1,
+    "topicId": "family",
+    "source": "data/v2/vocabulary/family.json",
+    "count": 213,
+    "items": [
+        {
+            "id": "vocab-family-0001",
+            "term": "family",
+            "currentMeaningVi": "gia đình",
+            "currentIpa": "/ˈfæməli/",
+            "currentExamples": [
+                "Family is the most important thing in my life.",
+                "We usually have dinner together as a family."
+            ],
+            "review": {
+                "canonicalTerm": "family",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a group of people who are related to one another, especially parents and children",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0002",
+            "term": "parents",
+            "currentMeaningVi": "bố mẹ / phụ huynh",
+            "currentIpa": "/ˈperənts/",
+            "currentExamples": [
+                "My parents always support my decisions.",
+                "She lives with her parents in the city."
+            ],
+            "review": {
+                "canonicalTerm": "parents",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a person's mother and father",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0003",
+            "term": "father",
+            "currentMeaningVi": "bố, cha",
+            "currentIpa": "/ˈfɑːðər/",
+            "currentExamples": [
+                "My father works as an engineer.",
+                "He looks up to his father."
+            ],
+            "review": {
+                "canonicalTerm": "father",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a male parent",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0004",
+            "term": "mother",
+            "currentMeaningVi": "mẹ",
+            "currentIpa": "/ˈmʌðər/",
+            "currentExamples": [
+                "My mother cooks delicious meals every day.",
+                "She called her mother to share the good news."
+            ],
+            "review": {
+                "canonicalTerm": "mother",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a female parent",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0005",
+            "term": "dad",
+            "currentMeaningVi": "bố (xưng hô thân mật)",
+            "currentIpa": "/dæd/",
+            "currentExamples": [
+                "Dad helped me fix my bicycle.",
+                "Happy Father's Day, Dad!"
+            ],
+            "review": {
+                "canonicalTerm": "dad",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "an informal word for father",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0006",
+            "term": "mom",
+            "currentMeaningVi": "mẹ (xưng hô thân mật)",
+            "currentIpa": "/mɑːm/",
+            "currentExamples": [
+                "Mom is reading a book in the garden.",
+                "I love my mom very much."
+            ],
+            "review": {
+                "canonicalTerm": "mom",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "an informal word for mother",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0007",
+            "term": "son",
+            "currentMeaningVi": "con trai",
+            "currentIpa": "/sʌn/",
+            "currentExamples": [
+                "Their son is studying at university.",
+                "He proud of his son's achievements."
+            ],
+            "review": {
+                "canonicalTerm": "son",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a person's male child",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0008",
+            "term": "daughter",
+            "currentMeaningVi": "con gái",
+            "currentIpa": "/ˈdɔːtər/",
+            "currentExamples": [
+                "Her daughter loves painting and drawing.",
+                "They took their daughter to the park."
+            ],
+            "review": {
+                "canonicalTerm": "daughter",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a person's female child",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0009",
+            "term": "child",
+            "currentMeaningVi": "đứa trẻ, con cái",
+            "currentIpa": "/tʃaɪld/",
+            "currentExamples": [
+                "Every child deserves a good education.",
+                "The child was sleeping peacefully in the bed."
+            ],
+            "review": {
+                "canonicalTerm": "child",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a young person, or a person's son or daughter",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0010",
+            "term": "children",
+            "currentMeaningVi": "các con / bọn trẻ",
+            "currentIpa": "/ˈtʃɪldrən/",
+            "currentExamples": [
+                "They have three children.",
+                "The children are playing in the backyard."
+            ],
+            "review": {
+                "canonicalTerm": "children",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "more than one child",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0011",
+            "term": "brother",
+            "currentMeaningVi": "anh / em trai",
+            "currentIpa": "/ˈbrʌðər/",
+            "currentExamples": [
+                "My older brother helps me with my homework.",
+                "Do you have a brother or sister?"
+            ],
+            "review": {
+                "canonicalTerm": "brother",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a male who has the same parent or parents as another person",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0012",
+            "term": "sister",
+            "currentMeaningVi": "chị / em gái",
+            "currentIpa": "/ˈsɪstər/",
+            "currentExamples": [
+                "My sister and I share a bedroom.",
+                "She went shopping with her younger sister."
+            ],
+            "review": {
+                "canonicalTerm": "sister",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a female who has the same parent or parents as another person",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0013",
+            "term": "siblings",
+            "currentMeaningVi": "anh chị em ruột",
+            "currentIpa": "/ˈsɪblɪŋz/",
+            "currentExamples": [
+                "I have two siblings: a brother and a sister.",
+                "Sibling relationships are very special."
+            ],
+            "review": {
+                "canonicalTerm": "siblings",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "brothers and sisters",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0014",
+            "term": "twin",
+            "currentMeaningVi": "sinh đôi",
+            "currentIpa": "/twɪn/",
+            "currentExamples": [
+                "She has a twin sister who looks just like her.",
+                "The twin brothers celebrate their birthday today."
+            ],
+            "review": {
+                "canonicalTerm": "twin",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "one of two children born to the same mother at the same time",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0015",
+            "term": "grandparents",
+            "currentMeaningVi": "ông bà",
+            "currentIpa": "/ˈɡrænperənts/",
+            "currentExamples": [
+                "We visit our grandparents every weekend.",
+                "My grandparents live in a quiet countryside village."
+            ],
+            "review": {
+                "canonicalTerm": "grandparents",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the parents of a person's mother or father",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0016",
+            "term": "grandfather",
+            "currentMeaningVi": "ông (nội/ngoại)",
+            "currentIpa": "/ˈɡrænfɑːðər/",
+            "currentExamples": [
+                "My grandfather loves gardening in his free time.",
+                "He listened carefully to his grandfather's stories."
+            ],
+            "review": {
+                "canonicalTerm": "grandfather",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the father of a person's mother or father",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0017",
+            "term": "grandmother",
+            "currentMeaningVi": "bà (nội/ngoại)",
+            "currentIpa": "/ˈɡrænmʌðər/",
+            "currentExamples": [
+                "Grandmother knitted a warm sweater for me.",
+                "Her grandmother bakes delicious cookies."
+            ],
+            "review": {
+                "canonicalTerm": "grandmother",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the mother of a person's mother or father",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0018",
+            "term": "grandpa",
+            "currentMeaningVi": "ông (thân mật)",
+            "currentIpa": "/ˈɡrænpɑː/",
+            "currentExamples": [
+                "Grandpa goes for a morning walk every day.",
+                "I love sitting with Grandpa on the porch."
+            ],
+            "review": {
+                "canonicalTerm": "grandpa",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "an informal word for grandfather",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0019",
+            "term": "grandma",
+            "currentMeaningVi": "bà (thân mật)",
+            "currentIpa": "/ˈɡrænmɑː/",
+            "currentExamples": [
+                "Grandma told us a wonderful bedtime story.",
+                "We prepared a gift for Grandma."
+            ],
+            "review": {
+                "canonicalTerm": "grandma",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "an informal word for grandmother",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0020",
+            "term": "grandson",
+            "currentMeaningVi": "cháu trai (của ông bà)",
+            "currentIpa": "/ˈɡrænsʌn/",
+            "currentExamples": [
+                "Their grandson visited them during the summer break.",
+                "He is the oldest grandson in the family."
+            ],
+            "review": {
+                "canonicalTerm": "grandson",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the son of a person's son or daughter",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0021",
+            "term": "granddaughter",
+            "currentMeaningVi": "cháu gái (của ông bà)",
+            "currentIpa": "/ˈɡrændɔːtər/",
+            "currentExamples": [
+                "She bought a pretty dress for her granddaughter.",
+                "Their granddaughter is starting primary school."
+            ],
+            "review": {
+                "canonicalTerm": "granddaughter",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the daughter of a person's son or daughter",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0022",
+            "term": "grandchild",
+            "currentMeaningVi": "cháu (nội/ngoại)",
+            "currentIpa": "/ˈɡræntʃaɪld/",
+            "currentExamples": [
+                "They love spending time with their first grandchild.",
+                "Every grandchild receives a warm welcome at their house."
+            ],
+            "review": {
+                "canonicalTerm": "grandchild",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a child of a person's son or daughter",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0023",
+            "term": "uncle",
+            "currentMeaningVi": "chú / bác / cậu",
+            "currentIpa": "/ˈʌŋkl/",
+            "currentExamples": [
+                "My uncle taught me how to play chess.",
+                "We invited Uncle Tom to our family party."
+            ],
+            "review": {
+                "canonicalTerm": "uncle",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the brother of a parent, or the husband of an aunt",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0024",
+            "term": "aunt",
+            "currentMeaningVi": "cô / dì / bác gái",
+            "currentIpa": "/ænt/",
+            "currentExamples": [
+                "My aunt sent me a birthday present.",
+                "She stayed with her aunt during the holidays."
+            ],
+            "review": {
+                "canonicalTerm": "aunt",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the sister of a parent, or the wife of an uncle",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0025",
+            "term": "cousin",
+            "currentMeaningVi": "anh chị em họ",
+            "currentIpa": "/ˈkʌzn/",
+            "currentExamples": [
+                "I am going to the cinema with my cousin.",
+                "My cousin lives in another city."
+            ],
+            "review": {
+                "canonicalTerm": "cousin",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a child of a person's aunt or uncle",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0026",
+            "term": "nephew",
+            "currentMeaningVi": "cháu trai (con của anh/chị/em)",
+            "currentIpa": "/ˈnefjuː/",
+            "currentExamples": [
+                "My nephew is turning five years old tomorrow.",
+                "I bought a toy car for my nephew."
+            ],
+            "review": {
+                "canonicalTerm": "nephew",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a son of a person's brother or sister",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0027",
+            "term": "niece",
+            "currentMeaningVi": "cháu gái (con của anh/chị/em)",
+            "currentIpa": "/niːs/",
+            "currentExamples": [
+                "My niece loves reading picture books.",
+                "She took her niece to the zoo."
+            ],
+            "review": {
+                "canonicalTerm": "niece",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a daughter of a person's brother or sister",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0028",
+            "term": "relative",
+            "currentMeaningVi": "họ hàng, người thân",
+            "currentIpa": "/ˈrelətɪv/",
+            "currentExamples": [
+                "All our relatives gathered for the holiday dinner.",
+                "She has relatives living in Australia."
+            ],
+            "review": {
+                "canonicalTerm": "relative",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a person connected to another person by family relationship",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0029",
+            "term": "kin",
+            "currentMeaningVi": "dòng họ, bà con thân thuộc",
+            "currentIpa": "/kɪn/",
+            "currentExamples": [
+                "He felt a strong bond with his next of kin.",
+                "Family and kin gathered to celebrate."
+            ],
+            "review": {
+                "canonicalTerm": "kin",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a person's relatives or family",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0030",
+            "term": "ancestor",
+            "currentMeaningVi": "tổ tiên",
+            "currentIpa": "/ˈænsestər/",
+            "currentExamples": [
+                "Our ancestors lived in this village for centuries.",
+                "They honor their ancestors during traditional festivals."
+            ],
+            "review": {
+                "canonicalTerm": "ancestor",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a person in a family who lived in an earlier generation",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0031",
+            "term": "descendant",
+            "currentMeaningVi": "hậu duệ, con cháu",
+            "currentIpa": "/dɪˈsendənt/",
+            "currentExamples": [
+                "They are direct descendants of the royal family.",
+                "The traditions were passed down to future descendants."
+            ],
+            "review": {
+                "canonicalTerm": "descendant",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a person related to someone from an earlier generation through family",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0032",
+            "term": "generation",
+            "currentMeaningVi": "thế hệ",
+            "currentIpa": "/ˌdʒenəˈreɪʃn/",
+            "currentExamples": [
+                "Three generations live together under one roof.",
+                "Each generation brings new perspectives."
+            ],
+            "review": {
+                "canonicalTerm": "generation",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "people in a family or society born and living around the same period",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0033",
+            "term": "husband",
+            "currentMeaningVi": "chồng",
+            "currentIpa": "/ˈhʌzbənd/",
+            "currentExamples": [
+                "Her husband helps with household chores.",
+                "They have been husband and wife for ten years."
+            ],
+            "review": {
+                "canonicalTerm": "husband",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a married man in relation to his spouse",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0034",
+            "term": "wife",
+            "currentMeaningVi": "vợ",
+            "currentIpa": "/waɪf/",
+            "currentExamples": [
+                "He bought fresh flowers for his wife.",
+                "His wife is a talented art instructor."
+            ],
+            "review": {
+                "canonicalTerm": "wife",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a married woman in relation to her spouse",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0035",
+            "term": "spouse",
+            "currentMeaningVi": "bạn đời (chồng hoặc vợ)",
+            "currentIpa": "/spaʊs/",
+            "currentExamples": [
+                "Employees can bring their spouse to the company party.",
+                "Respect and communication are vital for spouses."
+            ],
+            "review": {
+                "canonicalTerm": "spouse",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a person's husband or wife",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0036",
+            "term": "marriage",
+            "currentMeaningVi": "hôn nhân",
+            "currentIpa": "/ˈmærɪdʒ/",
+            "currentExamples": [
+                "Mutual trust is the key to a happy marriage.",
+                "They celebrated twenty years of marriage."
+            ],
+            "review": {
+                "canonicalTerm": "marriage",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the legally or socially recognized relationship between married partners",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0037",
+            "term": "marry",
+            "currentMeaningVi": "kết hôn",
+            "currentIpa": "/ˈmæri/",
+            "currentExamples": [
+                "They plan to marry next summer.",
+                "He asked her to marry him during dinner."
+            ],
+            "review": {
+                "canonicalTerm": "marry",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to become the husband, wife, or spouse of someone",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0038",
+            "term": "wedding",
+            "currentMeaningVi": "lễ cưới",
+            "currentIpa": "/ˈwedɪŋ/",
+            "currentExamples": [
+                "They invited all their friends to the wedding.",
+                "The wedding ceremony was beautiful and touching."
+            ],
+            "review": {
+                "canonicalTerm": "wedding",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a ceremony in which two people get married",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0039",
+            "term": "bride",
+            "currentMeaningVi": "cô dâu",
+            "currentIpa": "/braɪd/",
+            "currentExamples": [
+                "The bride wore an elegant white dress.",
+                "Everyone turned to look at the bride."
+            ],
+            "review": {
+                "canonicalTerm": "bride",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a woman on or around the day of her wedding",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0040",
+            "term": "groom",
+            "currentMeaningVi": "chú rể",
+            "currentIpa": "/ɡruːm/",
+            "currentExamples": [
+                "The groom smiled happily as his bride walked down the aisle.",
+                "He waited nervously for the ceremony to begin."
+            ],
+            "review": {
+                "canonicalTerm": "groom",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a man on or around the day of his wedding",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0041",
+            "term": "honeymoon",
+            "currentMeaningVi": "tuần trăng mật",
+            "currentIpa": "/ˈhʌnimuːn/",
+            "currentExamples": [
+                "They went to Hawaii for their honeymoon.",
+                "The newlyweds enjoyed a peaceful honeymoon."
+            ],
+            "review": {
+                "canonicalTerm": "honeymoon",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a holiday taken by a newly married couple",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0042",
+            "term": "newlyweds",
+            "currentMeaningVi": "vợ chồng mới cưới",
+            "currentIpa": "/ˈnuːliwedz/",
+            "currentExamples": [
+                "The newlyweds moved into their new apartment.",
+                "Friends showered the newlyweds with gifts."
+            ],
+            "review": {
+                "canonicalTerm": "newlyweds",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "two people who have recently married",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0043",
+            "term": "fiancé",
+            "currentMeaningVi": "vị hôn phu (chồng sắp cưới)",
+            "currentIpa": "/ˌfiːɑːnˈseɪ/",
+            "currentExamples": [
+                "She introduced her fiancé to her parents.",
+                "Her fiancé bought a ring for the engagement."
+            ],
+            "review": {
+                "canonicalTerm": "fiancé",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a man who is engaged to be married",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0044",
+            "term": "fiancée",
+            "currentMeaningVi": "vị hôn thê (vợ sắp cưới)",
+            "currentIpa": "/ˌfiːɑːnˈseɪ/",
+            "currentExamples": [
+                "He and his fiancée are planning their wedding.",
+                "His fiancée is an architect."
+            ],
+            "review": {
+                "canonicalTerm": "fiancée",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a woman who is engaged to be married",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0045",
+            "term": "engagement",
+            "currentMeaningVi": "sự đính hôn",
+            "currentIpa": "/ɪnˈɡeɪdʒmənt/",
+            "currentExamples": [
+                "They announced their engagement last night.",
+                "The engagement ring was simple and elegant."
+            ],
+            "review": {
+                "canonicalTerm": "engagement",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a formal agreement between two people to get married",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0046",
+            "term": "propose",
+            "currentMeaningVi": "cầu hôn",
+            "currentIpa": "/prəˈpoʊz/",
+            "currentExamples": [
+                "He proposed to her on the beach at sunset.",
+                "She was surprised when he proposed."
+            ],
+            "review": {
+                "canonicalTerm": "propose",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "verb",
+                "definitionEn": "to ask someone to marry you",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0047",
+            "term": "divorce",
+            "currentMeaningVi": "ly hôn",
+            "currentIpa": "/dɪˈvɔːrs/",
+            "currentExamples": [
+                "They decided to get a divorce after years of conflict.",
+                "Divorce can be difficult for children."
+            ],
+            "review": {
+                "canonicalTerm": "divorce",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the legal ending of a marriage",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0048",
+            "term": "separate",
+            "currentMeaningVi": "ly thân / sống riêng",
+            "currentIpa": "/ˈsepəreɪt/",
+            "currentExamples": [
+                "The couple decided to separate for a few months.",
+                "They are living in separate houses."
+            ],
+            "review": {
+                "canonicalTerm": "separate",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "verb",
+                "definitionEn": "to stop living together as a couple without necessarily divorcing",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0049",
+            "term": "widow",
+            "currentMeaningVi": "góa phụ (người phụ nữ có chồng qua đời)",
+            "currentIpa": "/ˈwɪdoʊ/",
+            "currentExamples": [
+                "She became a widow at a young age.",
+                "The widow lives peacefully with her cat."
+            ],
+            "review": {
+                "canonicalTerm": "widow",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a woman whose spouse has died and who has not remarried",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0050",
+            "term": "widower",
+            "currentMeaningVi": "người góa vợ",
+            "currentIpa": "/ˈwɪdoʊər/",
+            "currentExamples": [
+                "The old widower enjoys spending time with his grandchildren.",
+                "He has been a widower for five years."
+            ],
+            "review": {
+                "canonicalTerm": "widower",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a man whose spouse has died and who has not remarried",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0051",
+            "term": "father-in-law",
+            "currentMeaningVi": "bố chồng / bố vợ",
+            "currentIpa": "/ˈfɑːðər ɪn lɔː/",
+            "currentExamples": [
+                "My father-in-law enjoys going fishing on weekends.",
+                "He got along very well with his father-in-law."
+            ],
+            "review": {
+                "canonicalTerm": "father-in-law",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the father of a person's spouse",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0052",
+            "term": "mother-in-law",
+            "currentMeaningVi": "mẹ chồng / mẹ vợ",
+            "currentIpa": "/ˈmʌðər ɪn lɔː/",
+            "currentExamples": [
+                "Her mother-in-law taught her a secret family recipe.",
+                "I bought a present for my mother-in-law."
+            ],
+            "review": {
+                "canonicalTerm": "mother-in-law",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the mother of a person's spouse",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0053",
+            "term": "son-in-law",
+            "currentMeaningVi": "con rể",
+            "currentIpa": "/ˈsʌn ɪn lɔː/",
+            "currentExamples": [
+                "They treat their son-in-law like their own son.",
+                "Their son-in-law is a hardworking doctor."
+            ],
+            "review": {
+                "canonicalTerm": "son-in-law",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the husband of a person's daughter",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0054",
+            "term": "daughter-in-law",
+            "currentMeaningVi": "con dâu",
+            "currentIpa": "/ˈdɔːtər ɪn lɔː/",
+            "currentExamples": [
+                "She welcomed her new daughter-in-law with warm hugs.",
+                "Their daughter-in-law prepared a feast for the holidays."
+            ],
+            "review": {
+                "canonicalTerm": "daughter-in-law",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the wife of a person's son",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0055",
+            "term": "brother-in-law",
+            "currentMeaningVi": "anh/em rể, anh/em vợ/chồng",
+            "currentIpa": "/ˈbrʌðər ɪn lɔː/",
+            "currentExamples": [
+                "My brother-in-law played football with us.",
+                "She asked her brother-in-law for advice on cars."
+            ],
+            "review": {
+                "canonicalTerm": "brother-in-law",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a brother of a person's spouse or the husband of a person's sibling",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0056",
+            "term": "sister-in-law",
+            "currentMeaningVi": "chị/em dâu, chị/em vợ/chồng",
+            "currentIpa": "/ˈsɪstər ɪn lɔː/",
+            "currentExamples": [
+                "My sister-in-law invited us over for lunch.",
+                "She has a close relationship with her sister-in-law."
+            ],
+            "review": {
+                "canonicalTerm": "sister-in-law",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a sister of a person's spouse or the wife of a person's sibling",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0057",
+            "term": "stepfather",
+            "currentMeaningVi": "bố dượng",
+            "currentIpa": "/ˈstepfɑːðər/",
+            "currentExamples": [
+                "His stepfather supports his passion for art.",
+                "He built a great relationship with his stepfather."
+            ],
+            "review": {
+                "canonicalTerm": "stepfather",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a man married to a person's parent who is not that person's biological father",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0058",
+            "term": "stepmother",
+            "currentMeaningVi": "mẹ kế",
+            "currentIpa": "/ˈstepmʌðər/",
+            "currentExamples": [
+                "Her stepmother cooked dinner for the whole family.",
+                "She is very kind to her stepmother."
+            ],
+            "review": {
+                "canonicalTerm": "stepmother",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a woman married to a person's parent who is not that person's biological mother",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0059",
+            "term": "stepson",
+            "currentMeaningVi": "con trai riêng của chồng/vợ",
+            "currentIpa": "/ˈstepsʌn/",
+            "currentExamples": [
+                "He took his stepson to a baseball game.",
+                "Her stepson is studying hard for exams."
+            ],
+            "review": {
+                "canonicalTerm": "stepson",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a son of a person's spouse from another relationship",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0060",
+            "term": "stepdaughter",
+            "currentMeaningVi": "con gái riêng của chồng/vợ",
+            "currentIpa": "/ˈstepdɔːtər/",
+            "currentExamples": [
+                "She loves her stepdaughter like her own child.",
+                "His stepdaughter won a school science contest."
+            ],
+            "review": {
+                "canonicalTerm": "stepdaughter",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a daughter of a person's spouse from another relationship",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0061",
+            "term": "stepbrother",
+            "currentMeaningVi": "con trai riêng của bố dượng/mẹ kế",
+            "currentIpa": "/ˈstepbrʌðər/",
+            "currentExamples": [
+                "I play video games with my stepbrother.",
+                "Her stepbrother is two years older than her."
+            ],
+            "review": {
+                "canonicalTerm": "stepbrother",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a son of a person's stepparent who is not a biological brother",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0062",
+            "term": "stepsister",
+            "currentMeaningVi": "con gái riêng của bố dượng/mẹ kế",
+            "currentIpa": "/ˈstepsɪstər/",
+            "currentExamples": [
+                "My stepsister and I go to the same school.",
+                "She shared her clothes with her stepsister."
+            ],
+            "review": {
+                "canonicalTerm": "stepsister",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a daughter of a person's stepparent who is not a biological sister",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0063",
+            "term": "half-brother",
+            "currentMeaningVi": "anh/em cùng cha khác mẹ (hoặc ngược lại)",
+            "currentIpa": "/ˈhæf brʌðər/",
+            "currentExamples": [
+                "He shares a father with his half-brother.",
+                "My half-brother lives in another town."
+            ],
+            "review": {
+                "canonicalTerm": "half-brother",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a brother who shares one biological parent with another person",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0064",
+            "term": "half-sister",
+            "currentMeaningVi": "chị/em cùng cha khác mẹ (hoặc ngược lại)",
+            "currentIpa": "/ˈhæf sɪstər/",
+            "currentExamples": [
+                "Her half-sister is coming to visit this weekend.",
+                "She loves spending time with her half-sister."
+            ],
+            "review": {
+                "canonicalTerm": "half-sister",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a sister who shares one biological parent with another person",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0065",
+            "term": "godfather",
+            "currentMeaningVi": "cha đỡ đầu",
+            "currentIpa": "/ˈɡɑːdfɑːðər/",
+            "currentExamples": [
+                "His godfather gave him a meaningful gift.",
+                "Her godfather attended her graduation."
+            ],
+            "review": {
+                "canonicalTerm": "godfather",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a man chosen to take a special supportive role in a child's religious life",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0066",
+            "term": "godmother",
+            "currentMeaningVi": "mẹ đỡ đầu",
+            "currentIpa": "/ˈɡɑːdmʌðər/",
+            "currentExamples": [
+                "Her godmother always gives great life advice.",
+                "My godmother sent a birthday card."
+            ],
+            "review": {
+                "canonicalTerm": "godmother",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a woman chosen to take a special supportive role in a child's religious life",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0067",
+            "term": "godson",
+            "currentMeaningVi": "con trai đỡ đầu",
+            "currentIpa": "/ˈɡɑːdsʌn/",
+            "currentExamples": [
+                "He took his godson to the amusement park.",
+                "His godson is a talented young athlete."
+            ],
+            "review": {
+                "canonicalTerm": "godson",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a boy or man in relation to his godparent",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0068",
+            "term": "goddaughter",
+            "currentMeaningVi": "con gái đỡ đầu",
+            "currentIpa": "/ˈɡɑːddɔːtər/",
+            "currentExamples": [
+                "She loves buying books for her goddaughter.",
+                "Her goddaughter just graduated from college."
+            ],
+            "review": {
+                "canonicalTerm": "goddaughter",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a girl or woman in relation to her godparent",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0069",
+            "term": "nuclear family",
+            "currentMeaningVi": "gia đình hạt nhân (chỉ gồm bố mẹ và con)",
+            "currentIpa": "/ˌnuːkliər ˈfæməli/",
+            "currentExamples": [
+                "A nuclear family typically consists of parents and children.",
+                "Many modern couples live in a nuclear family."
+            ],
+            "review": {
+                "canonicalTerm": "nuclear family",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a family consisting mainly of parents and their children",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0070",
+            "term": "extended family",
+            "currentMeaningVi": "gia đình nhiều thế hệ / đại gia đình",
+            "currentIpa": "/ɪkˌstendɪd ˈfæməli/",
+            "currentExamples": [
+                "We held a huge party for our extended family.",
+                "Living in an extended family means lots of support."
+            ],
+            "review": {
+                "canonicalTerm": "extended family",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a family group that includes relatives beyond parents and children",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0071",
+            "term": "single parent",
+            "currentMeaningVi": "bố hoặc mẹ đơn thân",
+            "currentIpa": "/ˈsɪŋɡl ˈperənt/",
+            "currentExamples": [
+                "She is a dedicated single parent raising two kids.",
+                "Single parents work hard to balance work and home."
+            ],
+            "review": {
+                "canonicalTerm": "single parent",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a parent who raises a child without a partner living with them",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0072",
+            "term": "orphan",
+            "currentMeaningVi": "trẻ mồ côi",
+            "currentIpa": "/ˈɔːrfn/",
+            "currentExamples": [
+                "The charity organization helps care for orphans.",
+                "The young orphan was adopted by a loving family."
+            ],
+            "review": {
+                "canonicalTerm": "orphan",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a child whose parents have died",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0073",
+            "term": "orphanage",
+            "currentMeaningVi": "trại trẻ mồ côi",
+            "currentIpa": "/ˈɔːrfənɪdʒ/",
+            "currentExamples": [
+                "Volunteers visited the orphanage with toys and books.",
+                "The orphanage relies on community donations."
+            ],
+            "review": {
+                "canonicalTerm": "orphanage",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a residential institution that cares for children without parental care",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0074",
+            "term": "foster family",
+            "currentMeaningVi": "gia đình nhận nuôi tạm thời",
+            "currentIpa": "/ˈfɑːstər ˈfæməli/",
+            "currentExamples": [
+                "The child was placed in a caring foster family.",
+                "Foster families provide safe homes for children in need."
+            ],
+            "review": {
+                "canonicalTerm": "foster family",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a family that temporarily cares for a child who cannot live with their birth family",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0075",
+            "term": "adopt",
+            "currentMeaningVi": "nhận làm con nuôi",
+            "currentIpa": "/əˈdɑːpt/",
+            "currentExamples": [
+                "They decided to adopt a child from an agency.",
+                "She was adopted when she was three years old."
+            ],
+            "review": {
+                "canonicalTerm": "adopt",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "verb",
+                "definitionEn": "to legally take another person's child into your family as your own",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0076",
+            "term": "adoption",
+            "currentMeaningVi": "sự nhận nuôi con nuôi",
+            "currentIpa": "/əˈdɑːpʃn/",
+            "currentExamples": [
+                "Adoption brought immense joy to their lives.",
+                "The adoption process took over a year."
+            ],
+            "review": {
+                "canonicalTerm": "adoption",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the legal process of taking a child into a family as one's own",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0077",
+            "term": "guardian",
+            "currentMeaningVi": "người giám hộ",
+            "currentIpa": "/ˈɡɑːrdiən/",
+            "currentExamples": [
+                "His aunt became his legal guardian after the accident.",
+                "The form requires a signature from a parent or guardian."
+            ],
+            "review": {
+                "canonicalTerm": "guardian",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a person legally responsible for caring for another person, especially a child",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0078",
+            "term": "breadwinner",
+            "currentMeaningVi": "trụ cột kinh tế gia đình",
+            "currentIpa": "/ˈbredwɪnər/",
+            "currentExamples": [
+                "My father is the main breadwinner in our household.",
+                "She worked hard to become the breadwinner for her family."
+            ],
+            "review": {
+                "canonicalTerm": "breadwinner",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the person who earns most of the money needed to support a household",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0079",
+            "term": "housewife",
+            "currentMeaningVi": "người nội trợ (nữ)",
+            "currentIpa": "/ˈhaʊswaɪf/",
+            "currentExamples": [
+                "She chose to be a housewife to take care of her kids.",
+                "My mother is a full-time housewife."
+            ],
+            "review": {
+                "canonicalTerm": "housewife",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a woman whose main work is managing her home and household",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0080",
+            "term": "househusband",
+            "currentMeaningVi": "người nội trợ (nam)",
+            "currentIpa": "/ˈhaʊsˌhʌzbənd/",
+            "currentExamples": [
+                "He enjoys being a stay-at-home househusband.",
+                "More men are choosing to become househusbands."
+            ],
+            "review": {
+                "canonicalTerm": "househusband",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a man whose main work is managing his home and household",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0081",
+            "term": "homemaker",
+            "currentMeaningVi": "người quán xuyến việc nhà",
+            "currentIpa": "/ˈhoʊmmeɪkər/",
+            "currentExamples": [
+                "Being a homemaker is a demanding full-time job.",
+                "She takes great pride in her role as a homemaker."
+            ],
+            "review": {
+                "canonicalTerm": "homemaker",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a person whose main work is managing a home and household",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0082",
+            "term": "upbringing",
+            "currentMeaningVi": "sự nuôi dưỡng, giáo dục từ nhỏ",
+            "currentIpa": "/ˈʌpbrɪŋɪŋ/",
+            "currentExamples": [
+                "She credits her strict upbringing for her success.",
+                "He had a happy and loving upbringing in a small town."
+            ],
+            "review": {
+                "canonicalTerm": "upbringing",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the way a child is raised and educated while growing up",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0083",
+            "term": "nurture",
+            "currentMeaningVi": "nuôi nấng, chăm sóc",
+            "currentIpa": "/ˈnɜːrtʃər/",
+            "currentExamples": [
+                "Parents nurture their children with patience and love.",
+                "A warm environment helps nurture a child's talent."
+            ],
+            "review": {
+                "canonicalTerm": "nurture",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "verb",
+                "definitionEn": "to care for and encourage the growth or development of someone",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0084",
+            "term": "raise",
+            "currentMeaningVi": "nuôi nấng (con cái)",
+            "currentIpa": "/reɪz/",
+            "currentExamples": [
+                "Raising children requires time, effort, and care.",
+                "She was raised by her grandmother."
+            ],
+            "review": {
+                "canonicalTerm": "raise",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "verb",
+                "definitionEn": "to care for a child until they become an adult",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0085",
+            "term": "support",
+            "currentMeaningVi": "nuôi dưỡng, hỗ trợ",
+            "currentIpa": "/səˈpɔːrt/",
+            "currentExamples": [
+                "Parents work hard to support their children financially.",
+                "Emotional support from family is crucial."
+            ],
+            "review": {
+                "canonicalTerm": "support",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "verb",
+                "definitionEn": "to provide help, care, encouragement, or money to someone",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0086",
+            "term": "care",
+            "currentMeaningVi": "chăm sóc",
+            "currentIpa": "/ker/",
+            "currentExamples": [
+                "Grandparents care for children when parents work.",
+                "She takes care of her elderly parents with love."
+            ],
+            "review": {
+                "canonicalTerm": "care",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "verb",
+                "definitionEn": "attention and help given to keep someone safe, healthy, or comfortable",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0087",
+            "term": "bond",
+            "currentMeaningVi": "mối liên kết, sự gắn kết",
+            "currentIpa": "/bɑːnd/",
+            "currentExamples": [
+                "The bond between mother and child is unbreakable.",
+                "Family trips strengthen the bond between members."
+            ],
+            "review": {
+                "canonicalTerm": "bond",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a strong emotional connection between people",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0088",
+            "term": "close-knit",
+            "currentMeaningVi": "gắn bó khăng khít",
+            "currentIpa": "/ˌkloʊs ˈnɪt/",
+            "currentExamples": [
+                "We are a very close-knit family.",
+                "In a close-knit family, everyone helps each other."
+            ],
+            "review": {
+                "canonicalTerm": "close-knit",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "having strong, friendly, and supportive relationships within a group",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0089",
+            "term": "reunion",
+            "currentMeaningVi": "cuộc đoàn tụ gia đình",
+            "currentIpa": "/ˌriːˈjuːniən/",
+            "currentExamples": [
+                "We hold a family reunion every summer.",
+                "The annual reunion brought everyone back home."
+            ],
+            "review": {
+                "canonicalTerm": "reunion",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a meeting of people who have been apart for some time",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0090",
+            "term": "gather",
+            "currentMeaningVi": "sum họp, tụ họp",
+            "currentIpa": "/ˈɡæðər/",
+            "currentExamples": [
+                "The entire family gathered for the holiday feast.",
+                "We gather at grandma's house on Sundays."
+            ],
+            "review": {
+                "canonicalTerm": "gather",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "verb",
+                "definitionEn": "to come together or bring people together in one place",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0091",
+            "term": "gathering",
+            "currentMeaningVi": "buổi họp mặt",
+            "currentIpa": "/ˈɡæðərɪŋ/",
+            "currentExamples": [
+                "Our family gathering was full of laughter and food.",
+                "She prepared snacks for the Sunday gathering."
+            ],
+            "review": {
+                "canonicalTerm": "gathering",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a meeting or social event where people come together",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0092",
+            "term": "household",
+            "currentMeaningVi": "hộ gia đình",
+            "currentIpa": "/ˈhaʊshoʊld/",
+            "currentExamples": [
+                "All members of the household share the daily chores.",
+                "The household budget needs careful planning."
+            ],
+            "review": {
+                "canonicalTerm": "household",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the people who live together in one home",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0093",
+            "term": "home",
+            "currentMeaningVi": "mái ấm gia đình",
+            "currentIpa": "/hoʊm/",
+            "currentExamples": [
+                "Home is where the heart is.",
+                "Nothing feels better than coming back home."
+            ],
+            "review": {
+                "canonicalTerm": "home",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the place where a person lives and feels they belong",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0094",
+            "term": "domestic",
+            "currentMeaningVi": "thuộc về việc nhà, gia đình",
+            "currentIpa": "/dəˈmestɪk/",
+            "currentExamples": [
+                "Domestic chores should be divided equally.",
+                "They created a peaceful domestic environment."
+            ],
+            "review": {
+                "canonicalTerm": "domestic",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "related to the home, household, or family",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0095",
+            "term": "chore",
+            "currentMeaningVi": "việc nhà",
+            "currentIpa": "/tʃɔːr/",
+            "currentExamples": [
+                "Doing household chores teaches kids responsibility.",
+                "Sweeping and dusting are daily chores."
+            ],
+            "review": {
+                "canonicalTerm": "chore",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a regular small job that must be done at home",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0096",
+            "term": "curfew",
+            "currentMeaningVi": "giờ giới nghiêm gia đình",
+            "currentIpa": "/ˈkɜːrfjuː/",
+            "currentExamples": [
+                "My parents set a strict 10 p.m. curfew.",
+                "He broke his curfew and got grounded."
+            ],
+            "review": {
+                "canonicalTerm": "curfew",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a rule requiring someone to be home by a particular time",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0097",
+            "term": "grounded",
+            "currentMeaningVi": "bị cấm túc (không cho đi chơi)",
+            "currentIpa": "/ˈɡraʊndɪd/",
+            "currentExamples": [
+                "She was grounded for a week for failing her test.",
+                "If you break the rules, you will be grounded."
+            ],
+            "review": {
+                "canonicalTerm": "grounded",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "not allowed to go out as a punishment, especially by parents",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0098",
+            "term": "discipline",
+            "currentMeaningVi": "rèn luyện kỷ luật con cái",
+            "currentIpa": "/ˈdɪsəplɪn/",
+            "currentExamples": [
+                "Parents must discipline children with patience.",
+                "Positive discipline works better than harsh punishments."
+            ],
+            "review": {
+                "canonicalTerm": "discipline",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the practice of teaching people to follow rules and behave appropriately",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0099",
+            "term": "punish",
+            "currentMeaningVi": "phạt, trừng phạt",
+            "currentIpa": "/ˈpʌnɪʃ/",
+            "currentExamples": [
+                "Her father punished her by taking away her video games.",
+                "Punishing children without explanation is ineffective."
+            ],
+            "review": {
+                "canonicalTerm": "punish",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "verb",
+                "definitionEn": "to make someone experience a consequence for doing something wrong",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0100",
+            "term": "punishment",
+            "currentMeaningVi": "hình phạt",
+            "currentIpa": "/ˈpʌnɪʃmənt/",
+            "currentExamples": [
+                "Loss of screen time was her punishment.",
+                "The punishment was fair and educational."
+            ],
+            "review": {
+                "canonicalTerm": "punishment",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a penalty given for doing something wrong",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0101",
+            "term": "praise",
+            "currentMeaningVi": "khen ngợi con cái",
+            "currentIpa": "/preɪz/",
+            "currentExamples": [
+                "Parents should praise children for honest efforts.",
+                "She praised her son for cleaning his room."
+            ],
+            "review": {
+                "canonicalTerm": "praise",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "verb",
+                "definitionEn": "to express approval or admiration for someone",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0102",
+            "term": "reward",
+            "currentMeaningVi": "thưởng",
+            "currentIpa": "/rɪˈwɔːrd/",
+            "currentExamples": [
+                "They rewarded their daughter with a trip to the zoo.",
+                "He received a small reward for good grades."
+            ],
+            "review": {
+                "canonicalTerm": "reward",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "verb",
+                "definitionEn": "something given in recognition of good behavior, effort, or achievement",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0103",
+            "term": "spoil",
+            "currentMeaningVi": "cưng chiều sinh hư",
+            "currentIpa": "/spɔɪl/",
+            "currentExamples": [
+                "Grandparents tend to spoil their grandchildren.",
+                "Don't spoil the child by buying every toy."
+            ],
+            "review": {
+                "canonicalTerm": "spoil",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to harm someone's character by giving them too much of what they want",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0104",
+            "term": "pamper",
+            "currentMeaningVi": "nuông chiều, chăm sóc kỹ",
+            "currentIpa": "/ˈpæmpər/",
+            "currentExamples": [
+                "They love to pamper their newborn baby.",
+                "She was pampered by her doting parents."
+            ],
+            "review": {
+                "canonicalTerm": "pamper",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to give someone a lot of care, comfort, or attention",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0105",
+            "term": "doting",
+            "currentMeaningVi": "yêu thương vô bờ / mê con",
+            "currentIpa": "/ˈdoʊtɪŋ/",
+            "currentExamples": [
+                "The doting parents took photos of every moment.",
+                "He is a doting grandfather to his young grandkids."
+            ],
+            "review": {
+                "canonicalTerm": "doting",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "showing very strong love and attention toward someone",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0106",
+            "term": "strict",
+            "currentMeaningVi": "nghiêm khắc",
+            "currentIpa": "/strɪkt/",
+            "currentExamples": [
+                "My father was very strict about school grades.",
+                "Strict rules help maintain order at home."
+            ],
+            "review": {
+                "canonicalTerm": "strict",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "demanding that rules are followed carefully",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0107",
+            "term": "lenient",
+            "currentMeaningVi": "dễ tính, nương tay",
+            "currentIpa": "/ˈliːniənt/",
+            "currentExamples": [
+                "Her mother is quite lenient regarding bedtime.",
+                "A lenient attitude can sometimes cause bad habits."
+            ],
+            "review": {
+                "canonicalTerm": "lenient",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "not strict when dealing with rules, mistakes, or punishment",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0108",
+            "term": "protective",
+            "currentMeaningVi": "baờ vệ, che chở",
+            "currentIpa": "/prəˈtektɪv/",
+            "currentExamples": [
+                "Older brothers are often protective of their sisters.",
+                "Parents are naturally protective of their young ones."
+            ],
+            "review": {
+                "canonicalTerm": "protective",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "wanting to keep someone safe from harm",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0109",
+            "term": "overprotective",
+            "currentMeaningVi": "bao bọc quá mức",
+            "currentIpa": "/ˌoʊvərprəˈtektɪv/",
+            "currentExamples": [
+                "Overprotective parenting can limit a child's independence.",
+                "She felt her parents were overprotective."
+            ],
+            "review": {
+                "canonicalTerm": "overprotective",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "protecting someone more than is necessary or helpful",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0110",
+            "term": "affection",
+            "currentMeaningVi": "tình cảm, sự thương yêu",
+            "currentIpa": "/əˈfekʃn/",
+            "currentExamples": [
+                "Expressing affection daily keeps family ties strong.",
+                "He showed great affection for his younger brother."
+            ],
+            "review": {
+                "canonicalTerm": "affection",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a feeling of love, warmth, or fondness for someone",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0111",
+            "term": "affectionate",
+            "currentMeaningVi": "dạt dào tình cảm, trìu mến",
+            "currentIpa": "/əˈfekʃənət/",
+            "currentExamples": [
+                "She gave her mother an affectionate hug.",
+                "He is a very affectionate child."
+            ],
+            "review": {
+                "canonicalTerm": "affectionate",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "showing love or fondness openly",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0112",
+            "term": "respect",
+            "currentMeaningVi": "tôn trọng, kính trọng",
+            "currentIpa": "/rɪˈspekt/",
+            "currentExamples": [
+                "Children are taught to respect their elders.",
+                "Show respect to your parents at all times."
+            ],
+            "review": {
+                "canonicalTerm": "respect",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "verb",
+                "definitionEn": "admiration for someone and consideration for their feelings or rights",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0113",
+            "term": "respectful",
+            "currentMeaningVi": "có thái độ tôn trọng, lễ phép",
+            "currentIpa": "/rɪˈspektfl/",
+            "currentExamples": [
+                "He is always respectful toward his grandparents.",
+                "A respectful tone builds peaceful communication."
+            ],
+            "review": {
+                "canonicalTerm": "respectful",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "showing politeness, consideration, and respect",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0114",
+            "term": "obedient",
+            "currentMeaningVi": "ngoan ngoãn, nghe lời",
+            "currentIpa": "/əˈbiːdiənt/",
+            "currentExamples": [
+                "The child was quiet and obedient.",
+                "Obedient children follow house rules without arguing."
+            ],
+            "review": {
+                "canonicalTerm": "obedient",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "willing to follow rules, instructions, or authority",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0115",
+            "term": "disobedient",
+            "currentMeaningVi": "không nghe lời, hư",
+            "currentIpa": "/ˌdɪsəˈbiːdiənt/",
+            "currentExamples": [
+                "Disobedient behavior usually leads to a warning.",
+                "He was disobedient and refused to clean his room."
+            ],
+            "review": {
+                "canonicalTerm": "disobedient",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "unwilling to follow rules or instructions",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0116",
+            "term": "rebellious",
+            "currentMeaningVi": "ngổ ngáo, nổi loạn",
+            "currentIpa": "/rɪˈbeljəs/",
+            "currentExamples": [
+                "Teenagers sometimes go through a rebellious phase.",
+                "Her rebellious nature made parenting difficult."
+            ],
+            "review": {
+                "canonicalTerm": "rebellious",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "resisting authority, rules, or control",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0117",
+            "term": "conflict",
+            "currentMeaningVi": "mâu thuẫn, xung đột",
+            "currentIpa": "/ˈkɑːnflɪkt/",
+            "currentExamples": [
+                "Clear talk resolves family conflicts quickly.",
+                "Generation gaps can cause internal conflicts."
+            ],
+            "review": {
+                "canonicalTerm": "conflict",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a serious disagreement or struggle between people",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0118",
+            "term": "argument",
+            "currentMeaningVi": "cuộc tranh cãi",
+            "currentIpa": "/ˈɑːrɡjumənt/",
+            "currentExamples": [
+                "They had a brief argument about house chores.",
+                "Avoid shouting during a family argument."
+            ],
+            "review": {
+                "canonicalTerm": "argument",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a disagreement in which people express opposing views, often angrily",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0119",
+            "term": "quarrel",
+            "currentMeaningVi": "bất hòa, cãi vã",
+            "currentIpa": "/ˈkwɑːrəl/",
+            "currentExamples": [
+                "The two brothers frequently quarrel over video games.",
+                "They made up quickly after the small quarrel."
+            ],
+            "review": {
+                "canonicalTerm": "quarrel",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "an angry disagreement between people",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0120",
+            "term": "reconcile",
+            "currentMeaningVi": "hòa giải, làm hòa",
+            "currentIpa": "/ˈrekənsaɪl/",
+            "currentExamples": [
+                "The sisters reconciled after talking openly.",
+                "Parents helped the kids reconcile after their fight."
+            ],
+            "review": {
+                "canonicalTerm": "reconcile",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "verb",
+                "definitionEn": "to become friendly again after a disagreement",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0121",
+            "term": "generation gap",
+            "currentMeaningVi": "khoảng cách thế hệ",
+            "currentIpa": "/ˌdʒenəˈreɪʃn ɡæp/",
+            "currentExamples": [
+                "Understanding can bridge the generation gap.",
+                "The generation gap affects opinions on technology."
+            ],
+            "review": {
+                "canonicalTerm": "generation gap",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "differences in attitudes and values between younger and older generations",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0122",
+            "term": "tradition",
+            "currentMeaningVi": "truyền thống gia đình",
+            "currentIpa": "/trəˈdɪʃn/",
+            "currentExamples": [
+                "Eating dinner together is an old family tradition.",
+                "They carry on traditional customs every Tet."
+            ],
+            "review": {
+                "canonicalTerm": "tradition",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a belief or custom passed from one generation to another",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0123",
+            "term": "custom",
+            "currentMeaningVi": "phong tục",
+            "currentIpa": "/ˈkʌstəm/",
+            "currentExamples": [
+                "It is a custom to exchange gifts during holidays.",
+                "Each family has its own unique customs."
+            ],
+            "review": {
+                "canonicalTerm": "custom",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a traditional and widely accepted way of behaving in a group or society",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0124",
+            "term": "heritage",
+            "currentMeaningVi": "di sản / truyền thống kế thừa",
+            "currentIpa": "/ˈherɪtɪdʒ/",
+            "currentExamples": [
+                "They take pride in their cultural heritage.",
+                "The old house is part of our family heritage."
+            ],
+            "review": {
+                "canonicalTerm": "heritage",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "traditions, values, and culture passed down from earlier generations",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0125",
+            "term": "heirloom",
+            "currentMeaningVi": "vật gia truyền",
+            "currentIpa": "/ˈerluːm/",
+            "currentExamples": [
+                "This ring is a precious family heirloom.",
+                "The antique clock was passed down as an heirloom."
+            ],
+            "review": {
+                "canonicalTerm": "heirloom",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a valuable object kept and passed down within a family",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0126",
+            "term": "pass down",
+            "currentMeaningVi": "truyền lại (cho thế hệ sau)",
+            "currentIpa": "/pæs daʊn/",
+            "currentExamples": [
+                "Stories were passed down from generation to generation.",
+                "Grandma passed down her favorite recipe to me."
+            ],
+            "review": {
+                "canonicalTerm": "pass down",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "phrasal-verb",
+                "definitionEn": "to give knowledge, traditions, or possessions to a younger generation",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0127",
+            "term": "upbring",
+            "currentMeaningVi": "dạy dỗ, nuôi nấng",
+            "currentIpa": "/ˈʌpbrɪŋ/",
+            "currentExamples": [
+                "She tries to upbring her kids with moral values.",
+                "Good principles guide how they upbring children."
+            ],
+            "review": {
+                "canonicalTerm": "upbring",
+                "alternativeForms": [],
+                "cefr": null,
+                "partOfSpeech": null,
+                "definitionEn": "",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": false,
+                "notes": "Deferred to final global canonical cleanup queue."
+            }
+        },
+        {
+            "id": "vocab-family-0128",
+            "term": "infant",
+            "currentMeaningVi": "trẻ sơ sinh (dưới 1 tuổi)",
+            "currentIpa": "/ˈɪnfənt/",
+            "currentExamples": [
+                "The infant was sleeping in the crib.",
+                "Infants require constant attention and care."
+            ],
+            "review": {
+                "canonicalTerm": "infant",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a very young baby or child",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0129",
+            "term": "toddler",
+            "currentMeaningVi": "trẻ tập đi (1-3 tuổi)",
+            "currentIpa": "/ˈtɑːdlər/",
+            "currentExamples": [
+                "The toddler is learning to walk by holding the couch.",
+                "Toddlers are curious about everything around them."
+            ],
+            "review": {
+                "canonicalTerm": "toddler",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a young child who is learning or has recently learned to walk",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0130",
+            "term": "teenager",
+            "currentMeaningVi": "thanh thiếu niên (13-19 tuổi)",
+            "currentIpa": "/ˈtiːneɪdʒər/",
+            "currentExamples": [
+                "Teenagers spend a lot of time with friends.",
+                "She has two teenagers in high school."
+            ],
+            "review": {
+                "canonicalTerm": "teenager",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a person between thirteen and nineteen years old",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0131",
+            "term": "adolescent",
+            "currentMeaningVi": "người vị thành niên",
+            "currentIpa": "/ˌædəˈlesnt/",
+            "currentExamples": [
+                "Adolescents face physical and emotional changes.",
+                "Parents should listen patiently to adolescents."
+            ],
+            "review": {
+                "canonicalTerm": "adolescent",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a young person developing from a child into an adult",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0132",
+            "term": "adult",
+            "currentMeaningVi": "người trưởng thành",
+            "currentIpa": "/ˈædʌlt/",
+            "currentExamples": [
+                "As an adult, you make your own choices.",
+                "All the adults sat around the dining table."
+            ],
+            "review": {
+                "canonicalTerm": "adult",
+                "alternativeForms": [],
+                "cefr": "A1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a fully grown person",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0133",
+            "term": "elderly",
+            "currentMeaningVi": "người cao tuổi",
+            "currentIpa": "/ˈeldərli/",
+            "currentExamples": [
+                "We should take special care of elderly family members.",
+                "The elderly couple enjoys sitting in the garden."
+            ],
+            "review": {
+                "canonicalTerm": "elderly",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "old or relating to older people",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0134",
+            "term": "senior",
+            "currentMeaningVi": "người lớn tuổi",
+            "currentIpa": "/ˈsiːniər/",
+            "currentExamples": [
+                "Senior members of the family give wise advice.",
+                "He treats senior relatives with deep respect."
+            ],
+            "review": {
+                "canonicalTerm": "senior",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "an older person, especially one past the usual retirement age",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0135",
+            "term": "family tree",
+            "currentMeaningVi": "cây gia phả",
+            "currentIpa": "/ˈfæməli triː/",
+            "currentExamples": [
+                "She drew a family tree for her history homework.",
+                "Our family tree dates back to the 18th century."
+            ],
+            "review": {
+                "canonicalTerm": "family tree",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a diagram showing relationships between members of a family across generations",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0136",
+            "term": "lineage",
+            "currentMeaningVi": "dòng dõi, huyết thống",
+            "currentIpa": "/ˈlɪniɪdʒ/",
+            "currentExamples": [
+                "They traced their lineage back to a noble family.",
+                "He is proud of his ancient lineage."
+            ],
+            "review": {
+                "canonicalTerm": "lineage",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the line of people from whom a person is descended",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0137",
+            "term": "bloodline",
+            "currentMeaningVi": "dòng máu gia tộc",
+            "currentIpa": "/ˈblʌdlaɪn/",
+            "currentExamples": [
+                "The family business has stayed in the bloodline for decades.",
+                "She carries the artistic talent of her bloodline."
+            ],
+            "review": {
+                "canonicalTerm": "bloodline",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a line of family descent through generations",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0138",
+            "term": "kinship",
+            "currentMeaningVi": "tình thân, quan hệ họ hàng",
+            "currentIpa": "/ˈkɪnʃɪp/",
+            "currentExamples": [
+                "A strong sense of kinship unites the villagers.",
+                "Kinship ties bring family members together during holidays."
+            ],
+            "review": {
+                "canonicalTerm": "kinship",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a family relationship or a feeling of connection between people",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0139",
+            "term": "paternity",
+            "currentMeaningVi": "phụ tử (tư cách làm cha)",
+            "currentIpa": "/pəˈtɜːrnəti/",
+            "currentExamples": [
+                "He took two weeks of paternity leave after his baby was born.",
+                "Paternity brings great new responsibilities."
+            ],
+            "review": {
+                "canonicalTerm": "paternity",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the state or fact of being a father",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0140",
+            "term": "maternity",
+            "currentMeaningVi": "mẫu tử (tư cách làm mẹ)",
+            "currentIpa": "/məˈtɜːrnəti/",
+            "currentExamples": [
+                "She is currently on maternity leave.",
+                "Maternity care is essential for new mothers."
+            ],
+            "review": {
+                "canonicalTerm": "maternity",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the state or experience of being a mother",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0141",
+            "term": "maternity leave",
+            "currentMeaningVi": "kỳ nghỉ thai sản",
+            "currentIpa": "/məˈtɜːrnəti liːv/",
+            "currentExamples": [
+                "She will return to work after her maternity leave.",
+                "Paid maternity leave helps working mothers."
+            ],
+            "review": {
+                "canonicalTerm": "maternity leave",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "time away from work given to a mother around the birth of a child",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0142",
+            "term": "paternity leave",
+            "currentMeaningVi": "kỳ nghỉ của cha khi vợ sinh",
+            "currentIpa": "/pəˈtɜːrnəti liːv/",
+            "currentExamples": [
+                "He took paternity leave to help care for the newborn.",
+                "More companies are offering paternity leave now."
+            ],
+            "review": {
+                "canonicalTerm": "paternity leave",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "time away from work given to a father around the birth of a child",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0143",
+            "term": "nursery",
+            "currentMeaningVi": "phòng riêng cho trẻ em",
+            "currentIpa": "/ˈnɜːrsəri/",
+            "currentExamples": [
+                "They painted the nursery light pink for the baby.",
+                "The nursery is equipped with a crib and changing table."
+            ],
+            "review": {
+                "canonicalTerm": "nursery",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a room in a home designed for a baby or young child",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0144",
+            "term": "crib",
+            "currentMeaningVi": "nôi em bé",
+            "currentIpa": "/krɪb/",
+            "currentExamples": [
+                "The baby was sleeping soundly in the crib.",
+                "She placed a soft blanket inside the crib."
+            ],
+            "review": {
+                "canonicalTerm": "crib",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a small bed with high sides for a baby",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0145",
+            "term": "stroller",
+            "currentMeaningVi": "xe đẩy em bé",
+            "currentIpa": "/ˈstroʊlər/",
+            "currentExamples": [
+                "She pushed the stroller through the park.",
+                "Fold the stroller before putting it in the trunk."
+            ],
+            "review": {
+                "canonicalTerm": "stroller",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a small wheeled chair used for pushing a baby or young child",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0146",
+            "term": "pacifier",
+            "currentMeaningVi": "núm vú giả",
+            "currentIpa": "/ˈpæsɪfaɪər/",
+            "currentExamples": [
+                "The baby stopped crying as soon as he got his pacifier.",
+                "Keep the pacifier clean at all times."
+            ],
+            "review": {
+                "canonicalTerm": "pacifier",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a rubber or plastic object given to a baby to suck for comfort",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0147",
+            "term": "diaper",
+            "currentMeaningVi": "tã lót em bé",
+            "currentIpa": "/ˈdaɪpər/",
+            "currentExamples": [
+                "He changed the baby's diaper quickly.",
+                "Don't forget to buy a box of disposable diapers."
+            ],
+            "review": {
+                "canonicalTerm": "diaper",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "an absorbent garment worn by babies or people who cannot control urination",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0148",
+            "term": "baby bottle",
+            "currentMeaningVi": "bình sữa em bé",
+            "currentIpa": "/ˈbeɪbi ˈbɑːtl/",
+            "currentExamples": [
+                "Warm up the milk in the baby bottle.",
+                "She washed the baby bottle with hot water."
+            ],
+            "review": {
+                "canonicalTerm": "baby bottle",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a bottle with a nipple used for feeding a baby",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0149",
+            "term": "lullaby",
+            "currentMeaningVi": "bài hát ru",
+            "currentIpa": "/ˈlʌləbaɪ/",
+            "currentExamples": [
+                "Mother sang a gentle lullaby to put the baby to sleep.",
+                "The soft lullaby relaxed the child."
+            ],
+            "review": {
+                "canonicalTerm": "lullaby",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a gentle song sung to help a baby or child sleep",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0150",
+            "term": "babysitter",
+            "currentMeaningVi": "người giữ trẻ",
+            "currentIpa": "/ˈbeɪbisɪtər/",
+            "currentExamples": [
+                "They hired a reliable babysitter for Friday evening.",
+                "The babysitter played games with the kids."
+            ],
+            "review": {
+                "canonicalTerm": "babysitter",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a person paid to look after children for a short period",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0151",
+            "term": "nanny",
+            "currentMeaningVi": "vú nuôi chuyên nghiệp",
+            "currentIpa": "/ˈnæni/",
+            "currentExamples": [
+                "The nanny takes care of the children during work hours.",
+                "She has been working as a full-time nanny for years."
+            ],
+            "review": {
+                "canonicalTerm": "nanny",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a person employed to care for children regularly in a private home",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0152",
+            "term": "caregiver",
+            "currentMeaningVi": "người chăm sóc",
+            "currentIpa": "/ˈkerɡɪvər/",
+            "currentExamples": [
+                "She acts as the primary caregiver for her elderly aunt.",
+                "Caregivers deserve deep appreciation for their hard work."
+            ],
+            "review": {
+                "canonicalTerm": "caregiver",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a person who provides regular care for a child, older person, or dependent person",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0153",
+            "term": "foster child",
+            "currentMeaningVi": "con nuôi tạm thời",
+            "currentIpa": "/ˈfɑːstər tʃaɪld/",
+            "currentExamples": [
+                "They welcomed the foster child into their warm home.",
+                "The foster child felt safe and loved."
+            ],
+            "review": {
+                "canonicalTerm": "foster child",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a child who is temporarily cared for by a family other than their birth family",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0154",
+            "term": "stepchild",
+            "currentMeaningVi": "con riêng của chồng/vợ",
+            "currentIpa": "/ˈsteptʃaɪld/",
+            "currentExamples": [
+                "He treats his stepchild with equal love and fairness.",
+                "She bought new school supplies for her stepchild."
+            ],
+            "review": {
+                "canonicalTerm": "stepchild",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a child of a person's spouse from another relationship",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0155",
+            "term": "godchild",
+            "currentMeaningVi": "con đỡ đầu",
+            "currentIpa": "/ˈɡɑːdtʃaɪld/",
+            "currentExamples": [
+                "She always remembers her godchild's birthday.",
+                "His godchild is growing up so fast."
+            ],
+            "review": {
+                "canonicalTerm": "godchild",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a child in relation to their godparent",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0156",
+            "term": "godparent",
+            "currentMeaningVi": "cha/mẹ đỡ đầu",
+            "currentIpa": "/ˈɡɑːdperənt/",
+            "currentExamples": [
+                "They chose their best friends to be godparents.",
+                "Godparents offer moral support throughout life."
+            ],
+            "review": {
+                "canonicalTerm": "godparent",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a person chosen to take a special supportive role in a child's religious life",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0157",
+            "term": "firstborn",
+            "currentMeaningVi": "con đầu lòng",
+            "currentIpa": "/ˈfɜːrstbɔːrn/",
+            "currentExamples": [
+                "Their firstborn child was a healthy boy.",
+                "Being the firstborn often comes with extra responsibility."
+            ],
+            "review": {
+                "canonicalTerm": "firstborn",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the first child born to particular parents",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0158",
+            "term": "middle child",
+            "currentMeaningVi": "con thứ / con giữa",
+            "currentIpa": "/ˈmɪdl tʃaɪld/",
+            "currentExamples": [
+                "As a middle child, she learned to negotiate well.",
+                "Middle children are often flexible and creative."
+            ],
+            "review": {
+                "canonicalTerm": "middle child",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a child who has both an older and a younger sibling",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0159",
+            "term": "youngest child",
+            "currentMeaningVi": "con út",
+            "currentIpa": "/ˈjʌŋɡɪst tʃaɪld/",
+            "currentExamples": [
+                "The youngest child is often pamper by everyone.",
+                "He is the youngest child in a family of five."
+            ],
+            "review": {
+                "canonicalTerm": "youngest child",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the last-born and youngest child in a family",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0160",
+            "term": "only child",
+            "currentMeaningVi": "con một",
+            "currentIpa": "/ˈoʊnli tʃaɪld/",
+            "currentExamples": [
+                "Being an only child, she spent time reading and drawing.",
+                "He is an only child but has many close friends."
+            ],
+            "review": {
+                "canonicalTerm": "only child",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a person who has no brothers or sisters",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0161",
+            "term": "triplet",
+            "currentMeaningVi": "sinh ba",
+            "currentIpa": "/ˈtrɪplət/",
+            "currentExamples": [
+                "They were surprised to give birth to triplets.",
+                "The triplet sisters wear matching outfits."
+            ],
+            "review": {
+                "canonicalTerm": "triplet",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "one of three children born to the same mother at the same time",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0162",
+            "term": "identical twins",
+            "currentMeaningVi": "sinh đôi cùng trứng",
+            "currentIpa": "/aɪˈdentɪkl twɪnz/",
+            "currentExamples": [
+                "Identical twins share the exact same genetic code.",
+                "It is difficult to tell the identical twins apart."
+            ],
+            "review": {
+                "canonicalTerm": "identical twins",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "twins who developed from the same fertilized egg and are genetically very similar",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0163",
+            "term": "fraternal twins",
+            "currentMeaningVi": "sinh đôi khác trứng",
+            "currentIpa": "/frəˈtɜːrnl twɪnz/",
+            "currentExamples": [
+                "Fraternal twins can be a boy and a girl.",
+                "My cousins are fraternal twins."
+            ],
+            "review": {
+                "canonicalTerm": "fraternal twins",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "twins who developed from separate eggs and are genetically like ordinary siblings",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0164",
+            "term": "family background",
+            "currentMeaningVi": "gia cảnh, nền tảng gia đình",
+            "currentIpa": "/ˈfæməli ˈbækɡraʊnd/",
+            "currentExamples": [
+                "She comes from a supportive family background.",
+                "Family background can shape a child's values."
+            ],
+            "review": {
+                "canonicalTerm": "family background",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the social, cultural, and personal circumstances of a person's family",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0165",
+            "term": "family values",
+            "currentMeaningVi": "các giá trị gia đình",
+            "currentIpa": "/ˈfæməli ˈvæljuːz/",
+            "currentExamples": [
+                "Honesty and respect are core family values.",
+                "They uphold strong family values in daily life."
+            ],
+            "review": {
+                "canonicalTerm": "family values",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "beliefs and principles considered important within a family",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0166",
+            "term": "family reunion",
+            "currentMeaningVi": "buổi đoàn tụ gia đình",
+            "currentIpa": "/ˈfæməli ˌriːˈjuːniən/",
+            "currentExamples": [
+                "We took a group photo during the family reunion.",
+                "The family reunion took place at a beach resort."
+            ],
+            "review": {
+                "canonicalTerm": "family reunion",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a gathering where relatives meet again, often after time apart",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0167",
+            "term": "family bond",
+            "currentMeaningVi": "tình cảm gia đình gắn kết",
+            "currentIpa": "/ˈfæməli bɑːnd/",
+            "currentExamples": [
+                "Shared meals help strengthen the family bond.",
+                "Nothing can break a strong family bond."
+            ],
+            "review": {
+                "canonicalTerm": "family bond",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a strong emotional connection between family members",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0168",
+            "term": "family member",
+            "currentMeaningVi": "thành viên gia đình",
+            "currentIpa": "/ˈfæməli ˈmembər/",
+            "currentExamples": [
+                "Every family member contributes to home maintenance.",
+                "She loves all her family members dearly."
+            ],
+            "review": {
+                "canonicalTerm": "family member",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a person who belongs to a particular family",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0169",
+            "term": "head of household",
+            "currentMeaningVi": "chủ hộ",
+            "currentIpa": "/hed əv ˈhaʊshoʊld/",
+            "currentExamples": [
+                "His father is listed as the head of household.",
+                "The head of household manages official documents."
+            ],
+            "review": {
+                "canonicalTerm": "head of household",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the person regarded as primarily responsible for a household",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0170",
+            "term": "home life",
+            "currentMeaningVi": "cuộc sống gia đình",
+            "currentIpa": "/hoʊm laɪf/",
+            "currentExamples": [
+                "She enjoys a peaceful and harmonious home life.",
+                "A healthy home life supports professional success."
+            ],
+            "review": {
+                "canonicalTerm": "home life",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "the part of a person's life that takes place at home with family",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0171",
+            "term": "family-oriented",
+            "currentMeaningVi": "hướng về gia đình",
+            "currentIpa": "/ˈfæməli ˈɔːrientɪd/",
+            "currentExamples": [
+                "He is a family-oriented person who spends weekends at home.",
+                "They chose a quiet, family-oriented neighborhood."
+            ],
+            "review": {
+                "canonicalTerm": "family-oriented",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "giving high importance to family relationships and activities",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0172",
+            "term": "paternal",
+            "currentMeaningVi": "thuộc về bên nội (bố)",
+            "currentIpa": "/pəˈtɜːrnl/",
+            "currentExamples": [
+                "My paternal grandfather was an art teacher.",
+                "She has two paternal uncles."
+            ],
+            "review": {
+                "canonicalTerm": "paternal",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "related to a father or the father's side of a family",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0173",
+            "term": "maternal",
+            "currentMeaningVi": "thuộc về bên ngoại (mẹ)",
+            "currentIpa": "/məˈtɜːrnl/",
+            "currentExamples": [
+                "Her maternal grandmother taught her how to bake.",
+                "He visits his maternal relatives during summer."
+            ],
+            "review": {
+                "canonicalTerm": "maternal",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "adjective",
+                "definitionEn": "related to a mother or the mother's side of a family",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0174",
+            "term": "hereditary",
+            "currentMeaningVi": "di truyền trong gia đình",
+            "currentIpa": "/həˈredɪteri/",
+            "currentExamples": [
+                "Eye color is a hereditary trait.",
+                "Some health conditions can be hereditary."
+            ],
+            "review": {
+                "canonicalTerm": "hereditary",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "adjective",
+                "definitionEn": "passed genetically from parents to children",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0175",
+            "term": "trait",
+            "currentMeaningVi": "đặc điểm (tính cách/ngoại hình)",
+            "currentIpa": "/treɪt/",
+            "currentExamples": [
+                "Kindness is a personality trait she got from her mom.",
+                "Curly hair is a common family trait."
+            ],
+            "review": {
+                "canonicalTerm": "trait",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a particular characteristic or quality of a person",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0176",
+            "term": "resemble",
+            "currentMeaningVi": "giống với (thành viên gia đình)",
+            "currentIpa": "/rɪˈzembl/",
+            "currentExamples": [
+                "She strongly resembles her mother.",
+                "The boy resembles his father in many ways."
+            ],
+            "review": {
+                "canonicalTerm": "resemble",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "verb",
+                "definitionEn": "to look or seem similar to someone or something",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0177",
+            "term": "resemblance",
+            "currentMeaningVi": "sự giống nhau",
+            "currentIpa": "/rɪˈzembləns/",
+            "currentExamples": [
+                "There is a striking resemblance between the sisters.",
+                "He bears a strong resemblance to his grandfather."
+            ],
+            "review": {
+                "canonicalTerm": "resemblance",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "similarity in appearance, character, or other qualities",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0178",
+            "term": "look like",
+            "currentMeaningVi": "trông giống như",
+            "currentIpa": "/lʊk laɪk/",
+            "currentExamples": [
+                "You look like your older brother.",
+                "She looks just like her aunt when she smiles."
+            ],
+            "review": {
+                "canonicalTerm": "look like",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "phrasal-verb",
+                "definitionEn": "to have a similar appearance to someone or something",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0179",
+            "term": "take after",
+            "currentMeaningVi": "giống ai đó trong gia đình (tính cách/dáng vẻ)",
+            "currentIpa": "/teɪk ˈæftər/",
+            "currentExamples": [
+                "He takes after his father in being very patient.",
+                "She takes after her mother in musical talent."
+            ],
+            "review": {
+                "canonicalTerm": "take after",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "phrasal-verb",
+                "definitionEn": "to resemble an older family member in appearance or character",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0180",
+            "term": "bring up",
+            "currentMeaningVi": "nuôi nấng, dạy dỗ",
+            "currentIpa": "/brɪŋ ʌp/",
+            "currentExamples": [
+                "They brought up their children to be honest and polite.",
+                "She was brought up in a small seaside town."
+            ],
+            "review": {
+                "canonicalTerm": "bring up",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "phrasal-verb",
+                "definitionEn": "to care for and educate a child while they are growing up",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0181",
+            "term": "grow up",
+            "currentMeaningVi": "lớn lên, trưởng thành",
+            "currentIpa": "/ɡroʊ ʌp/",
+            "currentExamples": [
+                "Kids grow up so fast these days.",
+                "I grew up playing badminton with my neighbors."
+            ],
+            "review": {
+                "canonicalTerm": "grow up",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "phrasal-verb",
+                "definitionEn": "to develop from a child into an adult",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0182",
+            "term": "settle down",
+            "currentMeaningVi": "an cư lập nghiệp, ổn định cuộc sống",
+            "currentIpa": "/ˈsetl daʊn/",
+            "currentExamples": [
+                "He wants to settle down and start a family.",
+                "They bought a house to settle down in Da Nang."
+            ],
+            "review": {
+                "canonicalTerm": "settle down",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "phrasal-verb",
+                "definitionEn": "to begin living a more stable life, often with a home or family",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0183",
+            "term": "start a family",
+            "currentMeaningVi": "lập gia đình, sinh con",
+            "currentIpa": "/stɑːrt ə ˈfæməli/",
+            "currentExamples": [
+                "They feel ready to start a family after buying a home.",
+                "Starting a family brings new joy and responsibilities."
+            ],
+            "review": {
+                "canonicalTerm": "start a family",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "phrasal-verb",
+                "definitionEn": "to begin having children with a partner",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0184",
+            "term": "run in the family",
+            "currentMeaningVi": "là đặc điểm di truyền/thói quen chung gia đình",
+            "currentIpa": "/rʌn ɪn ðə ˈfæməli/",
+            "currentExamples": [
+                "Artistic talent seems to run in the family.",
+                "High intelligence runs in her family."
+            ],
+            "review": {
+                "canonicalTerm": "run in the family",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "phrasal-verb",
+                "definitionEn": "to be a characteristic shared by several members of the same family",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0185",
+            "term": "black sheep",
+            "currentMeaningVi": "đứa con ngỗ ngược / khác biệt trong nhà",
+            "currentIpa": "/blæk ʃiːp/",
+            "currentExamples": [
+                "He felt like the black sheep because he chose music over business.",
+                "Every family has a black sheep occasionally."
+            ],
+            "review": {
+                "canonicalTerm": "black sheep",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "idiom",
+                "definitionEn": "a family or group member considered different, troublesome, or embarrassing",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0186",
+            "term": "flesh and blood",
+            "currentMeaningVi": "máu mủ ruột thịt",
+            "currentIpa": "/fleʃ ænd blʌd/",
+            "currentExamples": [
+                "I must help him; he is my own flesh and blood.",
+                "You cannot turn your back on your flesh and blood."
+            ],
+            "review": {
+                "canonicalTerm": "flesh and blood",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "idiom",
+                "definitionEn": "a person's close biological relatives",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0187",
+            "term": "bread and butter",
+            "currentMeaningVi": "kế sinh nhai của gia đình",
+            "currentIpa": "/bred ænd ˈbʌtər/",
+            "currentExamples": [
+                "Teaching is his bread and butter.",
+                "This small shop provides the family's bread and butter."
+            ],
+            "review": {
+                "canonicalTerm": "bread and butter",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "idiom",
+                "definitionEn": "a person's main source of income or livelihood",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0188",
+            "term": "bring home the bacon",
+            "currentMeaningVi": "kiếm tiền nuôi gia đình",
+            "currentIpa": "/brɪŋ hoʊm ðə ˈbeɪkən/",
+            "currentExamples": [
+                "Both partners work to bring home the bacon.",
+                "She worked hard to bring home the bacon for her kids."
+            ],
+            "review": {
+                "canonicalTerm": "bring home the bacon",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "idiom",
+                "definitionEn": "to earn money needed to support a household",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0189",
+            "term": "kith and kin",
+            "currentMeaningVi": "bạn bè người thân, họ hàng",
+            "currentIpa": "/kɪθ ænd kɪn/",
+            "currentExamples": [
+                "They invited all their kith and kin to the housewarming.",
+                "Holiday seasons are meant for gathering with kith and kin."
+            ],
+            "review": {
+                "canonicalTerm": "kith and kin",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "idiom",
+                "definitionEn": "a person's friends and relatives",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0190",
+            "term": "tied the knot",
+            "currentMeaningVi": "đã kết hôn",
+            "currentIpa": "/taɪd ðə nɑːt/",
+            "currentExamples": [
+                "They tied the knot after dating for five years.",
+                "My sister tied the knot last Saturday."
+            ],
+            "review": {
+                "canonicalTerm": "tied the knot",
+                "alternativeForms": [],
+                "cefr": null,
+                "partOfSpeech": null,
+                "definitionEn": "",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": false,
+                "notes": "Deferred to final global canonical cleanup queue."
+            }
+        },
+        {
+            "id": "vocab-family-0191",
+            "term": "pop the question",
+            "currentMeaningVi": "ngỏ lời cầu hôn",
+            "currentIpa": "/pɑːp ðə ˈkwestʃən/",
+            "currentExamples": [
+                "He is planning to pop the question during their trip.",
+                "She cried tears of joy when he popped the question."
+            ],
+            "review": {
+                "canonicalTerm": "pop the question",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "idiom",
+                "definitionEn": "to ask someone to marry you",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0192",
+            "term": "look up to",
+            "currentMeaningVi": "kính trọng, ngưỡng mộ",
+            "currentIpa": "/lʊk ʌp tuː/",
+            "currentExamples": [
+                "Children look up to their parents as role models.",
+                "She always looked up to her older sister."
+            ],
+            "review": {
+                "canonicalTerm": "look up to",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "phrasal-verb",
+                "definitionEn": "to respect and admire someone",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0193",
+            "term": "get along with",
+            "currentMeaningVi": "hòa thuận với",
+            "currentIpa": "/ɡet əˈlɔːŋ wɪð/",
+            "currentExamples": [
+                "I get along very well with my mother-in-law.",
+                "Do you get along with your brothers?"
+            ],
+            "review": {
+                "canonicalTerm": "get along with",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "phrasal-verb",
+                "definitionEn": "to have a friendly relationship with someone",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0194",
+            "term": "fall out",
+            "currentMeaningVi": "tranh cãi bất hòa",
+            "currentIpa": "/fɔːl aʊt/",
+            "currentExamples": [
+                "They fell out over money matters.",
+                "It is sad when close relatives fall out."
+            ],
+            "review": {
+                "canonicalTerm": "fall out",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "phrasal-verb",
+                "definitionEn": "to have an argument and stop being friendly with someone",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0195",
+            "term": "make up",
+            "currentMeaningVi": "làm hòa",
+            "currentIpa": "/meɪk ʌp/",
+            "currentExamples": [
+                "After a small quarrel, they hugged and made up.",
+                "Life is too short, let's make up."
+            ],
+            "review": {
+                "canonicalTerm": "make up",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "phrasal-verb",
+                "definitionEn": "to become friendly again after an argument",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0196",
+            "term": "split up",
+            "currentMeaningVi": "chia tay, tan vỡ",
+            "currentIpa": "/splɪt ʌp/",
+            "currentExamples": [
+                "Her parents split up when she was ten.",
+                "They decided to split up after years of growing apart."
+            ],
+            "review": {
+                "canonicalTerm": "split up",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "phrasal-verb",
+                "definitionEn": "to end a romantic relationship",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0197",
+            "term": "co-parenting",
+            "currentMeaningVi": "đồng nuôi dạy con sau khi ly hôn",
+            "currentIpa": "/koʊ ˈperəntɪŋ/",
+            "currentExamples": [
+                "Effective co-parenting requires good communication.",
+                "They maintained peaceful co-parenting for their son's sake."
+            ],
+            "review": {
+                "canonicalTerm": "co-parenting",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the shared raising of a child by parents who may not live together",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0198",
+            "term": "custody",
+            "currentMeaningVi": "quyền nuôi con",
+            "currentIpa": "/ˈkʌstədi/",
+            "currentExamples": [
+                "The mother was granted full custody of the child.",
+                "They agreed on shared joint custody."
+            ],
+            "review": {
+                "canonicalTerm": "custody",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "the legal right and responsibility to care for a child",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0199",
+            "term": "joint custody",
+            "currentMeaningVi": "quyền nuôi con chung",
+            "currentIpa": "/dʒɔɪnt ˈkʌstədi/",
+            "currentExamples": [
+                "Joint custody allows both parents to stay involved.",
+                "The court awarded joint custody to the couple."
+            ],
+            "review": {
+                "canonicalTerm": "joint custody",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a legal arrangement in which both parents share responsibility for a child",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0200",
+            "term": "child support",
+            "currentMeaningVi": "tiền cấp dưỡng nuôi con",
+            "currentIpa": "/tʃaɪld səˈpɔːrt/",
+            "currentExamples": [
+                "He pays monthly child support to his ex-wife.",
+                "Child support covers school and healthcare costs."
+            ],
+            "review": {
+                "canonicalTerm": "child support",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "money paid by one parent to help cover the costs of raising a child",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0201",
+            "term": "ex-husband",
+            "currentMeaningVi": "chồng cũ",
+            "currentIpa": "/eks ˈhʌzbənd/",
+            "currentExamples": [
+                "She remains on friendly terms with her ex-husband.",
+                "Her ex-husband visits the kids every weekend."
+            ],
+            "review": {
+                "canonicalTerm": "ex-husband",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a man to whom someone was previously married",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0202",
+            "term": "ex-wife",
+            "currentMeaningVi": "vợ cũ",
+            "currentIpa": "/eks waɪf/",
+            "currentExamples": [
+                "His ex-wife lives in the neighboring district.",
+                "He and his ex-wife share responsibility for their daughter."
+            ],
+            "review": {
+                "canonicalTerm": "ex-wife",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a woman to whom someone was previously married",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0203",
+            "term": "dysfunctional family",
+            "currentMeaningVi": "gia đình không êm ấm / bất hòa",
+            "currentIpa": "/dɪsˈfʌŋkʃənl ˈfæməli/",
+            "currentExamples": [
+                "Growing up in a dysfunctional family can cause stress.",
+                "Counseling helps dysfunctional families heal."
+            ],
+            "review": {
+                "canonicalTerm": "dysfunctional family",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a family with serious and continuing problems in relationships or behavior",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0204",
+            "term": "broken home",
+            "currentMeaningVi": "gia đình tan vỡ (bố mẹ ly hôn)",
+            "currentIpa": "/ˈbroʊkən hoʊm/",
+            "currentExamples": [
+                "He overcame the challenges of coming from a broken home.",
+                "Support programs help children from broken homes."
+            ],
+            "review": {
+                "canonicalTerm": "broken home",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a family situation disrupted by separation, divorce, or serious conflict",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0205",
+            "term": "loving home",
+            "currentMeaningVi": "mái ấm tràn ngập tình yêu thương",
+            "currentIpa": "/ˈlʌvɪŋ hoʊm/",
+            "currentExamples": [
+                "Every child deserves to grow up in a loving home.",
+                "They created a safe and loving home for their children."
+            ],
+            "review": {
+                "canonicalTerm": "loving home",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "a home where people receive affection, care, and emotional support",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0206",
+            "term": "family life",
+            "currentMeaningVi": "đời sống gia đình",
+            "currentIpa": "/ˈfæməli laɪf/",
+            "currentExamples": [
+                "Balancing career and family life takes practice.",
+                "She finds great fulfillment in family life."
+            ],
+            "review": {
+                "canonicalTerm": "family life",
+                "alternativeForms": [],
+                "cefr": "B1",
+                "partOfSpeech": "noun",
+                "definitionEn": "daily life and relationships within a family",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0207",
+            "term": "homebaked",
+            "currentMeaningVi": "nhà làm / tự nướng tại nhà",
+            "currentIpa": "/ˈhoʊmbeɪkt/",
+            "currentExamples": [
+                "Grandma welcomed us with fresh homebaked cake.",
+                "There is nothing better than homebaked bread."
+            ],
+            "review": {
+                "canonicalTerm": "homebaked",
+                "alternativeForms": [],
+                "cefr": null,
+                "partOfSpeech": null,
+                "definitionEn": "",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": false,
+                "notes": "Deferred to final global canonical cleanup queue."
+            }
+        },
+        {
+            "id": "vocab-family-0208",
+            "term": "homecooked",
+            "currentMeaningVi": "cơm nhà nấu",
+            "currentIpa": "/ˈhoʊm kʊkt/",
+            "currentExamples": [
+                "I miss homecooked meals when I travel.",
+                "She prepared a delicious homecooked meal for guests."
+            ],
+            "review": {
+                "canonicalTerm": "homecooked",
+                "alternativeForms": [],
+                "cefr": null,
+                "partOfSpeech": null,
+                "definitionEn": "",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": false,
+                "notes": "Deferred to final global canonical cleanup queue."
+            }
+        },
+        {
+            "id": "vocab-family-0209",
+            "term": "maternal instinct",
+            "currentMeaningVi": "bản năng làm mẹ",
+            "currentIpa": "/məˈtɜːrnl ˈɪnstɪŋkt/",
+            "currentExamples": [
+                "Her maternal instinct kicked in immediately when the baby cried.",
+                "Maternal instinct drives mothers to protect their young."
+            ],
+            "review": {
+                "canonicalTerm": "maternal instinct",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a natural feeling or tendency to protect and care for a child as a mother",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0210",
+            "term": "paternal instinct",
+            "currentMeaningVi": "bản năng làm cha",
+            "currentIpa": "/pəˈtɜːrnl ˈɪnstɪŋkt/",
+            "currentExamples": [
+                "He felt a strong paternal instinct holding his newborn daughter.",
+                "Paternal instinct guides fathers to keep family safe."
+            ],
+            "review": {
+                "canonicalTerm": "paternal instinct",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a natural feeling or tendency to protect and care for a child as a father",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0211",
+            "term": "empty nest",
+            "currentMeaningVi": "tổ ấm trống trải (khi con cái lớn rời đi)",
+            "currentIpa": "/ˈempti nest/",
+            "currentExamples": [
+                "They experienced empty nest syndrome after kids went to college.",
+                "They redecorated the house during their empty nest phase."
+            ],
+            "review": {
+                "canonicalTerm": "empty nest",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a home after children have grown up and moved away",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0212",
+            "term": "quality time",
+            "currentMeaningVi": "thời gian chất lượng bên nhau",
+            "currentIpa": "/ˈkwɑːləti taɪm/",
+            "currentExamples": [
+                "We spend quality time playing board games together.",
+                "Quality time with family reduces mental stress."
+            ],
+            "review": {
+                "canonicalTerm": "quality time",
+                "alternativeForms": [],
+                "cefr": "A2",
+                "partOfSpeech": "noun",
+                "definitionEn": "time spent giving someone full attention in a meaningful and enjoyable way",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        },
+        {
+            "id": "vocab-family-0213",
+            "term": "safe haven",
+            "currentMeaningVi": "nơi trú ẩn an toàn (mái ấm)",
+            "currentIpa": "/seɪf ˈheɪvn/",
+            "currentExamples": [
+                "Our family home is a safe haven from outside pressures.",
+                "She views her family as a comforting safe haven."
+            ],
+            "review": {
+                "canonicalTerm": "safe haven",
+                "alternativeForms": [],
+                "cefr": "B2",
+                "partOfSpeech": "noun",
+                "definitionEn": "a place where someone feels safe, protected, and comfortable",
+                "collocations": [],
+                "tags": ["family"],
+                "approved": true,
+                "notes": ""
+            }
+        }
+    ]
+}

@@ -4,6 +4,10 @@ import test from "node:test";
 
 const expectedRoutes = [
   "/page",
+  "/learn/page",
+  "/learn/daily/page",
+  "/learn/conversation/page",
+  "/me/page",
   "/analytics/page",
   "/grammar/page",
   "/ipa/page",
@@ -15,6 +19,7 @@ const expectedRoutes = [
   "/register/page",
   "/roadmap/page",
   "/review/page",
+  "/review/session/page",
   "/settings/page",
 ];
 
@@ -26,7 +31,7 @@ test("Next.js production build contains every EVOLVE route", () => {
   for (const route of expectedRoutes) {
     assert.equal(route in manifest, true, `Missing built route: ${route}`);
   }
-  for (const page of ["index.html", "quiz/index.html", "quiz/play/index.html", "practice/index.html"]) {
+  for (const page of ["index.html", "learn/index.html", "learn/daily/index.html", "learn/conversation/index.html", "me/index.html", "review/index.html", "review/session/index.html", "quiz/index.html", "quiz/play/index.html", "practice/index.html"]) {
     assert.equal(existsSync(new URL(`../out/${page}`, import.meta.url)), true, `Missing static Netlify page: ${page}`);
   }
 });
@@ -55,12 +60,12 @@ test("Grammar Hub has dedicated A1-C2 exercises and saved progress", () => {
   for (const contract of ["grammar-answer-grid", "grammar-explanation", "evolve.grammarProgress.v1"]) assert.equal(hub.includes(contract), true, `Missing Grammar Hub contract: ${contract}`);
 });
 
-test("Skill Lab uses staged modes, CEFR tagging and optimized topic artwork", () => {
+test("Skill Lab uses staged modes, V2 catalog data and optimized topic artwork", () => {
   const lab = readFileSync(new URL("../components/PracticeLab.tsx", import.meta.url), "utf8");
   const catalog = readFileSync(new URL("../lib/catalog.ts", import.meta.url), "utf8");
-  for (const contract of ["Flashcards", "Matching", "Spelling", "Quiz", "Bắt đầu luyện", "Xem tất cả", "topicSelected", "Từ vựng mới"]) assert.equal(lab.includes(contract), true, `Missing Skill Lab mode: ${contract}`);
-  assert.equal(catalog.includes("tagByRelativeCefr"), true);
-  assert.equal((catalog.match(/image: "(?:panorama|sprite)-/g) ?? []).length, 11, "Every vocabulary topic needs artwork.");
+  for (const contract of ["Flashcards", "Matching", "Spelling", "Quiz", "Listening", "Speaking", "Bắt đầu luyện", "Xem tất cả", "topicSelected", "Learning target", "Active scope"]) assert.equal(lab.includes(contract), true, `Missing Skill Lab mode: ${contract}`);
+  for (const contract of ["VocabularyDatasetV2", "SentenceDatasetV2", "status === \"published\"", "data/v2/vocabulary", "data/v2/sentences"]) assert.equal(catalog.includes(contract), true, `Missing V2 runtime contract: ${contract}`);
+  assert.equal((catalog.match(/image: "(?:panorama|sprite)-/g) ?? []).length >= 11, true, "Every vocabulary topic needs artwork.");
   assert.equal(existsSync(new URL("../public/images/topics/vocabulary-panorama.jpg", import.meta.url)), true);
   assert.equal(existsSync(new URL("../public/images/topics/vocabulary-sprite.jpg", import.meta.url)), true);
 });
@@ -142,4 +147,30 @@ test("multi-device quiz rooms use Firestore realtime subscriptions", () => {
 test("light mode controls use the native light color scheme", () => {
   const css = readFileSync(new URL("../app/globals.css", import.meta.url), "utf8");
   assert.equal(css.includes('html[data-theme="light"] { color-scheme: light;'), true);
+});
+
+test("Phase 4 keeps one guided primary navigation", () => {
+  const shell = readFileSync(new URL("../components/AppShell.tsx", import.meta.url), "utf8");
+  for (const contract of ['href: "/"', 'href: "/learn"', 'href: "/review"', 'href: "/me"']) assert.equal(shell.includes(contract), true, `Missing primary navigation contract: ${contract}`);
+  for (const route of ["/grammar", "/ipa", "/analytics", "/quiz"]) assert.equal(shell.includes(`href: "${route}"`), false, `${route} must stay out of primary navigation.`);
+});
+
+test("Phase 4 mistake recovery persists a bounded delayed retrieval queue", () => {
+  const lesson = readFileSync(new URL("../lib/learning/dailyLesson.ts", import.meta.url), "utf8");
+  const player = readFileSync(new URL("../components/GuidedLesson.tsx", import.meta.url), "utf8");
+  const storage = readFileSync(new URL("../lib/storage.ts", import.meta.url), "utf8");
+  for (const contract of ["queueLessonRecovery", "activityIndex + 3", "Object.keys(session.recoveries).length >= 2", "recoveryOf"]) assert.equal(lesson.includes(contract), true, `Missing recovery contract: ${contract}`);
+  for (const contract of ["attempts === 1", "attempts >= 2", "revealAnswer", "coachUiVi.actions.unknown", "recovered"]) assert.equal(player.includes(contract), true, `Missing guided recovery UI: ${contract}`);
+  assert.equal(storage.includes("results.some((item) => item.id === result.id)"), true, "Progress writes must be idempotent.");
+});
+
+test("Phase 4 result, Learn, Review and Me keep their intended hierarchy", () => {
+  const lesson = readFileSync(new URL("../components/GuidedLesson.tsx", import.meta.url), "utf8");
+  const learn = readFileSync(new URL("../components/LearnHub.tsx", import.meta.url), "utf8");
+  const review = readFileSync(new URL("../components/ReviewPanel.tsx", import.meta.url), "utf8");
+  const me = readFileSync(new URL("../components/MeHub.tsx", import.meta.url), "utf8");
+  for (const contract of ["correctActivities", "durationSeconds", "recoveredContentIds", 'href="/"']) assert.equal(lesson.includes(contract), true, `Missing real lesson result: ${contract}`);
+  for (const contract of ["Practice a skill", "Vocabulary", "Sentence", "Pronunciation / IPA", "Quiz Studio"]) assert.equal(learn.includes(contract), true, `Missing Learn entry: ${contract}`);
+  for (const contract of ["Smart Review", "getSmartReviewItems", "Bắt đầu ôn", "reviewReason", 'href="/review/session"']) assert.equal(review.includes(contract), true, `Missing Review hierarchy: ${contract}`);
+  for (const contract of ["calculateCurrentStreak", 'href="/analytics"', 'href="/roadmap"', 'href="/settings"']) assert.equal(me.includes(contract), true, `Missing Me progress destination: ${contract}`);
 });

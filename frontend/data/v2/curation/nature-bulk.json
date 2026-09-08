@@ -1,0 +1,2408 @@
+{
+  "schemaVersion": 1,
+  "topicId": "nature",
+  "source": "data/v2/vocabulary/nature.json",
+  "count": 100,
+  "items": [
+    {
+      "id": "vocab-nature-0001",
+      "term": "nature",
+      "currentMeaningVi": "thiên nhiên, tự nhiên",
+      "currentIpa": "/ˈneɪtʃər/",
+      "currentExamples": [
+        "I love spending time in nature on weekends.",
+        "We must protect nature for future generations."
+      ],
+      "review": {
+        "canonicalTerm": "nature",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the physical world and living things that are not made by humans",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0002",
+      "term": "environment",
+      "currentMeaningVi": "môi trường",
+      "currentIpa": "/ɪnˈvaɪrənmənt/",
+      "currentExamples": [
+        "Plastic waste harms the natural environment.",
+        "We should take action to protect the environment."
+      ],
+      "review": {
+        "canonicalTerm": "environment",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the natural world and the conditions in which people, animals, and plants live",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0003",
+      "term": "eco-friendly",
+      "currentMeaningVi": "thân thiện với môi trường",
+      "currentIpa": "/ˈiːkoʊ ˈfrendli/",
+      "currentExamples": [
+        "Using reusable bags is an eco-friendly choice.",
+        "They sell eco-friendly products made of bamboo."
+      ],
+      "review": {
+        "canonicalTerm": "eco-friendly",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "adjective",
+        "definitionEn": "causing little or no harm to the environment",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0004",
+      "term": "wildlife",
+      "currentMeaningVi": "động thực vật hoang dã",
+      "currentIpa": "/ˈwaɪldlaɪf/",
+      "currentExamples": [
+        "The national park is home to diverse wildlife.",
+        "Human expansion threatens local wildlife."
+      ],
+      "review": {
+        "canonicalTerm": "wildlife",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "animals and plants that live and grow in natural conditions",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0005",
+      "term": "habitat",
+      "currentMeaningVi": "môi trường sống (của sinh vật)",
+      "currentIpa": "/ˈhæbɪtæt/",
+      "currentExamples": [
+        "Deforestation destroys the natural habitat of animals.",
+        "Panda bears are losing their natural habitat."
+      ],
+      "review": {
+        "canonicalTerm": "habitat",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the natural home or environment of a plant or animal",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0006",
+      "term": "forest",
+      "currentMeaningVi": "khu rừng",
+      "currentIpa": "/ˈfɔːrɪst/",
+      "currentExamples": [
+        "We went for a long walk in the deep forest.",
+        "The forest is full of ancient pine trees."
+      ],
+      "review": {
+        "canonicalTerm": "forest",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a large area of land covered mainly with trees",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0007",
+      "term": "jungle",
+      "currentMeaningVi": "rừng nhiệt đới rậm rạp",
+      "currentIpa": "/ˈdʒʌŋɡl/",
+      "currentExamples": [
+        "Exotic birds live in the tropical jungle.",
+        "They trekked through the dense jungle for days."
+      ],
+      "review": {
+        "canonicalTerm": "jungle",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a tropical area with dense trees and plants",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0008",
+      "term": "rainforest",
+      "currentMeaningVi": "rừng mưa nhiệt đới",
+      "currentIpa": "/ˈreɪnfɔːrɪst/",
+      "currentExamples": [
+        "The Amazon is the largest rainforest in the world.",
+        "Rainforests produce a large amount of oxygen."
+      ],
+      "review": {
+        "canonicalTerm": "rainforest",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a dense forest in a tropical area with heavy rainfall",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0009",
+      "term": "tree",
+      "currentMeaningVi": "cây cối",
+      "currentIpa": "/triː/",
+      "currentExamples": [
+        "They planted a new oak tree in the yard.",
+        "Birds built a nest on the tall tree."
+      ],
+      "review": {
+        "canonicalTerm": "tree",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a tall woody plant with a trunk and branches",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0010",
+      "term": "leaf",
+      "currentMeaningVi": "lá cây",
+      "currentIpa": "/liːf/",
+      "currentExamples": [
+        "Leaves turn yellow and fall during autumn.",
+        "The leaf floated gently on the water."
+      ],
+      "review": {
+        "canonicalTerm": "leaf",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a flat green part of a plant or tree that grows from a stem or branch",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0011",
+      "term": "branch",
+      "currentMeaningVi": "cành cây",
+      "currentIpa": "/bræntʃ/",
+      "currentExamples": [
+        "A bird sat singing on the tree branch.",
+        "Strong winds broke several dry branches."
+      ],
+      "review": {
+        "canonicalTerm": "branch",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a part of a tree that grows out from the trunk",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0012",
+      "term": "trunk",
+      "currentMeaningVi": "thân cây",
+      "currentIpa": "/trʌŋk/",
+      "currentExamples": [
+        "The trunk of this ancient tree is huge.",
+        "Lichens grow on the shady side of the tree trunk."
+      ],
+      "review": {
+        "canonicalTerm": "trunk",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the main thick stem of a tree",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0013",
+      "term": "root",
+      "currentMeaningVi": "rễ cây",
+      "currentIpa": "/ruːt/",
+      "currentExamples": [
+        "Roots absorb water and nutrients from the soil.",
+        "Deep roots keep the tree stable during storms."
+      ],
+      "review": {
+        "canonicalTerm": "root",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the part of a plant that grows underground and absorbs water and nutrients",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0014",
+      "term": "plant",
+      "currentMeaningVi": "thực vật, cây trồng",
+      "currentIpa": "/plænt/",
+      "currentExamples": [
+        "Water your indoor plants twice a week.",
+        "Some plants bloom only during the night."
+      ],
+      "review": {
+        "canonicalTerm": "plant",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a living organism such as a tree, flower, or grass that usually grows in soil",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0015",
+      "term": "flower",
+      "currentMeaningVi": "bông hoa",
+      "currentIpa": "/ˈflaʊər/",
+      "currentExamples": [
+        "Fresh flowers smell wonderful in the morning.",
+        "She picked colorful flowers from the garden."
+      ],
+      "review": {
+        "canonicalTerm": "flower",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the colorful part of a plant that produces seeds",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0016",
+      "term": "blossom",
+      "currentMeaningVi": "hoa (trên cây ăn quả/hoa anh đào)",
+      "currentIpa": "/ˈblɑːsəm/",
+      "currentExamples": [
+        "Cherry blossoms cover the trees in spring.",
+        "The apple trees are in full blossom."
+      ],
+      "review": {
+        "canonicalTerm": "blossom",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a flower on a tree or plant, especially one that produces fruit",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0017",
+      "term": "bloom",
+      "currentMeaningVi": "nở hoa",
+      "currentIpa": "/bluːm/",
+      "currentExamples": [
+        "Roses bloom beautifully in early summer.",
+        "The garden is full of flowers in bloom."
+      ],
+      "review": {
+        "canonicalTerm": "bloom",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "verb",
+        "definitionEn": "to produce flowers or be in flower",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0018",
+      "term": "grass",
+      "currentMeaningVi": "cỏ",
+      "currentIpa": "/ɡræs/",
+      "currentExamples": [
+        "Children love running barefoot on the soft grass.",
+        "The morning dew glistened on the green grass."
+      ],
+      "review": {
+        "canonicalTerm": "grass",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a common green plant with narrow leaves that covers many areas of ground",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0019",
+      "term": "moss",
+      "currentMeaningVi": "rêu",
+      "currentIpa": "/mɔːs/",
+      "currentExamples": [
+        "Green moss covers the damp rocks near the river.",
+        "Moss grows best in shady and moist areas."
+      ],
+      "review": {
+        "canonicalTerm": "moss",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a small soft green plant that grows in damp places",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0020",
+      "term": "soil",
+      "currentMeaningVi": "đất trồng",
+      "currentIpa": "/sɔɪl/",
+      "currentExamples": [
+        "Fertile soil is essential for growing vegetables.",
+        "Keep the soil moist but not soaking wet."
+      ],
+      "review": {
+        "canonicalTerm": "soil",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the top layer of earth in which plants grow",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0021",
+      "term": "mountain",
+      "currentMeaningVi": "ngọn núi",
+      "currentIpa": "/ˈmaʊntn/",
+      "currentExamples": [
+        "Snow covers the peak of the mountain.",
+        "They climbed the highest mountain in the country."
+      ],
+      "review": {
+        "canonicalTerm": "mountain",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a very high natural area of land rising above its surroundings",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0022",
+      "term": "hill",
+      "currentMeaningVi": "đồi",
+      "currentIpa": "/hɪl/",
+      "currentExamples": [
+        "We walked up the grassy hill to watch the sunset.",
+        "Their house sits on top of a small hill."
+      ],
+      "review": {
+        "canonicalTerm": "hill",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a raised area of land lower than a mountain",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0023",
+      "term": "valley",
+      "currentMeaningVi": "thung lũng",
+      "currentIpa": "/ˈvæli/",
+      "currentExamples": [
+        "A river flows through the peaceful green valley.",
+        "The fog settled over the valley in the morning."
+      ],
+      "review": {
+        "canonicalTerm": "valley",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a low area of land between hills or mountains",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0024",
+      "term": "cave",
+      "currentMeaningVi": "hang động",
+      "currentIpa": "/keɪv/",
+      "currentExamples": [
+        "Bats hang from the ceiling of the dark cave.",
+        "They explored an underground cave system."
+      ],
+      "review": {
+        "canonicalTerm": "cave",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a large natural hole or chamber in the side of a hill or underground",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0025",
+      "term": "rock",
+      "currentMeaningVi": "hòn đá, đá",
+      "currentIpa": "/rɑːk/",
+      "currentExamples": [
+        "He sat on a large rock by the riverbank.",
+        "Be careful not to slip on wet rocks."
+      ],
+      "review": {
+        "canonicalTerm": "rock",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a hard natural substance that forms part of the Earth",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0026",
+      "term": "stone",
+      "currentMeaningVi": "viên đá, sỏi",
+      "currentIpa": "/stoʊn/",
+      "currentExamples": [
+        "He skipped a flat stone across the lake surface.",
+        "They built a small wall out of stones."
+      ],
+      "review": {
+        "canonicalTerm": "stone",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a small piece of rock",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0027",
+      "term": "river",
+      "currentMeaningVi": "dòng sông",
+      "currentIpa": "/ˈrɪvər/",
+      "currentExamples": [
+        "The long river empties into the ocean.",
+        "We took a boat trip down the river."
+      ],
+      "review": {
+        "canonicalTerm": "river",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a large natural stream of water flowing toward a sea, lake, or another river",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0028",
+      "term": "stream",
+      "currentMeaningVi": "con suối",
+      "currentIpa": "/striːm/",
+      "currentExamples": [
+        "Clear water trickles down the mountain stream.",
+        "Kids played in the shallow water stream."
+      ],
+      "review": {
+        "canonicalTerm": "stream",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a small narrow river",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0029",
+      "term": "lake",
+      "currentMeaningVi": "hồ nước",
+      "currentIpa": "/leɪk/",
+      "currentExamples": [
+        "The water in the lake was completely still.",
+        "They rented a wooden cabin near the lake."
+      ],
+      "review": {
+        "canonicalTerm": "lake",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a large area of water surrounded by land",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0030",
+      "term": "waterfall",
+      "currentMeaningVi": "thác nước",
+      "currentIpa": "/ˈwɔːtərfɔːl/",
+      "currentExamples": [
+        "The waterfall cascades down from a high cliff.",
+        "We took amazing photos in front of the waterfall."
+      ],
+      "review": {
+        "canonicalTerm": "waterfall",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "water falling from a high place in a river or stream",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0031",
+      "term": "ocean",
+      "currentMeaningVi": "đại dương",
+      "currentIpa": "/ˈoʊʃn/",
+      "currentExamples": [
+        "Whales migrate across vast oceans every year.",
+        "The pacific is the largest ocean on Earth."
+      ],
+      "review": {
+        "canonicalTerm": "ocean",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a very large area of salt water covering much of the Earth",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0032",
+      "term": "sea",
+      "currentMeaningVi": "biển",
+      "currentIpa": "/siː/",
+      "currentExamples": [
+        "The salty breeze blew from the open sea.",
+        "We went swimming in the warm sea."
+      ],
+      "review": {
+        "canonicalTerm": "sea",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a large area of salt water, smaller than an ocean or partly enclosed by land",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0033",
+      "term": "coast",
+      "currentMeaningVi": "bờ biển, vùng ven biển",
+      "currentIpa": "/koʊst/",
+      "currentExamples": [
+        "We drove along the scenic rocky coast.",
+        "Lighthouses guide ships along the coast."
+      ],
+      "review": {
+        "canonicalTerm": "coast",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the land beside the sea",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0034",
+      "term": "beach",
+      "currentMeaningVi": "bãi biển",
+      "currentIpa": "/biːtʃ/",
+      "currentExamples": [
+        "We walked along the sandy beach at sunset.",
+        "Children built sandcastles on the beach."
+      ],
+      "review": {
+        "canonicalTerm": "beach",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "an area of sand or small stones beside the sea or a lake",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0035",
+      "term": "island",
+      "currentMeaningVi": "hòn đảo",
+      "currentIpa": "/ˈaɪlənd/",
+      "currentExamples": [
+        "They spent their vacation on a tropical island.",
+        "The island is accessible only by boat."
+      ],
+      "review": {
+        "canonicalTerm": "island",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a piece of land completely surrounded by water",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0036",
+      "term": "wave",
+      "currentMeaningVi": "sóng biển",
+      "currentIpa": "/weɪv/",
+      "currentExamples": [
+        "Surfers love catching giant sea waves.",
+        "The sound of crashing waves is very relaxing."
+      ],
+      "review": {
+        "canonicalTerm": "wave",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a moving ridge of water on the surface of the sea or another body of water",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0037",
+      "term": "tide",
+      "currentMeaningVi": "thủy triều",
+      "currentIpa": "/taɪd/",
+      "currentExamples": [
+        "High tide washes sea shells onto the beach.",
+        "Check the tide chart before going tide pooling."
+      ],
+      "review": {
+        "canonicalTerm": "tide",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the regular rise and fall of sea level caused mainly by the moon",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0038",
+      "term": "cliff",
+      "currentMeaningVi": "vách đá đứng",
+      "currentIpa": "/klɪf/",
+      "currentExamples": [
+        "Seabirds nest along the steep coastal cliffs.",
+        "Stand back from the edge of the cliff."
+      ],
+      "review": {
+        "canonicalTerm": "cliff",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a high steep face of rock or earth",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0039",
+      "term": "coral reef",
+      "currentMeaningVi": "rạn san hô",
+      "currentIpa": "/ˈkɔːrəl riːf/",
+      "currentExamples": [
+        "Snorkeling lets you see colorful coral reefs.",
+        "Climate change is destroying delicate coral reefs."
+      ],
+      "review": {
+        "canonicalTerm": "coral reef",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a ridge of coral in the sea that provides habitat for many marine organisms",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0040",
+      "term": "volcano",
+      "currentMeaningVi": "núi lửa",
+      "currentIpa": "/vɑːlˈkeɪnoʊ/",
+      "currentExamples": [
+        "Hot lava spewed from the active volcano.",
+        "Ash from the volcano covered nearby towns."
+      ],
+      "review": {
+        "canonicalTerm": "volcano",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a mountain with an opening through which lava, ash, and gases can escape",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0041",
+      "term": "earthquake",
+      "currentMeaningVi": "trận động đất",
+      "currentIpa": "/ˈɜːrθkweɪk/",
+      "currentExamples": [
+        "The sudden earthquake shook buildings across the city.",
+        "Scientists track seismic waves to predict earthquakes."
+      ],
+      "review": {
+        "canonicalTerm": "earthquake",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a sudden shaking of the ground caused by movement in the Earth’s crust",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0042",
+      "term": "desert",
+      "currentMeaningVi": "hoang mạc, sa mạc",
+      "currentIpa": "/ˈdezərt/",
+      "currentExamples": [
+        "Camels can survive long periods in the dry desert.",
+        "Temperatures drop sharply in the desert at night."
+      ],
+      "review": {
+        "canonicalTerm": "desert",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a very dry area of land with little rainfall and few plants",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0043",
+      "term": "dune",
+      "currentMeaningVi": "cồn cát",
+      "currentIpa": "/duːn/",
+      "currentExamples": [
+        "Wind shapes giant sand dunes in the desert.",
+        "We slid down the sand dunes on boards."
+      ],
+      "review": {
+        "canonicalTerm": "dune",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a hill of sand formed by the wind",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0044",
+      "term": "weather",
+      "currentMeaningVi": "thời tiết",
+      "currentIpa": "/ˈweðər/",
+      "currentExamples": [
+        "Check the weather forecast before your trip.",
+        "The weather was sunny and warm yesterday."
+      ],
+      "review": {
+        "canonicalTerm": "weather",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the condition of the atmosphere at a particular place and time",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0045",
+      "term": "climate",
+      "currentMeaningVi": "khí hậu",
+      "currentIpa": "/ˈklaɪmət/",
+      "currentExamples": [
+        "Tropical regions have a hot and humid climate.",
+        "Climate change is affecting global weather patterns."
+      ],
+      "review": {
+        "canonicalTerm": "climate",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the usual pattern of weather in a place over a long period",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0046",
+      "term": "sunshine",
+      "currentMeaningVi": "ánh nắng mặt trời",
+      "currentIpa": "/ˈsʌnʃaɪn/",
+      "currentExamples": [
+        "Enjoy the bright sunshine while taking a walk.",
+        "Plants need sunshine and water to grow."
+      ],
+      "review": {
+        "canonicalTerm": "sunshine",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "light and warmth from the sun",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0047",
+      "term": "rain",
+      "currentMeaningVi": "cơn mưa, mưa",
+      "currentIpa": "/reɪn/",
+      "currentExamples": [
+        "Heavy rain poured down all afternoon.",
+        "Plants look vibrant and green after the rain."
+      ],
+      "review": {
+        "canonicalTerm": "rain",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "water that falls from clouds in drops",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0048",
+      "term": "shower",
+      "currentMeaningVi": "trận mưa rào",
+      "currentIpa": "/ˈʃaʊər/",
+      "currentExamples": [
+        "A quick rain shower cooled down the air.",
+        "Take an umbrella in case of sudden showers."
+      ],
+      "review": {
+        "canonicalTerm": "shower",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a short period of rain",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0049",
+      "term": "drizzle",
+      "currentMeaningVi": "mưa phùn",
+      "currentIpa": "/ˈdrɪzl/",
+      "currentExamples": [
+        "Light drizzle fell continuously throughout the morning.",
+        "It was drizzling so we wore light raincoats."
+      ],
+      "review": {
+        "canonicalTerm": "drizzle",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "very light rain made of small drops",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0050",
+      "term": "storm",
+      "currentMeaningVi": "cơn bão",
+      "currentIpa": "/stɔːrm/",
+      "currentExamples": [
+        "Strong storm winds knocked down power lines.",
+        "Stay indoors during a severe thunderstorm."
+      ],
+      "review": {
+        "canonicalTerm": "storm",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "severe weather with strong wind and often rain, thunder, or lightning",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0051",
+      "term": "thunder",
+      "currentMeaningVi": "tiếng sấm",
+      "currentIpa": "/ˈθʌndər/",
+      "currentExamples": [
+        "Rumbles of thunder echoed across the sky.",
+        "The dog got scared by the loud thunder."
+      ],
+      "review": {
+        "canonicalTerm": "thunder",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the loud sound that follows lightning during a storm",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0052",
+      "term": "lightning",
+      "currentMeaningVi": "tia chớp, sét",
+      "currentIpa": "/ˈlaɪtnɪŋ/",
+      "currentExamples": [
+        "Flash of lightning illuminated the dark sky.",
+        "Lightning struck a tall pine tree in the park."
+      ],
+      "review": {
+        "canonicalTerm": "lightning",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a bright flash of electricity in the sky during a storm",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0053",
+      "term": "wind",
+      "currentMeaningVi": "gió",
+      "currentIpa": "/wɪnd/",
+      "currentExamples": [
+        "A cool breeze wind rustled through the leaves.",
+        "Strong winds made it hard to open the umbrella."
+      ],
+      "review": {
+        "canonicalTerm": "wind",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "moving air, especially outdoors",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0054",
+      "term": "breeze",
+      "currentMeaningVi": "cơn gió nhẹ",
+      "currentIpa": "/briːz/",
+      "currentExamples": [
+        "A gentle sea breeze kept us cool on the beach.",
+        "Soft breezes fluttered the curtains."
+      ],
+      "review": {
+        "canonicalTerm": "breeze",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a light and gentle wind",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0055",
+      "term": "cloud",
+      "currentMeaningVi": "đám mây",
+      "currentIpa": "/klaʊd/",
+      "currentExamples": [
+        "Dark clouds gathered in the sky before the storm.",
+        "Fluffy white clouds drifted across the blue sky."
+      ],
+      "review": {
+        "canonicalTerm": "cloud",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a visible mass of tiny water drops or ice crystals in the sky",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0056",
+      "term": "fog",
+      "currentMeaningVi": "sương mù dày đặc",
+      "currentIpa": "/fɑːɡ/",
+      "currentExamples": [
+        "Dense fog reduced visibility on the highway.",
+        "The morning fog slowly cleared away."
+      ],
+      "review": {
+        "canonicalTerm": "fog",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a thick cloud close to the ground that makes it difficult to see",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0057",
+      "term": "mist",
+      "currentMeaningVi": "lớp sương mỏng",
+      "currentIpa": "/mɪst/",
+      "currentExamples": [
+        "Light mist covered the lake at sunrise.",
+        "Water mist from the fountain felt refreshing."
+      ],
+      "review": {
+        "canonicalTerm": "mist",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a thin cloud of tiny water drops near the ground",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0058",
+      "term": "snow",
+      "currentMeaningVi": "tuyết",
+      "currentIpa": "/snoʊ/",
+      "currentExamples": [
+        "Soft white snow covered the ground overnight.",
+        "Children love playing in the fresh snow."
+      ],
+      "review": {
+        "canonicalTerm": "snow",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "soft white frozen water that falls from clouds",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0059",
+      "term": "ice",
+      "currentMeaningVi": "băng đá",
+      "currentIpa": "/aɪs/",
+      "currentExamples": [
+        "Black ice on the road makes driving dangerous.",
+        "Glaciers are massive sheets of moving ice."
+      ],
+      "review": {
+        "canonicalTerm": "ice",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "water that has frozen into a solid state",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0060",
+      "term": "frost",
+      "currentMeaningVi": "lớp băng giá, sương giá",
+      "currentIpa": "/frɔːst/",
+      "currentExamples": [
+        "Morning frost covered the grass in winter.",
+        "Early frost can damage tender garden plants."
+      ],
+      "review": {
+        "canonicalTerm": "frost",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a thin layer of ice crystals that forms on cold surfaces",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0061",
+      "term": "rainbow",
+      "currentMeaningVi": "cầu vồng",
+      "currentIpa": "/ˈreɪnboʊ/",
+      "currentExamples": [
+        "A bright rainbow appeared in the sky after rain.",
+        "The rainbow displayed seven vibrant colors."
+      ],
+      "review": {
+        "canonicalTerm": "rainbow",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "an arc of colors seen in the sky when sunlight passes through water drops",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0062",
+      "term": "sky",
+      "currentMeaningVi": "bầu trời",
+      "currentIpa": "/skaɪ/",
+      "currentExamples": [
+        "The clear blue sky had not a single cloud.",
+        "Stars twinkled bright in the night sky."
+      ],
+      "review": {
+        "canonicalTerm": "sky",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the space above the Earth that can be seen from the ground",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0063",
+      "term": "sun",
+      "currentMeaningVi": "mặt trời",
+      "currentIpa": "/sʌn/",
+      "currentExamples": [
+        "The sun rises in the east every morning.",
+        "Wear sunglasses to protect your eyes from the sun."
+      ],
+      "review": {
+        "canonicalTerm": "sun",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the star that gives Earth light and heat",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0064",
+      "term": "moon",
+      "currentMeaningVi": "mặt trăng",
+      "currentIpa": "/muːn/",
+      "currentExamples": [
+        "The full moon shone brightly over the ocean.",
+        "The moon orbits around the planet Earth."
+      ],
+      "review": {
+        "canonicalTerm": "moon",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the natural object that moves around the Earth",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0065",
+      "term": "star",
+      "currentMeaningVi": "ngôi sao",
+      "currentIpa": "/stɑːr/",
+      "currentExamples": [
+        "We lay on the grass counting shooting stars.",
+        "Millions of stars glowed in the night sky."
+      ],
+      "review": {
+        "canonicalTerm": "star",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a huge glowing ball of gas visible in the night sky",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0066",
+      "term": "planet",
+      "currentMeaningVi": "hành tinh",
+      "currentIpa": "/ˈplænɪt/",
+      "currentExamples": [
+        "Earth is the third planet from the Sun.",
+        "Astronomers discovered a new distant planet."
+      ],
+      "review": {
+        "canonicalTerm": "planet",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a large round object in space that moves around a star",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0067",
+      "term": "earth",
+      "currentMeaningVi": "Trái Đất",
+      "currentIpa": "/ɜːrθ/",
+      "currentExamples": [
+        "We must work together to protect planet Earth.",
+        "Earth provides all the natural resources we need."
+      ],
+      "review": {
+        "canonicalTerm": "earth",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the planet on which humans and other known life live",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0068",
+      "term": "universe",
+      "currentMeaningVi": "vũ trụ",
+      "currentIpa": "/ˈjuːnɪvɜːrs/",
+      "currentExamples": [
+        "The universe contains billions of galaxies.",
+        "Humanity continues to explore the mysteries of the universe."
+      ],
+      "review": {
+        "canonicalTerm": "universe",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "all space, matter, energy, stars, and galaxies that exist",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0069",
+      "term": "sunrise",
+      "currentMeaningVi": "bình minh, mặt trời mọc",
+      "currentIpa": "/ˈsʌnraɪz/",
+      "currentExamples": [
+        "We woke up early at 5 a.m. to catch the sunrise.",
+        "The sunrise painted the sky in shades of pink and orange."
+      ],
+      "review": {
+        "canonicalTerm": "sunrise",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the time when the sun first appears in the morning",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0070",
+      "term": "sunset",
+      "currentMeaningVi": "hoàng hôn, mặt trời lặn",
+      "currentIpa": "/ˈsʌnset/",
+      "currentExamples": [
+        "Watching the sunset by the sea is romantic.",
+        "The sun sets behind the western hills."
+      ],
+      "review": {
+        "canonicalTerm": "sunset",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the time when the sun disappears below the horizon in the evening",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0071",
+      "term": "dawn",
+      "currentMeaningVi": "rạng đông, chạng vạng sáng",
+      "currentIpa": "/dɔːn/",
+      "currentExamples": [
+        "Birds start singing at the break of dawn.",
+        "They set off on their journey before dawn."
+      ],
+      "review": {
+        "canonicalTerm": "dawn",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the period when daylight first appears before sunrise",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0072",
+      "term": "dusk",
+      "currentMeaningVi": "chạng vạng tối, hoàng hôn muộn",
+      "currentIpa": "/dʌsk/",
+      "currentExamples": [
+        "Street lights turn on automatically at dusk.",
+        "Bats fly out to hunt insects around dusk."
+      ],
+      "review": {
+        "canonicalTerm": "dusk",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the period of fading light after sunset",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0073",
+      "term": "horizon",
+      "currentMeaningVi": "đường chân trời",
+      "currentIpa": "/həˈraɪzn/",
+      "currentExamples": [
+        "A ship appeared on the distant horizon.",
+        "The sun dipped beneath the sea horizon."
+      ],
+      "review": {
+        "canonicalTerm": "horizon",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the line where the land or sea appears to meet the sky",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0074",
+      "term": "season",
+      "currentMeaningVi": "mùa trong năm",
+      "currentIpa": "/ˈsiːzn/",
+      "currentExamples": [
+        "Spring is my absolute favorite season.",
+        "Four distinct seasons divide the year."
+      ],
+      "review": {
+        "canonicalTerm": "season",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "one of the main periods of the year with particular weather conditions",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0075",
+      "term": "spring",
+      "currentMeaningVi": "mùa xuân",
+      "currentIpa": "/sprɪŋ/",
+      "currentExamples": [
+        "Flowers bloom and trees grow green in spring.",
+        "Spring brings mild temperatures and warm rain."
+      ],
+      "review": {
+        "canonicalTerm": "spring",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the season after winter and before summer",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0076",
+      "term": "summer",
+      "currentMeaningVi": "mùa hè",
+      "currentIpa": "/ˈsʌmər/",
+      "currentExamples": [
+        "Kids enjoy summer vacation by going swimming.",
+        "Summer days are long and sunny."
+      ],
+      "review": {
+        "canonicalTerm": "summer",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the warmest season of the year",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0077",
+      "term": "autumn",
+      "currentMeaningVi": "mùa thu",
+      "currentIpa": "/ˈɔːtəm/",
+      "currentExamples": [
+        "Leaves turn red and gold in autumn.",
+        "Cool crisp air arrives during late autumn."
+      ],
+      "review": {
+        "canonicalTerm": "autumn",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the season after summer and before winter when many leaves change color and fall",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0078",
+      "term": "winter",
+      "currentMeaningVi": "mùa đông",
+      "currentIpa": "/ˈwɪntər/",
+      "currentExamples": [
+        "Wear warm clothes to stay comfortable during winter.",
+        "Snow falls frequently in Northern winters."
+      ],
+      "review": {
+        "canonicalTerm": "winter",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the coldest season of the year",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0079",
+      "term": "animal",
+      "currentMeaningVi": "động vật",
+      "currentIpa": "/ˈænɪml/",
+      "currentExamples": [
+        "Zoos work to protect endangered animals.",
+        "Dogs and cats are common domestic animals."
+      ],
+      "review": {
+        "canonicalTerm": "animal",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a living creature that can usually move and feed on other organisms",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0080",
+      "term": "mammal",
+      "currentMeaningVi": "động vật có vú",
+      "currentIpa": "/ˈmæml/",
+      "currentExamples": [
+        "Whales and dolphins are marine mammals.",
+        "Mammals feed their young with milk."
+      ],
+      "review": {
+        "canonicalTerm": "mammal",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "an animal that feeds its young with milk and usually has hair or fur",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0081",
+      "term": "bird",
+      "currentMeaningVi": "loài chim",
+      "currentIpa": "/bɜːrd/",
+      "currentExamples": [
+        "Many birds fly south during winter months.",
+        "The colorful bird sang a sweet song."
+      ],
+      "review": {
+        "canonicalTerm": "bird",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "an animal with feathers, wings, and a beak",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0082",
+      "term": "reptile",
+      "currentMeaningVi": "loài bò sát",
+      "currentIpa": "/ˈrepteɪl/",
+      "currentExamples": [
+        "Snakes and lizards are cold-blooded reptiles.",
+        "Reptiles lay eggs on dry land."
+      ],
+      "review": {
+        "canonicalTerm": "reptile",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a cold-blooded animal such as a snake, lizard, or turtle",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0083",
+      "term": "amphibian",
+      "currentMeaningVi": "loài lưỡng cư",
+      "currentIpa": "/æmˈfɪbiən/",
+      "currentExamples": [
+        "Frogs are amphibians that live on land and water.",
+        "Amphibians undergo metamorphosis as they grow."
+      ],
+      "review": {
+        "canonicalTerm": "amphibian",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "an animal such as a frog that can live both in water and on land",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0084",
+      "term": "insect",
+      "currentMeaningVi": "côn trùng",
+      "currentIpa": "/ˈɪnsekt/",
+      "currentExamples": [
+        "Bees are essential insects for plant pollination.",
+        "Ants are small social insects that live in colonies."
+      ],
+      "review": {
+        "canonicalTerm": "insect",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a small animal with six legs and usually one or two pairs of wings",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0085",
+      "term": "fish",
+      "currentMeaningVi": "cá",
+      "currentIpa": "/fɪʃ/",
+      "currentExamples": [
+        "School of fish swam together near the coral.",
+        "Fish breathe underwater using gills."
+      ],
+      "review": {
+        "canonicalTerm": "fish",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "an animal that lives in water and breathes through gills",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0086",
+      "term": "species",
+      "currentMeaningVi": "loài, chủng loài",
+      "currentIpa": "/ˈspiːʃiːz/",
+      "currentExamples": [
+        "Thousands of animal species live in rainforests.",
+        "Some rare species face total extinction."
+      ],
+      "review": {
+        "canonicalTerm": "species",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a group of living organisms that can reproduce with one another",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0087",
+      "term": "extinct",
+      "currentMeaningVi": "tuyệt chủng",
+      "currentIpa": "/ɪkˈstɪŋkt/",
+      "currentExamples": [
+        "Dinosaurs became extinct millions of years ago.",
+        "Protection plans help prevent endangered species from going extinct."
+      ],
+      "review": {
+        "canonicalTerm": "extinct",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "adjective",
+        "definitionEn": "having no living members remaining",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0088",
+      "term": "endangered",
+      "currentMeaningVi": "có nguy cơ tuyệt chủng",
+      "currentIpa": "/ɪnˈdeɪndʒərd/",
+      "currentExamples": [
+        "Giant pandas are a well-known endangered species.",
+        "Hunting threatens endangered wild tigers."
+      ],
+      "review": {
+        "canonicalTerm": "endangered",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "adjective",
+        "definitionEn": "at serious risk of becoming extinct",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0089",
+      "term": "pollution",
+      "currentMeaningVi": "sự ô nhiễm",
+      "currentIpa": "/pəˈluːʃn/",
+      "currentExamples": [
+        "Air pollution damages lungs and respiratory systems.",
+        "Industrial factories release hazardous river pollution."
+      ],
+      "review": {
+        "canonicalTerm": "pollution",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "harmful substances or waste that damage the environment",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0090",
+      "term": "recycle",
+      "currentMeaningVi": "tái chế",
+      "currentIpa": "/ˌriːˈsaɪkl/",
+      "currentExamples": [
+        "Recycle plastic bottles and paper to save resources.",
+        "Our city encourages residents to recycle waste."
+      ],
+      "review": {
+        "canonicalTerm": "recycle",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to process used materials so they can be used again",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0091",
+      "term": "reuse",
+      "currentMeaningVi": "tái sử dụng",
+      "currentIpa": "/ˌriːˈjuːz/",
+      "currentExamples": [
+        "Reuse glass jars to store food items.",
+        "Reusing cloth bags reduces plastic consumption."
+      ],
+      "review": {
+        "canonicalTerm": "reuse",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to use something again instead of throwing it away",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0092",
+      "term": "conservation",
+      "currentMeaningVi": "sự bảo tàng, bảo tồn thiên nhiên",
+      "currentIpa": "/ˌkɑːnsərˈveɪʃn/",
+      "currentExamples": [
+        "Forest conservation preserves natural habitats.",
+        "Wildlife conservation projects protect endangered species."
+      ],
+      "review": {
+        "canonicalTerm": "conservation",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the protection and careful management of nature and natural resources",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0093",
+      "term": "deforestation",
+      "currentMeaningVi": "nạn phá rừng",
+      "currentIpa": "/diːˌfɔːrɪˈsteɪʃn/",
+      "currentExamples": [
+        "Deforestation leads to severe soil erosion.",
+        "Stopping deforestation slows global warming."
+      ],
+      "review": {
+        "canonicalTerm": "deforestation",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the large-scale removal of forests and trees",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0094",
+      "term": "global warming",
+      "currentMeaningVi": "sự nóng lên toàn cầu",
+      "currentIpa": "/ˈɡloʊbl ˈwɔːrmɪŋ/",
+      "currentExamples": [
+        "Global warming melts polar ice caps rapidly.",
+        "Reducing carbon emissions limits global warming."
+      ],
+      "review": {
+        "canonicalTerm": "global warming",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the long-term rise in Earth’s average temperature",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0095",
+      "term": "solar energy",
+      "currentMeaningVi": "năng lượng mặt trời",
+      "currentIpa": "/ˈsoʊlər ˈenərdʒi/",
+      "currentExamples": [
+        "Solar energy is a clean renewable power source.",
+        "Rooftop solar panels convert sunlight into solar energy."
+      ],
+      "review": {
+        "canonicalTerm": "solar energy",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "energy obtained from sunlight",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0096",
+      "term": "renewable energy",
+      "currentMeaningVi": "năng lượng tái tạo",
+      "currentIpa": "/rɪˈnuːəbl ˈenərdʒi/",
+      "currentExamples": [
+        "Wind and solar power are forms of renewable energy.",
+        "Investing in renewable energy cuts carbon pollution."
+      ],
+      "review": {
+        "canonicalTerm": "renewable energy",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "energy from sources that naturally replace themselves, such as sunlight or wind",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0097",
+      "term": "biodiversity",
+      "currentMeaningVi": "đa dạng sinh học",
+      "currentIpa": "/ˌbaɪoʊdaɪˈvɜːrsəti/",
+      "currentExamples": [
+        "Tropical ecosystems are rich in biodiversity.",
+        "Preserving biodiversity protects natural balance."
+      ],
+      "review": {
+        "canonicalTerm": "biodiversity",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the variety of living species in an area or on Earth",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0098",
+      "term": "natural disaster",
+      "currentMeaningVi": "thảm họa thiên nhiên",
+      "currentIpa": "/ˈnætʃrəl dɪˈzæstər/",
+      "currentExamples": [
+        "Hurricanes and floods are dangerous natural disasters.",
+        "Early warning systems save lives during natural disasters."
+      ],
+      "review": {
+        "canonicalTerm": "natural disaster",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a destructive natural event such as an earthquake, flood, or storm",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0099",
+      "term": "flood",
+      "currentMeaningVi": "trận lũ lụt",
+      "currentIpa": "/flʌd/",
+      "currentExamples": [
+        "Heavy rains caused severe floods in low areas.",
+        "Flood waters submerged streets and homes."
+      ],
+      "review": {
+        "canonicalTerm": "flood",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a large amount of water covering land that is normally dry",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-nature-0100",
+      "term": "drought",
+      "currentMeaningVi": "nạn hạn hán",
+      "currentIpa": "/draʊt/",
+      "currentExamples": [
+        "Long drought dried up rivers and destroyed crops.",
+        "Farmers suffered greatly from the prolonged drought."
+      ],
+      "review": {
+        "canonicalTerm": "drought",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a long period with little or no rain that causes water shortages",
+        "collocations": [],
+        "tags": [
+          "nature",
+          "environment"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    }
+  ]
+}

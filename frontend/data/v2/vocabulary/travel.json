@@ -7,11 +7,11 @@
       "id": "vocab-travel-0001",
       "type": "vocabulary",
       "term": "travel",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "đi du lịch",
       "pronunciations": {
         "default": {
@@ -29,22 +29,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "the activity of going from one place to another, especially over a distance",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0002",
       "type": "vocabulary",
       "term": "trip",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "chuyến đi",
       "pronunciations": {
         "default": {
@@ -62,22 +66,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a journey to a place and back, usually for a particular purpose or a short period",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0003",
       "type": "vocabulary",
       "term": "journey",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "hành trình",
       "pronunciations": {
         "default": {
@@ -95,22 +103,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "the act of traveling from one place to another, especially over a long distance",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0004",
       "type": "vocabulary",
       "term": "tour",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "chuyến tham quan",
       "pronunciations": {
         "default": {
@@ -128,22 +140,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a journey in which several places are visited for pleasure or education",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0005",
       "type": "vocabulary",
       "term": "tourism",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "ngành du lịch",
       "pronunciations": {
         "default": {
@@ -161,22 +177,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "the business and activity of people traveling for pleasure",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0006",
       "type": "vocabulary",
       "term": "tourist",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "khách du lịch",
       "pronunciations": {
         "default": {
@@ -194,22 +214,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a person who visits a place for pleasure",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0007",
       "type": "vocabulary",
       "term": "passenger",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "hành khách",
       "pronunciations": {
         "default": {
@@ -227,22 +251,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a person traveling in a vehicle who is not driving or operating it",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0008",
       "type": "vocabulary",
       "term": "destination",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "điểm đến",
       "pronunciations": {
         "default": {
@@ -260,22 +288,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "the place to which someone is traveling",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0009",
       "type": "vocabulary",
       "term": "itinerary",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "lịch trình chuyến đi",
       "pronunciations": {
         "default": {
@@ -293,22 +325,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a plan showing the places and schedule of a trip",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0010",
       "type": "vocabulary",
       "term": "luggage",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "hành lý",
       "pronunciations": {
         "default": {
@@ -326,22 +362,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "bags and cases used to carry belongings while traveling",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0011",
       "type": "vocabulary",
       "term": "baggage",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "hành lý",
       "pronunciations": {
         "default": {
@@ -359,22 +399,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "bags and belongings carried by a traveler",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0012",
       "type": "vocabulary",
       "term": "suitcase",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "va-li",
       "pronunciations": {
         "default": {
@@ -392,22 +436,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a rectangular case with a handle used for carrying clothes while traveling",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0013",
       "type": "vocabulary",
       "term": "backpack",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "ba-lô",
       "pronunciations": {
         "default": {
@@ -425,22 +473,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a bag carried on the back with shoulder straps",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0014",
       "type": "vocabulary",
       "term": "backpacking",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "du lịch ba-lô",
       "pronunciations": {
         "default": {
@@ -458,22 +510,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "traveling with belongings carried in a backpack, often independently and on a budget",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0015",
       "type": "vocabulary",
       "term": "passport",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "hộ chiếu",
       "pronunciations": {
         "default": {
@@ -491,22 +547,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "an official document used to prove identity and nationality when traveling internationally",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0016",
       "type": "vocabulary",
       "term": "visa",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "thị thực, visa",
       "pronunciations": {
         "default": {
@@ -524,22 +584,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "official permission allowing someone to enter, stay in, or travel through a country",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0017",
       "type": "vocabulary",
       "term": "ticket",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "vé",
       "pronunciations": {
         "default": {
@@ -557,22 +621,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a document or digital record that gives the right to travel or enter somewhere",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0018",
       "type": "vocabulary",
       "term": "boarding pass",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "thẻ lên máy bay",
       "pronunciations": {
         "default": {
@@ -590,22 +658,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a document that allows a passenger to board a flight",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0019",
       "type": "vocabulary",
       "term": "airport",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sân bay",
       "pronunciations": {
         "default": {
@@ -623,22 +695,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a place where aircraft take off, land, and passengers begin or end flights",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0020",
       "type": "vocabulary",
       "term": "airline",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "hãng hàng không",
       "pronunciations": {
         "default": {
@@ -656,22 +732,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a company that transports passengers or goods by aircraft",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0021",
       "type": "vocabulary",
       "term": "flight",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "chuyến bay",
       "pronunciations": {
         "default": {
@@ -689,22 +769,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a journey made by aircraft",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0022",
       "type": "vocabulary",
       "term": "terminal",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "nhà ga sân bay",
       "pronunciations": {
         "default": {
@@ -722,22 +806,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a building at an airport or transport center where passengers arrive, depart, or transfer",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0023",
       "type": "vocabulary",
       "term": "gate",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "cổng lên máy bay",
       "pronunciations": {
         "default": {
@@ -755,22 +843,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "the area at an airport where passengers board a particular flight",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0024",
       "type": "vocabulary",
       "term": "check-in",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "làm thủ tục đăng ký",
       "pronunciations": {
         "default": {
@@ -788,22 +880,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "the process of registering for a flight or hotel stay",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0025",
       "type": "vocabulary",
       "term": "check-out",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "làm thủ tục trả phòng",
       "pronunciations": {
         "default": {
@@ -821,22 +917,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "the process of leaving a hotel and settling any final charges",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0026",
       "type": "vocabulary",
       "term": "security check",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "kiểm tra an ninh",
       "pronunciations": {
         "default": {
@@ -854,22 +954,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "an inspection of passengers and belongings for safety before travel",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0027",
       "type": "vocabulary",
       "term": "customs",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "hải quan",
       "pronunciations": {
         "default": {
@@ -887,22 +991,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "the government service that checks goods entering or leaving a country",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0028",
       "type": "vocabulary",
       "term": "immigration",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sự nhập cảnh, phòng quản lý xuất nhập cảnh",
       "pronunciations": {
         "default": {
@@ -920,22 +1028,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "the official process of checking people entering or leaving a country",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0029",
       "type": "vocabulary",
       "term": "duty-free",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "adjective",
       "meaningVi": "miễn thuế",
       "pronunciations": {
         "default": {
@@ -953,22 +1065,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "sold without certain local taxes, especially at airports",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0030",
       "type": "vocabulary",
       "term": "departure",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sự khởi hành, giờ đi",
       "pronunciations": {
         "default": {
@@ -986,22 +1102,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "the act or time of leaving a place",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0031",
       "type": "vocabulary",
       "term": "arrival",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sự đến nơi, giờ đến",
       "pronunciations": {
         "default": {
@@ -1019,22 +1139,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "the act or time of reaching a destination",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0032",
       "type": "vocabulary",
       "term": "take off",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "phrasal-verb",
       "meaningVi": "cất cánh",
       "pronunciations": {
         "default": {
@@ -1052,22 +1176,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "to leave the ground and begin flying",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0033",
       "type": "vocabulary",
       "term": "land",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "hạ cánh",
       "pronunciations": {
         "default": {
@@ -1085,22 +1213,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "to come down from the air and reach the ground",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0034",
       "type": "vocabulary",
       "term": "layover",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "thời gian quá cảnh, trạm dừng nghỉ",
       "pronunciations": {
         "default": {
@@ -1118,22 +1250,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a short waiting period between parts of a journey, especially between flights",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0035",
       "type": "vocabulary",
       "term": "transfer",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "chuyển tiếp (chuyến bay/xe)",
       "pronunciations": {
         "default": {
@@ -1151,22 +1287,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "to change from one vehicle, route, or flight to another during a journey",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0036",
       "type": "vocabulary",
       "term": "direct flight",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "chuyến bay thẳng",
       "pronunciations": {
         "default": {
@@ -1184,22 +1324,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a flight that travels to a destination without requiring passengers to change planes",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0037",
       "type": "vocabulary",
       "term": "connecting flight",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "chuyến bay chuyển tiếp",
       "pronunciations": {
         "default": {
@@ -1217,22 +1361,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a flight taken after another flight as part of the same journey",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0038",
       "type": "vocabulary",
       "term": "seatbelt",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "dây an toàn",
       "pronunciations": {
         "default": {
@@ -1250,22 +1398,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a safety strap worn across the body in a vehicle or aircraft",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0039",
       "type": "vocabulary",
       "term": "window seat",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "chỗ ngồi cạnh cửa sổ",
       "pronunciations": {
         "default": {
@@ -1283,22 +1435,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a seat next to a window on a plane, train, or other vehicle",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0040",
       "type": "vocabulary",
       "term": "aisle seat",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "chỗ ngồi cạnh lối đi",
       "pronunciations": {
         "default": {
@@ -1316,22 +1472,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a seat next to the passage between rows on a plane or other vehicle",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0041",
       "type": "vocabulary",
       "term": "overhead bin",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "ngăn hành lý trên cao",
       "pronunciations": {
         "default": {
@@ -1349,22 +1509,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a storage compartment above passenger seats on an aircraft",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0042",
       "type": "vocabulary",
       "term": "carry-on",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "hành lý xách tay",
       "pronunciations": {
         "default": {
@@ -1382,22 +1546,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a small bag that a passenger is allowed to take into an aircraft cabin",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0043",
       "type": "vocabulary",
       "term": "checked baggage",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "hành lý ký gửi",
       "pronunciations": {
         "default": {
@@ -1415,22 +1583,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "luggage handed to an airline to be carried in the aircraft’s baggage area",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0044",
       "type": "vocabulary",
       "term": "excess baggage",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "hành lý quá cước",
       "pronunciations": {
         "default": {
@@ -1448,22 +1620,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "luggage that is heavier or more numerous than the amount included in a ticket",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0045",
       "type": "vocabulary",
       "term": "hotel",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "khách sạn",
       "pronunciations": {
         "default": {
@@ -1481,22 +1657,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a business that provides rooms and services for travelers to stay overnight",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0046",
       "type": "vocabulary",
       "term": "resort",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "khu nghỉ dưỡng",
       "pronunciations": {
         "default": {
@@ -1514,22 +1694,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a place that provides accommodation and recreational facilities for vacationers",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0047",
       "type": "vocabulary",
       "term": "hostel",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "nhà trọ du lịch, ktx du lịch",
       "pronunciations": {
         "default": {
@@ -1547,22 +1731,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "low-cost accommodation where guests often share rooms and facilities",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0048",
       "type": "vocabulary",
       "term": "homestay",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "hình thức ở nhà dân",
       "pronunciations": {
         "default": {
@@ -1580,22 +1768,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "an arrangement in which a traveler stays in a local person’s home",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0049",
       "type": "vocabulary",
       "term": "motel",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "khách sạn dọc đường (cho người đi xe)",
       "pronunciations": {
         "default": {
@@ -1613,22 +1805,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a roadside hotel designed especially for people traveling by car",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0050",
       "type": "vocabulary",
       "term": "reception",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "quầy lễ tân",
       "pronunciations": {
         "default": {
@@ -1646,22 +1842,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "the front desk area of a hotel where guests are welcomed and assisted",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0051",
       "type": "vocabulary",
       "term": "receptionist",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "nhân viên lễ tân",
       "pronunciations": {
         "default": {
@@ -1679,22 +1879,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a person who welcomes guests and handles front-desk tasks",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0052",
       "type": "vocabulary",
       "term": "reservation",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sự đặt chỗ trước",
       "pronunciations": {
         "default": {
@@ -1712,22 +1916,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "an arrangement made in advance to keep a room, seat, or service available",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0053",
       "type": "vocabulary",
       "term": "book",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "đặt (vé, phòng)",
       "pronunciations": {
         "default": {
@@ -1745,22 +1953,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "to reserve a room, ticket, table, or service in advance",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0054",
       "type": "vocabulary",
       "term": "cancel",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "hủy bỏ",
       "pronunciations": {
         "default": {
@@ -1778,22 +1990,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "to decide that a planned booking, journey, or event will not happen",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0055",
       "type": "vocabulary",
       "term": "single room",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "phòng đơn",
       "pronunciations": {
         "default": {
@@ -1811,22 +2027,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a hotel room intended for one person",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0056",
       "type": "vocabulary",
       "term": "double room",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "phòng đôi (một giường lớn)",
       "pronunciations": {
         "default": {
@@ -1844,22 +2064,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a hotel room for two people, usually with one large bed",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0057",
       "type": "vocabulary",
       "term": "twin room",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "phòng hai giường đơn",
       "pronunciations": {
         "default": {
@@ -1877,22 +2101,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a hotel room with two separate beds",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0058",
       "type": "vocabulary",
       "term": "suite",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "phòng thượng hạng, suite",
       "pronunciations": {
         "default": {
@@ -1910,22 +2138,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a set of connected hotel rooms offering more space and facilities",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0059",
       "type": "vocabulary",
       "term": "amenity",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "tiện nghi (khách sạn, nơi ở)",
       "pronunciations": {
         "default": {
@@ -1943,22 +2175,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a useful or attractive facility or service provided for guests",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0060",
       "type": "vocabulary",
       "term": "room service",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "dịch vụ phục vụ tại phòng",
       "pronunciations": {
         "default": {
@@ -1976,22 +2212,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a hotel service that delivers food, drinks, or other items to a guest’s room",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0061",
       "type": "vocabulary",
       "term": "housekeeping",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "dịch vụ dọn phòng",
       "pronunciations": {
         "default": {
@@ -2009,22 +2249,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "the hotel service responsible for cleaning and maintaining guest rooms",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0062",
       "type": "vocabulary",
       "term": "key card",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "thẻ chìa khóa mở phòng",
       "pronunciations": {
         "default": {
@@ -2042,22 +2286,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a plastic or digital card used to unlock a hotel room",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0063",
       "type": "vocabulary",
       "term": "lobby",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sảnh chờ",
       "pronunciations": {
         "default": {
@@ -2075,22 +2323,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "the main entrance area inside a hotel or large building",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0064",
       "type": "vocabulary",
       "term": "transportation",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "phương tiện giao thông, sự vận chuyển",
       "pronunciations": {
         "default": {
@@ -2108,22 +2360,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "the system or means used to move people or goods from one place to another",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0065",
       "type": "vocabulary",
       "term": "bus",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "xe buýt",
       "pronunciations": {
         "default": {
@@ -2141,22 +2397,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a large road vehicle that carries many passengers",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0066",
       "type": "vocabulary",
       "term": "train",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "tàu hỏa",
       "pronunciations": {
         "default": {
@@ -2174,22 +2434,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a set of connected railway vehicles used to carry passengers or goods",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0067",
       "type": "vocabulary",
       "term": "subway",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "tàu điện ngầm",
       "pronunciations": {
         "default": {
@@ -2207,22 +2471,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "an underground urban railway system",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0068",
       "type": "vocabulary",
       "term": "metro",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "hệ thống tàu điện ngầm",
       "pronunciations": {
         "default": {
@@ -2240,22 +2508,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "an urban rapid-transit railway system",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0069",
       "type": "vocabulary",
       "term": "taxi",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "xe taxi",
       "pronunciations": {
         "default": {
@@ -2273,22 +2545,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a car with a driver that passengers pay to take them to a destination",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0070",
       "type": "vocabulary",
       "term": "cab",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "xe taxi (từ ngắn gọn)",
       "pronunciations": {
         "default": {
@@ -2306,22 +2582,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "another word for a taxi",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0071",
       "type": "vocabulary",
       "term": "ferry",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "phà, tàu chở khách ngắn",
       "pronunciations": {
         "default": {
@@ -2339,22 +2619,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a boat that regularly carries people or vehicles across water",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0072",
       "type": "vocabulary",
       "term": "cruise",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "chuyến du thuyền",
       "pronunciations": {
         "default": {
@@ -2372,22 +2656,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a vacation journey on a ship that visits several places",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0073",
       "type": "vocabulary",
       "term": "rental car",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "xe ô tô thuê",
       "pronunciations": {
         "default": {
@@ -2405,22 +2693,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a car hired for temporary use",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0074",
       "type": "vocabulary",
       "term": "scooter",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "xe tay ga, xe scooter",
       "pronunciations": {
         "default": {
@@ -2438,22 +2730,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a small two-wheeled vehicle used for personal transport",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0075",
       "type": "vocabulary",
       "term": "bicycle",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "xe đạp",
       "pronunciations": {
         "default": {
@@ -2471,22 +2767,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a two-wheeled vehicle moved by pedaling",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0076",
       "type": "vocabulary",
       "term": "fare",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "tiền xe, giá vé",
       "pronunciations": {
         "default": {
@@ -2504,22 +2804,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "the money paid for a journey on public transport",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0077",
       "type": "vocabulary",
       "term": "route",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "tuyến đường, lộ trình",
       "pronunciations": {
         "default": {
@@ -2537,22 +2841,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "the way or path followed from one place to another",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0078",
       "type": "vocabulary",
       "term": "schedule",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "lịch trình, thời gian biểu",
       "pronunciations": {
         "default": {
@@ -2570,22 +2878,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a plan showing the times when transport services or activities happen",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0079",
       "type": "vocabulary",
       "term": "delay",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sự trì hoãn, hoãn lại",
       "pronunciations": {
         "default": {
@@ -2603,22 +2915,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a period of waiting caused when something happens later than planned",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0080",
       "type": "vocabulary",
       "term": "on time",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "phrase",
       "meaningVi": "đúng giờ",
       "pronunciations": {
         "default": {
@@ -2636,22 +2952,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "at the planned or expected time",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0081",
       "type": "vocabulary",
       "term": "direction",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "hướng đi, sự chỉ đường",
       "pronunciations": {
         "default": {
@@ -2669,22 +2989,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "the course or way in which someone should travel",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0082",
       "type": "vocabulary",
       "term": "map",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "bản đồ",
       "pronunciations": {
         "default": {
@@ -2702,22 +3026,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a drawing or digital representation showing the location of places and features",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0083",
       "type": "vocabulary",
       "term": "gps",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "hệ thống định vị toàn cầu GPS",
       "pronunciations": {
         "default": {
@@ -2735,22 +3063,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a satellite-based system used to determine location and provide navigation",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0084",
       "type": "vocabulary",
       "term": "guidebook",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sách hướng dẫn du lịch",
       "pronunciations": {
         "default": {
@@ -2768,22 +3100,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a book containing information and advice about places for travelers",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0085",
       "type": "vocabulary",
       "term": "tour guide",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "hướng dẫn viên du lịch",
       "pronunciations": {
         "default": {
@@ -2801,22 +3137,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a person who shows visitors around a place and explains its features",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0086",
       "type": "vocabulary",
       "term": "sightseeing",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sự ngắm cảnh, tham quan",
       "pronunciations": {
         "default": {
@@ -2834,22 +3174,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "visiting interesting places and attractions, especially while traveling",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0087",
       "type": "vocabulary",
       "term": "attraction",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "điểm thu hút khách du lịch",
       "pronunciations": {
         "default": {
@@ -2867,22 +3211,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a place or activity that draws visitors because it is interesting or enjoyable",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0088",
       "type": "vocabulary",
       "term": "landmark",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "địa danh nổi tiếng, mốc lịch sử",
       "pronunciations": {
         "default": {
@@ -2900,22 +3248,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a well-known building, natural feature, or place that helps identify a location",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0089",
       "type": "vocabulary",
       "term": "souvenir",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "quà lưu niệm",
       "pronunciations": {
         "default": {
@@ -2933,22 +3285,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "an object kept or bought as a reminder of a place or experience",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0090",
       "type": "vocabulary",
       "term": "monument",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "đài tưởng niệm, di tích",
       "pronunciations": {
         "default": {
@@ -2966,22 +3322,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a structure built to honor a person, event, or historical memory",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0091",
       "type": "vocabulary",
       "term": "museum",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "bảo tàng",
       "pronunciations": {
         "default": {
@@ -2999,22 +3359,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a place that collects, preserves, and displays objects of cultural, artistic, or scientific interest",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0092",
       "type": "vocabulary",
       "term": "excursion",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "chuyến tham quan dã ngoại",
       "pronunciations": {
         "default": {
@@ -3032,22 +3396,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a short trip made for pleasure, education, or a particular activity",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0093",
       "type": "vocabulary",
       "term": "expedition",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "cuộc thám hiểm",
       "pronunciations": {
         "default": {
@@ -3065,22 +3433,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "an organized journey made for exploration, research, or a challenging purpose",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0094",
       "type": "vocabulary",
       "term": "adventure",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "cuộc phiêu lưu",
       "pronunciations": {
         "default": {
@@ -3098,22 +3470,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "an exciting or unusual experience, often involving travel or risk",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0095",
       "type": "vocabulary",
       "term": "country",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "quốc gia, đất nước",
       "pronunciations": {
         "default": {
@@ -3131,22 +3507,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a nation with its own government and territory",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0096",
       "type": "vocabulary",
       "term": "abroad",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "adverb",
       "meaningVi": "ở/đi nước ngoài",
       "pronunciations": {
         "default": {
@@ -3164,22 +3544,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "in or to a foreign country",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0097",
       "type": "vocabulary",
       "term": "overseas",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "adverb",
       "meaningVi": "ở hải ngoại, nước ngoài",
       "pronunciations": {
         "default": {
@@ -3197,22 +3581,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "in or to a country across the sea, especially a foreign country",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0098",
       "type": "vocabulary",
       "term": "border",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "biên giới",
       "pronunciations": {
         "default": {
@@ -3230,22 +3618,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "the official line separating two countries or regions",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0099",
       "type": "vocabulary",
       "term": "currency",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "tiền tệ",
       "pronunciations": {
         "default": {
@@ -3263,22 +3655,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "the system of money used in a particular country",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0100",
       "type": "vocabulary",
       "term": "exchange rate",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "tỷ giá hối đoái",
       "pronunciations": {
         "default": {
@@ -3296,22 +3692,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "the value of one currency compared with another",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0101",
       "type": "vocabulary",
       "term": "cash",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "tiền mặt",
       "pronunciations": {
         "default": {
@@ -3329,22 +3729,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "money in the form of coins and banknotes",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0102",
       "type": "vocabulary",
       "term": "credit card",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "thẻ tín dụng",
       "pronunciations": {
         "default": {
@@ -3362,22 +3766,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a card used to pay for goods or services using credit",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0103",
       "type": "vocabulary",
       "term": "atm",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "máy rút tiền tự động ATM",
       "pronunciations": {
         "default": {
@@ -3395,22 +3803,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a machine that allows customers to withdraw cash and perform basic banking tasks",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0104",
       "type": "vocabulary",
       "term": "insurance",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "bảo hiểm",
       "pronunciations": {
         "default": {
@@ -3428,22 +3840,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "financial protection against specified losses, accidents, or problems",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0105",
       "type": "vocabulary",
       "term": "vaccination",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sự tiêm chủng vắc-xin",
       "pronunciations": {
         "default": {
@@ -3461,22 +3877,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "the act of receiving a vaccine to protect against disease",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0106",
       "type": "vocabulary",
       "term": "jet lag",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "cảm giác mệt mỏi do lệch múi giờ",
       "pronunciations": {
         "default": {
@@ -3494,22 +3914,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "tiredness and disrupted sleep caused by traveling quickly across several time zones",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0107",
       "type": "vocabulary",
       "term": "time zone",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "múi giờ",
       "pronunciations": {
         "default": {
@@ -3527,22 +3951,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a region that uses the same standard time",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0108",
       "type": "vocabulary",
       "term": "explore",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "khám phá",
       "pronunciations": {
         "default": {
@@ -3560,22 +3988,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "to travel around a place in order to learn about or discover it",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0109",
       "type": "vocabulary",
       "term": "discover",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "phát hiện, phát kiến",
       "pronunciations": {
         "default": {
@@ -3593,22 +4025,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "to find or learn about something for the first time",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0110",
       "type": "vocabulary",
       "term": "lost",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "adjective",
       "meaningVi": "bị lạc",
       "pronunciations": {
         "default": {
@@ -3626,22 +4062,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "unable to find the correct way or know your location",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0111",
       "type": "vocabulary",
       "term": "ask for directions",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "phrase",
       "meaningVi": "hỏi đường",
       "pronunciations": {
         "default": {
@@ -3659,22 +4099,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "to request information about how to reach a place",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0112",
       "type": "vocabulary",
       "term": "pack",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "đóng gói hành lý",
       "pronunciations": {
         "default": {
@@ -3692,22 +4136,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "to put clothes and other belongings into a bag or case for travel",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0113",
       "type": "vocabulary",
       "term": "unpack",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "mở hành lý",
       "pronunciations": {
         "default": {
@@ -3725,22 +4173,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "to remove belongings from luggage after traveling",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0114",
       "type": "vocabulary",
       "term": "relax",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "thư giãn",
       "pronunciations": {
         "default": {
@@ -3758,22 +4210,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "to rest and become less tense",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0115",
       "type": "vocabulary",
       "term": "sunbathe",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "tắm nắng",
       "pronunciations": {
         "default": {
@@ -3791,22 +4247,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "to sit or lie in the sun, especially to make the skin darker",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0116",
       "type": "vocabulary",
       "term": "sunscreen",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "kem chống nắng",
       "pronunciations": {
         "default": {
@@ -3824,22 +4284,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a product applied to the skin to protect it from ultraviolet sunlight",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0117",
       "type": "vocabulary",
       "term": "sunburn",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "cháy nắng",
       "pronunciations": {
         "default": {
@@ -3857,22 +4321,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "red and painful skin caused by too much exposure to sunlight",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0118",
       "type": "vocabulary",
       "term": "sunglasses",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "kính râm",
       "pronunciations": {
         "default": {
@@ -3890,22 +4358,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "dark glasses worn to protect the eyes from bright sunlight",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0119",
       "type": "vocabulary",
       "term": "scenery",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "phong cảnh",
       "pronunciations": {
         "default": {
@@ -3923,22 +4395,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "the natural or built features of a place considered as a view",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0120",
       "type": "vocabulary",
       "term": "view",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "tầm nhìn, khung cảnh",
       "pronunciations": {
         "default": {
@@ -3956,22 +4432,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "what can be seen from a particular place, especially an attractive scene",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0121",
       "type": "vocabulary",
       "term": "breathtaking",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "adjective",
       "meaningVi": "đẹp ngoạn mục, ngoạn mục",
       "pronunciations": {
         "default": {
@@ -3989,22 +4469,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "extremely impressive, beautiful, or exciting",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0122",
       "type": "vocabulary",
       "term": "picturesque",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "adjective",
       "meaningVi": "đẹp như trong tranh",
       "pronunciations": {
         "default": {
@@ -4022,22 +4506,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "attractive in a way that looks suitable for a picture",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0123",
       "type": "vocabulary",
       "term": "crowded",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "adjective",
       "meaningVi": "đông đúc",
       "pronunciations": {
         "default": {
@@ -4055,22 +4543,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "full of many people in a limited space",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0124",
       "type": "vocabulary",
       "term": "quiet",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "adjective",
       "meaningVi": "yên tĩnh",
       "pronunciations": {
         "default": {
@@ -4088,22 +4580,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "making little noise or having little activity",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0125",
       "type": "vocabulary",
       "term": "peaceful",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "adjective",
       "meaningVi": "thanh bình, hòa bình",
       "pronunciations": {
         "default": {
@@ -4121,22 +4617,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "calm, quiet, and free from disturbance",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0126",
       "type": "vocabulary",
       "term": "exotic",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "adjective",
       "meaningVi": "độc đáo, từ nước ngoài xa xôi",
       "pronunciations": {
         "default": {
@@ -4154,22 +4654,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "unusual and interesting because it comes from a distant place or culture",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0127",
       "type": "vocabulary",
       "term": "local",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "adjective",
       "meaningVi": "địa phương",
       "pronunciations": {
         "default": {
@@ -4187,22 +4691,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "relating to a particular nearby area or the people who live there",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0128",
       "type": "vocabulary",
       "term": "native",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "adjective",
       "meaningVi": "bản địa, bản xứ",
       "pronunciations": {
         "default": {
@@ -4220,22 +4728,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "connected with the place where a person was born or where something naturally originates",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0129",
       "type": "vocabulary",
       "term": "culture",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "văn hóa",
       "pronunciations": {
         "default": {
@@ -4253,22 +4765,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "the beliefs, customs, arts, and ways of life of a group or society",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0130",
       "type": "vocabulary",
       "term": "custom",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "phong tục tập quán",
       "pronunciations": {
         "default": {
@@ -4286,22 +4802,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a traditional and widely accepted way of behaving in a particular society",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0131",
       "type": "vocabulary",
       "term": "hospitality",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "lòng hiếu khách",
       "pronunciations": {
         "default": {
@@ -4319,22 +4839,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "friendly and generous treatment of guests or visitors",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0132",
       "type": "vocabulary",
       "term": "peak season",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "mùa cao điểm du lịch",
       "pronunciations": {
         "default": {
@@ -4352,22 +4876,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "the busiest period of the year for travel to a destination",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0133",
       "type": "vocabulary",
       "term": "off-peak season",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "mùa thấp điểm du lịch",
       "pronunciations": {
         "default": {
@@ -4385,22 +4913,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a less busy travel period when demand and prices are often lower",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0134",
       "type": "vocabulary",
       "term": "budget",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "ngân sách",
       "pronunciations": {
         "default": {
@@ -4418,22 +4950,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a plan for how much money can be spent on a trip or activity",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0135",
       "type": "vocabulary",
       "term": "affordable",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "adjective",
       "meaningVi": "giá cả phải chăng",
       "pronunciations": {
         "default": {
@@ -4451,22 +4987,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "not too expensive for someone to pay for",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0136",
       "type": "vocabulary",
       "term": "expensive",
-      "cefr": null,
+      "cefr": "A1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "adjective",
       "meaningVi": "đắt đỏ",
       "pronunciations": {
         "default": {
@@ -4484,22 +5024,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "costing a lot of money",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0137",
       "type": "vocabulary",
       "term": "luxury",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sang trọng, xa xỉ",
       "pronunciations": {
         "default": {
@@ -4517,22 +5061,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a high level of comfort, quality, and expensive service",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0138",
       "type": "vocabulary",
       "term": "cruise ship",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "tàu du lịch hạng sang",
       "pronunciations": {
         "default": {
@@ -4550,22 +5098,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a large passenger ship used for vacation cruises",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0139",
       "type": "vocabulary",
       "term": "harbor",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "bến cảng",
       "pronunciations": {
         "default": {
@@ -4583,22 +5135,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a protected area of water where ships can shelter or dock",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0140",
       "type": "vocabulary",
       "term": "port",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "cảng biển",
       "pronunciations": {
         "default": {
@@ -4616,22 +5172,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a place on a coast where ships load, unload, and receive passengers",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0141",
       "type": "vocabulary",
       "term": "station",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "nhà ga (tàu, xe)",
       "pronunciations": {
         "default": {
@@ -4649,22 +5209,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a place where trains, buses, or other public transport stop for passengers",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0142",
       "type": "vocabulary",
       "term": "platform",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "sân ga, thềm ga",
       "pronunciations": {
         "default": {
@@ -4682,22 +5246,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a raised area at a station where passengers wait for trains",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0143",
       "type": "vocabulary",
       "term": "stopover",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "điểm dừng chân qua đêm trên đường",
       "pronunciations": {
         "default": {
@@ -4715,22 +5283,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a short stay in a place while traveling to another destination",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0144",
       "type": "vocabulary",
       "term": "commute",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "đi lại hàng ngày (đi làm/đi học)",
       "pronunciations": {
         "default": {
@@ -4748,22 +5320,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "to travel regularly between home and work or school",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0145",
       "type": "vocabulary",
       "term": "passenger seat",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "ghế hành khách (trong xe)",
       "pronunciations": {
         "default": {
@@ -4781,22 +5357,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a seat in a vehicle intended for someone other than the driver",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0146",
       "type": "vocabulary",
       "term": "driver's license",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "bằng lái xe",
       "pronunciations": {
         "default": {
@@ -4814,22 +5394,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "an official document giving a person legal permission to drive",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0147",
       "type": "vocabulary",
       "term": "highway",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "đường cao tốc",
       "pronunciations": {
         "default": {
@@ -4847,22 +5431,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a major road designed for fast travel over long distances",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0148",
       "type": "vocabulary",
       "term": "scenic route",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "tuyến đường có cảnh đẹp",
       "pronunciations": {
         "default": {
@@ -4880,22 +5468,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a route chosen because it offers attractive views",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0149",
       "type": "vocabulary",
       "term": "road trip",
-      "cefr": null,
+      "cefr": "B1",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "chuyến du lịch đường bộ bằng ô tô",
       "pronunciations": {
         "default": {
@@ -4913,22 +5505,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a long journey made by car, often for pleasure",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0150",
       "type": "vocabulary",
       "term": "hitchhike",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "đi nhờ xe",
       "pronunciations": {
         "default": {
@@ -4946,22 +5542,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "to travel by getting free rides from passing vehicles",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0151",
       "type": "vocabulary",
       "term": "wander",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "đi lang thang, tản bộ",
       "pronunciations": {
         "default": {
@@ -4979,22 +5579,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "to walk or travel without a fixed route or clear destination",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0152",
       "type": "vocabulary",
       "term": "roam",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "verb",
       "meaningVi": "đi rong chơi, du ngoạn",
       "pronunciations": {
         "default": {
@@ -5012,22 +5616,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "to move or travel around freely without a fixed route",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0153",
       "type": "vocabulary",
       "term": "set off",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "phrasal-verb",
       "meaningVi": "khởi hành lên đường",
       "pronunciations": {
         "default": {
@@ -5045,22 +5653,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "to begin a journey",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0154",
       "type": "vocabulary",
       "term": "check out of",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "phrasal-verb",
       "meaningVi": "trả phòng (khách sạn)",
       "pronunciations": {
         "default": {
@@ -5078,22 +5690,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "to formally leave a hotel after a stay",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0155",
       "type": "vocabulary",
       "term": "getaway",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "kỳ nghỉ ngắn, chuyến trốn khỏi công việc",
       "pronunciations": {
         "default": {
@@ -5111,22 +5727,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a short vacation or trip taken to relax or escape routine",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0156",
       "type": "vocabulary",
       "term": "staycation",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "noun",
       "meaningVi": "kỳ nghỉ tại chỗ (nghỉ tại nhà/thành phố mình)",
       "pronunciations": {
         "default": {
@@ -5144,22 +5764,26 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a vacation spent at home or near home rather than traveling far",
+      "alternativeForms": []
     },
     {
       "id": "vocab-travel-0157",
       "type": "vocabulary",
       "term": "safe travels",
-      "cefr": null,
+      "cefr": "B2",
       "topicIds": [
         "travel"
       ],
-      "partOfSpeech": null,
+      "partOfSpeech": "phrase",
       "meaningVi": "chúc chuyến đi an toàn",
       "pronunciations": {
         "default": {
@@ -5177,12 +5801,16 @@
         }
       ],
       "collocations": [],
-      "tags": [],
-      "status": "draft",
+      "tags": [
+        "travel"
+      ],
+      "status": "published",
       "source": {
         "kind": "legacy-import",
         "reference": "data/vocabulary/travel.json"
-      }
+      },
+      "definitionEn": "a friendly expression used to wish someone a safe journey",
+      "alternativeForms": []
     }
   ]
 }

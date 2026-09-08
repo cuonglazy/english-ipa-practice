@@ -1,0 +1,5393 @@
+{
+  "schemaVersion": 1,
+  "topicId": "daily-life",
+  "source": "data/v2/vocabulary/daily-life.json",
+  "count": 225,
+  "items": [
+    {
+      "id": "vocab-daily-life-0076",
+      "term": "bedroom",
+      "currentMeaningVi": "phòng ngủ",
+      "currentIpa": "/ˈbedruːm/",
+      "currentExamples": [
+        "My bedroom is on the second floor.",
+        "She painted her bedroom light blue."
+      ],
+      "review": {
+        "canonicalTerm": "bedroom",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a room in a home used mainly for sleeping",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0077",
+      "term": "kitchen",
+      "currentMeaningVi": "phòng bếp",
+      "currentIpa": "/ˈkɪtʃɪn/",
+      "currentExamples": [
+        "The kitchen is full of delicious food smells.",
+        "He is cleaning the kitchen table."
+      ],
+      "review": {
+        "canonicalTerm": "kitchen",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a room or area where food is prepared and cooked",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0078",
+      "term": "bathroom",
+      "currentMeaningVi": "phòng tắm / nhà vệ sinh",
+      "currentIpa": "/ˈbæθruːm/",
+      "currentExamples": [
+        "Where is the bathroom, please?",
+        "She is cleaning the bathroom mirror."
+      ],
+      "review": {
+        "canonicalTerm": "bathroom",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a room containing a toilet, sink, and often a bath or shower",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0079",
+      "term": "balcony",
+      "currentMeaningVi": "ban công",
+      "currentIpa": "/ˈbælkəni/",
+      "currentExamples": [
+        "I love sitting on the balcony to drink coffee.",
+        "There are many flowers on her balcony."
+      ],
+      "review": {
+        "canonicalTerm": "balcony",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a raised outdoor platform attached to the outside of a building",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0080",
+      "term": "garden",
+      "currentMeaningVi": "vườn",
+      "currentIpa": "/ˈɡɑːrdn/",
+      "currentExamples": [
+        "My grandfather loves working in the garden.",
+        "They have a small flower garden in front of the house."
+      ],
+      "review": {
+        "canonicalTerm": "garden",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "an area of ground where flowers, plants, or vegetables are grown",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0081",
+      "term": "garage",
+      "currentMeaningVi": "nhà để xe",
+      "currentIpa": "/ɡəˈrɑːʒ/",
+      "currentExamples": [
+        "He parked the car in the garage.",
+        "We keep old tools in the garage."
+      ],
+      "review": {
+        "canonicalTerm": "garage",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a building or part of a building used for keeping a vehicle",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0082",
+      "term": "door",
+      "currentMeaningVi": "cửa ra vào",
+      "currentIpa": "/dɔːr/",
+      "currentExamples": [
+        "Please close the door when you enter.",
+        "Someone is knocking at the door."
+      ],
+      "review": {
+        "canonicalTerm": "door",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a movable barrier used to open or close an entrance",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0083",
+      "term": "window",
+      "currentMeaningVi": "cửa sổ",
+      "currentIpa": "/ˈwɪndoʊ/",
+      "currentExamples": [
+        "Open the window to let fresh air in.",
+        "I looked out the window and saw a bird."
+      ],
+      "review": {
+        "canonicalTerm": "window",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "an opening in a wall or roof fitted with glass to let in light or air",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0084",
+      "term": "key",
+      "currentMeaningVi": "chìa khóa",
+      "currentIpa": "/kiː/",
+      "currentExamples": [
+        "I lost my house key this morning.",
+        "Here is the key to your room."
+      ],
+      "review": {
+        "canonicalTerm": "key",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a small metal object used to lock or unlock something",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0085",
+      "term": "trash can",
+      "currentMeaningVi": "thùng rác",
+      "currentIpa": "/træʃ kæn/",
+      "currentExamples": [
+        "Throw the empty bottle into the trash can.",
+        "The trash can is full."
+      ],
+      "review": {
+        "canonicalTerm": "trash can",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a container used for waste or rubbish",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0086",
+      "term": "refrigerator",
+      "currentMeaningVi": "tủ lạnh",
+      "currentIpa": "/rɪˈfrɪdʒəreɪtər/",
+      "currentExamples": [
+        "Put the milk back in the refrigerator.",
+        "There is fresh fruit in the refrigerator."
+      ],
+      "review": {
+        "canonicalTerm": "refrigerator",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a large appliance that keeps food and drinks cold",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0087",
+      "term": "microwave",
+      "currentMeaningVi": "lò vi sóng",
+      "currentIpa": "/ˈmaɪkroʊweɪv/",
+      "currentExamples": [
+        "Heat up the food in the microwave for two minutes.",
+        "She uses the microwave to warm milk."
+      ],
+      "review": {
+        "canonicalTerm": "microwave",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "an appliance that cooks or heats food quickly using microwaves",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0088",
+      "term": "washing machine",
+      "currentMeaningVi": "máy giặt",
+      "currentIpa": "/ˈwɑːʃɪŋ məˈʃiːn/",
+      "currentExamples": [
+        "Put your dirty clothes into the washing machine.",
+        "The washing machine is making a strange noise."
+      ],
+      "review": {
+        "canonicalTerm": "washing machine",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a machine used for washing clothes",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0089",
+      "term": "air conditioner",
+      "currentMeaningVi": "máy điều hòa",
+      "currentIpa": "/er kənˈdɪʃənər/",
+      "currentExamples": [
+        "Turn on the air conditioner, it's very hot.",
+        "The air conditioner is broken."
+      ],
+      "review": {
+        "canonicalTerm": "air conditioner",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a machine that cools and controls the air in a room or building",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0090",
+      "term": "fan",
+      "currentMeaningVi": "quạt",
+      "currentIpa": "/fæn/",
+      "currentExamples": [
+        "The ceiling fan is spinning slowly.",
+        "Please turn off the fan when you leave."
+      ],
+      "review": {
+        "canonicalTerm": "fan",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a device with rotating blades that moves air",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0091",
+      "term": "lamp",
+      "currentMeaningVi": "đèn bàn",
+      "currentIpa": "/læmp/",
+      "currentExamples": [
+        "I turned on the desk lamp to read.",
+        "She bought a beautiful new lamp."
+      ],
+      "review": {
+        "canonicalTerm": "lamp",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a device that produces light, usually for a room or desk",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0092",
+      "term": "mirror",
+      "currentMeaningVi": "gương",
+      "currentIpa": "/ˈmɪrər/",
+      "currentExamples": [
+        "He looked at himself in the mirror.",
+        "The bathroom mirror needs cleaning."
+      ],
+      "review": {
+        "canonicalTerm": "mirror",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a smooth surface that reflects an image",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0093",
+      "term": "towel",
+      "currentMeaningVi": "khăn tắm",
+      "currentIpa": "/ˈtaʊəl/",
+      "currentExamples": [
+        "Here is a clean towel for you.",
+        "Dry your hands with this towel."
+      ],
+      "review": {
+        "canonicalTerm": "towel",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a piece of absorbent cloth used for drying yourself or things",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0094",
+      "term": "soap",
+      "currentMeaningVi": "xà phòng",
+      "currentIpa": "/soʊp/",
+      "currentExamples": [
+        "Wash your hands with soap and water.",
+        "This soap smells like lavender."
+      ],
+      "review": {
+        "canonicalTerm": "soap",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a substance used with water for washing and cleaning",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0095",
+      "term": "shampoo",
+      "currentMeaningVi": "dầu gội",
+      "currentIpa": "/ʃæmˈpuː/",
+      "currentExamples": [
+        "I bought a bottle of herbal shampoo.",
+        "She ran out of shampoo."
+      ],
+      "review": {
+        "canonicalTerm": "shampoo",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a liquid product used for washing hair",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0096",
+      "term": "toothpaste",
+      "currentMeaningVi": "kem đánh răng",
+      "currentIpa": "/ˈtuːθpeɪst/",
+      "currentExamples": [
+        "Squeeze a small amount of toothpaste onto the brush.",
+        "We need to buy more toothpaste."
+      ],
+      "review": {
+        "canonicalTerm": "toothpaste",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a paste used with a toothbrush to clean teeth",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0097",
+      "term": "toothbrush",
+      "currentMeaningVi": "bàn chải đánh răng",
+      "currentIpa": "/ˈtuːθbrʌʃ/",
+      "currentExamples": [
+        "You should change your toothbrush every three months.",
+        "He dropped his toothbrush on the floor."
+      ],
+      "review": {
+        "canonicalTerm": "toothbrush",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a small brush used for cleaning teeth",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0098",
+      "term": "umbrella",
+      "currentMeaningVi": "ô, dù",
+      "currentIpa": "/ʌmˈbrelə/",
+      "currentExamples": [
+        "Take an umbrella with you in case it rains.",
+        "She opened her umbrella when it started raining."
+      ],
+      "review": {
+        "canonicalTerm": "umbrella",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a folding device used for protection from rain or strong sun",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0099",
+      "term": "wallet",
+      "currentMeaningVi": "ví tiền (nam)",
+      "currentIpa": "/ˈwɑːlɪt/",
+      "currentExamples": [
+        "I forgot my wallet at home.",
+        "He keeps his ID card in his wallet."
+      ],
+      "review": {
+        "canonicalTerm": "wallet",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a small flat case used for carrying money and cards",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0100",
+      "term": "purse",
+      "currentMeaningVi": "ví/túi xách (nữ)",
+      "currentIpa": "/pɜːrs/",
+      "currentExamples": [
+        "She carries her lipstick in her purse.",
+        "Her purse matches her shoes."
+      ],
+      "review": {
+        "canonicalTerm": "purse",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a small bag or wallet used for carrying money and personal items",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0101",
+      "term": "backpack",
+      "currentMeaningVi": "ba lô",
+      "currentIpa": "/ˈbækpæk/",
+      "currentExamples": [
+        "He puts his books into his backpack.",
+        "My backpack is very heavy today."
+      ],
+      "review": {
+        "canonicalTerm": "backpack",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a bag carried on the back with two shoulder straps",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0102",
+      "term": "slippers",
+      "currentMeaningVi": "dép đi trong nhà",
+      "currentIpa": "/ˈslɪpərz/",
+      "currentExamples": [
+        "Please wear slippers inside the house.",
+        "She bought a comfortable pair of slippers."
+      ],
+      "review": {
+        "canonicalTerm": "slippers",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "soft comfortable shoes worn mainly inside the home",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0103",
+      "term": "pajamas",
+      "currentMeaningVi": "bộ đồ ngủ",
+      "currentIpa": "/pəˈdʒæməz/",
+      "currentExamples": [
+        "I change into my pajamas before going to bed.",
+        "These silk pajamas feel very soft."
+      ],
+      "review": {
+        "canonicalTerm": "pajamas",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "clothes worn for sleeping",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0104",
+      "term": "blanket",
+      "currentMeaningVi": "chăn, mền",
+      "currentIpa": "/ˈblæŋkɪt/",
+      "currentExamples": [
+        "Pull up the blanket if you feel cold.",
+        "She wrapped herself in a warm blanket."
+      ],
+      "review": {
+        "canonicalTerm": "blanket",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a large warm covering used on a bed",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0105",
+      "term": "pillow",
+      "currentMeaningVi": "gối",
+      "currentIpa": "/ˈpɪloʊ/",
+      "currentExamples": [
+        "I like sleeping with two soft pillows.",
+        "He rested his head on the pillow."
+      ],
+      "review": {
+        "canonicalTerm": "pillow",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a soft support for the head when sleeping or resting",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0106",
+      "term": "curtain",
+      "currentMeaningVi": "rèm cửa",
+      "currentIpa": "/ˈkɜːrtn/",
+      "currentExamples": [
+        "Close the curtain to block the sunlight.",
+        "She opened the curtains in the morning."
+      ],
+      "review": {
+        "canonicalTerm": "curtain",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a piece of cloth hung at a window or around a space",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0107",
+      "term": "carpet",
+      "currentMeaningVi": "thảm trải sàn",
+      "currentIpa": "/ˈkɑːrpɪt/",
+      "currentExamples": [
+        "The dog is lying on the carpet.",
+        "We bought a new red carpet for the living room."
+      ],
+      "review": {
+        "canonicalTerm": "carpet",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a thick floor covering made of fabric",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0108",
+      "term": "wardrobe",
+      "currentMeaningVi": "tủ quần áo",
+      "currentIpa": "/ˈwɔːrdroʊb/",
+      "currentExamples": [
+        "Hang your coat in the wardrobe.",
+        "Her wardrobe is full of colorful dresses."
+      ],
+      "review": {
+        "canonicalTerm": "wardrobe",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a large cupboard used for storing clothes",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0109",
+      "term": "shelf",
+      "currentMeaningVi": "kệ, giá sách",
+      "currentIpa": "/ʃelf/",
+      "currentExamples": [
+        "He put the books back on the shelf.",
+        "There is a small plant on the wall shelf."
+      ],
+      "review": {
+        "canonicalTerm": "shelf",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a flat surface used for holding or displaying things",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0110",
+      "term": "drawer",
+      "currentMeaningVi": "ngăn kéo",
+      "currentIpa": "/drɔːr/",
+      "currentExamples": [
+        "I keep my socks in the top drawer.",
+        "Open the drawer to find your pen."
+      ],
+      "review": {
+        "canonicalTerm": "drawer",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a box-shaped part of furniture that slides in and out for storage",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0111",
+      "term": "comb",
+      "currentMeaningVi": "cái lược",
+      "currentIpa": "/koʊm/",
+      "currentExamples": [
+        "She looks for her comb in the drawer.",
+        "I need a comb to neat my hair."
+      ],
+      "review": {
+        "canonicalTerm": "comb",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a flat tool with teeth used for arranging hair",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0112",
+      "term": "scissors",
+      "currentMeaningVi": "cái kéo",
+      "currentIpa": "/ˈsɪzərz/",
+      "currentExamples": [
+        "Be careful when using these sharp scissors.",
+        "Where did you put the kitchen scissors?"
+      ],
+      "review": {
+        "canonicalTerm": "scissors",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a cutting tool with two blades joined in the middle",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0113",
+      "term": "tissue",
+      "currentMeaningVi": "khăn giấy",
+      "currentIpa": "/ˈtɪʃuː/",
+      "currentExamples": [
+        "Pass me a tissue, please.",
+        "I always keep a box of tissues on my desk."
+      ],
+      "review": {
+        "canonicalTerm": "tissue",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a soft thin piece of paper used for wiping the nose or face",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0114",
+      "term": "combining",
+      "currentMeaningVi": "sự kết hợp",
+      "currentIpa": "/kəmˈbaɪnɪŋ/",
+      "currentExamples": [
+        "Combining work and rest is necessary for health.",
+        "She likes combining different flavors in her cooking."
+      ],
+      "review": {
+        "canonicalTerm": "combining",
+        "alternativeForms": [],
+        "cefr": null,
+        "partOfSpeech": null,
+        "definitionEn": "",
+        "collocations": [],
+        "tags": [],
+        "approved": false,
+        "notes": "Manual cleanup required: awkward legacy headword; do not auto-apply."
+      }
+    },
+    {
+      "id": "vocab-daily-life-0115",
+      "term": "iron",
+      "currentMeaningVi": "bàn là, bàn ủi",
+      "currentIpa": "/ˈaɪərn/",
+      "currentExamples": [
+        "Don't touch the iron while it is hot.",
+        "The electric iron is on the table."
+      ],
+      "review": {
+        "canonicalTerm": "iron",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "an electrical appliance used to remove wrinkles from clothes",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0116",
+      "term": "sink",
+      "currentMeaningVi": "bồn rửa mặt / bồn rửa bát",
+      "currentIpa": "/sɪŋk/",
+      "currentExamples": [
+        "Put the dirty plates in the kitchen sink.",
+        "Water is running from the bathroom sink."
+      ],
+      "review": {
+        "canonicalTerm": "sink",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a bowl-shaped fixture with a water supply used for washing",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0117",
+      "term": "faucet",
+      "currentMeaningVi": "vòi nước",
+      "currentIpa": "/ˈfɔːsɪt/",
+      "currentExamples": [
+        "Turn off the faucet after washing your hands.",
+        "The bathroom faucet is leaking."
+      ],
+      "review": {
+        "canonicalTerm": "faucet",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a device that controls the flow of water from a pipe",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0118",
+      "term": "plug",
+      "currentMeaningVi": "phích cắm / ổ cắm điện",
+      "currentIpa": "/plʌɡ/",
+      "currentExamples": [
+        "Insert the plug into the wall socket.",
+        "He pulled out the plug after charging."
+      ],
+      "review": {
+        "canonicalTerm": "plug",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a device inserted into an electrical socket to connect equipment to power",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0119",
+      "term": "socket",
+      "currentMeaningVi": "ổ cắm điện",
+      "currentIpa": "/ˈsɑːkɪt/",
+      "currentExamples": [
+        "Don't touch the electrical socket with wet hands.",
+        "There is a socket next to the bed."
+      ],
+      "review": {
+        "canonicalTerm": "socket",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a fixed electrical outlet into which a plug is inserted",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0120",
+      "term": "light switch",
+      "currentMeaningVi": "công tắc đèn",
+      "currentIpa": "/laɪt swɪtʃ/",
+      "currentExamples": [
+        "The light switch is near the entrance door.",
+        "He flipped the light switch to turn on the room light."
+      ],
+      "review": {
+        "canonicalTerm": "light switch",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a switch used to turn a light on or off",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0121",
+      "term": "doorbell",
+      "currentMeaningVi": "chuông cửa",
+      "currentIpa": "/ˈdɔːrbel/",
+      "currentExamples": [
+        "Someone is ringing the doorbell.",
+        "Press the doorbell to let them know you are here."
+      ],
+      "review": {
+        "canonicalTerm": "doorbell",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a bell or electronic device used to signal that someone is at the door",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0122",
+      "term": "mail",
+      "currentMeaningVi": "thư từ / bưu phẩm",
+      "currentIpa": "/meɪl/",
+      "currentExamples": [
+        "Did you check the mail today?",
+        "The postman delivered the mail this morning."
+      ],
+      "review": {
+        "canonicalTerm": "mail",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "letters and parcels sent or delivered by a postal service",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0123",
+      "term": "mailbox",
+      "currentMeaningVi": "hòm thư",
+      "currentIpa": "/ˈmeɪlbiɑːks/",
+      "currentExamples": [
+        "There is a letter in the mailbox.",
+        "He opened the mailbox to check for news."
+      ],
+      "review": {
+        "canonicalTerm": "mailbox",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a box where letters and other mail are delivered or collected",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0124",
+      "term": "neighbor",
+      "currentMeaningVi": "hàng xóm",
+      "currentIpa": "/ˈneɪbər/",
+      "currentExamples": [
+        "Our next-door neighbor is very friendly.",
+        "I greeted my neighbor this morning."
+      ],
+      "review": {
+        "canonicalTerm": "neighbor",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a person who lives near or next to you",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0125",
+      "term": "neighborhood",
+      "currentMeaningVi": "Khu dân cư / xóm giềng",
+      "currentIpa": "/ˈneɪbərhʊd/",
+      "currentExamples": [
+        "This is a quiet and safe neighborhood.",
+        "They moved to a new neighborhood last month."
+      ],
+      "review": {
+        "canonicalTerm": "neighborhood",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "an area of a town or city where people live near one another",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0126",
+      "term": "apartment",
+      "currentMeaningVi": "căn hộ",
+      "currentIpa": "/əˈpɑːrtmənt/",
+      "currentExamples": [
+        "She lives in a small apartment downtown.",
+        "Their apartment has a great view of the city."
+      ],
+      "review": {
+        "canonicalTerm": "apartment",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a set of rooms for living in, usually on one floor of a building",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0127",
+      "term": "elevator",
+      "currentMeaningVi": "thang máy",
+      "currentIpa": "/ˈelɪveɪtər/",
+      "currentExamples": [
+        "Take the elevator to the fifth floor.",
+        "The elevator is out of order today."
+      ],
+      "review": {
+        "canonicalTerm": "elevator",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a machine that carries people or goods between floors of a building",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0128",
+      "term": "stairs",
+      "currentMeaningVi": "cầu thang bộ",
+      "currentIpa": "/sterz/",
+      "currentExamples": [
+        "He walked up the stairs to his room.",
+        "Walking up the stairs is good exercise."
+      ],
+      "review": {
+        "canonicalTerm": "stairs",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a set of steps used for moving between different levels",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0129",
+      "term": "hallway",
+      "currentMeaningVi": "hành lang",
+      "currentIpa": "/ˈhɔːlweɪ/",
+      "currentExamples": [
+        "The hallway is dark without light.",
+        "Children are playing in the hallway."
+      ],
+      "review": {
+        "canonicalTerm": "hallway",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a passage inside a building that connects rooms",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0130",
+      "term": "roof",
+      "currentMeaningVi": "mái nhà",
+      "currentIpa": "/ruːf/",
+      "currentExamples": [
+        "Rain was falling on the roof.",
+        "They repaired the leaking roof yesterday."
+      ],
+      "review": {
+        "canonicalTerm": "roof",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the structure that covers the top of a building",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0131",
+      "term": "basement",
+      "currentMeaningVi": "tầng hầm",
+      "currentIpa": "/ˈbeɪsmənt/",
+      "currentExamples": [
+        "We store old furniture in the basement.",
+        "The laundry room is in the basement."
+      ],
+      "review": {
+        "canonicalTerm": "basement",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a part of a building that is partly or completely below ground level",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0132",
+      "term": "attic",
+      "currentMeaningVi": "gác xếp / tầng áp mái",
+      "currentIpa": "/ˈætɪk/",
+      "currentExamples": [
+        "There are boxes of old clothes in the attic.",
+        "He found an old trunk in the attic."
+      ],
+      "review": {
+        "canonicalTerm": "attic",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a space or room directly under the roof of a house",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0133",
+      "term": "backyard",
+      "currentMeaningVi": "sân sau",
+      "currentIpa": "/ˌbækˈjɑːrd/",
+      "currentExamples": [
+        "The kids are playing soccer in the backyard.",
+        "We had a barbecue in the backyard."
+      ],
+      "review": {
+        "canonicalTerm": "backyard",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "an area of ground behind a house",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0134",
+      "term": "fence",
+      "currentMeaningVi": "hàng rào",
+      "currentIpa": "/fens/",
+      "currentExamples": [
+        "Our dog jumped over the wooden fence.",
+        "They painted the fence white."
+      ],
+      "review": {
+        "canonicalTerm": "fence",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a structure around an area made from wood, metal, or other material",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0135",
+      "term": "gate",
+      "currentMeaningVi": "cổng",
+      "currentIpa": "/ɡeɪt/",
+      "currentExamples": [
+        "Please close the front gate.",
+        "He stood at the gate waiting for her."
+      ],
+      "review": {
+        "canonicalTerm": "gate",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a movable barrier used to open or close an entrance in a fence or wall",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0136",
+      "term": "driveway",
+      "currentMeaningVi": "đường dẫn vào nhà (để xe)",
+      "currentIpa": "/ˈdraɪvweɪ/",
+      "currentExamples": [
+        "There is a car parked on the driveway.",
+        "He swept the fallen leaves off the driveway."
+      ],
+      "review": {
+        "canonicalTerm": "driveway",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a private road leading from a street to a house or garage",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0137",
+      "term": "porch",
+      "currentMeaningVi": "hiên nhà",
+      "currentIpa": "/pɔːrtʃ/",
+      "currentExamples": [
+        "My grandmother sits on the porch every afternoon.",
+        "They left their dirty shoes on the porch."
+      ],
+      "review": {
+        "canonicalTerm": "porch",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a covered area at the entrance of a house",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0138",
+      "term": "broom",
+      "currentMeaningVi": "cái chổi",
+      "currentIpa": "/bruːm/",
+      "currentExamples": [
+        "Use the broom to sweep the floor.",
+        "She bought a new broom for the kitchen."
+      ],
+      "review": {
+        "canonicalTerm": "broom",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a long-handled tool used for sweeping floors",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0139",
+      "term": "dustpan",
+      "currentMeaningVi": "cái hót rác",
+      "currentIpa": "/ˈdʌstpæn/",
+      "currentExamples": [
+        "Collect the dust with a dustpan.",
+        "Where is the dustpan and broom?"
+      ],
+      "review": {
+        "canonicalTerm": "dustpan",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a small flat container used for collecting dirt after sweeping",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0140",
+      "term": "bucket",
+      "currentMeaningVi": "cái xô",
+      "currentIpa": "/ˈbʌkɪt/",
+      "currentExamples": [
+        "Fill the bucket with soapy water.",
+        "He carried a bucket of water to the garden."
+      ],
+      "review": {
+        "canonicalTerm": "bucket",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "an open container with a handle used for carrying liquids or other things",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0141",
+      "term": "sponge",
+      "currentMeaningVi": "miếng bọt biển rửa bát",
+      "currentIpa": "/spʌndʒ/",
+      "currentExamples": [
+        "Wipe the kitchen counter with a damp sponge.",
+        "She needs a new sponge for washing dishes."
+      ],
+      "review": {
+        "canonicalTerm": "sponge",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a soft absorbent material used for washing or cleaning",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0142",
+      "term": "detergent",
+      "currentMeaningVi": "bột giặt / nước giặt",
+      "currentIpa": "/dɪˈtɜːrdʒənt/",
+      "currentExamples": [
+        "Add laundry detergent before starting the machine.",
+        "This detergent smells very fresh."
+      ],
+      "review": {
+        "canonicalTerm": "detergent",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a cleaning substance used for washing clothes, dishes, or surfaces",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0143",
+      "term": "clothespin",
+      "currentMeaningVi": "kẹp quần áo",
+      "currentIpa": "/ˈkloʊðzpɪn/",
+      "currentExamples": [
+        "Use clothes pins to secure the clothes on the line.",
+        "She dropped a clothespin on the ground."
+      ],
+      "review": {
+        "canonicalTerm": "clothespin",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a small clip used for holding clothes on a clothesline",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0144",
+      "term": "hanger",
+      "currentMeaningVi": "móc treo quần áo",
+      "currentIpa": "/ˈhæŋər/",
+      "currentExamples": [
+        "Put your shirt on a clothes hanger.",
+        "I need more wooden hangers for my coats."
+      ],
+      "review": {
+        "canonicalTerm": "hanger",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a shaped object used for hanging clothes",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0145",
+      "term": "stain",
+      "currentMeaningVi": "vết bẩn / vết ố",
+      "currentIpa": "/steɪn/",
+      "currentExamples": [
+        "There is a coffee stain on his shirt.",
+        "This soap can remove tough stains."
+      ],
+      "review": {
+        "canonicalTerm": "stain",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a dirty or discolored mark that is difficult to remove",
+        "collocations": [],
+        "tags": [
+          "home",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0146",
+      "term": "clean up",
+      "currentMeaningVi": "dọn dẹp sạch sẽ",
+      "currentIpa": "/kliːn ʌp/",
+      "currentExamples": [
+        "Please clean up your room before guests arrive.",
+        "They cleaned up the kitchen after dinner."
+      ],
+      "review": {
+        "canonicalTerm": "clean up",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrasal-verb",
+        "definitionEn": "to make a place clean and tidy by removing dirt or unwanted things",
+        "collocations": [],
+        "tags": [
+          "household",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0147",
+      "term": "tidy up",
+      "currentMeaningVi": "sắp xếp gọn gàng",
+      "currentIpa": "/ˈtaɪdi ʌp/",
+      "currentExamples": [
+        "I will tidy up my desk after work.",
+        "She tidied up the toys in the living room."
+      ],
+      "review": {
+        "canonicalTerm": "tidy up",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrasal-verb",
+        "definitionEn": "to make a place neat by putting things in the correct places",
+        "collocations": [],
+        "tags": [
+          "household",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0148",
+      "term": "throw away",
+      "currentMeaningVi": "vứt đi",
+      "currentIpa": "/θroʊ əˈweɪ/",
+      "currentExamples": [
+        "Don't throw away food leftovers.",
+        "She threw away the old newspapers."
+      ],
+      "review": {
+        "canonicalTerm": "throw away",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrasal-verb",
+        "definitionEn": "to get rid of something that is no longer wanted",
+        "collocations": [],
+        "tags": [
+          "household",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0149",
+      "term": "put away",
+      "currentMeaningVi": "cất đồ vào đúng vị trí",
+      "currentIpa": "/pʊt əˈweɪ/",
+      "currentExamples": [
+        "Put away your shoes when you enter.",
+        "She put away the groceries into the cupboard."
+      ],
+      "review": {
+        "canonicalTerm": "put away",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrasal-verb",
+        "definitionEn": "to return something to its proper storage place",
+        "collocations": [],
+        "tags": [
+          "household",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0150",
+      "term": "hang up",
+      "currentMeaningVi": "treo lên",
+      "currentIpa": "/hæŋ ʌp/",
+      "currentExamples": [
+        "Hang up your jacket on the hook.",
+        "She hung up the laundry to dry."
+      ],
+      "review": {
+        "canonicalTerm": "hang up",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrasal-verb",
+        "definitionEn": "to place something on a hook or hanger",
+        "collocations": [],
+        "tags": [
+          "household",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0151",
+      "term": "turn on",
+      "currentMeaningVi": "bật (thiết bị)",
+      "currentIpa": "/tɜːrn ɑːn/",
+      "currentExamples": [
+        "Turn on the TV to watch the news.",
+        "He turned on the light because it was dark."
+      ],
+      "review": {
+        "canonicalTerm": "turn on",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrasal-verb",
+        "definitionEn": "to start a device, machine, light, or supply of power",
+        "collocations": [],
+        "tags": [
+          "household",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0152",
+      "term": "turn down",
+      "currentMeaningVi": "vặn nhỏ (âm lượng/nhiệt độ)",
+      "currentIpa": "/tɜːrn daʊn/",
+      "currentExamples": [
+        "Please turn down the music, it's too loud.",
+        "She turned down the air conditioner setting."
+      ],
+      "review": {
+        "canonicalTerm": "turn down",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrasal-verb",
+        "definitionEn": "to reduce the level of sound, heat, light, or another setting",
+        "collocations": [],
+        "tags": [
+          "household",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0153",
+      "term": "turn up",
+      "currentMeaningVi": "vặn to (âm lượng/nhiệt độ)",
+      "currentIpa": "/tɜːrn ʌp/",
+      "currentExamples": [
+        "Can you turn up the radio? I love this song.",
+        "He turned up the heat because it was cold."
+      ],
+      "review": {
+        "canonicalTerm": "turn up",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrasal-verb",
+        "definitionEn": "to increase the level of sound, heat, light, or another setting",
+        "collocations": [],
+        "tags": [
+          "household",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0154",
+      "term": "plug in",
+      "currentMeaningVi": "cắm điện",
+      "currentIpa": "/plʌɡ ɪn/",
+      "currentExamples": [
+        "Plug in the kettle to boil water.",
+        "I forgot to plug in my phone last night."
+      ],
+      "review": {
+        "canonicalTerm": "plug in",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrasal-verb",
+        "definitionEn": "to connect an electrical device to a power supply",
+        "collocations": [],
+        "tags": [
+          "household",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0155",
+      "term": "unplug",
+      "currentMeaningVi": "rút phích cắm",
+      "currentIpa": "/ˌʌnˈplʌɡ/",
+      "currentExamples": [
+        "Unplug the toaster after using it.",
+        "She unplugged the TV before going on vacation."
+      ],
+      "review": {
+        "canonicalTerm": "unplug",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "verb",
+        "definitionEn": "to remove a plug from an electrical socket",
+        "collocations": [],
+        "tags": [
+          "household",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0156",
+      "term": "boil water",
+      "currentMeaningVi": "đun sôi nước",
+      "currentIpa": "/bɔɪl ˈwɔːtər/",
+      "currentExamples": [
+        "I boil water to make tea in the morning.",
+        "Wait for the water to boil before adding noodles."
+      ],
+      "review": {
+        "canonicalTerm": "boil water",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to heat water until it reaches boiling point",
+        "collocations": [],
+        "tags": [
+          "household",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0157",
+      "term": "prepare meals",
+      "currentMeaningVi": "chuẩn bị bữa ăn",
+      "currentIpa": "/prɪˈper miːlz/",
+      "currentExamples": [
+        "She spends an hour preparing meals every day.",
+        "They like preparing meals together on weekends."
+      ],
+      "review": {
+        "canonicalTerm": "prepare meals",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to get food ready for eating by planning, cooking, or arranging it",
+        "collocations": [],
+        "tags": [
+          "household",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0158",
+      "term": "leftovers",
+      "currentMeaningVi": "thức ăn thừa",
+      "currentIpa": "/ˈleftoʊvərz/",
+      "currentExamples": [
+        "We ate leftovers from dinner for lunch.",
+        "Put the leftovers into a plastic container."
+      ],
+      "review": {
+        "canonicalTerm": "leftovers",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "food that remains after a meal and can be eaten later",
+        "collocations": [],
+        "tags": [
+          "household",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0159",
+      "term": "snack",
+      "currentMeaningVi": "món ăn vặt / bữa phụ",
+      "currentIpa": "/snæk/",
+      "currentExamples": [
+        "I usually have a light snack at 4 p.m.",
+        "She bought some snacks for the movie night."
+      ],
+      "review": {
+        "canonicalTerm": "snack",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a small amount of food eaten between regular meals",
+        "collocations": [],
+        "tags": [
+          "household",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0160",
+      "term": "eat out",
+      "currentMeaningVi": "ăn ngoài (nhà hàng)",
+      "currentIpa": "/iːt aʊt/",
+      "currentExamples": [
+        "We prefer to eat out on Friday nights.",
+        "Eating out too often can be expensive."
+      ],
+      "review": {
+        "canonicalTerm": "eat out",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrasal-verb",
+        "definitionEn": "to eat a meal at a restaurant or somewhere away from home",
+        "collocations": [],
+        "tags": [
+          "household",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0161",
+      "term": "order food",
+      "currentMeaningVi": "đặt đồ ăn về nhà",
+      "currentIpa": "/ˈɔːrdər fuːd/",
+      "currentExamples": [
+        "Let's order food delivery tonight.",
+        "She ordered food through a smartphone app."
+      ],
+      "review": {
+        "canonicalTerm": "order food",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to request prepared food from a restaurant or delivery service",
+        "collocations": [],
+        "tags": [
+          "household",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0162",
+      "term": "grocery list",
+      "currentMeaningVi": "danh sách đi chợ",
+      "currentIpa": "/ˈɡroʊsəri lɪst/",
+      "currentExamples": [
+        "Make a grocery list before going to the supermarket.",
+        "I forgot to bring my grocery list."
+      ],
+      "review": {
+        "canonicalTerm": "grocery list",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a written list of food and household items to buy",
+        "collocations": [],
+        "tags": [
+          "household",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0163",
+      "term": "supermarket",
+      "currentMeaningVi": "siêu thị",
+      "currentIpa": "/ˈsuːpərmɑːrkɪt/",
+      "currentExamples": [
+        "The supermarket is close to my house.",
+        "She is shopping for fresh vegetables at the supermarket."
+      ],
+      "review": {
+        "canonicalTerm": "supermarket",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a large self-service store selling food and household goods",
+        "collocations": [],
+        "tags": [
+          "household",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0164",
+      "term": "convenience store",
+      "currentMeaningVi": "cửa hàng tiện lợi",
+      "currentIpa": "/kənˈviːniəns stɔːr/",
+      "currentExamples": [
+        "I bought a bottle of water at the convenience store.",
+        "The convenience store is open 24 hours."
+      ],
+      "review": {
+        "canonicalTerm": "convenience store",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a small shop that stays open long hours and sells everyday items",
+        "collocations": [],
+        "tags": [
+          "household",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0165",
+      "term": "receipt",
+      "currentMeaningVi": "hóa đơn thanh toán",
+      "currentIpa": "/rɪˈsiːt/",
+      "currentExamples": [
+        "Keep your receipt in case you want to return items.",
+        "The cashier handed me the receipt."
+      ],
+      "review": {
+        "canonicalTerm": "receipt",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a written or printed record showing that something has been paid for",
+        "collocations": [],
+        "tags": [
+          "money",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0166",
+      "term": "cash",
+      "currentMeaningVi": "tiền mặt",
+      "currentIpa": "/kæʃ/",
+      "currentExamples": [
+        "Do you prefer to pay in cash or by card?",
+        "I don't have enough cash in my wallet."
+      ],
+      "review": {
+        "canonicalTerm": "cash",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "money in the form of coins and banknotes",
+        "collocations": [],
+        "tags": [
+          "money",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0167",
+      "term": "credit card",
+      "currentMeaningVi": "thẻ tín dụng",
+      "currentIpa": "/ˈkredɪt kɑːrd/",
+      "currentExamples": [
+        "She paid for her groceries with a credit card.",
+        "Be careful not to overspend on your credit card."
+      ],
+      "review": {
+        "canonicalTerm": "credit card",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a card that allows you to buy things using borrowed money",
+        "collocations": [],
+        "tags": [
+          "money",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0168",
+      "term": "change",
+      "currentMeaningVi": "tiền thối / tiền lẻ",
+      "currentIpa": "/tʃeɪndʒ/",
+      "currentExamples": [
+        "Here is your change, sir.",
+        "Do you have any small change for the bus?"
+      ],
+      "review": {
+        "canonicalTerm": "change",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "money returned to a customer after paying more than the exact price",
+        "collocations": [],
+        "tags": [
+          "money",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0169",
+      "term": "expensive",
+      "currentMeaningVi": "đắt đỏ",
+      "currentIpa": "/ɪkˈspensɪv/",
+      "currentExamples": [
+        "Eating out every day is expensive.",
+        "This coat is too expensive for me."
+      ],
+      "review": {
+        "canonicalTerm": "expensive",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "adjective",
+        "definitionEn": "costing a lot of money",
+        "collocations": [],
+        "tags": [
+          "household",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0170",
+      "term": "cheap",
+      "currentMeaningVi": "rẻ",
+      "currentIpa": "/tʃiːp/",
+      "currentExamples": [
+        "Vegetables are cheap at the local market.",
+        "I found a cheap pair of shoes on sale."
+      ],
+      "review": {
+        "canonicalTerm": "cheap",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "adjective",
+        "definitionEn": "costing relatively little money",
+        "collocations": [],
+        "tags": [
+          "household",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0171",
+      "term": "discount",
+      "currentMeaningVi": "sự giảm giá",
+      "currentIpa": "/ˈdɪskaʊnt/",
+      "currentExamples": [
+        "They are offering a 20% discount today.",
+        "I bought this dress at a discount."
+      ],
+      "review": {
+        "canonicalTerm": "discount",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a reduction in the usual price of something",
+        "collocations": [],
+        "tags": [
+          "money",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0172",
+      "term": "sale",
+      "currentMeaningVi": "đợt giảm giá",
+      "currentIpa": "/seɪl/",
+      "currentExamples": [
+        "This store is having a big clearance sale.",
+        "I bought these clothes on sale."
+      ],
+      "review": {
+        "canonicalTerm": "sale",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a period when goods are sold at reduced prices",
+        "collocations": [],
+        "tags": [
+          "money",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0173",
+      "term": "budget",
+      "currentMeaningVi": "ngân sách",
+      "currentIpa": "/ˈbʌdʒɪt/",
+      "currentExamples": [
+        "I try to stick to my monthly budget.",
+        "We need to manage our family budget wisely."
+      ],
+      "review": {
+        "canonicalTerm": "budget",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a plan for how much money can be spent and how it will be used",
+        "collocations": [],
+        "tags": [
+          "money",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0174",
+      "term": "pay bills",
+      "currentMeaningVi": "thanh toán hóa đơn",
+      "currentIpa": "/peɪ bɪlz/",
+      "currentExamples": [
+        "I pay my electricity bill at the end of the month.",
+        "She pays all her bills online."
+      ],
+      "review": {
+        "canonicalTerm": "pay bills",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to give money that is owed for services, goods, rent, or other charges",
+        "collocations": [],
+        "tags": [
+          "money",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0175",
+      "term": "electricity bill",
+      "currentMeaningVi": "hóa đơn tiền điện",
+      "currentIpa": "/ɪˌlekˈtrɪsəti bɪl/",
+      "currentExamples": [
+        "Our electricity bill was very high this summer.",
+        "He forgot to pay the electricity bill."
+      ],
+      "review": {
+        "canonicalTerm": "electricity bill",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a statement showing how much must be paid for electricity used",
+        "collocations": [],
+        "tags": [
+          "money",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0176",
+      "term": "water bill",
+      "currentMeaningVi": "hóa đơn tiền nước",
+      "currentIpa": "/ˈwɔːtər bɪl/",
+      "currentExamples": [
+        "The water bill comes once a month.",
+        "We need to reduce water usage to lower the bill."
+      ],
+      "review": {
+        "canonicalTerm": "water bill",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a statement showing how much must be paid for water used",
+        "collocations": [],
+        "tags": [
+          "money",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0177",
+      "term": "rent",
+      "currentMeaningVi": "tiền thuê nhà / thuê",
+      "currentIpa": "/rent/",
+      "currentExamples": [
+        "Rent is due on the first day of the month.",
+        "They rent a two-bedroom apartment near downtown."
+      ],
+      "review": {
+        "canonicalTerm": "rent",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "money paid regularly to use a house, apartment, or other property",
+        "collocations": [],
+        "tags": [
+          "money",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0178",
+      "term": "commute",
+      "currentMeaningVi": "việc đi lại hằng ngày (đi làm/đi học)",
+      "currentIpa": "/kəˈmjuːt/",
+      "currentExamples": [
+        "My daily commute takes about 45 minutes.",
+        "He commutes to work by train every day."
+      ],
+      "review": {
+        "canonicalTerm": "commute",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the regular journey between home and work or school",
+        "collocations": [],
+        "tags": [
+          "transport",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0179",
+      "term": "rush hour",
+      "currentMeaningVi": "giờ cao điểm",
+      "currentIpa": "/rʌʃ ˈaʊər/",
+      "currentExamples": [
+        "Avoid driving during rush hour if possible.",
+        "The subway is extremely crowded during rush hour."
+      ],
+      "review": {
+        "canonicalTerm": "rush hour",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a busy time when many people are traveling to or from work",
+        "collocations": [],
+        "tags": [
+          "transport",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0180",
+      "term": "bus stop",
+      "currentMeaningVi": "trạm xe buýt",
+      "currentIpa": "/bʌs stɑːp/",
+      "currentExamples": [
+        "I am waiting for my friend at the bus stop.",
+        "There is a bus stop right in front of my home."
+      ],
+      "review": {
+        "canonicalTerm": "bus stop",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a place where buses regularly stop to pick up or drop off passengers",
+        "collocations": [],
+        "tags": [
+          "transport",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0181",
+      "term": "train station",
+      "currentMeaningVi": "ga tàu hỏa",
+      "currentIpa": "/treɪn ˈsteɪʃn/",
+      "currentExamples": [
+        "He arrived at the train station ten minutes early.",
+        "The train station was packed with passengers."
+      ],
+      "review": {
+        "canonicalTerm": "train station",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a place where trains stop for passengers to get on or off",
+        "collocations": [],
+        "tags": [
+          "transport",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0182",
+      "term": "on foot",
+      "currentMeaningVi": "đi bộ",
+      "currentIpa": "/ɑːn fʊt/",
+      "currentExamples": [
+        "I go to the market on foot.",
+        "It takes 10 minutes to reach the park on foot."
+      ],
+      "review": {
+        "canonicalTerm": "on foot",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "phrase",
+        "definitionEn": "by walking rather than using a vehicle",
+        "collocations": [],
+        "tags": [
+          "transport",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0183",
+      "term": "on time",
+      "currentMeaningVi": "đúng giờ",
+      "currentIpa": "/ɑːn taɪm/",
+      "currentExamples": [
+        "Please arrive on time for the meeting.",
+        "The train always departs on time."
+      ],
+      "review": {
+        "canonicalTerm": "on time",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "at the planned or expected time",
+        "collocations": [],
+        "tags": [
+          "routine",
+          "lifestyle"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0184",
+      "term": "late",
+      "currentMeaningVi": "trễ, muộn",
+      "currentIpa": "/leɪt/",
+      "currentExamples": [
+        "Sorry I am late because of traffic.",
+        "Don't stay up late tonight."
+      ],
+      "review": {
+        "canonicalTerm": "late",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "adjective",
+        "definitionEn": "happening or arriving after the expected time",
+        "collocations": [],
+        "tags": [
+          "routine",
+          "lifestyle"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0185",
+      "term": "early",
+      "currentMeaningVi": "sớm",
+      "currentIpa": "/ˈɜːrli/",
+      "currentExamples": [
+        "He likes to wake up early in the morning.",
+        "She arrived at the clinic early."
+      ],
+      "review": {
+        "canonicalTerm": "early",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "adjective",
+        "definitionEn": "happening or arriving before the expected time",
+        "collocations": [],
+        "tags": [
+          "routine",
+          "lifestyle"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0186",
+      "term": "busy",
+      "currentMeaningVi": "bận rộn",
+      "currentIpa": "/ˈbɪzi/",
+      "currentExamples": [
+        "I am very busy with work this week.",
+        "She had a busy day at the office."
+      ],
+      "review": {
+        "canonicalTerm": "busy",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "adjective",
+        "definitionEn": "having many things to do",
+        "collocations": [],
+        "tags": [
+          "routine",
+          "lifestyle"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0187",
+      "term": "tired",
+      "currentMeaningVi": "mệt mỏi",
+      "currentIpa": "/ˈtaɪərd/",
+      "currentExamples": [
+        "I feel tired after a long day of work.",
+        "She was too tired to cook dinner."
+      ],
+      "review": {
+        "canonicalTerm": "tired",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "adjective",
+        "definitionEn": "needing rest because of physical or mental effort",
+        "collocations": [],
+        "tags": [
+          "wellbeing",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0188",
+      "term": "exhausted",
+      "currentMeaningVi": "kiệt sức",
+      "currentIpa": "/ɪɡˈzɔːstɪd/",
+      "currentExamples": [
+        "He was exhausted after running the marathon.",
+        "I felt completely exhausted by late evening."
+      ],
+      "review": {
+        "canonicalTerm": "exhausted",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "adjective",
+        "definitionEn": "extremely tired",
+        "collocations": [],
+        "tags": [
+          "wellbeing",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0189",
+      "term": "relaxed",
+      "currentMeaningVi": "thư thái, thoải mái",
+      "currentIpa": "/rɪˈlækst/",
+      "currentExamples": [
+        "I feel relaxed after listening to classical music.",
+        "They had a relaxed weekend at home."
+      ],
+      "review": {
+        "canonicalTerm": "relaxed",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "adjective",
+        "definitionEn": "calm and free from tension or worry",
+        "collocations": [],
+        "tags": [
+          "wellbeing",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0190",
+      "term": "bored",
+      "currentMeaningVi": "chán nản",
+      "currentIpa": "/bɔːrd/",
+      "currentExamples": [
+        "The kids got bored during the long drive.",
+        "I feel bored when I have nothing to do."
+      ],
+      "review": {
+        "canonicalTerm": "bored",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "adjective",
+        "definitionEn": "feeling uninterested because there is nothing enjoyable to do",
+        "collocations": [],
+        "tags": [
+          "wellbeing",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0191",
+      "term": "stressed",
+      "currentMeaningVi": "căng thẳng",
+      "currentIpa": "/strest/",
+      "currentExamples": [
+        "She feels stressed about her coming exams.",
+        "Taking a walk helps when you are stressed."
+      ],
+      "review": {
+        "canonicalTerm": "stressed",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "adjective",
+        "definitionEn": "worried or tense because of pressure or difficulty",
+        "collocations": [],
+        "tags": [
+          "wellbeing",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0192",
+      "term": "exercise",
+      "currentMeaningVi": "tập thể dục",
+      "currentIpa": "/ˈeksərsaɪz/",
+      "currentExamples": [
+        "Regular exercise is good for your heart.",
+        "He exercises every morning in the park."
+      ],
+      "review": {
+        "canonicalTerm": "exercise",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "physical activity done to stay healthy or become stronger",
+        "collocations": [],
+        "tags": [
+          "wellbeing",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0193",
+      "term": "jogging",
+      "currentMeaningVi": "chạy bộ thể dục",
+      "currentIpa": "/ˈdʒɑːɡɪŋ/",
+      "currentExamples": [
+        "She goes jogging every morning before work.",
+        "Jogging helps keep me fit."
+      ],
+      "review": {
+        "canonicalTerm": "jogging",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "running slowly and steadily for exercise",
+        "collocations": [],
+        "tags": [
+          "wellbeing",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0194",
+      "term": "yoga",
+      "currentMeaningVi": "môn yoga",
+      "currentIpa": "/ˈjoʊɡə/",
+      "currentExamples": [
+        "She practices yoga to stay flexible and calm.",
+        "I joined a yoga class last month."
+      ],
+      "review": {
+        "canonicalTerm": "yoga",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a form of exercise involving controlled movements, positions, and breathing",
+        "collocations": [],
+        "tags": [
+          "wellbeing",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0195",
+      "term": "stretching",
+      "currentMeaningVi": "vươn người / giãn cơ",
+      "currentIpa": "/ˈstretʃɪŋ/",
+      "currentExamples": [
+        "Do some light stretching after waking up.",
+        "Stretching before workout prevents injury."
+      ],
+      "review": {
+        "canonicalTerm": "stretching",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the activity of extending muscles or limbs to improve flexibility",
+        "collocations": [],
+        "tags": [
+          "wellbeing",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0196",
+      "term": "relaxation",
+      "currentMeaningVi": "sự thư giãn",
+      "currentIpa": "/ˌriːlækˈseɪʃn/",
+      "currentExamples": [
+        "Reading is my favorite form of relaxation.",
+        "You need some rest and relaxation."
+      ],
+      "review": {
+        "canonicalTerm": "relaxation",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the state or activity of resting and becoming less tense",
+        "collocations": [],
+        "tags": [
+          "wellbeing",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0197",
+      "term": "nap",
+      "currentMeaningVi": "giấc ngủ ngắn",
+      "currentIpa": "/næp/",
+      "currentExamples": [
+        "Taking a 15-minute nap refreshes my mind.",
+        "The baby is taking an afternoon nap."
+      ],
+      "review": {
+        "canonicalTerm": "nap",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a short period of sleep, usually during the day",
+        "collocations": [],
+        "tags": [
+          "wellbeing",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0198",
+      "term": "bedtime",
+      "currentMeaningVi": "giờ đi ngủ",
+      "currentIpa": "/ˈbedtaɪm/",
+      "currentExamples": [
+        "It is past your bedtime, go to sleep.",
+        "I read a story to my daughter at bedtime."
+      ],
+      "review": {
+        "canonicalTerm": "bedtime",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the usual or intended time to go to bed",
+        "collocations": [],
+        "tags": [
+          "wellbeing",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0199",
+      "term": "night owl",
+      "currentMeaningVi": "cú đêm (người hay thức khuya)",
+      "currentIpa": "/naɪt aʊl/",
+      "currentExamples": [
+        "My brother is a night owl who works best late.",
+        "I am a night owl so I rarely wake up early."
+      ],
+      "review": {
+        "canonicalTerm": "night owl",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a person who prefers to stay awake late at night",
+        "collocations": [],
+        "tags": [
+          "wellbeing",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0200",
+      "term": "early bird",
+      "currentMeaningVi": "người dậy sớm",
+      "currentIpa": "/ˈɜːrli bɜːrd/",
+      "currentExamples": [
+        "She is an early bird who gets up at 5 a.m.",
+        "Early birds enjoy the quiet morning air."
+      ],
+      "review": {
+        "canonicalTerm": "early bird",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a person who usually gets up or starts activities early",
+        "collocations": [],
+        "tags": [
+          "wellbeing",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0201",
+      "term": "alarm",
+      "currentMeaningVi": "chuông báo thức",
+      "currentIpa": "/əˈlɑːrm/",
+      "currentExamples": [
+        "I woke up before my alarm rang.",
+        "The alarm goes off every day at 6 a.m."
+      ],
+      "review": {
+        "canonicalTerm": "alarm",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a sound or device used to wake someone or give a warning",
+        "collocations": [],
+        "tags": [
+          "wellbeing",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0202",
+      "term": "snooze",
+      "currentMeaningVi": "tạm dừng báo thức",
+      "currentIpa": "/snuːz/",
+      "currentExamples": [
+        "He hit the snooze button three times.",
+        "I like to snooze for five more minutes."
+      ],
+      "review": {
+        "canonicalTerm": "snooze",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "verb",
+        "definitionEn": "to sleep lightly for a short extra period, especially after an alarm",
+        "collocations": [],
+        "tags": [
+          "wellbeing",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0203",
+      "term": "yawn",
+      "currentMeaningVi": "ngáp",
+      "currentIpa": "/jɔːn/",
+      "currentExamples": [
+        "She yawned because she was sleepy.",
+        "He tried to hide his yawn during the meeting."
+      ],
+      "review": {
+        "canonicalTerm": "yawn",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "verb",
+        "definitionEn": "to open the mouth wide and breathe in deeply when tired or bored",
+        "collocations": [],
+        "tags": [
+          "wellbeing",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0204",
+      "term": "stretch",
+      "currentMeaningVi": "vươn vai",
+      "currentIpa": "/stretʃ/",
+      "currentExamples": [
+        "I stretch my arms right after waking up.",
+        "Stretching in the morning helps wake up your body."
+      ],
+      "review": {
+        "canonicalTerm": "stretch",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "verb",
+        "definitionEn": "to extend your body or limbs to loosen the muscles",
+        "collocations": [],
+        "tags": [
+          "wellbeing",
+          "routine"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0205",
+      "term": "blanket fold",
+      "currentMeaningVi": "gấp chăn",
+      "currentIpa": "/ˈblæŋkɪt foʊld/",
+      "currentExamples": [
+        "Remember to fold your blanket nicely.",
+        "She folds the blanket before leaving her room."
+      ],
+      "review": {
+        "canonicalTerm": "blanket fold",
+        "alternativeForms": [],
+        "cefr": null,
+        "partOfSpeech": null,
+        "definitionEn": "",
+        "collocations": [],
+        "tags": [],
+        "approved": false,
+        "notes": "Manual cleanup required: awkward legacy headword; do not auto-apply."
+      }
+    },
+    {
+      "id": "vocab-daily-life-0206",
+      "term": "slippers wear",
+      "currentMeaningVi": "mang dép đi trong nhà",
+      "currentIpa": "/ˈslɪpərz wer/",
+      "currentExamples": [
+        "Wear slippers so your feet stay clean.",
+        "She put on her warm slippers."
+      ],
+      "review": {
+        "canonicalTerm": "slippers wear",
+        "alternativeForms": [],
+        "cefr": null,
+        "partOfSpeech": null,
+        "definitionEn": "",
+        "collocations": [],
+        "tags": [],
+        "approved": false,
+        "notes": "Manual cleanup required: awkward legacy headword; do not auto-apply."
+      }
+    },
+    {
+      "id": "vocab-daily-life-0207",
+      "term": "face wash",
+      "currentMeaningVi": "sữa rửa mặt",
+      "currentIpa": "/feɪs wɑːʃ/",
+      "currentExamples": [
+        "I use a gentle face wash every morning.",
+        "She bought a new bottle of face wash."
+      ],
+      "review": {
+        "canonicalTerm": "face wash",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a product used for cleaning the skin on the face",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0208",
+      "term": "towel dry",
+      "currentMeaningVi": "lau khô bằng khăn",
+      "currentIpa": "/ˈtaʊəl draɪ/",
+      "currentExamples": [
+        "Towel dry your face after washing it.",
+        "He towel dried his hair after taking a shower."
+      ],
+      "review": {
+        "canonicalTerm": "towel dry",
+        "alternativeForms": [],
+        "cefr": null,
+        "partOfSpeech": null,
+        "definitionEn": "",
+        "collocations": [],
+        "tags": [],
+        "approved": false,
+        "notes": "Manual cleanup required: awkward legacy headword; do not auto-apply."
+      }
+    },
+    {
+      "id": "vocab-daily-life-0209",
+      "term": "hairdryer",
+      "currentMeaningVi": "máy sấy tóc",
+      "currentIpa": "/ˈherdraɪər/",
+      "currentExamples": [
+        "She uses a hairdryer to dry her wet hair.",
+        "The hairdryer is kept in the bathroom drawer."
+      ],
+      "review": {
+        "canonicalTerm": "hairdryer",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "an electrical device that blows warm air to dry hair",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0210",
+      "term": "hairbrush",
+      "currentMeaningVi": "bàn chải tóc",
+      "currentIpa": "/ˈherbrʌʃ/",
+      "currentExamples": [
+        "Use a hairbrush to untangle your hair.",
+        "She left her hairbrush on the table."
+      ],
+      "review": {
+        "canonicalTerm": "hairbrush",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a brush used for arranging and smoothing hair",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0211",
+      "term": "lotion",
+      "currentMeaningVi": "kem dưỡng da",
+      "currentIpa": "/ˈloʊʃn/",
+      "currentExamples": [
+        "Apply body lotion after a shower.",
+        "This lotion makes your skin soft."
+      ],
+      "review": {
+        "canonicalTerm": "lotion",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a liquid or cream applied to the skin for care or protection",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0212",
+      "term": "sunscreen",
+      "currentMeaningVi": "kem chống nắng",
+      "currentIpa": "/ˈsʌnskriːn/",
+      "currentExamples": [
+        "Don't forget to put on sunscreen before going out.",
+        "She applies sunscreen every day."
+      ],
+      "review": {
+        "canonicalTerm": "sunscreen",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a product applied to the skin to protect it from sunlight",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0213",
+      "term": "lip balm",
+      "currentMeaningVi": "son dưỡng môi",
+      "currentIpa": "/lɪp bɑːm/",
+      "currentExamples": [
+        "My lips are dry, I need some lip balm.",
+        "Keep a lip balm in your bag."
+      ],
+      "review": {
+        "canonicalTerm": "lip balm",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a product applied to the lips to keep them soft and prevent dryness",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0214",
+      "term": "perfume",
+      "currentMeaningVi": "nước hoa",
+      "currentIpa": "/pərˈfjuːm/",
+      "currentExamples": [
+        "She sprayed some perfume before leaving.",
+        "This perfume smells like fresh flowers."
+      ],
+      "review": {
+        "canonicalTerm": "perfume",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a fragrant liquid worn on the body to give a pleasant smell",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0215",
+      "term": "deodorant",
+      "currentMeaningVi": "lăn / xịt khử mùi",
+      "currentIpa": "/diːˈoʊdərənt/",
+      "currentExamples": [
+        "He applies deodorant after showering.",
+        "Don't forget to use deodorant on hot days."
+      ],
+      "review": {
+        "canonicalTerm": "deodorant",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a product used on the body to reduce or prevent unpleasant odor",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0216",
+      "term": "outfit",
+      "currentMeaningVi": "trang phục",
+      "currentIpa": "/ˈaʊtfɪt/",
+      "currentExamples": [
+        "She picked a comfortable outfit for work.",
+        "That outfit looks very nice on you."
+      ],
+      "review": {
+        "canonicalTerm": "outfit",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a set of clothes worn together",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0217",
+      "term": "ironing board",
+      "currentMeaningVi": "cầu là quần áo",
+      "currentIpa": "/ˈaɪərnɪŋ bɔːrd/",
+      "currentExamples": [
+        "Set up the ironing board near the power outlet.",
+        "The ironing board is stored behind the door."
+      ],
+      "review": {
+        "canonicalTerm": "ironing board",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a long narrow padded board used for ironing clothes",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0218",
+      "term": "shoe rack",
+      "currentMeaningVi": "kệ để giày",
+      "currentIpa": "/ʃuː ræk/",
+      "currentExamples": [
+        "Put your shoes on the shoe rack.",
+        "We bought a new wooden shoe rack."
+      ],
+      "review": {
+        "canonicalTerm": "shoe rack",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a piece of furniture used for storing shoes",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0219",
+      "term": "shoelaces",
+      "currentMeaningVi": "dây giày",
+      "currentIpa": "/ˈʃuːleɪsɪz/",
+      "currentExamples": [
+        "Tie your shoelaces before running.",
+        "His shoelaces came untied while walking."
+      ],
+      "review": {
+        "canonicalTerm": "shoelaces",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "strings used to fasten shoes",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0220",
+      "term": "jacket",
+      "currentMeaningVi": "áo khoác nhẹ",
+      "currentIpa": "/ˈdʒækɪt/",
+      "currentExamples": [
+        "Bring a jacket because it might get chilly.",
+        "He put on his leather jacket."
+      ],
+      "review": {
+        "canonicalTerm": "jacket",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a short coat worn on the upper body",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0221",
+      "term": "coat",
+      "currentMeaningVi": "áo khoác ấm / áo măng tô",
+      "currentIpa": "/koʊt/",
+      "currentExamples": [
+        "Wear a thick coat in winter.",
+        "She hung her coat on the wall hook."
+      ],
+      "review": {
+        "canonicalTerm": "coat",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "an outer piece of clothing worn for warmth or protection",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0222",
+      "term": "socks",
+      "currentMeaningVi": "đôi tất / vớ",
+      "currentIpa": "/sɑːks/",
+      "currentExamples": [
+        "I wear cotton socks to keep my feet comfortable.",
+        "He is looking for a matching pair of socks."
+      ],
+      "review": {
+        "canonicalTerm": "socks",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "soft clothing worn on the feet inside shoes",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0223",
+      "term": "sneakers",
+      "currentMeaningVi": "giày thể thao",
+      "currentIpa": "/ˈsniːkərz/",
+      "currentExamples": [
+        "Sneakers are perfect for walking every day.",
+        "She washed her white sneakers yesterday."
+      ],
+      "review": {
+        "canonicalTerm": "sneakers",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "comfortable shoes designed for sports or casual wear",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0224",
+      "term": "watch",
+      "currentMeaningVi": "đồng hồ đeo tay",
+      "currentIpa": "/wɑːtʃ/",
+      "currentExamples": [
+        "He checked his watch to see the time.",
+        "I never go out without wearing my watch."
+      ],
+      "review": {
+        "canonicalTerm": "watch",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a small clock worn on the wrist",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0225",
+      "term": "glasses",
+      "currentMeaningVi": "kính mắt",
+      "currentIpa": "/ˈɡlæsɪz/",
+      "currentExamples": [
+        "I can't read the screen without my glasses.",
+        "She wiped her glasses with a cloth."
+      ],
+      "review": {
+        "canonicalTerm": "glasses",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "lenses in a frame worn to improve or protect eyesight",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0226",
+      "term": "sunglasses",
+      "currentMeaningVi": "kính mát",
+      "currentIpa": "/ˈsʌnɡlæsɪz/",
+      "currentExamples": [
+        "Wear sunglasses to protect your eyes from sunlight.",
+        "He forgot his sunglasses in the car."
+      ],
+      "review": {
+        "canonicalTerm": "sunglasses",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "dark glasses worn to protect the eyes from bright sunlight",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0227",
+      "term": "kettle",
+      "currentMeaningVi": "ấm đun nước",
+      "currentIpa": "/ˈketl/",
+      "currentExamples": [
+        "Fill the kettle with tap water.",
+        "The electric kettle boils water very quickly."
+      ],
+      "review": {
+        "canonicalTerm": "kettle",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a container used for boiling water",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0228",
+      "term": "mug",
+      "currentMeaningVi": "cốc lớn có tay cầm",
+      "currentIpa": "/mʌɡ/",
+      "currentExamples": [
+        "He poured coffee into his favorite mug.",
+        "She held a warm mug of milk."
+      ],
+      "review": {
+        "canonicalTerm": "mug",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a large cup with a handle",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0229",
+      "term": "cup",
+      "currentMeaningVi": "tách / cốc",
+      "currentIpa": "/kʌp/",
+      "currentExamples": [
+        "Would you like a cup of green tea?",
+        "She placed the tea cup on the saucer."
+      ],
+      "review": {
+        "canonicalTerm": "cup",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a small drinking container, usually with a handle",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0230",
+      "term": "plate",
+      "currentMeaningVi": "đĩa",
+      "currentIpa": "/pleɪt/",
+      "currentExamples": [
+        "Put the fried eggs on the plate.",
+        "He washed his dinner plate."
+      ],
+      "review": {
+        "canonicalTerm": "plate",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a flat dish used for serving or eating food",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0231",
+      "term": "bowl",
+      "currentMeaningVi": "bát / tô",
+      "currentIpa": "/boʊl/",
+      "currentExamples": [
+        "I ate a bowl of hot soup for breakfast.",
+        "Fill the bowl with fresh fruits."
+      ],
+      "review": {
+        "canonicalTerm": "bowl",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a deep round dish used for food or liquids",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0232",
+      "term": "spoon",
+      "currentMeaningVi": "thìa / muỗng",
+      "currentIpa": "/spuːn/",
+      "currentExamples": [
+        "Use a spoon to eat your cereal.",
+        "She stirred her tea with a small spoon."
+      ],
+      "review": {
+        "canonicalTerm": "spoon",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "an eating or cooking tool with a small rounded bowl on a handle",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0233",
+      "term": "fork",
+      "currentMeaningVi": "nĩa / dĩa",
+      "currentIpa": "/fɔːrk/",
+      "currentExamples": [
+        "Eat your salad with a fork.",
+        "He dropped his fork on the floor."
+      ],
+      "review": {
+        "canonicalTerm": "fork",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "an eating or cooking tool with several pointed prongs",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0234",
+      "term": "knife",
+      "currentMeaningVi": "dao",
+      "currentIpa": "/naɪf/",
+      "currentExamples": [
+        "Be careful when cutting bread with a knife.",
+        "Use a butter knife to spread jam."
+      ],
+      "review": {
+        "canonicalTerm": "knife",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a cutting tool with a sharp blade and handle",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0235",
+      "term": "chopsticks",
+      "currentMeaningVi": "đôi đũa",
+      "currentIpa": "/ˈtʃɑːpstɪks/",
+      "currentExamples": [
+        "He uses chopsticks to eat noodles.",
+        "Can you hold chopsticks properly?"
+      ],
+      "review": {
+        "canonicalTerm": "chopsticks",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a pair of thin sticks used for eating food",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0236",
+      "term": "napkin",
+      "currentMeaningVi": "khăn ăn",
+      "currentIpa": "/ˈnæpkɪn/",
+      "currentExamples": [
+        "Wipe your mouth with a napkin.",
+        "There are paper napkins on the dining table."
+      ],
+      "review": {
+        "canonicalTerm": "napkin",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a piece of cloth or paper used for wiping the mouth and hands while eating",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0237",
+      "term": "pan",
+      "currentMeaningVi": "chảo",
+      "currentIpa": "/pæn/",
+      "currentExamples": [
+        "Heat some oil in the frying pan.",
+        "Clean the pan after cooking."
+      ],
+      "review": {
+        "canonicalTerm": "pan",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a shallow metal cooking container, usually with a long handle",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0238",
+      "term": "pot",
+      "currentMeaningVi": "nồi",
+      "currentIpa": "/pɑːt/",
+      "currentExamples": [
+        "The soup is boiling in the pot.",
+        "She covers the pot with a lid."
+      ],
+      "review": {
+        "canonicalTerm": "pot",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a deep cooking container, usually with a lid",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0239",
+      "term": "cutting board",
+      "currentMeaningVi": "thớt",
+      "currentIpa": "/ˈkʌtɪŋ bɔːrd/",
+      "currentExamples": [
+        "Chop vegetables on the cutting board.",
+        "Wash the cutting board after cutting meat."
+      ],
+      "review": {
+        "canonicalTerm": "cutting board",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a flat board used as a surface for cutting food",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0240",
+      "term": "trash bag",
+      "currentMeaningVi": "túi đựng rác",
+      "currentIpa": "/træʃ bæɡ/",
+      "currentExamples": [
+        "Put a new trash bag into the bin.",
+        "Tie the trash bag before taking it out."
+      ],
+      "review": {
+        "canonicalTerm": "trash bag",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a bag used for collecting and carrying household waste",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0241",
+      "term": "dustbin",
+      "currentMeaningVi": "thùng rác",
+      "currentIpa": "/ˈdʌstbɪn/",
+      "currentExamples": [
+        "Throw the food wrapper into the dustbin.",
+        "Empty the dustbin every day."
+      ],
+      "review": {
+        "canonicalTerm": "dustbin",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a container used for household rubbish",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0242",
+      "term": "mop",
+      "currentMeaningVi": "cây lau nhà",
+      "currentIpa": "/mɑːp/",
+      "currentExamples": [
+        "Wet the mop before wiping the floor.",
+        "Leave the mop outside to dry."
+      ],
+      "review": {
+        "canonicalTerm": "mop",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a cleaning tool with an absorbent head used for washing floors",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0243",
+      "term": "rag",
+      "currentMeaningVi": "giẻ lau",
+      "currentIpa": "/ræɡ/",
+      "currentExamples": [
+        "Use a damp rag to clean the dusty shelf.",
+        "She wiped the oil spill with an old rag."
+      ],
+      "review": {
+        "canonicalTerm": "rag",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "an old piece of cloth used for cleaning",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0244",
+      "term": "air freshener",
+      "currentMeaningVi": "xịt phòng / sáp thơm",
+      "currentIpa": "/er ˈfreʃnər/",
+      "currentExamples": [
+        "Spray some air freshener in the bathroom.",
+        "The air freshener leaves a lemon scent."
+      ],
+      "review": {
+        "canonicalTerm": "air freshener",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a product used to make the air in a room smell pleasant",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0245",
+      "term": "doormat",
+      "currentMeaningVi": "thảm chùi chân",
+      "currentIpa": "/ˈdɔːrmæt/",
+      "currentExamples": [
+        "Wipe your feet on the doormat before stepping inside.",
+        "We bought a welcome doormat."
+      ],
+      "review": {
+        "canonicalTerm": "doormat",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a mat placed near a door for wiping dirt from shoes",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0246",
+      "term": "umbrella stand",
+      "currentMeaningVi": "giá để ô",
+      "currentIpa": "/ʌmˈbrelə stænd/",
+      "currentExamples": [
+        "Leave your wet umbrella in the umbrella stand.",
+        "The umbrella stand is next to the front door."
+      ],
+      "review": {
+        "canonicalTerm": "umbrella stand",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a holder used for storing umbrellas upright",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0247",
+      "term": "coat rack",
+      "currentMeaningVi": "móc / giá treo áo khoác",
+      "currentIpa": "/koʊt ræk/",
+      "currentExamples": [
+        "Hang your jacket on the coat rack.",
+        "There is a coat rack near the entrance."
+      ],
+      "review": {
+        "canonicalTerm": "coat rack",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a stand or set of hooks used for hanging coats",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0248",
+      "term": "power bank",
+      "currentMeaningVi": "sạc dự phòng",
+      "currentIpa": "/ˈpaʊər bæŋk/",
+      "currentExamples": [
+        "Bring a power bank when going on long trips.",
+        "My power bank is fully charged."
+      ],
+      "review": {
+        "canonicalTerm": "power bank",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a portable battery used to charge electronic devices",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0249",
+      "term": "earphones",
+      "currentMeaningVi": "tai nghe",
+      "currentIpa": "/ˈɪrfoʊnz/",
+      "currentExamples": [
+        "I plug in my earphones to listen to music.",
+        "She lost one of her wireless earphones."
+      ],
+      "review": {
+        "canonicalTerm": "earphones",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "small speakers worn in or over the ears for listening to audio",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0250",
+      "term": "charging cable",
+      "currentMeaningVi": "dây sạc",
+      "currentIpa": "/ˈtʃɑːrdʒɪŋ ˈkeɪbl/",
+      "currentExamples": [
+        "Do you have a spare charging cable?",
+        "The charging cable is plugged into the wall."
+      ],
+      "review": {
+        "canonicalTerm": "charging cable",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a cable used to connect a device to a power source for charging",
+        "collocations": [],
+        "tags": [
+          "personal-items",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0251",
+      "term": "remind",
+      "currentMeaningVi": "nhắc nhở",
+      "currentIpa": "/rɪˈmaɪnd/",
+      "currentExamples": [
+        "Please remind me to turn off the lights.",
+        "My phone reminds me to drink water."
+      ],
+      "review": {
+        "canonicalTerm": "remind",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "verb",
+        "definitionEn": "to help someone remember something they need to do or know",
+        "collocations": [],
+        "tags": [
+          "household",
+          "practical-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0252",
+      "term": "forget",
+      "currentMeaningVi": "quên",
+      "currentIpa": "/fərˈɡet/",
+      "currentExamples": [
+        "Don't forget to lock the back door.",
+        "I forgot my umbrella at home today."
+      ],
+      "review": {
+        "canonicalTerm": "forget",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "verb",
+        "definitionEn": "to fail to remember something",
+        "collocations": [],
+        "tags": [
+          "household",
+          "practical-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0253",
+      "term": "remember",
+      "currentMeaningVi": "nhớ",
+      "currentIpa": "/rɪˈmembər/",
+      "currentExamples": [
+        "I remember to turn off the gas after cooking.",
+        "Did you remember your house keys?"
+      ],
+      "review": {
+        "canonicalTerm": "remember",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "verb",
+        "definitionEn": "to keep or bring information back into your mind",
+        "collocations": [],
+        "tags": [
+          "household",
+          "practical-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0254",
+      "term": "overcook",
+      "currentMeaningVi": "nấu quá chín / cháy",
+      "currentIpa": "/ˌoʊvərˈkʊk/",
+      "currentExamples": [
+        "Be careful not to overcook the vegetables.",
+        "She accidentally overcooked the meat."
+      ],
+      "review": {
+        "canonicalTerm": "overcook",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to cook food for too long",
+        "collocations": [],
+        "tags": [
+          "household",
+          "practical-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0255",
+      "term": "undercook",
+      "currentMeaningVi": "nấu chưa chín / tái",
+      "currentIpa": "/ˌʌndərˈkʊk/",
+      "currentExamples": [
+        "Raw chicken is dangerous if you undercook it.",
+        "The potatoes were slightly undercooked."
+      ],
+      "review": {
+        "canonicalTerm": "undercook",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to cook food for too little time so that it is not fully cooked",
+        "collocations": [],
+        "tags": [
+          "household",
+          "practical-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0256",
+      "term": "reheat",
+      "currentMeaningVi": "hâm nóng lại",
+      "currentIpa": "/ˌriːˈhiːt/",
+      "currentExamples": [
+        "Reheat the soup before serving.",
+        "I am reheating last night's dinner."
+      ],
+      "review": {
+        "canonicalTerm": "reheat",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "verb",
+        "definitionEn": "to heat cooked food again",
+        "collocations": [],
+        "tags": [
+          "household",
+          "practical-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0257",
+      "term": "spill",
+      "currentMeaningVi": "làm tràn / làm đổ",
+      "currentIpa": "/spɪl/",
+      "currentExamples": [
+        "Be careful not to spill coffee on your shirt.",
+        "He spilled water on the dining table."
+      ],
+      "review": {
+        "canonicalTerm": "spill",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "verb",
+        "definitionEn": "to accidentally cause a liquid or small objects to fall out of a container",
+        "collocations": [],
+        "tags": [
+          "household",
+          "practical-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0258",
+      "term": "drop",
+      "currentMeaningVi": "làm rơi",
+      "currentIpa": "/drɑːp/",
+      "currentExamples": [
+        "I accidentally dropped my phone on the floor.",
+        "She dropped her keys while running."
+      ],
+      "review": {
+        "canonicalTerm": "drop",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "verb",
+        "definitionEn": "to let something fall, usually by accident",
+        "collocations": [],
+        "tags": [
+          "household",
+          "practical-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0259",
+      "term": "break",
+      "currentMeaningVi": "làm vỡ / gãy",
+      "currentIpa": "/breɪk/",
+      "currentExamples": [
+        "Don't break the glass dish.",
+        "He broke his cup yesterday morning."
+      ],
+      "review": {
+        "canonicalTerm": "break",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "verb",
+        "definitionEn": "to damage something so that it separates, cracks, or stops working",
+        "collocations": [],
+        "tags": [
+          "household",
+          "practical-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0260",
+      "term": "fix",
+      "currentMeaningVi": "sửa chữa",
+      "currentIpa": "/fɪks/",
+      "currentExamples": [
+        "My dad fixed the broken light switch.",
+        "I need to fix the leaking faucet."
+      ],
+      "review": {
+        "canonicalTerm": "fix",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "verb",
+        "definitionEn": "to repair something or make it work correctly again",
+        "collocations": [],
+        "tags": [
+          "household",
+          "practical-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0261",
+      "term": "repair",
+      "currentMeaningVi": "sửa sang",
+      "currentIpa": "/rɪˈper/",
+      "currentExamples": [
+        "We need to repair the roof before rainy season.",
+        "He is repairing his bicycle."
+      ],
+      "review": {
+        "canonicalTerm": "repair",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to restore something damaged or broken to good condition",
+        "collocations": [],
+        "tags": [
+          "household",
+          "practical-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0262",
+      "term": "replace",
+      "currentMeaningVi": "thay thế",
+      "currentIpa": "/rɪˈpleɪs/",
+      "currentExamples": [
+        "Replace the old light bulb with a new one.",
+        "I replaced my old toothbrush."
+      ],
+      "review": {
+        "canonicalTerm": "replace",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to put a new thing in the place of an old, damaged, or missing one",
+        "collocations": [],
+        "tags": [
+          "household",
+          "practical-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0263",
+      "term": "light bulb",
+      "currentMeaningVi": "bóng đèn",
+      "currentIpa": "/laɪt bʌlb/",
+      "currentExamples": [
+        "The light bulb in the hallway burned out.",
+        "We bought energy-saving light bulbs."
+      ],
+      "review": {
+        "canonicalTerm": "light bulb",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the glass part of an electric light that produces light",
+        "collocations": [],
+        "tags": [
+          "household",
+          "practical-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0264",
+      "term": "leak",
+      "currentMeaningVi": "rò rỉ",
+      "currentIpa": "/liːk/",
+      "currentExamples": [
+        "The kitchen pipe has a small leak.",
+        "Water is leaking onto the bathroom floor."
+      ],
+      "review": {
+        "canonicalTerm": "leak",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a small hole or crack through which liquid or gas escapes",
+        "collocations": [],
+        "tags": [
+          "household",
+          "practical-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0265",
+      "term": "clog",
+      "currentMeaningVi": "bị tắc / nghen",
+      "currentIpa": "/klɑːɡ/",
+      "currentExamples": [
+        "The bathroom sink is clogged with hair.",
+        "Hair can easily clog the drain."
+      ],
+      "review": {
+        "canonicalTerm": "clog",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "verb",
+        "definitionEn": "to block a pipe, drain, or passage so that material cannot move through it",
+        "collocations": [],
+        "tags": [
+          "household",
+          "practical-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0266",
+      "term": "drain",
+      "currentMeaningVi": "cống thoát nước",
+      "currentIpa": "/dreɪn/",
+      "currentExamples": [
+        "Clean the drain regularly to avoid bad smells.",
+        "Water is flowing down the drain."
+      ],
+      "review": {
+        "canonicalTerm": "drain",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a pipe or opening that carries away waste water",
+        "collocations": [],
+        "tags": [
+          "household",
+          "practical-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0267",
+      "term": "plumber",
+      "currentMeaningVi": "thợ sửa ống nước",
+      "currentIpa": "/ˈplʌmər/",
+      "currentExamples": [
+        "We need to call a plumber to fix the sink.",
+        "The plumber arrived in twenty minutes."
+      ],
+      "review": {
+        "canonicalTerm": "plumber",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a person whose job is to install and repair water pipes and related equipment",
+        "collocations": [],
+        "tags": [
+          "household",
+          "practical-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0268",
+      "term": "electrician",
+      "currentMeaningVi": "thợ điện",
+      "currentIpa": "/ɪˌlekˈtrɪʃn/",
+      "currentExamples": [
+        "An electrician came to check our house wiring.",
+        "Call an electrician if the power goes out completely."
+      ],
+      "review": {
+        "canonicalTerm": "electrician",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a person whose job is to install and repair electrical systems",
+        "collocations": [],
+        "tags": [
+          "household",
+          "practical-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0269",
+      "term": "power outage",
+      "currentMeaningVi": "mất điện",
+      "currentIpa": "/ˈpaʊər ˈaʊtɪdʒ/",
+      "currentExamples": [
+        "There was a power outage during the storm last night.",
+        "Light candles during a power outage."
+      ],
+      "review": {
+        "canonicalTerm": "power outage",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a period when the electricity supply stops",
+        "collocations": [],
+        "tags": [
+          "household",
+          "practical-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0270",
+      "term": "candle",
+      "currentMeaningVi": "nến / cây đèn cầy",
+      "currentIpa": "/ˈkændl/",
+      "currentExamples": [
+        "She lit a scented candle in her room.",
+        "We used candles when the power went off."
+      ],
+      "review": {
+        "canonicalTerm": "candle",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a stick of wax with a wick that produces light when burned",
+        "collocations": [],
+        "tags": [
+          "household",
+          "practical-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0271",
+      "term": "matchbox",
+      "currentMeaningVi": "hộp quẹt diêm",
+      "currentIpa": "/ˈmætʃbɑːks/",
+      "currentExamples": [
+        "Keep the matchbox away from children.",
+        "He took a match stick from the matchbox."
+      ],
+      "review": {
+        "canonicalTerm": "matchbox",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a small box used for holding matches",
+        "collocations": [],
+        "tags": [
+          "household",
+          "practical-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0272",
+      "term": "flashlight",
+      "currentMeaningVi": "đèn pin",
+      "currentIpa": "/ˈflæʃlaɪt/",
+      "currentExamples": [
+        "Turn on your flashlight to see in the dark.",
+        "We always keep a flashlight in the drawer."
+      ],
+      "review": {
+        "canonicalTerm": "flashlight",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a small portable electric light powered by batteries",
+        "collocations": [],
+        "tags": [
+          "household",
+          "practical-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0273",
+      "term": "battery",
+      "currentMeaningVi": "pin",
+      "currentIpa": "/ˈbætəri/",
+      "currentExamples": [
+        "The remote control needs new batteries.",
+        "My phone battery is low."
+      ],
+      "review": {
+        "canonicalTerm": "battery",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a device that stores energy and supplies electrical power",
+        "collocations": [],
+        "tags": [
+          "household",
+          "practical-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0274",
+      "term": "remote control",
+      "currentMeaningVi": "điều khiển từ xa",
+      "currentIpa": "/rɪˈmoʊt kənˈtroʊl/",
+      "currentExamples": [
+        "Where is the TV remote control?",
+        "Use the remote control to change channels."
+      ],
+      "review": {
+        "canonicalTerm": "remote control",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a handheld device used to operate equipment from a distance",
+        "collocations": [],
+        "tags": [
+          "household",
+          "practical-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0275",
+      "term": "calendar",
+      "currentMeaningVi": "lịch",
+      "currentIpa": "/ˈkælɪndər/",
+      "currentExamples": [
+        "Mark your doctor's appointment on the calendar.",
+        "I hung a new calendar on the wall."
+      ],
+      "review": {
+        "canonicalTerm": "calendar",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a chart or system showing the days, weeks, and months of a year",
+        "collocations": [],
+        "tags": [
+          "household",
+          "practical-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0276",
+      "term": "sticky note",
+      "currentMeaningVi": "giấy ghi nhớ",
+      "currentIpa": "/ˈstɪki noʊt/",
+      "currentExamples": [
+        "Write your reminder on a sticky note.",
+        "She stuck a yellow sticky note on the fridge."
+      ],
+      "review": {
+        "canonicalTerm": "sticky note",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a small piece of paper with an adhesive edge used for short notes",
+        "collocations": [],
+        "tags": [
+          "household",
+          "practical-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0277",
+      "term": "pen",
+      "currentMeaningVi": "bút mực",
+      "currentIpa": "/pen/",
+      "currentExamples": [
+        "Can I borrow your pen for a moment?",
+        "Sign the paper with a blue pen."
+      ],
+      "review": {
+        "canonicalTerm": "pen",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a writing tool that uses ink",
+        "collocations": [],
+        "tags": [
+          "household",
+          "practical-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0278",
+      "term": "pencil",
+      "currentMeaningVi": "bút chì",
+      "currentIpa": "/ˈpensl/",
+      "currentExamples": [
+        "Draw the line using a pencil.",
+        "He sharpened his pencil before taking notes."
+      ],
+      "review": {
+        "canonicalTerm": "pencil",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a writing or drawing tool with a graphite core",
+        "collocations": [],
+        "tags": [
+          "household",
+          "practical-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0279",
+      "term": "notebook",
+      "currentMeaningVi": "sổ tay",
+      "currentIpa": "/ˈnoʊtbʊk/",
+      "currentExamples": [
+        "Write your daily tasks in your notebook.",
+        "She bought a beautiful spiral notebook."
+      ],
+      "review": {
+        "canonicalTerm": "notebook",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a small book of blank or lined pages used for writing notes",
+        "collocations": [],
+        "tags": [
+          "household",
+          "practical-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0280",
+      "term": "delivery",
+      "currentMeaningVi": "giao hàng",
+      "currentIpa": "/dɪˈlɪvəri/",
+      "currentExamples": [
+        "Your package is out for delivery today.",
+        "The food delivery arrived quickly."
+      ],
+      "review": {
+        "canonicalTerm": "delivery",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "the act or process of bringing goods to a person or place",
+        "collocations": [],
+        "tags": [
+          "community",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0281",
+      "term": "parcel",
+      "currentMeaningVi": "bưu kiện / bọc hàng",
+      "currentIpa": "/ˈpɑːrsl/",
+      "currentExamples": [
+        "The delivery man brought a parcel for you.",
+        "She opened her parcel eagerly."
+      ],
+      "review": {
+        "canonicalTerm": "parcel",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a package that is wrapped and sent or delivered",
+        "collocations": [],
+        "tags": [
+          "community",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0282",
+      "term": "unpack",
+      "currentMeaningVi": "mở hàng / dọn đồ khỏi vali",
+      "currentIpa": "/ˌʌnˈpæk/",
+      "currentExamples": [
+        "Unpack your bag after returning from vacation.",
+        "She unpacked her new shoes."
+      ],
+      "review": {
+        "canonicalTerm": "unpack",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "verb",
+        "definitionEn": "to remove things from a bag, box, or other container",
+        "collocations": [],
+        "tags": [
+          "community",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0283",
+      "term": "shortcut",
+      "currentMeaningVi": "đường tắt",
+      "currentIpa": "/ˈʃɔːrtkʌt/",
+      "currentExamples": [
+        "Take a shortcut through the park to save time.",
+        "He knows a shortcut to the market."
+      ],
+      "review": {
+        "canonicalTerm": "shortcut",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a shorter or quicker route to a place",
+        "collocations": [],
+        "tags": [
+          "transport",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0284",
+      "term": "pedestrian",
+      "currentMeaningVi": "người đi bộ",
+      "currentIpa": "/pəˈdestriən/",
+      "currentExamples": [
+        "Drivers must yield to pedestrians at the crossing.",
+        "The street was packed with pedestrians."
+      ],
+      "review": {
+        "canonicalTerm": "pedestrian",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a person who is walking, especially near traffic",
+        "collocations": [],
+        "tags": [
+          "transport",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0285",
+      "term": "crosswalk",
+      "currentMeaningVi": "vạch sang đường",
+      "currentIpa": "/ˈkrɔːswɔːk/",
+      "currentExamples": [
+        "Always cross the street at the crosswalk.",
+        "Wait at the crosswalk until the light turns green."
+      ],
+      "review": {
+        "canonicalTerm": "crosswalk",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a marked part of a road where pedestrians can cross",
+        "collocations": [],
+        "tags": [
+          "transport",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0286",
+      "term": "traffic light",
+      "currentMeaningVi": "đèn giao thông",
+      "currentIpa": "/ˈtræfɪk laɪt/",
+      "currentExamples": [
+        "Stop when the traffic light turns red.",
+        "The traffic light is broken at this intersection."
+      ],
+      "review": {
+        "canonicalTerm": "traffic light",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a set of colored lights that controls road traffic",
+        "collocations": [],
+        "tags": [
+          "transport",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0287",
+      "term": "sidewalk",
+      "currentMeaningVi": "vỉa hè",
+      "currentIpa": "/ˈsaɪdwɔːk/",
+      "currentExamples": [
+        "Walk on the sidewalk for your safety.",
+        "They parked motorbikes on the sidewalk."
+      ],
+      "review": {
+        "canonicalTerm": "sidewalk",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a paved path beside a road for people to walk on",
+        "collocations": [],
+        "tags": [
+          "transport",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0288",
+      "term": "bus fare",
+      "currentMeaningVi": "tiền vé xe buýt",
+      "currentIpa": "/bʌs fer/",
+      "currentExamples": [
+        "Prepare exact cash for the bus fare.",
+        "How much is the bus fare to city center?"
+      ],
+      "review": {
+        "canonicalTerm": "bus fare",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "the amount of money paid to travel by bus",
+        "collocations": [],
+        "tags": [
+          "transport",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0289",
+      "term": "gas station",
+      "currentMeaningVi": "trạm xăng",
+      "currentIpa": "/ˈɡæs steɪʃn/",
+      "currentExamples": [
+        "We need to stop at the gas station to fill up.",
+        "There is a gas station near the corner."
+      ],
+      "review": {
+        "canonicalTerm": "gas station",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "a place where fuel is sold for vehicles",
+        "collocations": [],
+        "tags": [
+          "transport",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0290",
+      "term": "park the car",
+      "currentMeaningVi": "đỗ xe ô tô",
+      "currentIpa": "/pɑːrk ðə kɑːr/",
+      "currentExamples": [
+        "It is difficult to park the car in this area.",
+        "He parked the car in the underground basement."
+      ],
+      "review": {
+        "canonicalTerm": "park the car",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to leave a car in a suitable place for a period of time",
+        "collocations": [],
+        "tags": [
+          "transport",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0291",
+      "term": "parking spot",
+      "currentMeaningVi": "chỗ đỗ xe",
+      "currentIpa": "/ˈpɑːrkɪŋ spɑːt/",
+      "currentExamples": [
+        "I spent fifteen minutes looking for a parking spot.",
+        "Is this parking spot free?"
+      ],
+      "review": {
+        "canonicalTerm": "parking spot",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "a space where a vehicle can be parked",
+        "collocations": [],
+        "tags": [
+          "transport",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0292",
+      "term": "greeting",
+      "currentMeaningVi": "lời chào hỏi",
+      "currentIpa": "/ˈɡriːtɪŋ/",
+      "currentExamples": [
+        "A smile is a friendly greeting.",
+        "They exchanged warm greetings at the door."
+      ],
+      "review": {
+        "canonicalTerm": "greeting",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "noun",
+        "definitionEn": "words or actions used when meeting or welcoming someone",
+        "collocations": [],
+        "tags": [
+          "community",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0293",
+      "term": "wave hand",
+      "currentMeaningVi": "vẫy tay",
+      "currentIpa": "/weɪv hænd/",
+      "currentExamples": [
+        "Wave your hand to say goodbye.",
+        "She waved her hand at her friend across the street."
+      ],
+      "review": {
+        "canonicalTerm": "wave hand",
+        "alternativeForms": [],
+        "cefr": null,
+        "partOfSpeech": null,
+        "definitionEn": "",
+        "collocations": [],
+        "tags": [],
+        "approved": false,
+        "notes": "Manual cleanup required: awkward legacy headword; do not auto-apply."
+      }
+    },
+    {
+      "id": "vocab-daily-life-0294",
+      "term": "nod",
+      "currentMeaningVi": "gật đầu",
+      "currentIpa": "/nɑːd/",
+      "currentExamples": [
+        "Nod your head if you agree with me.",
+        "He gave a slight nod to say hello."
+      ],
+      "review": {
+        "canonicalTerm": "nod",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "verb",
+        "definitionEn": "to move your head down and up, often to show agreement or greeting",
+        "collocations": [],
+        "tags": [
+          "community",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0295",
+      "term": "shake hands",
+      "currentMeaningVi": "bắt tay",
+      "currentIpa": "/ʃeɪk hændz/",
+      "currentExamples": [
+        "They shake hands when meeting for the first time.",
+        "He shook hands with the host."
+      ],
+      "review": {
+        "canonicalTerm": "shake hands",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to hold and briefly move another person's hand as a greeting",
+        "collocations": [],
+        "tags": [
+          "community",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0296",
+      "term": "hug",
+      "currentMeaningVi": "ôm",
+      "currentIpa": "/hʌɡ/",
+      "currentExamples": [
+        "Give your mom a tight hug.",
+        "They hugged each other before saying goodbye."
+      ],
+      "review": {
+        "canonicalTerm": "hug",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to put your arms around someone to show affection or greeting",
+        "collocations": [],
+        "tags": [
+          "community",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0297",
+      "term": "chat",
+      "currentMeaningVi": "trò chuyện phím / tán gẫu",
+      "currentIpa": "/tʃæt/",
+      "currentExamples": [
+        "We often chat over a cup of coffee.",
+        "She was chatting online with her friend."
+      ],
+      "review": {
+        "canonicalTerm": "chat",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "verb",
+        "definitionEn": "to talk in a friendly and informal way",
+        "collocations": [],
+        "tags": [
+          "community",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0298",
+      "term": "gossip",
+      "currentMeaningVi": "chuyện phiếm / nói xấu",
+      "currentIpa": "/ˈɡɑːsɪp/",
+      "currentExamples": [
+        "Don't waste time listening to gossip.",
+        "They were gossiping about their neighbors."
+      ],
+      "review": {
+        "canonicalTerm": "gossip",
+        "alternativeForms": [],
+        "cefr": "B1",
+        "partOfSpeech": "noun",
+        "definitionEn": "informal talk about other people's private lives or behavior",
+        "collocations": [],
+        "tags": [
+          "community",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0299",
+      "term": "relax at home",
+      "currentMeaningVi": "thư giãn tại nhà",
+      "currentIpa": "/rɪˈlæks æt hoʊm/",
+      "currentExamples": [
+        "I prefer to relax at home on Sundays.",
+        "She is relaxing at home reading a magazine."
+      ],
+      "review": {
+        "canonicalTerm": "relax at home",
+        "alternativeForms": [],
+        "cefr": "A2",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to rest and become less tense while at home",
+        "collocations": [],
+        "tags": [
+          "community",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    },
+    {
+      "id": "vocab-daily-life-0300",
+      "term": "go for a walk",
+      "currentMeaningVi": "đi dạo",
+      "currentIpa": "/ɡoʊ fɔːr ə wɔːk/",
+      "currentExamples": [
+        "Let's go for a walk after dinner.",
+        "He goes for a walk around the lake every evening."
+      ],
+      "review": {
+        "canonicalTerm": "go for a walk",
+        "alternativeForms": [],
+        "cefr": "A1",
+        "partOfSpeech": "phrase",
+        "definitionEn": "to walk for pleasure, exercise, or relaxation",
+        "collocations": [],
+        "tags": [
+          "community",
+          "daily-life"
+        ],
+        "approved": true,
+        "notes": ""
+      }
+    }
+  ]
+}
