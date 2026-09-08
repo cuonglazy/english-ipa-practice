@@ -1,5 +1,5 @@
 const MAX_BODY_BYTES = 12_288;
-const OPENAI_URL = "https://api.openai.com/v1/responses";
+const GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/interactions";
 const SCENARIOS = Object.freeze({
   "introduce-yourself": { scenario: "Meet a friendly new classmate and introduce yourself.", learnerGoal: "Share your name, hometown, and one interest.", targetPhrases: ["My name is…", "I'm from…", "I like…"] },
   "order-coffee": { scenario: "Order a drink from a helpful café server.", learnerGoal: "Order politely and answer simple size or preference questions.", targetPhrases: ["I'd like…", "Can I have…?", "please"] },
@@ -14,7 +14,7 @@ const LEVELS = new Set(["A1", "A2", "B1", "B2", "C1", "C2"]);
 const json = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
 const text = (value, max = 700) => typeof value === "string" ? value.trim().slice(0, max) : "";
 const bool = (value) => value === true;
-const configured = () => Boolean(process.env.OPENAI_API_KEY && process.env.OPENAI_MODEL);
+const configured = () => Boolean(process.env.GEMINI_API_KEY && process.env.GEMINI_MODEL);
 
 function capabilities() {
   const available = configured();
@@ -54,10 +54,39 @@ function instructions(operation) {
   return `${common} Role-play only the supplied scenario at the supplied CEFR. Reply in simple English, at most 45 words. Feedback is optional, short, and Vietnamese. Continue naturally; end by turn 8 or when the goal is complete. Refuse unrelated topics briefly and return to the scenario.`;
 }
 
-function extractOutput(payload) {
-  if (typeof payload?.output_text === "string") return payload.output_text;
-  for (const item of payload?.output ?? []) for (const part of item?.content ?? []) if (part?.type === "output_text" && typeof part.text === "string") return part.text;
+function extractInteractionText(payload) {
+  if (payload?.status !== "completed" || !Array.isArray(payload.steps)) return "";
+  for (let index = payload.steps.length - 1; index >= 0; index -= 1) {
+    const step = payload.steps[index];
+    if (step?.type !== "model_output" || !Array.isArray(step.content)) continue;
+    const output = step.content
+      .filter((part) => part?.type === "text" && typeof part.text === "string")
+      .map((part) => part.text)
+      .join("")
+      .trim();
+    if (output) return output;
+  }
   return "";
+}
+
+function parseOutput(operation, payload) {
+  const responseText = extractInteractionText(payload);
+  if (!responseText) return null;
+  let output;
+  try { output = JSON.parse(responseText); } catch { return null; }
+  if (!output || typeof output !== "object" || Array.isArray(output)) return null;
+  if (operation === "explanation") {
+    const explanation = text(output.explanation);
+    if (!explanation || (output.example != null && typeof output.example !== "string")) return null;
+    return { explanation, example: text(output.example, 300) || undefined };
+  }
+  if (operation === "coach") {
+    const message = text(output.message);
+    return message ? { message } : null;
+  }
+  const reply = text(output.reply, 500);
+  if (!reply || typeof output.shouldEnd !== "boolean" || (output.feedback != null && typeof output.feedback !== "string") || (output.improvedPhrase != null && typeof output.improvedPhrase !== "string")) return null;
+  return { reply, feedback: text(output.feedback, 300) || undefined, improvedPhrase: text(output.improvedPhrase, 220) || undefined, shouldEnd: output.shouldEnd };
 }
 
 export default async function handler(request) {
@@ -80,23 +109,29 @@ export default async function handler(request) {
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 12_000);
   try {
-    const response = await fetch(OPENAI_URL, {
+    const response = await fetch(GEMINI_URL, {
       method: "POST",
       signal: controller.signal,
-      headers: { Authorization: `Bearer ${process.env.OPENAI_API_KEY}`, "Content-Type": "application/json" },
+      headers: { "x-goog-api-key": process.env.GEMINI_API_KEY, "Content-Type": "application/json" },
       body: JSON.stringify({
-        model: process.env.OPENAI_MODEL,
+        model: process.env.GEMINI_MODEL,
         store: false,
-        max_output_tokens: body.operation === "conversation" ? 220 : 180,
-        input: [{ role: "developer", content: instructions(body.operation) }, { role: "user", content: JSON.stringify(body) }],
-        text: { format: { type: "json_schema", name: schemas[body.operation].name, strict: true, schema: schemas[body.operation].schema } },
+        system_instruction: instructions(body.operation),
+        input: JSON.stringify(body),
+        generation_config: {
+          max_output_tokens: body.operation === "conversation" ? 220 : 180,
+          thinking_level: "low",
+        },
+        response_format: {
+          type: "text",
+          mime_type: "application/json",
+          schema: schemas[body.operation].schema,
+        },
       }),
     });
     if (!response.ok) return json({ error: "AI_UNAVAILABLE" }, 502);
-    const output = JSON.parse(extractOutput(await response.json()));
-    if (body.operation === "explanation") return json({ explanation: text(output.explanation), example: text(output.example, 300) || undefined });
-    if (body.operation === "coach") return json({ message: text(output.message) });
-    return json({ reply: text(output.reply, 500), feedback: text(output.feedback, 300) || undefined, improvedPhrase: text(output.improvedPhrase, 220) || undefined, shouldEnd: bool(output.shouldEnd) });
+    const output = parseOutput(body.operation, await response.json());
+    return output ? json(output) : json({ error: "AI_UNAVAILABLE" }, 502);
   } catch { return json({ error: "AI_UNAVAILABLE" }, 504); }
   finally { clearTimeout(timeout); }
 }
