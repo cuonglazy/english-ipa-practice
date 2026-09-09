@@ -30,10 +30,12 @@ test("R2-R4 Review recovery is bounded and writes are idempotent", () => {
 });
 
 test("R5-R7 Flashcards use one responsive component without overflow", () => {
-  const css = read("../app/globals.css");
-  for (const contract of ["width: min(100%, 640px)", "overflow-wrap: anywhere", "font-size: clamp(", ".flashcard-stage", ".flashcard-shell"]) {
+  const css = read("../app/learning-v3.css");
+  const component = read("../components/ui/PracticeFlashcard.tsx");
+  for (const contract of ["max-width: 560px", "overflow-wrap: anywhere", "font-size: clamp(", ".v3-flashcard-stage", ".v3-flashcard-content"]) {
     assert.equal(css.includes(contract), true, `Missing responsive Flashcard contract: ${contract}`);
   }
+  assert.equal((component.match(/<article/g) ?? []).length, 1, "Only one Flashcard face may be focusable at a time.");
 });
 
 test("AI1 capability endpoint is safe when AI is not configured", async () => {
@@ -43,7 +45,7 @@ test("AI1 capability endpoint is safe when AI is not configured", async () => {
   delete process.env.GEMINI_MODEL;
   try {
     const capabilityResponse = await aiHandler(new Request("https://evolve.test/api/ai"));
-    assert.deepEqual(await capabilityResponse.json(), { available: false, capabilities: { explanation: false, coach: false, conversation: false } });
+    assert.deepEqual(await capabilityResponse.json(), { available: false, capabilities: { explanation: false, coach: false, conversation: false, translation: false } });
     const postResponse = await aiHandler(new Request("https://evolve.test/api/ai", { method: "POST", body: "{}" }));
     assert.equal(postResponse.status, 503);
   } finally {
@@ -52,7 +54,7 @@ test("AI1 capability endpoint is safe when AI is not configured", async () => {
   }
 });
 
-test("AI capability GET reports three flags without invoking Gemini", async () => {
+test("AI capability GET reports four flags without invoking Gemini", async () => {
   const previousKey = process.env.GEMINI_API_KEY;
   const previousModel = process.env.GEMINI_MODEL;
   const previousFetch = globalThis.fetch;
@@ -63,7 +65,7 @@ test("AI capability GET reports three flags without invoking Gemini", async () =
   try {
     const response = await aiHandler(new Request("https://evolve.test/api/ai"));
     assert.equal(response.status, 200);
-    assert.deepEqual(await response.json(), { available: true, capabilities: { explanation: true, coach: true, conversation: true } });
+    assert.deepEqual(await response.json(), { available: true, capabilities: { explanation: true, coach: true, conversation: true, translation: true } });
     assert.equal(providerCalls, 0);
   } finally {
     globalThis.fetch = previousFetch;
@@ -119,18 +121,18 @@ test("Gemini quota errors and malformed structured output are rejected safely", 
   try {
     globalThis.fetch = async () => new Response(JSON.stringify({ error: "quota" }), { status: 429 });
     const quotaResponse = await aiHandler(new Request("https://evolve.test/api/ai", { method: "POST", body: JSON.stringify(request) }));
-    assert.equal(quotaResponse.status, 502);
-    assert.deepEqual(await quotaResponse.json(), { error: "AI_UNAVAILABLE" });
+    assert.equal(quotaResponse.status, 429);
+    assert.deepEqual(await quotaResponse.json(), { error: "AI_RATE_LIMITED" });
 
     globalThis.fetch = async () => geminiResponse("not-json");
     const malformedResponse = await aiHandler(new Request("https://evolve.test/api/ai", { method: "POST", body: JSON.stringify(request) }));
     assert.equal(malformedResponse.status, 502);
-    assert.deepEqual(await malformedResponse.json(), { error: "AI_UNAVAILABLE" });
+    assert.deepEqual(await malformedResponse.json(), { error: "AI_INVALID_RESPONSE" });
 
     globalThis.fetch = async () => { throw new DOMException("Request timed out", "AbortError"); };
     const timeoutResponse = await aiHandler(new Request("https://evolve.test/api/ai", { method: "POST", body: JSON.stringify(request) }));
     assert.equal(timeoutResponse.status, 504);
-    assert.deepEqual(await timeoutResponse.json(), { error: "AI_UNAVAILABLE" });
+    assert.deepEqual(await timeoutResponse.json(), { error: "AI_TIMEOUT" });
   } finally {
     globalThis.fetch = previousFetch;
     if (previousKey === undefined) delete process.env.GEMINI_API_KEY; else process.env.GEMINI_API_KEY = previousKey;
@@ -218,7 +220,7 @@ test("production AI UX has completion, in-flight locks, fallbacks, and no automa
   const quizStudio = read("../components/QuizStudio.tsx");
 
   for (const capability of ["explanation", "coach", "conversation"]) assert.equal(contracts.includes(capability), true, `Missing explicit capability: ${capability}`);
-  for (const contract of ["Conversation complete", "selected.targetPhrases", "conversation-corrections", "Không có câu nào bắt buộc phải sửa", "requestInFlight.current", "Đang trả lời", "catch {"]) assert.equal(conversation.includes(contract), true, `Missing Conversation production contract: ${contract}`);
+  for (const contract of ["Hội thoại hoàn tất", "selected.targetPhrases", "conversation-corrections", "Chưa có góp ý sửa câu", "requestInFlight.current", "Đang soạn câu trả lời", "catch {"]) assert.equal(conversation.includes(contract), true, `Missing Conversation production contract: ${contract}`);
   for (const forbiddenMutation of ["addPracticeResult", "saveLearningSessionHistory", "saveDailyLessonSession", "saveReviewSession"]) assert.equal(conversation.includes(forbiddenMutation), false, `Conversation must not mutate deterministic learning state: ${forbiddenMutation}`);
   for (const contract of ["aiRequestInFlight.current", "aiHelp.loading", "Mình chưa thể giải thích bằng AI lúc này", "aiCapabilities.explanation", "aiCapabilities.coach"]) assert.equal(lesson.includes(contract), true, `Missing guided AI protection: ${contract}`);
 

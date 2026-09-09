@@ -3,20 +3,25 @@
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { useEffect, useState, type ReactNode } from "react";
+import { useCallback, useEffect, useState, type ReactNode } from "react";
 import {
   BookOpen,
   Home,
   LogIn,
   LogOut,
+  Languages,
   Moon,
   RotateCcw,
+  Settings,
   Sun,
   UserRound,
   type LucideIcon,
 } from "lucide-react";
 import { getCurrentUser, getGuestNickname, getSmartReviewItems, logout, type PublicUser } from "@/lib/storage";
 import { applyTheme, getTheme, saveTheme, type ThemeMode } from "@/lib/theme";
+import { QuickTranslate, type LookupOpenRequest } from "@/components/QuickTranslate";
+import { SelectionLookup } from "@/components/SelectionLookup";
+import { IconButton } from "@/components/ui/Primitives";
 
 type NavigationItem = { href: string; label: string; mobileLabel: string; icon: LucideIcon; badge?: boolean };
 
@@ -27,6 +32,14 @@ const learningNavigation: NavigationItem[] = [
   { href: "/me", label: "Me", mobileLabel: "Me", icon: UserRound },
 ];
 const mobileNavigation = learningNavigation;
+
+// Presentation grouping only; learning routes and their persisted sessions are unchanged.
+function navigationGroup(pathname: string) {
+  if (pathname === "/") return "/";
+  if (/^\/(review)(\/|$)/.test(pathname)) return "/review";
+  if (/^\/(me|settings|analytics|leaderboard|login|register)(\/|$)/.test(pathname)) return "/me";
+  return "/learn";
+}
 
 function initials(name: string) {
   return name.split(" ").filter(Boolean).slice(-2).map((part) => part[0]).join("").toLocaleUpperCase("vi") || "E";
@@ -39,6 +52,10 @@ export function AppShell({ children }: { children: ReactNode }) {
   const [guestName, setGuestName] = useState("");
   const [reviewCount, setReviewCount] = useState(0);
   const [theme, setTheme] = useState<ThemeMode>("dark");
+  const [lookupRequest, setLookupRequest] = useState<LookupOpenRequest | null>(null);
+  const lookupEnabled = pathname === "/" || /^\/(learn|practice|review|grammar|ipa|me)(\/|$)/.test(pathname);
+  const openLookup = useCallback((text?: string) => setLookupRequest({ id: Date.now(), text }), []);
+  const closeLookup = useCallback(() => setLookupRequest(null), []);
 
   useEffect(() => {
     const frame = window.requestAnimationFrame(() => {
@@ -66,27 +83,44 @@ export function AppShell({ children }: { children: ReactNode }) {
   }
 
   const displayName = user?.name || guestName || "Khách học";
+  const activeGroup = navigationGroup(pathname);
+  const activeLabel = learningNavigation.find((item) => item.href === activeGroup)?.label ?? "Learn";
 
   function renderNavigation(items: NavigationItem[]) {
     return items.map((item) => {
-      const active = item.href === "/" ? pathname === "/" : pathname.startsWith(item.href);
+      const active = item.href === activeGroup;
       const Icon = item.icon;
-      return <Link className={`nav-link ${active ? "is-active" : ""}`} href={item.href} key={item.href}><span className="nav-icon"><Icon aria-hidden="true" size={18} strokeWidth={1.9} /></span><span>{item.label}</span>{item.badge && reviewCount > 0 && <b className="nav-badge">{Math.min(reviewCount, 99)}</b>}</Link>;
+      return <Link className={`v3-nav-link ${active ? "is-active" : ""}`} aria-current={active ? "page" : undefined} href={item.href} key={item.href}><Icon aria-hidden="true" size={21} strokeWidth={1.8} /><span>{item.label}</span>{item.badge && reviewCount > 0 && <b className="v3-nav-badge" aria-label={`${reviewCount} nội dung cần ôn`}>{Math.min(reviewCount, 99)}</b>}</Link>;
     });
   }
 
-  return <div className="app-shell">
-    <aside className="desktop-sidebar">
-      <Link className="brand" href="/" aria-label="EVOLVE home"><Image className="brand-logo" src="/Evolve-logo.png" alt="" width={38} height={38} priority unoptimized /><span><strong>EVOLVE</strong><small>Learn with purpose</small></span></Link>
-      <nav className="sidebar-nav" aria-label="Điều hướng chính"><section><p className="nav-caption">EVOLVE</p>{renderNavigation(learningNavigation)}</section></nav>
-      <div className="sidebar-account">
-        <button className="theme-toggle" onClick={toggleTheme}><span>{theme === "dark" ? <Sun aria-hidden="true" size={17} /> : <Moon aria-hidden="true" size={17} />}</span><span><strong>{theme === "dark" ? "Giao diện sáng" : "Giao diện tối"}</strong><small>Đổi chế độ hiển thị</small></span></button>
-        {user ? <div className="profile-card"><Link className="profile-main" href="/settings"><span className="avatar">{initials(displayName)}</span><span><strong>{displayName}</strong><small>{user.role === "teacher" ? "Tài khoản giáo viên" : "Tiến độ đang được lưu"}</small></span></Link><button className="logout-button" onClick={signOut} title="Đăng xuất" aria-label="Đăng xuất"><LogOut aria-hidden="true" size={16} /></button></div> : <Link className="profile-card guest-profile" href="/login"><span className="avatar">{initials(displayName)}</span><span><strong>{displayName}</strong><small>Đăng nhập để lưu</small></span><LogIn aria-hidden="true" size={16} /></Link>}
-        <Link className={`settings-link ${pathname.startsWith("/me") ? "is-active" : ""}`} href="/me"><span><UserRound aria-hidden="true" size={17} /></span>Hồ sơ học tập</Link>
+  return <div className="app-shell v3-shell">
+    <a className="v3-skip-link" href="#main-content">Đến nội dung chính</a>
+    <aside className="v3-sidebar">
+      <Link className="v3-brand" href="/" aria-label="EVOLVE home"><Image src="/Evolve-logo.png" alt="" width={36} height={36} priority unoptimized /><span><strong>EVOLVE</strong><small>English, every day.</small></span></Link>
+      <nav className="v3-primary-nav" aria-label="Điều hướng chính">{renderNavigation(learningNavigation)}</nav>
+      <div className="v3-sidebar-bottom">
+        <Link className="v3-utility" href="/settings" title="Cài đặt"><Settings size={19} aria-hidden="true" /><span>Cài đặt</span></Link>
+        <button type="button" className="v3-utility" onClick={toggleTheme} aria-label={theme === "dark" ? "Chuyển sang giao diện sáng" : "Chuyển sang giao diện tối"} title={theme === "dark" ? "Giao diện sáng" : "Giao diện tối"}>{theme === "dark" ? <Sun size={19} aria-hidden="true" /> : <Moon size={19} aria-hidden="true" />}<span>{theme === "dark" ? "Giao diện sáng" : "Giao diện tối"}</span></button>
+        <div className="v3-account"><Link href={user ? "/me" : "/login"} className="v3-account-main" aria-label={user ? `Hồ sơ ${displayName}` : "Đăng nhập"}><span className="v3-avatar">{initials(displayName)}</span><span><strong>{displayName}</strong><small>{user ? "Lưu trên thiết bị" : "Đăng nhập để lưu"}</small></span></Link>{user ? <IconButton className="v3-account-exit" onClick={signOut} label="Đăng xuất"><LogOut size={18} /></IconButton> : <LogIn className="v3-account-hint" size={17} aria-hidden="true" />}</div>
+        {user && <button className="v3-rail-exit v3-utility" type="button" onClick={signOut} aria-label="Đăng xuất" title="Đăng xuất"><LogOut size={19} /><span>Đăng xuất</span></button>}
       </div>
     </aside>
-    <header className="mobile-header"><Link className="brand compact" href="/"><Image className="brand-logo" src="/Evolve-logo.png" alt="" width={34} height={34} unoptimized /><strong>EVOLVE</strong></Link><div className="mobile-header-actions"><button className="theme-icon-button" onClick={toggleTheme} aria-label={theme === "dark" ? "Chuyển sang giao diện sáng" : "Chuyển sang giao diện tối"}>{theme === "dark" ? <Sun size={18} /> : <Moon size={18} />}</button>{user && <button className="mobile-logout-button" onClick={signOut} aria-label="Đăng xuất" title="Đăng xuất"><LogOut aria-hidden="true" size={18} /></button>}<Link className="avatar" href={user ? "/settings" : "/login"} aria-label={user ? "Mở cài đặt" : "Đăng nhập"}>{initials(displayName)}</Link></div></header>
-    <main className="app-content">{children}</main>
-    <nav className="mobile-nav" aria-label="Điều hướng điện thoại">{mobileNavigation.map((item) => { const active = item.href === "/" ? pathname === "/" : pathname.startsWith(item.href); const Icon = item.icon; return <Link className={active ? "is-active" : ""} href={item.href} key={item.href}><span><Icon aria-hidden="true" size={20} strokeWidth={1.9} /></span><small>{item.mobileLabel}</small></Link>; })}</nav>
+    <div className="v3-workspace">
+      <header className="v3-topbar">
+        <Link className="v3-brand v3-mobile-brand" href="/" aria-label="EVOLVE home"><Image src="/Evolve-logo.png" alt="" width={30} height={30} unoptimized /><strong>EVOLVE</strong></Link>
+        <div className="v3-breadcrumb"><span>Không gian học tập</span><span aria-hidden="true">/</span><strong>{activeLabel}</strong></div>
+        <div className="v3-topbar-actions">
+          {lookupEnabled && <button type="button" className="v3-lookup-launcher" onClick={() => openLookup()} aria-label="Mở tra từ và dịch nhanh" aria-haspopup="dialog"><Languages size={20} aria-hidden="true" /><span>Tra từ & dịch</span></button>}
+          <IconButton className="v3-mobile-utility" onClick={toggleTheme} label={theme === "dark" ? "Chuyển sang giao diện sáng" : "Chuyển sang giao diện tối"}>{theme === "dark" ? <Sun size={19} /> : <Moon size={19} />}</IconButton>
+          {user && <IconButton className="v3-mobile-utility" onClick={signOut} label="Đăng xuất"><LogOut size={19} /></IconButton>}
+          <Link className="v3-avatar v3-topbar-avatar" href={user ? "/me" : "/login"} aria-label={user ? "Mở hồ sơ học tập" : "Đăng nhập"}>{initials(displayName)}</Link>
+        </div>
+      </header>
+      <div className="v3-content" id="main-content" tabIndex={-1} data-lookup-content={lookupEnabled ? "true" : undefined}>{children}</div>
+    </div>
+    {lookupEnabled && !lookupRequest && <SelectionLookup key={pathname} onLookup={openLookup} />}
+    <QuickTranslate request={lookupEnabled ? lookupRequest : null} ownerId={user?.id ?? "guest"} onClose={closeLookup} />
+    <nav className="v3-bottom-nav" aria-label="Điều hướng điện thoại">{mobileNavigation.map((item) => { const active = item.href === activeGroup; const Icon = item.icon; return <Link className={active ? "is-active" : ""} aria-current={active ? "page" : undefined} href={item.href} key={item.href}><span><Icon aria-hidden="true" size={21} strokeWidth={1.8} />{item.badge && reviewCount > 0 && <b aria-label={`${reviewCount} nội dung cần ôn`}>{Math.min(reviewCount, 99)}</b>}</span><small>{item.mobileLabel}</small></Link>; })}</nav>
   </div>;
 }
