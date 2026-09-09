@@ -3,6 +3,8 @@ import type { Viewport } from "next";
 import { AppShell } from "@/components/AppShell";
 import "@fontsource-variable/plus-jakarta-sans";
 import "./globals.css";
+import "./ui-v3.css";
+import "./learning-v3.css";
 
 export const metadata: Metadata = {
   title: {
@@ -22,7 +24,8 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#10172a",
+  themeColor: "#080b12",
+  viewportFit: "cover",
   colorScheme: "dark",
 };
 

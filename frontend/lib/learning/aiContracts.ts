@@ -1,6 +1,7 @@
 import type { CefrLevel } from "../roadmap";
+import type { TranslationRequest } from "../lookup/types";
 
-export type AiCapability = "explanation" | "coach" | "conversation";
+export type AiCapability = "explanation" | "coach" | "conversation" | "translation";
 
 export interface AiCapabilitiesResponse {
   available: boolean;
@@ -63,4 +64,4 @@ export interface ConversationTurnResponse {
   shouldEnd: boolean;
 }
 
-export type AiGatewayRequest = AIExplanationRequest | CoachAssistRequest | ConversationTurnRequest;
+export type AiGatewayRequest = AIExplanationRequest | CoachAssistRequest | ConversationTurnRequest | TranslationRequest;

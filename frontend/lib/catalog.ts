@@ -86,13 +86,17 @@ function sentenceV2ToCatalogItem(item: SentenceItemV2): SentenceItem {
   return { id: item.id, sentence: item.text, ipa: item.pronunciations.default?.ipa ?? "", meaning: item.meaningVi, structure: item.structure, examples: item.examples.map((example) => example.text), level: item.cefr ?? undefined };
 }
 
-export async function loadCatalog(skill: SkillId, topic: string, level?: CefrLevel): Promise<LearningItem[]> {
-  if (skill === "vocabulary") {
+export async function loadPublishedVocabularyV2(topic: string): Promise<VocabularyItemV2[]> {
     const loader = vocabularyLoaders[topic];
     if (!loader) throw new Error("Chủ đề không phù hợp với kỹ năng Vocabulary.");
     const dataset = (await loader()).default as VocabularyDatasetV2;
     if (dataset.schemaVersion !== 2 || dataset.contentType !== "vocabulary") throw new Error("Vocabulary dataset V2 không hợp lệ.");
-    const items = dataset.items.filter((item) => item.status === "published").map(vocabularyV2ToCatalogItem);
+    return dataset.items.filter((item) => item.status === "published");
+}
+
+export async function loadCatalog(skill: SkillId, topic: string, level?: CefrLevel): Promise<LearningItem[]> {
+  if (skill === "vocabulary") {
+    const items = (await loadPublishedVocabularyV2(topic)).map(vocabularyV2ToCatalogItem);
     return level ? items.filter((item) => item.level === level) : items;
   }
   const loader = sentenceLoaders[topic];

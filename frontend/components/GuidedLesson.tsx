@@ -1,8 +1,10 @@
 "use client";
 
 import Link from "next/link";
+import { LearningState, LearningTopbar, useActivityFocus } from "@/components/ui/LearningChrome";
+import { SpeechButton } from "@/components/SpeechButton";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { ArrowLeft, ArrowRight, BookOpen, Check, Ear, HelpCircle, Lightbulb, RotateCcw, Sparkles, Volume2 } from "lucide-react";
+import { ArrowRight, BookOpen, Check, HelpCircle, Lightbulb, RotateCcw, Sparkles } from "lucide-react";
 import { answerMatches, createInitialLessonSession, queueLessonRecovery, resolveSessionActivities, type DailyLessonActivity, type DailyLessonPlan } from "@/lib/learning/dailyLesson";
 import { coachCopy, coachUiVi } from "@/lib/learning/coachCopy";
 import { buildCoachContext, type CoachContextModel } from "@/lib/learning/coachContext";
@@ -68,7 +70,7 @@ export function GuidedLesson() {
   const [errorSnapshot, setErrorSnapshot] = useState<ErrorIntelligenceSnapshot | null>(null);
   const [staleOffer, setStaleOffer] = useState<DailyLessonSession | null>(null);
   const [lessonRequest, setLessonRequest] = useState<{ date?: string; ignoreStale?: boolean }>({});
-  const [aiCapabilities, setAiCapabilities] = useState<AiCapabilitiesResponse["capabilities"]>({ explanation: false, coach: false, conversation: false });
+  const [aiCapabilities, setAiCapabilities] = useState<AiCapabilitiesResponse["capabilities"]>({ explanation: false, coach: false, conversation: false, translation: false });
   const [aiHelp, setAiHelp] = useState<{ loading: boolean; text: string; example?: string; failed?: boolean }>({ loading: false, text: "" });
   const aiRequestInFlight = useRef(false);
 
@@ -152,8 +154,8 @@ export function GuidedLesson() {
           setCoachText(resumed && initialActivity?.isReview
             ? localLearningProviders.coach.message("reviewItem", nextCoachContext, { repeatedFailure: itemError?.recurring, recentlyRecovered: itemError?.recentlyRecovered })
             : resumed ? coachCopy(nextPlan.level, "resume") : localLearningProviders.coach.message("lessonStart", nextCoachContext));
-        } catch (error) {
-          if (active) setLoadError(error instanceof Error ? error.message : "Today’s lesson could not be prepared.");
+        } catch {
+          if (active) setLoadError("Chưa tải được nội dung. Tiến độ trước đó vẫn được giữ; bạn có thể quay lại và thử mở bài lần nữa.");
         }
       })();
     });
@@ -168,6 +170,7 @@ export function GuidedLesson() {
     [plan, session],
   );
   const current = session ? lessonActivities[Math.min(session.activityIndex, lessonActivities.length - 1)] ?? null : null;
+  const activityFocus = useActivityFocus(session?.completedAt ? "lesson-complete" : current?.id);
   const currentOutcome = current && session ? session.outcomes[current.id] : undefined;
 
   function recordAttempt(activity: DailyLessonActivity, correct: boolean, userAnswer: string, attemptNumber: number, errorOverride?: "incorrect" | "unknown" | "failed-recovery") {
@@ -308,14 +311,6 @@ export function GuidedLesson() {
     setCoachText(coachCopy(plan.level, "unknown"));
   }
 
-  function hear() {
-    if (!current || typeof window === "undefined" || !("speechSynthesis" in window)) return;
-    window.speechSynthesis.cancel();
-    const utterance = new SpeechSynthesisUtterance(current.title);
-    utterance.lang = getProfile().dialect;
-    utterance.rate = 0.86;
-    window.speechSynthesis.speak(utterance);
-  }
 
   async function requestAiExplanation(requestKind: "why" | "simpler" | "example" | "meaning") {
     if (!current || !plan || !aiCapabilities.explanation || aiRequestInFlight.current) return;
@@ -393,47 +388,47 @@ export function GuidedLesson() {
     }
   }
 
-  if (loadError) return <main className="page-wrap guided-lesson-page"><section className="lesson-empty card-panel"><h1>Chưa thể chuẩn bị bài học hôm nay.</h1><p>{loadError}</p><Link className="btn-primary" href="/learn">Quay lại Learn</Link></section></main>;
+  if (loadError) return <LearningState kind="error" title="Chưa thể chuẩn bị bài học hôm nay" action={<Link className="btn-primary" href="/learn">Quay lại Learn</Link>}>{loadError}</LearningState>;
   if (staleOffer) {
     const completedActivities = Math.min(staleOffer.activityIndex, staleOffer.activityOrder.length);
-    return <main className="page-wrap guided-lesson-page"><section className="lesson-stale card-panel"><span className="coach-orb"><RotateCcw size={27} /></span><p className="eyebrow">Bài học đang dở</p><h1>Bạn muốn học tiếp bài trước không?</h1><p><strong>{staleOffer.planSnapshot?.title}</strong> · đã hoàn thành {completedActivities}/{staleOffer.activityOrder.length} hoạt động. Bài cũ được giữ riêng và sẽ không trộn với bài hôm nay.</p><div className="lesson-complete-actions"><button className="btn-primary" onClick={() => { window.history.replaceState(null, "", `/learn/daily?date=${staleOffer.date}`); setLessonRequest({ date: staleOffer.date, ignoreStale: true }); }}>Học tiếp bài cũ <ArrowRight size={17} /></button><button className="btn-secondary" onClick={() => { window.history.replaceState(null, "", "/learn/daily"); setLessonRequest({ date: localDate(), ignoreStale: true }); }}>Bắt đầu bài hôm nay</button></div></section></main>;
+    return <main className="page-wrap guided-lesson-page learning-v3"><section className="lesson-stale card-panel"><span className="coach-orb"><RotateCcw size={27} /></span><p className="eyebrow">Bài học đang dở</p><h1>Bạn muốn học tiếp bài trước không?</h1><p><strong>{staleOffer.planSnapshot?.title}</strong> · đã hoàn thành {completedActivities}/{staleOffer.activityOrder.length} hoạt động. Bài cũ được giữ riêng và sẽ không trộn với bài hôm nay.</p><div className="lesson-complete-actions"><button className="btn-primary" onClick={() => { window.history.replaceState(null, "", `/learn/daily?date=${staleOffer.date}`); setLessonRequest({ date: staleOffer.date, ignoreStale: true }); }}>Học tiếp bài cũ <ArrowRight size={17} /></button><button className="btn-secondary" onClick={() => { window.history.replaceState(null, "", "/learn/daily"); setLessonRequest({ date: localDate(), ignoreStale: true }); }}>Bắt đầu bài hôm nay</button></div></section></main>;
   }
-  if (!plan || !session || !current) return <main className="page-wrap guided-lesson-page"><div className="loading-state"><span /><p>Coach đang chuẩn bị bài học ngắn cho bạn…</p></div></main>;
+  if (!plan || !session || !current) return <LearningState kind="loading" title="Đang chuẩn bị bài học của bạn">Một bài học ngắn, đúng với tiến độ hiện tại.</LearningState>;
 
   if (session.completedAt) {
     const summary = session.summary ?? buildLessonSummary(lessonActivities, session, session.completedAt);
     const durationMinutes = Math.max(1, Math.round(summary.durationSeconds / 60));
     const streak = calculateCurrentStreak();
-    return <main className="page-wrap guided-lesson-page"><section className="lesson-complete card-panel"><div className="coach-orb"><Check size={30} /></div><p className="eyebrow">Lesson complete ✨</p><h1>Bạn đã cải thiện điều gì hôm nay?</h1><div className="lesson-result-score"><strong>{summary.correctActivities} / {summary.totalActivities}</strong><span>{durationMinutes} phút</span></div><div className="lesson-improvements"><p><Check size={17} /><span><strong>{summary.strengthenedContentIds.length} nội dung được củng cố</strong><small>Từ những câu bạn đã trả lời đúng trong bài.</small></span></p><p><Check size={17} /><span><strong>{summary.recoveredContentIds.length} lỗi đã được khắc phục</strong><small>{summary.recoveredContentIds.length > 0 ? "Bạn đã nhớ lại được sau lần gặp khó." : "Các mục chưa chắc đã được đưa vào Review."}</small></span></p><p><Check size={17} /><span><strong>{summary.topicLabels.join(" · ") || plan.focus}</strong><small>Chủ đề và cấu trúc câu bạn vừa luyện.</small></span></p></div>{streak > 0 && <p className="lesson-result-streak">🔥 {streak} ngày học liên tiếp</p>}<p className="lesson-result-coach"><Sparkles size={15} />{coachContext ? localLearningProviders.coach.message("completion", coachContext, { recoveredCount: summary.recoveredContentIds.length, strengthenedCount: summary.strengthenedContentIds.length }) : summary.recoveredContentIds.length > 0 ? `Hôm nay bạn đã sửa được ${summary.recoveredContentIds.length} lỗi từng làm bạn vướng.` : "Bài hôm nay đã được lưu."}</p><div className="lesson-complete-actions"><Link className="btn-primary" href="/">Tiếp tục</Link><Link className="btn-secondary" href="/review">Ôn phần còn yếu</Link></div><small>Ngày mai Coach sẽ chuẩn bị một bài mới.</small></section></main>;
+    return <main className="page-wrap guided-lesson-page learning-v3"><section ref={activityFocus} tabIndex={-1} aria-label="Kết quả bài học" className="lesson-complete card-panel"><div className="coach-orb"><Check size={30} /></div><p className="eyebrow">Bài học hoàn tất</p><h1>Bạn đã cải thiện điều gì hôm nay?</h1><div className="lesson-result-score"><strong>{summary.correctActivities} / {summary.totalActivities}</strong><span>{durationMinutes} phút</span></div><div className="lesson-improvements"><p><Check size={17} /><span><strong>{summary.strengthenedContentIds.length} nội dung được củng cố</strong><small>Từ những câu bạn đã trả lời đúng trong bài.</small></span></p><p><Check size={17} /><span><strong>{summary.recoveredContentIds.length} lỗi đã được khắc phục</strong><small>{summary.recoveredContentIds.length > 0 ? "Bạn đã nhớ lại được sau lần gặp khó." : "Không có lỗi nào được khắc phục trong phiên này. Các mục cần luyện thêm sẽ xuất hiện trong Review."}</small></span></p><p><Check size={17} /><span><strong>{summary.topicLabels.join(" · ") || plan.focus}</strong><small>Chủ đề và cấu trúc câu bạn vừa luyện.</small></span></p></div>{streak > 0 && <p className="lesson-result-streak">🔥 {streak} ngày học liên tiếp</p>}<p className="lesson-result-coach"><Sparkles size={15} />{coachContext ? localLearningProviders.coach.message("completion", coachContext, { recoveredCount: summary.recoveredContentIds.length, strengthenedCount: summary.strengthenedContentIds.length }) : summary.recoveredContentIds.length > 0 ? `Hôm nay bạn đã sửa được ${summary.recoveredContentIds.length} lỗi từng làm bạn vướng.` : "Bài hôm nay đã được lưu."}</p><div className="lesson-complete-actions"><Link className="btn-primary" href="/">Tiếp tục</Link><Link className="btn-secondary" href="/review">Ôn phần còn yếu</Link></div><small>Ngày mai Coach sẽ chuẩn bị một bài mới.</small></section></main>;
   }
 
   const canContinue = current.kind === "learn-card" || feedback === "correct" || feedback === "revealed";
   const progress = Math.round(((session.activityIndex + (canContinue ? 1 : 0)) / lessonActivities.length) * 100);
 
-  return <main className="page-wrap guided-lesson-page">
-    <header className="lesson-topbar"><Link href="/" aria-label="Leave lesson"><ArrowLeft size={19} /></Link><div><span style={{ width: `${progress}%` }} /></div><small>{session.activityIndex + 1} / {lessonActivities.length}</small></header>
-    <div className="lesson-stage-map" aria-label="Learning arc"><span className={current.stage === "learn" ? "is-active" : ""}>Learn</span><i /><span className={current.stage === "use" ? "is-active" : ""}>Use</span><i /><span className={current.stage === "remember" ? "is-active" : ""}>Remember</span></div>
+  return <main className="page-wrap guided-lesson-page learning-v3">
+    <LearningTopbar title={plan.title} href="/" index={session.activityIndex + 1} total={lessonActivities.length} progress={progress} />
+    <div className="lesson-stage-map" aria-label="Lộ trình bài học: Làm quen, Vận dụng, Ghi nhớ"><span className={current.stage === "learn" ? "is-active" : ""} aria-current={current.stage === "learn" ? "step" : undefined}>Learn</span><i /><span className={current.stage === "use" ? "is-active" : ""} aria-current={current.stage === "use" ? "step" : undefined}>Use</span><i /><span className={current.stage === "remember" ? "is-active" : ""} aria-current={current.stage === "remember" ? "step" : undefined}>Remember</span></div>
     {coachText && <p className="lesson-coach-line" aria-live="polite"><Sparkles size={15} /><span><strong>{coachUiVi.coachName}</strong>{coachText}</span></p>}
 
-    <section className={`lesson-activity card-panel ${feedback !== "idle" ? `is-${feedback}` : ""}`}>
-      <header><div><p className="eyebrow">{coachUiVi.stages[current.stage]} · {current.topicLabel}</p><h1>{coachUiVi.activityInstruction(current)}</h1></div><span>{current.isReview ? "Ôn lại" : current.level ?? plan.level}</span></header>
+    <section ref={activityFocus} tabIndex={-1} aria-labelledby="lesson-instruction" data-feedback={feedback} className={`lesson-activity card-panel ${feedback !== "idle" ? `is-${feedback}` : ""}`}>
+      <header><div><p className="eyebrow">{coachUiVi.stages[current.stage]} · {current.topicLabel}</p><h1 id="lesson-instruction">{coachUiVi.activityInstruction(current)}</h1></div><span>{current.isReview ? "Ôn lại" : current.level ?? plan.level}</span></header>
 
-      {current.kind === "learn-card" ? <div className="lesson-learn-card"><small>{current.contentType === "vocabulary" ? "Từ mới" : "Câu hữu ích"}</small><h2>{current.title}</h2><p className="lesson-ipa">{current.ipa}</p><p className="lesson-meaning">{current.meaning}</p>{current.example && <blockquote>{current.example}</blockquote>}<button className="lesson-hear" onClick={hear}><Volume2 size={18} /> {coachUiVi.actions.hear}</button></div> : <div className="lesson-question">
-        {current.kind === "listening" ? <button className="lesson-listen-button" onClick={hear}><Ear size={28} /><span>{coachUiVi.actions.hear}</span></button> : <div className="lesson-cue"><small>{current.kind === "reading-choice" ? "Đọc" : current.kind === "guided-completion" ? "Hoàn thành mẫu" : "Gợi ý tiếng Việt"}</small><strong>{current.kind === "reading-choice" ? current.title : current.kind === "guided-completion" ? current.promptText : current.meaning}</strong>{(current.kind === "reading-choice" || current.kind === "guided-completion") && current.ipa && <span>{current.ipa}</span>}</div>}
-        {current.kind === "reading-choice" ? <div className="lesson-choice-grid">{current.choices?.map((choice) => <button className={answer === choice ? "is-selected" : ""} disabled={feedback === "correct" || feedback === "revealed"} key={choice} onClick={() => setAnswer(choice)}>{choice}</button>)}</div> : <input className="input-field lesson-answer" value={answer} disabled={feedback === "correct" || feedback === "revealed"} onChange={(event) => setAnswer(event.target.value)} onKeyDown={(event) => { if (event.key === "Enter") submit(); }} placeholder="Nhập câu trả lời…" autoComplete="off" />}
+      {current.kind === "learn-card" ? <div className="lesson-learn-card"><small>{current.contentType === "vocabulary" ? "Từ mới" : "Câu hữu ích"}</small><h2 lang="en">{current.title}</h2><p className="lesson-ipa">{current.ipa}</p><p className="lesson-meaning">{current.meaning}</p>{current.example && <blockquote>{current.example}</blockquote>}<SpeechButton className="lesson-hear" text={current.title} language="en-US" label={coachUiVi.actions.hear} /></div> : <div className="lesson-question">
+        {current.kind === "listening" ? <SpeechButton className="lesson-listen-button" text={current.title} language="en-US" label={coachUiVi.actions.hear} /> : <div className="lesson-cue"><small>{current.kind === "reading-choice" ? "Đọc" : current.kind === "guided-completion" ? "Hoàn thành mẫu" : "Gợi ý tiếng Việt"}</small><strong>{current.kind === "reading-choice" ? current.title : current.kind === "guided-completion" ? current.promptText : current.meaning}</strong>{(current.kind === "reading-choice" || current.kind === "guided-completion") && current.ipa && <span>{current.ipa}</span>}</div>}
+        {current.kind === "reading-choice" ? <div className="lesson-choice-grid" role="group" aria-label="Chọn câu trả lời">{current.choices?.map((choice) => <button className={answer === choice ? "is-selected" : ""} aria-pressed={answer === choice} disabled={feedback === "correct" || feedback === "revealed"} key={choice} onClick={() => setAnswer(choice)}>{choice}</button>)}</div> : <input aria-label="Câu trả lời của bạn" aria-describedby="lesson-instruction" className="input-field lesson-answer" value={answer} disabled={feedback === "correct" || feedback === "revealed"} onChange={(event) => setAnswer(event.target.value)} onKeyDown={(event) => { if (event.key === "Enter" && !event.nativeEvent.isComposing) submit(); }} placeholder="Nhập câu trả lời…" autoComplete="off" />}
       </div>}
 
-      {(showHint || showWhy || showMeaning || feedback !== "idle") && <aside className="lesson-support">
+      {(showHint || showWhy || showMeaning || feedback !== "idle") && <aside className="lesson-support" role="status" aria-live="polite">
         {showMeaning && <p><BookOpen size={17} /><span><strong>{coachUiVi.actions.meaning}</strong>{current.meaning}</span></p>}
         {showHint && <p><Lightbulb size={17} /><span><strong>{coachUiVi.actions.hint}</strong>{current.hint}</span></p>}
         {showWhy && feedback !== "revealed" && <p><HelpCircle size={17} /><span><strong>Cách ghi nhớ</strong>{localLearningProviders.explanation.explain(current)}</span></p>}
         {feedback === "correct" && <p className="support-success"><Check size={17} /><span><strong>{currentOutcome?.recovered ? "Đã sửa được lỗi" : "Làm tốt lắm"}</strong>{current.meaning}</span></p>}
-        {feedback === "revealed" && <><p><HelpCircle size={17} /><span><strong>Đáp án đúng</strong>{current.kind === "reading-choice" ? current.meaning : current.answer}</span></p><p><span><strong>Giải thích ngắn</strong>{localLearningProviders.explanation.explain(current)}</span></p>{current.example && <p><span><strong>Ví dụ</strong>{current.example}</span></p>}</>}
+        {feedback === "revealed" && <><p><HelpCircle size={17} /><span><strong>Cùng ghi nhớ câu này</strong>{current.kind === "reading-choice" ? current.meaning : current.answer}</span></p><p><span><strong>Giải thích ngắn</strong>{localLearningProviders.explanation.explain(current)}</span></p>{current.example && <p><span><strong>Ví dụ</strong>{current.example}</span></p>}</>}
         {aiHelp.loading && <p className="ai-help-status" aria-live="polite"><Sparkles size={17} /><span>Đang giải thích…</span></p>}
         {aiHelp.text && <p className={aiHelp.failed ? "ai-help-status is-fallback" : "ai-help-status"}><Sparkles size={17} /><span><strong>{aiHelp.failed ? "Gợi ý có sẵn" : "EVOLVE Coach"}</strong>{aiHelp.text}{aiHelp.example && <small>Ví dụ: {aiHelp.example}</small>}</span></p>}
       </aside>}
 
-      <footer><div className="lesson-help-actions">{current.kind !== "learn-card" && feedback !== "correct" && feedback !== "revealed" && <><button onClick={hear}><Volume2 size={16} /> {coachUiVi.actions.hear}</button><button onClick={() => setShowMeaning((value) => !value)}><BookOpen size={16} /> {coachUiVi.actions.meaning}</button><button onClick={() => { setShowHint(true); setCoachText(coachCopy(plan.level, "hint")); }}><Lightbulb size={16} /> {coachUiVi.actions.hint}</button><button onClick={() => setShowWhy((value) => !value)}><HelpCircle size={16} /> {coachUiVi.actions.why}</button><button onClick={revealAnswer}>{coachUiVi.actions.unknown}</button></>}{current.kind !== "learn-card" && (showWhy || feedback === "revealed") && aiCapabilities.explanation && <><button disabled={aiHelp.loading} onClick={() => void requestAiExplanation("simpler")}><Sparkles size={16} /> Giải thích dễ hơn</button><button disabled={aiHelp.loading} onClick={() => void requestAiExplanation("example")}>Ví dụ khác</button></>}{current.kind !== "learn-card" && feedback !== "idle" && aiCapabilities.coach && <button disabled={aiHelp.loading} onClick={() => void requestAiCoach()}><Sparkles size={16} /> Hỏi Coach</button>}</div>{canContinue ? <button className="btn-primary" disabled={aiHelp.loading} onClick={continueLesson}>{coachUiVi.actions.continue} <ArrowRight size={17} /></button> : feedback === "wrong" ? <button className="btn-primary" onClick={() => { setAnswer(""); setFeedback("idle"); setCoachText(coachCopy(plan.level, "retry")); }}>{coachUiVi.actions.retry} <RotateCcw size={16} /></button> : <button className="btn-primary" disabled={!answer.trim()} onClick={() => submit()}>{coachUiVi.actions.check} <ArrowRight size={17} /></button>}</footer>
+      <footer className="learning-actions">{canContinue ? <button className="btn-primary" disabled={aiHelp.loading} onClick={continueLesson}>{coachUiVi.actions.continue} <ArrowRight size={17} /></button> : feedback === "wrong" ? <button className="btn-primary" onClick={() => { setAnswer(""); setFeedback("idle"); setCoachText(coachCopy(plan.level, "retry")); }}>{coachUiVi.actions.retry} <RotateCcw size={16} /></button> : <button className="btn-primary" disabled={!answer.trim()} onClick={() => submit()}>{coachUiVi.actions.check} <ArrowRight size={17} /></button>}<div className="lesson-help-actions">{current.kind !== "learn-card" && feedback !== "correct" && feedback !== "revealed" && <><SpeechButton text={current.title} language="en-US" label={coachUiVi.actions.hear} /><button aria-pressed={showMeaning} onClick={() => setShowMeaning((value) => !value)}><BookOpen size={16} /> {coachUiVi.actions.meaning}</button><button onClick={() => { setShowHint(true); setCoachText(coachCopy(plan.level, "hint")); }}><Lightbulb size={16} /> {coachUiVi.actions.hint}</button><button aria-pressed={showWhy} onClick={() => setShowWhy((value) => !value)}><HelpCircle size={16} /> {coachUiVi.actions.why}</button><button onClick={revealAnswer}>{coachUiVi.actions.unknown}</button></>}{current.kind !== "learn-card" && (showWhy || feedback === "revealed") && aiCapabilities.explanation && <><button disabled={aiHelp.loading} onClick={() => void requestAiExplanation("simpler")}><Sparkles size={16} /> Giải thích dễ hơn</button><button disabled={aiHelp.loading} onClick={() => void requestAiExplanation("example")}>Ví dụ khác</button></>}{current.kind !== "learn-card" && feedback !== "idle" && aiCapabilities.coach && <button disabled={aiHelp.loading} onClick={() => void requestAiCoach()}><Sparkles size={16} /> Hỏi Coach</button>}</div></footer>
     </section>
   </main>;
 }
