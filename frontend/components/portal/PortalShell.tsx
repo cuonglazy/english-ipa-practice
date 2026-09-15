@@ -17,15 +17,16 @@ const teacherNavigation: PortalNavItem[] = [
 
 const adminNavigation: PortalNavItem[] = [
   { label: "Overview", icon: LayoutDashboard, href: "/portal/admin" },
-  { label: "Classes", icon: BookOpenCheck },
-  { label: "Students", icon: GraduationCap },
-  { label: "Teachers", icon: UsersRound },
-  { label: "Invitations", icon: UserRound },
-  { label: "Settings", icon: Settings },
+  { label: "Classes", icon: BookOpenCheck, href: "/portal/admin/classes" },
+  { label: "Students", icon: GraduationCap, href: "/portal/admin/students" },
+  { label: "Teachers", icon: UsersRound, href: "/portal/admin/teachers" },
+  { label: "Invitations", icon: UserRound, href: "/portal/admin/invitations" },
+  { label: "Settings", icon: Settings, href: "/portal/admin/settings" },
 ];
 
 function navigationActive(pathname: string, href: string) {
   if (href === "/portal/teacher/classes") return pathname === href || pathname === "/portal/teacher/class";
+  if (href === "/portal/admin/classes") return pathname === href || pathname === "/portal/admin/class";
   return pathname === href;
 }
 

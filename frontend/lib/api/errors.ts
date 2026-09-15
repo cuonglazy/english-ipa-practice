@@ -57,6 +57,24 @@ export function portalErrorMessage(error: unknown) {
     case "DUPLICATE_ATTENDANCE_ENTRY": return "Danh sách lưu có học viên bị trùng. Vui lòng tải lại.";
     case "INVALID_ATTENDANCE_STATUS": return "Có trạng thái điểm danh không hợp lệ.";
     case "ATTENDANCE_BULK_LIMIT_EXCEEDED": return "Buổi học có quá nhiều thay đổi để lưu trong một lần.";
+    case "ORGANIZATION_NOT_FOUND": return "Không tìm thấy trung tâm này.";
+    case "CLASS_CODE_EXISTS": return "Mã lớp đã được sử dụng trong trung tâm này.";
+    case "INVALID_CLASS_DATES": return "Ngày bắt đầu không được sau ngày kết thúc.";
+    case "CLASS_MEMBER_ALREADY_EXISTS": return "Thành viên này đã có trong lớp.";
+    case "USER_NOT_ORGANIZATION_MEMBER": return "Không tìm thấy thành viên phù hợp trong trung tâm.";
+    case "USER_NOT_ELIGIBLE_FOR_CLASS_ROLE": return "Vai trò của thành viên không phù hợp với thao tác này.";
+    case "MEMBERSHIP_ALREADY_EXISTS": return "Email này đã là thành viên của trung tâm.";
+    case "INVITATION_NOT_FOUND": return "Không tìm thấy lời mời này.";
+    case "INVITATION_ALREADY_ACCEPTED": return "Lời mời đã được chấp nhận và không thể thu hồi.";
+    case "INVITATION_EXPIRED": return "Lời mời đã hết hạn.";
+    case "INVITATION_INVALID": return "Lời mời không còn hợp lệ.";
+    case "LAST_OWNER_PROTECTED": return "Không thể thay đổi hoặc xóa chủ sở hữu cuối cùng.";
+    case "CLASS_ASSIGNMENTS_EXIST": return "Hãy gỡ thành viên khỏi các lớp trước khi thay đổi vai trò.";
+    case "ATTENDANCE_HISTORY_EXISTS": return "Không thể xóa thành viên vì cần giữ lịch sử điểm danh.";
     default: return "Không thể hoàn tất yêu cầu. Vui lòng thử lại.";
   }
+}
+
+export function portalFieldError(error: unknown, field: string) {
+  return error instanceof PortalApiError ? error.fieldErrors[field] : undefined;
 }

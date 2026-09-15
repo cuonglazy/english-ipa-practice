@@ -150,3 +150,63 @@ export type AttendanceRecord = BulkAttendanceEntry & {
 export type BulkAttendanceResponse = {
   records: AttendanceRecord[];
 };
+
+export type OrganizationStatus = "ACTIVE" | "SUSPENDED";
+
+export type OrganizationDetail = {
+  id: string;
+  name: string;
+  slug: string;
+  timezone: string;
+  countryCode: string | null;
+  status: OrganizationStatus;
+  createdAt: string;
+  updatedAt: string;
+};
+
+export type OrganizationAdminSummary = {
+  teachers: number;
+  students: number;
+  admins: number;
+  classes: number;
+  activeMembers: number;
+};
+
+export type DirectoryMember = {
+  membershipId: string;
+  userId: string;
+  displayName: string;
+  email: string;
+  organizationRole: OrganizationRole;
+};
+
+export type OrganizationInvitation = {
+  id: string;
+  organizationId: string;
+  email: string;
+  role: OrganizationRole;
+  expiresAt: string;
+  acceptedAt: string | null;
+  revokedAt: string | null;
+  invitedByUserId: string;
+  createdAt: string;
+};
+
+export type CreateClassroomInput = {
+  name: string;
+  code?: string;
+  description?: string;
+  startDate?: string;
+  endDate?: string;
+};
+
+export type CreateInvitationInput = {
+  email: string;
+  role: Exclude<OrganizationRole, "OWNER">;
+};
+
+export type UpdateOrganizationInput = {
+  name?: string;
+  timezone?: string;
+  countryCode?: string;
+};
