@@ -37,6 +37,8 @@ Access JWTs contain only global identity (`sub` and `email`). Organization ID an
 
 Each login creates a new refresh-token family. Rotation consumes the presented token, creates a linked child in the same family, and records both parent and replacement IDs. Reusing a consumed/revoked token is treated as replay: every active token in that family is revoked while unrelated login families remain active. Password reset uses `revokeAllForUser` to terminate all sessions.
 
+The Center Portal uses a browser-specific adapter over the same authentication services. Its refresh token is delivered only as the `evolve_refresh` HttpOnly cookie scoped to `/api/v1/auth/browser`; login and refresh responses contain only the short-lived access token and safe user fields. The browser keeps that access token in memory, so a page reload recovers the session by rotating the cookie through the browser refresh endpoint. The original JSON refresh-token endpoints remain available for future non-browser clients.
+
 ## Organization tenancy and roles
 
 `Organization` is the tenant boundary. A `User` is global; `OWNER`, `ADMIN`, `TEACHER`, and `STUDENT` live only on `OrganizationMembership`, so one user may have different roles in different centers.
@@ -87,6 +89,9 @@ Attendance history comes from roster snapshots, including `UNMARKED` entries. Th
 | `POST` | `/api/v1/auth/login` | Public | Create an access/refresh pair |
 | `POST` | `/api/v1/auth/refresh` | Public | Rotate a refresh token |
 | `POST` | `/api/v1/auth/logout` | Public | Idempotently revoke a refresh token |
+| `POST` | `/api/v1/auth/browser/login` | Public | Sign in a browser, return an access token, and set the protected refresh cookie |
+| `POST` | `/api/v1/auth/browser/refresh` | Public | Rotate the refresh cookie and return a new access token |
+| `POST` | `/api/v1/auth/browser/logout` | Public | Revoke and clear the browser refresh cookie |
 | `POST` | `/api/v1/auth/email-verification/request` | Public | Request verification without account enumeration |
 | `POST` | `/api/v1/auth/email-verification/confirm` | Public | Consume a verification token |
 | `POST` | `/api/v1/auth/password-reset/request` | Public | Request reset without account enumeration |
@@ -158,7 +163,10 @@ Do not edit an applied migration. Add the next versioned migration instead.
 | `EMAIL_VERIFICATION_TTL` | `P1D` | Verification-token lifetime |
 | `PASSWORD_RESET_TTL` | `PT30M` | Reset-token lifetime |
 | `ORGANIZATION_INVITATION_TTL` | `P7D` | Invitation lifetime |
-| `CORS_ALLOWED_ORIGINS` | `http://localhost:3000,http://localhost:8888` | Comma-separated exact frontend origins |
+| `CORS_ALLOWED_ORIGINS` | `http://localhost:3000,http://localhost:3001,http://localhost:8888` | Comma-separated exact frontend origins |
+| `AUTH_COOKIE_SECURE` | `false` (`true` by default in `prod`) | Require HTTPS for the browser refresh cookie |
+| `AUTH_COOKIE_SAME_SITE` | `Lax` | `Strict`, `Lax`, or `None`; `None` is rejected unless the cookie is Secure |
+| `AUTH_COOKIE_DOMAIN` | empty | Optional cookie domain; leave empty for a host-only cookie |
 
 Never commit production credentials. Credentialed CORS rejects wildcard origins.
 
@@ -174,6 +182,8 @@ $env:CORS_ALLOWED_ORIGINS = "https://your-evolve-site.netlify.app"
 ```
 
 The configured database and user must already exist. Flyway applies pending migrations during startup.
+
+For production, prefer serving the portal and API on the same site. If they are cross-site, use HTTPS with `AUTH_COOKIE_SECURE=true` and `AUTH_COOKIE_SAME_SITE=None`, and keep `CORS_ALLOWED_ORIGINS` to exact trusted portal origins. Never combine credentialed CORS with a wildcard origin.
 
 ## Verification
 

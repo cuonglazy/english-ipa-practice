@@ -23,7 +23,10 @@ evolve:
     email-verification-ttl: P1D
     password-reset-ttl: PT30M
     invitation-ttl: P7D
-    cors-allowed-origins: http://localhost:3000,http://localhost:8888
+    cors-allowed-origins: http://localhost:3000,http://localhost:3001,http://localhost:8888
+    cookie-secure: false
+    cookie-same-site: Lax
+    cookie-domain:
 
 management:
   endpoints:

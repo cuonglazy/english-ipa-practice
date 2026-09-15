@@ -4,6 +4,12 @@ EVOLVE hướng người học vào một bài ngắn mỗi ngày: mở Home →
 
 Frontend V3 dùng một design system gọn, App Shell nhất quán và bố cục thích ứng theo từng nhóm thiết bị: bottom navigation trên điện thoại, rail thu gọn trên tablet, sidebar trên laptop/desktop và giới hạn chiều rộng nội dung trên màn hình lớn. Các màn hình học, Quick Translate drawer/sheet và Conversation composer hỗ trợ safe-area, visual viewport khi bàn phím mở, text dài và reduced motion mà không thay đổi learning logic.
 
+## EVOLVE Center Portal foundation
+
+Phase 8.6A thêm một vùng quản trị tách biệt tại `/portal/`. Các route `/portal/login`, `/portal`, `/portal/select-organization`, `/portal/teacher`, `/portal/admin` và `/portal/access-denied` đều được sinh thành HTML tĩnh; dữ liệu phiên chỉ được tải trong trình duyệt sau khi hydrate. Portal không dùng learner bottom navigation, không gọi `lib/storage.ts` và không thay đổi tài khoản/tiến độ local-first.
+
+Đặt `NEXT_PUBLIC_API_BASE_URL` thành URL public của Spring Boot API (ví dụ `http://localhost:8080` khi chạy local). Đây là biến public chỉ chứa base URL, không được chứa secret. API client luôn gửi `credentials: "include"`, giữ access token trong memory và dùng cookie refresh HttpOnly để bootstrap lại sau khi reload. Backend phải cho phép chính xác origin của frontend qua `CORS_ALLOWED_ORIGINS`; deployment cross-site cần cookie `Secure` và cấu hình `SameSite` phù hợp như mô tả trong backend README.
+
 ## Chạy local và kiểm tra
 
 Yêu cầu Node.js **22.13.0 trở lên** và npm. Tại `EVOLVE/frontend`:

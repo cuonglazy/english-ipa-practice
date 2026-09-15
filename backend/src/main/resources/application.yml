@@ -24,7 +24,10 @@ evolve:
     email-verification-ttl: "${EMAIL_VERIFICATION_TTL:P1D}"
     password-reset-ttl: "${PASSWORD_RESET_TTL:PT30M}"
     invitation-ttl: "${ORGANIZATION_INVITATION_TTL:P7D}"
-    cors-allowed-origins: "${CORS_ALLOWED_ORIGINS:http://localhost:3000,http://localhost:8888}"
+    cors-allowed-origins: "${CORS_ALLOWED_ORIGINS:http://localhost:3000,http://localhost:3001,http://localhost:8888}"
+    cookie-secure: "${AUTH_COOKIE_SECURE:false}"
+    cookie-same-site: "${AUTH_COOKIE_SAME_SITE:Lax}"
+    cookie-domain: "${AUTH_COOKIE_DOMAIN:}"
 
 management:
   endpoints:

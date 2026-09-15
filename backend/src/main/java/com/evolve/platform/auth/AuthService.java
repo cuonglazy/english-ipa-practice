@@ -13,6 +13,8 @@ import org.springframework.dao.DataIntegrityViolationException;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
+import java.time.Instant;
+
 @Service
 public class AuthService {
 
@@ -54,6 +56,11 @@ public class AuthService {
 
     @Transactional
     public AuthResponse login(LoginRequest request, String userAgent) {
+        return loginForBrowser(request, userAgent).toLegacyResponse();
+    }
+
+    @Transactional
+    public AuthenticationResult loginForBrowser(LoginRequest request, String userAgent) {
         String email = DomainValues.normalizedKey(request.email(), "email");
         User user = userRepository.findByEmail(email).orElse(null);
         if (user == null) {
@@ -72,6 +79,11 @@ public class AuthService {
 
     @Transactional(noRollbackFor = ApiException.class)
     public AuthResponse refresh(String rawRefreshToken, String userAgent) {
+        return refreshForBrowser(rawRefreshToken, userAgent).toLegacyResponse();
+    }
+
+    @Transactional(noRollbackFor = ApiException.class)
+    public AuthenticationResult refreshForBrowser(String rawRefreshToken, String userAgent) {
         RefreshTokenService.RotatedRefreshToken rotation =
                 refreshTokenService.rotate(rawRefreshToken, userAgent);
         return issueTokenPair(rotation.user(), rotation.refreshToken());
@@ -82,15 +94,36 @@ public class AuthService {
         refreshTokenService.revoke(rawRefreshToken);
     }
 
-    private AuthResponse issueTokenPair(
+    private AuthenticationResult issueTokenPair(
             User user,
             RefreshTokenService.IssuedRefreshToken refreshToken) {
         JwtService.IssuedAccessToken accessToken = jwtService.issue(user);
-        return new AuthResponse(
+        return new AuthenticationResult(
                 accessToken.value(),
                 refreshToken.value(),
                 TOKEN_TYPE,
                 accessToken.expiresInSeconds(),
-                UserSummary.from(user));
+                UserSummary.from(user),
+                refreshToken.expiresAt());
+    }
+
+    public record AuthenticationResult(
+            String accessToken,
+            String refreshToken,
+            String tokenType,
+            long expiresIn,
+            UserSummary user,
+            Instant refreshExpiresAt) {
+
+        AuthResponse toLegacyResponse() {
+            return new AuthResponse(accessToken, refreshToken, tokenType, expiresIn, user);
+        }
+
+        @Override
+        public String toString() {
+            return "AuthenticationResult[accessToken=[REDACTED], refreshToken=[REDACTED], tokenType="
+                    + tokenType + ", expiresIn=" + expiresIn + ", user=" + user
+                    + ", refreshExpiresAt=" + refreshExpiresAt + "]";
+        }
     }
 }

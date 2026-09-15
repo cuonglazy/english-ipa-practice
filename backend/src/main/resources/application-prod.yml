@@ -1,0 +1,3 @@
+evolve:
+  auth:
+    cookie-secure: "${AUTH_COOKIE_SECURE:true}"

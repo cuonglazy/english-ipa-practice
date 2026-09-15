@@ -14,7 +14,10 @@ public record AuthProperties(
         Duration emailVerificationTtl,
         Duration passwordResetTtl,
         Duration invitationTtl,
-        List<String> corsAllowedOrigins) {
+        List<String> corsAllowedOrigins,
+        boolean cookieSecure,
+        String cookieSameSite,
+        String cookieDomain) {
 
     public AuthProperties {
         if (jwtSecret == null || jwtSecret.getBytes(StandardCharsets.UTF_8).length < 32) {
@@ -41,11 +44,26 @@ public record AuthProperties(
         if (corsAllowedOrigins.isEmpty()) {
             throw new IllegalArgumentException("At least one CORS origin is required");
         }
+        cookieSameSite = normalizeSameSite(cookieSameSite);
+        cookieDomain = cookieDomain == null || cookieDomain.isBlank() ? null : cookieDomain.trim();
+        if ("None".equals(cookieSameSite) && !cookieSecure) {
+            throw new IllegalArgumentException("SameSite=None requires a Secure auth cookie");
+        }
     }
 
     private static void requirePositive(Duration duration, String fieldName) {
         if (duration == null || duration.isZero() || duration.isNegative()) {
             throw new IllegalArgumentException(fieldName + " must be positive");
         }
+    }
+
+    private static String normalizeSameSite(String value) {
+        String normalized = value == null ? "Lax" : value.trim();
+        return switch (normalized.toLowerCase(java.util.Locale.ROOT)) {
+            case "strict" -> "Strict";
+            case "lax" -> "Lax";
+            case "none" -> "None";
+            default -> throw new IllegalArgumentException("cookieSameSite must be Strict, Lax, or None");
+        };
     }
 }

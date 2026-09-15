@@ -47,6 +47,7 @@ function initials(name: string) {
 
 export function AppShell({ children }: { children: ReactNode }) {
   const pathname = usePathname();
+  const isPortal = pathname === "/portal" || pathname.startsWith("/portal/");
   const router = useRouter();
   const [user, setUser] = useState<PublicUser | null>(null);
   const [guestName, setGuestName] = useState("");
@@ -58,6 +59,7 @@ export function AppShell({ children }: { children: ReactNode }) {
   const closeLookup = useCallback(() => setLookupRequest(null), []);
 
   useEffect(() => {
+    if (isPortal) return;
     const frame = window.requestAnimationFrame(() => {
       const currentUser = getCurrentUser();
       setUser(currentUser);
@@ -66,7 +68,9 @@ export function AppShell({ children }: { children: ReactNode }) {
       const currentTheme = getTheme(); setTheme(currentTheme); applyTheme(currentTheme);
     });
     return () => window.cancelAnimationFrame(frame);
-  }, [pathname]);
+  }, [isPortal, pathname]);
+
+  if (isPortal) return <>{children}</>;
 
   function signOut() {
     logout();
