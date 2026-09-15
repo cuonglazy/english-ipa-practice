@@ -7,22 +7,27 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { BookOpenCheck, Building2, CalendarCheck, ChevronDown, GraduationCap, LayoutDashboard, LogOut, Menu, Settings, UserRound, UsersRound, X, type LucideIcon } from "lucide-react";
 import { usePortalSession } from "./PortalSessionProvider";
 
-type PortalNavItem = { label: string; icon: LucideIcon; available: boolean };
+type PortalNavItem = { label: string; icon: LucideIcon; href?: string };
 
 const teacherNavigation: PortalNavItem[] = [
-  { label: "Overview", icon: LayoutDashboard, available: true },
-  { label: "My Classes", icon: BookOpenCheck, available: false },
-  { label: "Attendance", icon: CalendarCheck, available: false },
+  { label: "Overview", icon: LayoutDashboard, href: "/portal/teacher" },
+  { label: "My Classes", icon: BookOpenCheck, href: "/portal/teacher/classes" },
+  { label: "Attendance", icon: CalendarCheck, href: "/portal/teacher/attendance" },
 ];
 
 const adminNavigation: PortalNavItem[] = [
-  { label: "Overview", icon: LayoutDashboard, available: true },
-  { label: "Classes", icon: BookOpenCheck, available: false },
-  { label: "Students", icon: GraduationCap, available: false },
-  { label: "Teachers", icon: UsersRound, available: false },
-  { label: "Invitations", icon: UserRound, available: false },
-  { label: "Settings", icon: Settings, available: false },
+  { label: "Overview", icon: LayoutDashboard, href: "/portal/admin" },
+  { label: "Classes", icon: BookOpenCheck },
+  { label: "Students", icon: GraduationCap },
+  { label: "Teachers", icon: UsersRound },
+  { label: "Invitations", icon: UserRound },
+  { label: "Settings", icon: Settings },
 ];
+
+function navigationActive(pathname: string, href: string) {
+  if (href === "/portal/teacher/classes") return pathname === href || pathname === "/portal/teacher/class";
+  return pathname === href;
+}
 
 function initials(name: string) {
   return name.split(" ").filter(Boolean).slice(-2).map((part) => part[0]).join("").toUpperCase() || "E";
@@ -80,10 +85,11 @@ export function PortalShell({ area, children }: { area: "teacher" | "admin"; chi
       </div>
       <nav className="portal-navigation">
         <p>{area === "teacher" ? "TEACHING" : "ADMINISTRATION"}</p>
-        {navigation.map((item, index) => {
+        {navigation.map((item) => {
           const Icon = item.icon;
-          return item.available
-            ? <Link href={home} onClick={() => setDrawerOpen(false)} className={index === 0 && pathname === home ? "is-active" : ""} aria-current={index === 0 && pathname === home ? "page" : undefined} key={item.label}><Icon size={19} /><span>{item.label}</span></Link>
+          const active = item.href ? navigationActive(pathname, item.href) : false;
+          return item.href
+            ? <Link href={item.href} onClick={() => setDrawerOpen(false)} className={active ? "is-active" : ""} aria-current={active ? "page" : undefined} key={item.label}><Icon size={19} /><span>{item.label}</span></Link>
             : <span className="portal-nav-disabled" aria-disabled="true" title="Sẽ mở trong giai đoạn portal tiếp theo" key={item.label}><Icon size={19} /><span>{item.label}</span><small>soon</small></span>;
         })}
       </nav>

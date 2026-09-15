@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { PortalLanding } from "@/components/portal/PortalLanding";
+import { TeacherOverview } from "@/components/portal/teacher/TeacherOverview";
 
 export const metadata: Metadata = { title: "Teacher Portal" };
-export default function TeacherPortalPage() { return <PortalLanding area="teacher" />; }
+export default function TeacherPortalPage() { return <TeacherOverview />; }

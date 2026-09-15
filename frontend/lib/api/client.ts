@@ -117,6 +117,9 @@ export class PortalApiClient {
   private async execute<T>(path: string, options: RequestOptions): Promise<T> {
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), this.timeoutMs);
+    const signal = options.signal
+      ? AbortSignal.any([controller.signal, options.signal])
+      : controller.signal;
     const headers = new Headers(options.headers);
     if (options.body && !(options.body instanceof FormData) && !headers.has("Content-Type")) {
       headers.set("Content-Type", "application/json");
@@ -133,7 +136,7 @@ export class PortalApiClient {
         ...requestInit,
         headers,
         credentials: "include",
-        signal: controller.signal,
+        signal,
       });
       const payload = await readPayload(response);
       if (!response.ok) throw normalizeApiError(response.status, payload);

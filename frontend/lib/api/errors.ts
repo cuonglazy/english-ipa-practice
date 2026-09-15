@@ -45,6 +45,18 @@ export function portalErrorMessage(error: unknown) {
     case "API_TIMEOUT": return "Máy chủ phản hồi quá lâu. Vui lòng thử lại.";
     case "API_UNAVAILABLE": return "EVOLVE Center đang tạm thời không kết nối được.";
     case "VALIDATION_ERROR": return "Vui lòng kiểm tra lại thông tin đã nhập.";
+    case "FORBIDDEN":
+    case "INSUFFICIENT_ORGANIZATION_ROLE":
+    case "NOT_ASSIGNED_TEACHER": return "Bạn không có quyền truy cập dữ liệu này trong trung tâm hiện tại.";
+    case "CLASS_NOT_FOUND": return "Không tìm thấy lớp học này hoặc lớp không thuộc trung tâm hiện tại.";
+    case "CLASS_ARCHIVED": return "Lớp đã lưu trữ nên không thể tạo buổi điểm danh mới.";
+    case "ATTENDANCE_SESSION_NOT_FOUND": return "Không tìm thấy buổi điểm danh này.";
+    case "ATTENDANCE_SESSION_ALREADY_EXISTS": return "Lớp này đã có một buổi điểm danh trong ngày đã chọn.";
+    case "ATTENDANCE_SESSION_FINALIZED": return "Buổi điểm danh đã chốt và không thể chỉnh sửa.";
+    case "STUDENT_NOT_IN_ATTENDANCE_SESSION": return "Danh sách điểm danh đã thay đổi. Vui lòng tải lại buổi học.";
+    case "DUPLICATE_ATTENDANCE_ENTRY": return "Danh sách lưu có học viên bị trùng. Vui lòng tải lại.";
+    case "INVALID_ATTENDANCE_STATUS": return "Có trạng thái điểm danh không hợp lệ.";
+    case "ATTENDANCE_BULK_LIMIT_EXCEEDED": return "Buổi học có quá nhiều thay đổi để lưu trong một lần.";
     default: return "Không thể hoàn tất yêu cầu. Vui lòng thử lại.";
   }
 }
